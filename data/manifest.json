@@ -1,0 +1,138 @@
+{
+  "title": "Vietcombank Exam Prep — Ngân hàng Dữ liệu Ôn Thi Vietcombank",
+  "version": "1.0.0",
+  "question_files": [
+    "data/questions/eng_4de.json",
+    "data/questions/eng_50cau.json",
+    "data/questions/eng_16cau_tailieu.json",
+    "data/questions/excel_25cau.json",
+    "data/questions/excel_100cau.json",
+    "data/questions/nghiepvu_tap2_de5_8.json",
+    "data/questions/nd68_2026_quiz.json"
+  ],
+  "theory_files": {
+    "eng_vocab": "data/theory/eng_vocab.json",
+    "excel_handbook": "data/theory/excel_handbook.json",
+    "vcb_general": "data/theory/vcb_general_theory.json",
+    "nd68_2026": "data/theory/nd68_2026_law.json"
+  },
+  "exams": [
+    {
+      "id": "exam-eng-de1",
+      "examName": "Tiếng Anh - Đề 1",
+      "title": "Đề 1: Tín dụng, Rủi ro & Pháp lý Ngân hàng",
+      "subject": "Tiếng Anh chuyên ngành",
+      "durationMinutes": 20,
+      "sourceFile": "Bộ_4_Đề_Thi_Thử_Tiếng_Anh_Chuyên_Ngành_Vietcombank.pdf",
+      "description": "25 câu trắc nghiệm (15 câu Từ đồng nghĩa + 10 câu Hoàn thành câu ngữ cảnh ngân hàng)"
+    },
+    {
+      "id": "exam-eng-de2",
+      "examName": "Tiếng Anh - Đề 2",
+      "title": "Đề 2: Tài chính Doanh nghiệp, Kế toán & Vĩ mô",
+      "subject": "Tiếng Anh chuyên ngành",
+      "durationMinutes": 20,
+      "sourceFile": "Bộ_4_Đề_Thi_Thử_Tiếng_Anh_Chuyên_Ngành_Vietcombank.pdf",
+      "description": "25 câu trắc nghiệm (15 câu Từ đồng nghĩa + 10 câu Hoàn thành câu)"
+    },
+    {
+      "id": "exam-eng-de3",
+      "examName": "Tiếng Anh - Đề 3",
+      "title": "Đề 3: Từ trái nghĩa & Ngữ pháp Thương mại",
+      "subject": "Tiếng Anh chuyên ngành",
+      "durationMinutes": 20,
+      "sourceFile": "Bộ_4_Đề_Thi_Thử_Tiếng_Anh_Chuyên_Ngành_Vietcombank.pdf",
+      "description": "25 câu trắc nghiệm (15 câu Từ trái nghĩa + 10 câu Ngữ pháp thương mại)"
+    },
+    {
+      "id": "exam-eng-de4",
+      "examName": "Tiếng Anh - Đề 4",
+      "title": "Đề 4: Đề tổng hợp nâng cao (Mixed Mock Test)",
+      "subject": "Tiếng Anh chuyên ngành",
+      "durationMinutes": 20,
+      "sourceFile": "Bộ_4_Đề_Thi_Thử_Tiếng_Anh_Chuyên_Ngành_Vietcombank.pdf",
+      "description": "25 câu (10 đồng nghĩa + 5 trái nghĩa + 10 thuật ngữ thanh toán & fintech)"
+    },
+    {
+      "id": "exam-eng-lt50",
+      "examName": "Tiếng Anh - Bộ 50 câu luyện tập",
+      "title": "Bộ 50 câu Tiếng Anh Ngân hàng (Đồng nghĩa & Trái nghĩa)",
+      "subject": "Tiếng Anh chuyên ngành",
+      "durationMinutes": 35,
+      "sourceFile": "Tiếng_Anh_Chuyên_Ngành_Ngân_Hàng_Ôn_Thi_Vietcombank.pdf",
+      "description": "40 câu Từ đồng nghĩa + 10 câu Từ trái nghĩa từ Kho từ vựng VCB"
+    },
+    {
+      "id": "exam-eng-tl16",
+      "examName": "Tiếng Anh - 16 câu Đồng nghĩa (Tài liệu VCB)",
+      "title": "16 câu Tiếng Anh Đồng nghĩa (Tài liệu Ôn thi VCB)",
+      "subject": "Tiếng Anh chuyên ngành",
+      "durationMinutes": 15,
+      "sourceFile": "Tài_Liệu_Ôn_Thi_Tuyển_Dụng_Vietcombank.pdf",
+      "description": "16 câu trắc nghiệm trọng tâm từ Phần 8.1 Tài liệu Ôn thi Tuyển dụng"
+    },
+    {
+      "id": "exam-excel-cn25",
+      "examName": "Excel - 25 câu Cẩm nang VCB",
+      "title": "25 câu Trắc nghiệm Cẩm nang Ôn tập Excel",
+      "subject": "Excel",
+      "durationMinutes": 20,
+      "sourceFile": "Cẩm_Nang_Ôn_Tập_Excel_Thi_Tuyển_Ngân_Hàng_Vietcombank.pdf",
+      "description": "25 câu chuẩn đề ngân hàng kèm giải thích chi tiết từng câu"
+    },
+    {
+      "id": "exam-excel-100",
+      "examName": "Excel - Đề 100 câu tổng hợp",
+      "title": "Đề Trắc nghiệm 100 câu Excel Ôn thi Vietcombank",
+      "subject": "Excel",
+      "durationMinutes": 60,
+      "sourceFile": "Đề_Trắc_Nghiệm_100_Câu_Excel_Ôn_Thi_Vietcombank.pdf",
+      "description": "5 chuyên đề trọng tâm (20 câu/phần) từ nền tảng đến tài chính ngân hàng"
+    },
+    {
+      "id": "exam-nv-de5",
+      "examName": "Nghiệp vụ - Đề 5",
+      "title": "Nghiệp vụ Đề 5: Kinh tế học & Tính toán Tài chính – Trái phiếu",
+      "subject": "Nghiệp vụ",
+      "durationMinutes": 20,
+      "sourceFile": "Bộ_Đề_Thi_Thử_Nghiệp_Vụ_Vietcombank___Tập_2__Đề_5_8_.pdf",
+      "description": "15 câu chuyên sâu Vi mô, Vĩ mô, Định giá trái phiếu, WACC, CCC, DSCR"
+    },
+    {
+      "id": "exam-nv-de6",
+      "examName": "Nghiệp vụ - Đề 6",
+      "title": "Nghiệp vụ Đề 6: Luật TCTD 2024, Thông tư mới & Tín dụng BĐS – FDI",
+      "subject": "Nghiệp vụ",
+      "durationMinutes": 20,
+      "sourceFile": "Bộ_Đề_Thi_Thử_Nghiệp_Vụ_Vietcombank___Tập_2__Đề_5_8_.pdf",
+      "description": "15 câu Luật TCTD 2024, TT 31/2024, TT 17/2024, Luật KD BĐS 2023, L/C & Factoring"
+    },
+    {
+      "id": "exam-nv-de7",
+      "examName": "Nghiệp vụ - Đề 7",
+      "title": "Nghiệp vụ Đề 7: Luật Doanh nghiệp 2020, Hộ Kinh doanh & Sản phẩm VCB",
+      "subject": "Nghiệp vụ",
+      "durationMinutes": 20,
+      "sourceFile": "Bộ_Đề_Thi_Thử_Nghiệp_Vụ_Vietcombank___Tập_2__Đề_5_8_.pdf",
+      "description": "15 câu Luật DN 2020, NĐ 01/2021 HKD, VCB Priority, Smart OTP, Digibot, DigiBiz"
+    },
+    {
+      "id": "exam-nv-de8",
+      "examName": "Nghiệp vụ - Đề 8",
+      "title": "Nghiệp vụ Đề 8: Đề Tổng hợp Nâng cao – Tình huống & Excel",
+      "subject": "Nghiệp vụ",
+      "durationMinutes": 20,
+      "sourceFile": "Bộ_Đề_Thi_Thử_Nghiệp_Vụ_Vietcombank___Tập_2__Đề_5_8_.pdf",
+      "description": "15 câu tình huống thẩm định, tỷ giá chéo, lịch trả nợ, CAR, FX Forward & Excel"
+    },
+    {
+      "id": "exam-nd68-2026",
+      "examName": "Pháp lý Thuế HKD - Nghị định 68/2026/NĐ-CP (25 câu)",
+      "title": "Đề luyện tập Nghị định 68/2026/NĐ-CP (Thuế Hộ kinh doanh)",
+      "subject": "Kiến thức chung",
+      "durationMinutes": 25,
+      "sourceFile": "68-2026-nd-cp-05032026-signed-17727673940151875228819.pdf",
+      "description": "25 câu trắc nghiệm bao phủ 5 Chương / 19 Điều Nghị định 68/2026/NĐ-CP (AI biên soạn bám sát văn bản)"
+    }
+  ]
+}

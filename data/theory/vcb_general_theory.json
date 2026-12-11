@@ -1,0 +1,321 @@
+{
+  "id": "theory-vcb-general",
+  "title": "Tổng Hợp Kiến Thức Ôn Thi Tuyển Dụng Vietcombank",
+  "source_file": "Tài_Liệu_Ôn_Thi_Tuyển_Dụng_Vietcombank.pdf",
+  "structure_note": "Cấu trúc đề thi Vietcombank (tham khảo): Gồm 2 môn chính là Nghiệp vụ (Kinh tế vĩ mô/vi mô, Luật TCTD & Thông tư mới, Tài chính doanh nghiệp, Tín dụng, Kế toán/Excel, Sản phẩm VCB) và Tiếng Anh (Từ vựng đồng nghĩa/trái nghĩa, ngữ pháp, đọc hiểu chuyên ngành tài chính – ngân hàng).",
+  "sections": [
+    {
+      "id": "vcb-sec-1",
+      "subject": "Kiến thức chung",
+      "title": "Phần 1. Kinh tế Vi mô & Vĩ mô trọng tâm",
+      "source_page": 1,
+      "subsections": [
+        {
+          "subtitle": "1.1. Kinh tế Vi mô",
+          "bullets": [
+            {
+              "label": "Cung – Cầu & Độ co giãn (Ed)",
+              "text": "Giá tăng làm lượng cầu giảm (di chuyển dọc đường cầu); thu nhập, thị hiếu, giá hàng hóa thay thế/bổ sung làm dịch chuyển cả đường cầu. Khi cầu co giãn ít (|Ed| < 1, hàng thiết yếu), tăng giá làm tăng tổng doanh thu (TR)."
+            },
+            {
+              "label": "Cấu trúc thị trường",
+              "text": "Cạnh tranh hoàn hảo (P = MC = MR, không có sức mạnh thị trường); Độc quyền hoàn toàn (MR = MC, P > MC); Cạnh tranh độc quyền và Độc quyền nhóm (đặc trưng ngành ngân hàng, viễn thông)."
+            },
+            {
+              "label": "Chi phí & Quyết định sản xuất",
+              "text": "Doanh nghiệp tối đa hóa lợi nhuận tại điểm MR = MC. Điểm hòa vốn tại P = ATCmin; điểm đóng cửa ngắn hạn tại P = AVCmin."
+            }
+          ]
+        },
+        {
+          "subtitle": "1.2. Kinh tế Vĩ mô & Chính sách Điều hành",
+          "bullets": [
+            {
+              "label": "GDP & Lạm phát",
+              "text": "GDP theo phương pháp chi tiêu: GDP = C + I + G + NX (NX = X − M). Lạm phát cầu kéo (AD tăng) khác lạm phát chi phí đẩy (AS giảm)."
+            },
+            {
+              "label": "Chính sách Tiền tệ (NHNN thực thi)",
+              "text": "3 công cụ chính gồm Nghiệp vụ thị trường mở (OMO), Tỷ lệ dự trữ bắt buộc và Lãi suất tái cấp vốn/tái chiết khấu. Chính sách tiền tệ thắt chặt (giảm cung tiền, tăng lãi suất) nhằm kiềm chế lạm phát; mở rộng nhằm kích thích tăng trưởng."
+            },
+            {
+              "label": "Chính sách Tài khóa (Chính phủ thực thi)",
+              "text": "Sử dụng chi tiêu công (G) và thuế (T). Tăng G hoặc giảm T là tài khóa mở rộng (có thể gây hiệu ứng lấn át đầu tư tư nhân)."
+            },
+            {
+              "label": "Nguyên tắc Tỷ giá tại Ngân hàng",
+              "text": "Ngân hàng luôn đứng ở vị thế của mình để yết giá. Khách hàng mang USD tiền mặt đến đổi sang VND tức là Ngân hàng mua USD tiền mặt → áp dụng Tỷ giá mua tiền mặt USD. Khách hàng cần USD để chuyển tiền ra nước ngoài → áp dụng Tỷ giá bán chuyển khoản USD."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vcb-sec-2",
+      "subject": "Kiến thức chung",
+      "title": "Phần 2. Tổ chức Doanh nghiệp & Quy định về Hộ Kinh Doanh",
+      "source_page": 2,
+      "enterprise_table": {
+        "subtitle": "2.1. So sánh các loại hình Doanh nghiệp (Luật Doanh nghiệp 2020)",
+        "headers": ["Loại hình", "Tư cách pháp nhân", "Trách nhiệm tài sản", "Số lượng thành viên / cổ đông", "Quyền phát hành chứng khoán"],
+        "rows": [
+          ["Công ty Cổ phần (CTCP)", "Có", "Hữu hạn trong phạm vi vốn góp", "Tối thiểu 3, không giới hạn tối đa", "Được phát hành cổ phiếu, trái phiếu"],
+          ["Công ty TNHH 2 TV trở lên", "Có", "Hữu hạn trong phạm vi vốn góp", "Từ 2 đến 50 thành viên", "Không được phát hành cổ phần (trừ chuyển đổi sang CTCP); được phát hành trái phiếu"],
+          ["Công ty TNHH 1 TV", "Có", "Hữu hạn trong phạm vi vốn điều lệ", "1 tổ chức hoặc 1 cá nhân", "Không được phát hành cổ phần; được phát hành trái phiếu"],
+          ["Công ty Hợp danh", "Có", "TV hợp danh: Vô hạn; TV góp vốn: Hữu hạn", "Tối thiểu 2 TV hợp danh (phải là cá nhân)", "Không được phát hành bất kỳ loại chứng khoán nào"],
+          ["Doanh nghiệp Tư nhân (DNTN)", "Không", "Vô hạn bằng toàn bộ tài sản chủ DNTN", "1 cá nhân làm chủ", "Không được phát hành bất kỳ loại chứng khoán nào"]
+        ]
+      },
+      "subsections": [
+        {
+          "subtitle": "2.2. Quy định trọng tâm về Hộ Kinh Doanh (Nghị định 01/2021/NĐ-CP)",
+          "bullets": [
+            {
+              "label": "Tư cách pháp lý",
+              "text": "Hộ kinh doanh do một cá nhân hoặc các thành viên hộ gia đình đăng ký thành lập. Hộ kinh doanh không có tư cách pháp nhân."
+            },
+            {
+              "label": "Trách nhiệm tài sản",
+              "text": "Chủ hộ kinh doanh và các thành viên hộ gia đình đăng ký hộ kinh doanh chịu trách nhiệm bằng toàn bộ tài sản của mình đối với hoạt động kinh doanh của hộ."
+            },
+            {
+              "label": "Ủy quyền đại diện",
+              "text": "Trường hợp các thành viên hộ gia đình đăng ký hộ kinh doanh thì ủy quyền cho một thành viên làm đại diện hộ kinh doanh. Văn bản ủy quyền phải được công chứng hoặc chứng thực theo quy định."
+            },
+            {
+              "label": "Thuê người quản lý",
+              "text": "Chủ hộ kinh doanh có thể thuê người khác quản lý, điều hành hoạt động kinh doanh. Tuy nhiên, chủ hộ và các thành viên gia đình đăng ký hộ kinh doanh vẫn phải chịu trách nhiệm đối với các khoản nợ và nghĩa vụ tài sản khác phát sinh."
+            },
+            {
+              "label": "Vay vốn & Mở tài khoản thanh toán",
+              "text": "Khi vay vốn ngân hàng, khách hàng vay vốn được xác định là cá nhân (chủ hộ kinh doanh) vay để phục vụ nhu cầu vốn của hộ kinh doanh (theo TT 39/2016 sửa đổi). Về tài khoản thanh toán, theo TT 17/2024/TT-NHNN, hộ kinh doanh không phải pháp nhân nên chủ tài khoản thanh toán là cá nhân (chủ hộ) hoặc mở theo quy định dành cho khách hàng cá nhân/tổ chức không có tư cách pháp nhân phù hợp với hướng dẫn hiện hành."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vcb-sec-3",
+      "subject": "Nghiệp vụ",
+      "title": "Phần 3. Luật Các TCTD 2024 & Các Thông tư, Nghị định mới",
+      "source_page": 3,
+      "subsections": [
+        {
+          "subtitle": "3.1. Luật Các Tổ chức Tín dụng số 32/2024/QH15 (Hiệu lực 01/07/2024)",
+          "bullets": [
+            {
+              "label": "Tỷ lệ sở hữu cổ phần tại NHTM",
+              "text": "Một cổ đông cá nhân không vượt quá 5% vốn điều lệ; một cổ đông tổ chức không vượt quá 10% (giảm từ 15%); cổ đông và người có liên quan không vượt quá 15% (giảm từ 20%)."
+            },
+            {
+              "label": "Giới hạn cấp tín dụng (Lộ trình giảm dần đến 01/01/2029)",
+              "text": "Tổng mức dư nợ cấp tín dụng đối với 01 khách hàng giảm từ 15% xuống 10% vốn tự có; đối với 01 khách hàng và người có liên quan giảm từ 25% xuống 15% vốn tự có. (Giai đoạn từ 01/07/2024 đến trước 01/01/2026 là 14% và 23%; năm 2026 là 13% và 21%)."
+            },
+            {
+              "label": "Cấm bán bảo hiểm không bắt buộc gắn với cấp tín dụng",
+              "text": "Luật nghiêm cấm TCTD gắn việc bán sản phẩm bảo hiểm không bắt buộc với việc cung ứng sản phẩm, dịch vụ ngân hàng dưới mọi hình thức."
+            },
+            {
+              "label": "Mở rộng phạm vi \"Người có liên quan\"",
+              "text": "Bổ sung thêm ông bà nội/ngoại, cô/dì/chú/cậu/bác ruột, cháu ruột... nhằm kiểm soát sở hữu chéo."
+            }
+          ]
+        },
+        {
+          "subtitle": "3.3. Thông tư 17/2024/TT-NHNN về Mở & Sử dụng Tài khoản Thanh toán",
+          "bullets": [
+            {
+              "label": "Độ tuổi mở tài khoản cá nhân",
+              "text": "Người từ đủ 15 tuổi đến chưa đủ 18 tuổi không bị mất hoặc hạn chế năng lực hành vi dân sự được mở tài khoản thanh toán tại ngân hàng (theo thủ tục trực tiếp phù hợp), nhưng không thuộc đối tượng mở tài khoản bằng phương tiện điện tử (eKYC) (eKYC chỉ áp dụng cho công dân Việt Nam từ đủ 18 tuổi trở lên)."
+            },
+            {
+              "label": "Sinh trắc học",
+              "text": "Giao dịch chuyển tiền điện tử trên 10 triệu đồng/lần hoặc tổng trên 20 triệu đồng/ngày bắt buộc xác thực sinh trắc học khớp với dữ liệu CCCD gắn chip/VNeID."
+            }
+          ]
+        }
+      ],
+      "debt_classification_table": {
+        "subtitle": "3.2. Phân loại nợ theo Thông tư 31/2024/TT-NHNN (Thay thế TT 11/2021)",
+        "headers": ["Nhóm nợ", "Tên gọi", "Thời gian quá hạn (Phương pháp định lượng)", "Tỷ lệ trích lập dự phòng cụ thể"],
+        "rows": [
+          ["Nhóm 1", "Nợ đủ tiêu chuẩn", "Trong hạn hoặc quá hạn dưới 10 ngày", "0%"],
+          ["Nhóm 2", "Nợ cần chú ý", "Quá hạn từ 10 ngày đến 90 ngày", "5%"],
+          ["Nhóm 3", "Nợ dưới tiêu chuẩn", "Quá hạn từ 91 ngày đến 180 ngày", "20%"],
+          ["Nhóm 4", "Nợ nghi ngờ", "Quá hạn từ 181 ngày đến 360 ngày", "50%"],
+          ["Nhóm 5", "Nợ có khả năng mất vốn", "Quá hạn trên 360 ngày", "100%"]
+        ],
+        "note": "Lưu ý: Tỷ lệ trích lập dự phòng chung là 0,75% tổng số dư các khoản nợ từ Nhóm 1 đến Nhóm 4. Nợ xấu (NPL) bao gồm các khoản nợ thuộc Nhóm 3, Nhóm 4 và Nhóm 5."
+      }
+    },
+    {
+      "id": "vcb-sec-4",
+      "subject": "Nghiệp vụ",
+      "title": "Phần 4. Nguyên tắc Cho vay: Bất động sản & Yếu tố Nước ngoài",
+      "source_page": 4,
+      "subsections": [
+        {
+          "subtitle": "4.1. Các nhu cầu vốn không được cho vay (TT 39/2016 sửa đổi bởi TT 06/2023 & TT 12/2024)",
+          "bullets": [
+            {"label": "Tiền gửi, vàng miếng & đảo nợ nội bộ", "text": "Thanh toán tiền gửi; thanh toán tiền mua vàng miếng; trả nợ khoản cấp tín dụng tại chính TCTD cho vay (trừ trả lãi phát sinh trong quá trình thi công công trình được tính vào tổng mức đầu tư)."},
+            {"label": "Trả nợ nước ngoài & TCTD khác", "text": "Trả nợ khoản vay nước ngoài (không bao gồm khoản vay dưới hình thức mua bán hàng hóa trả chậm) hoặc trả nợ tại TCTD khác, trừ trường hợp đáp ứng đủ điều kiện tái tài trợ (thời hạn không vượt quá thời hạn còn lại, khoản vay chưa cơ cấu nợ)."},
+            {"label": "Góp vốn, mua cổ phần chưa niêm yết", "text": "Thanh toán tiền góp vốn, mua, nhận chuyển nhượng phần vốn góp của công ty TNHH, công ty hợp danh; góp vốn, mua, nhận chuyển nhượng cổ phần của CTCP chưa niêm yết/chưa đăng ký giao dịch UPCoM."},
+            {"label": "Hợp đồng hợp tác (BCC)", "text": "Góp vốn theo hợp đồng hợp tác đầu tư (BCC), hợp đồng hợp tác kinh doanh để thực hiện dự án đầu tư không đủ điều kiện đưa vào kinh doanh theo quy định pháp luật tại thời điểm quyết định cho vay."},
+            {"label": "Bù đắp tài chính", "text": "Trừ trường hợp khoản vay đáp ứng đầy đủ điều kiện (khách hàng đã ứng vốn tự có thanh toán chi phí dự án phát sinh dưới 12 tháng tính đến thời điểm cho vay)."}
+          ]
+        },
+        {
+          "subtitle": "4.2. Nguyên tắc cho vay Công ty Bất động sản & Doanh nghiệp có yếu tố Nước ngoài",
+          "bullets": [
+            {"label": "Thẩm định tín dụng cốt lõi", "text": "Khả năng trả nợ từ dòng tiền hoạt động kinh doanh luôn là yếu tố trọng tâm. Tài sản bảo đảm (TSBĐ) chỉ là nguồn trả nợ thứ cấp, không thể thay thế việc đánh giá phương án kinh doanh và dòng tiền."},
+            {"label": "Cho vay dự án Bất động sản", "text": "Dự án phải có đầy đủ hồ sơ pháp lý (quyết định giao đất/cho thuê đất, giấy phép xây dựng, phê duyệt 1/500, đủ điều kiện huy động vốn/mở bán theo Luật Kinh doanh BĐS 2023). Hệ số rủi ro (RWA) đối với cho vay kinh doanh BĐS thường ở mức cao (tới 200% theo TT 41/2016 sửa đổi)."},
+            {"label": "Cho vay đối với Doanh nghiệp FDI / Yếu tố nước ngoài", "text": "Kiểm soát chặt chẽ giới hạn vốn đầu tư (vốn góp + vốn vay không vượt quá tổng vốn đầu tư trên Giấy chứng nhận đăng ký đầu tư - IRC). Cho vay bằng ngoại tệ (TT 24/2015 sửa đổi) chỉ áp dụng cho các nhu cầu vốn thanh toán ra nước ngoài nhập khẩu hàng hóa/dịch vụ khi khách hàng có đủ nguồn thu ngoại tệ từ hoạt động SXKD để trả nợ (hoặc các trường hợp đặc biệt phục vụ xuất khẩu)."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vcb-sec-5",
+      "subject": "Nghiệp vụ",
+      "title": "Phần 5. Định giá Trái phiếu & Các chỉ tiêu Tài chính Doanh nghiệp",
+      "source_page": "4-5",
+      "subsections": [
+        {
+          "subtitle": "5.1. Công thức Định giá Trái phiếu (Bond Valuation)",
+          "bullets": [
+            {"label": "Công thức tổng quát", "text": "P0 = ∑(t=1..n) [ C / (1 + r)^t ] + F / (1 + r)^n. Giá lý thuyết (P0) bằng giá trị hiện tại của toàn bộ dòng tiền lãi định kỳ (C) và mệnh giá (F) khi đáo hạn, chiết khấu theo lãi suất yêu cầu (r hoặc YTM)."},
+            {"label": "Trái phiếu không trả lãi định kỳ (Zero-coupon bond)", "text": "P0 = F / (1 + r)^n."},
+            {"label": "Trái phiếu trả lãi nửa năm (Semi-annual)", "text": "Chia đôi lãi suất coupon và lãi suất chiết khấu (C/2 và r/2), đồng thời nhân đôi số kỳ (2n)."},
+            {"label": "Quan hệ Lãi suất – Giá trái phiếu", "text": "Nghịch biến. Khi lãi suất thị trường (r) tăng → Giá trái phiếu giảm. Nếu r > lãi suất coupon → Trái phiếu giao dịch dưới mệnh giá (chiết khấu); r < lãi suất coupon → Giao dịch trên mệnh giá (phụ trội)."}
+          ]
+        }
+      ],
+      "finance_indicators_table": {
+        "subtitle": "5.2. Các chỉ tiêu Thẩm định Dự án & Phân tích Tài chính Doanh nghiệp",
+        "headers": ["Chỉ tiêu", "Công thức & Bản chất", "Nguyên tắc đánh giá / Lưu ý thi"],
+        "rows": [
+          ["NPV & IRR", "NPV = ∑ [ CFt / (1+r)^t ] − CF0; IRR là mức r làm cho NPV = 0", "Với dự án có dòng tiền thông thường: Nếu IRR < r (lãi suất chiết khấu) → NPV < 0 (loại dự án)."],
+          ["PBP (Hoàn vốn giản đơn)", "Thời gian thu hồi vốn đầu tư ban đầu từ dòng tiền thuần", "Hạn chế lớn nhất: Bỏ qua giá trị thời gian của tiền và bỏ qua các dòng tiền phát sinh sau thời điểm hoàn vốn."],
+          ["ROS, ROA, ROE", "ROS = LNST / Doanh thu thuần; ROA = LNST / Tổng tài sản BQ; ROE = LNST / VCSH BQ", "Doanh thu tăng 20% nhưng LNST không đổi → ROS giảm. ROA không đổi nhưng ROE tăng → DN tăng đòn bẩy tài chính (tăng tỷ trọng Nợ/VCSH)."],
+          ["Mô hình DuPont", "ROE = ROS × Vòng quay Tổng TS × Hệ số nhân VCSH", "Hệ số nhân VCSH = Tổng tài sản / VCSH (phản ánh mức độ sử dụng đòn bẩy tài chính)."],
+          ["Thanh toán hiện hành & Nhanh", "Hiện hành = TSNH / Nợ NH; Nhanh = (TSNH − HTK) / Nợ NH", "Hệ số thanh toán hiện hành tăng chủ yếu do Hàng tồn kho (HTK) tăng mạnh → Chưa đủ cơ sở kết luận thanh khoản thực chất được cải thiện."],
+          ["Khấu hao & Dòng tiền", "Lá chắn thuế = Khấu hao × Thuế suất TNDN", "Khấu hao nhanh trong giai đoạn đầu làm giảm thuế TNDN phải nộp (tạo lợi ích lá chắn thuế) và tăng dòng tiền hoạt động. Nếu LNST dương nhưng CFO âm liên tục → Cảnh báo Khoản phải thu & HTK tăng nhanh hơn tốc độ thu tiền."]
+        ]
+      }
+    },
+    {
+      "id": "vcb-sec-6",
+      "subject": "Nghiệp vụ",
+      "title": "Phần 6. Hệ sinh thái Sản phẩm trọng tâm của Vietcombank",
+      "source_page": 6,
+      "products_table": {
+        "headers": ["Sản phẩm / Kênh", "Đối tượng phục vụ", "Đặc điểm cốt lõi cần nhớ"],
+        "rows": [
+          ["VCB Digibank", "Khách hàng Cá nhân (KHCN)", "Ngân hàng số hợp nhất trên điện thoại/web cho KHCN (chuyển tiền, tiết kiệm online, thanh toán hóa đơn, đầu tư, chuyển tiền quốc tế)."],
+          ["VCB DigiBiz", "Khách hàng Doanh nghiệp (SME)", "Nền tảng ngân hàng số thiết kế riêng cho doanh nghiệp vừa và nhỏ (phê duyệt giao dịch 1 cấp/2 cấp, trả lương, nộp thuế)."],
+          ["VCB CashUp", "Khách hàng Doanh nghiệp lớn", "Hệ thống quản lý dòng tiền và thanh toán hiện đại (quản lý khoản thu/chi tập trung, kết nối ERP, quản lý thanh khoản)."],
+          ["Chuyển tiền Quốc tế (KHCN)", "Công dân Việt Nam cư trú", "Hai phương thức chuyển tiền đi nước ngoài chính trên website VCB là SWIFT và MoneyGram. Chuyển tiền đi SWIFT trên VCB Digibank áp dụng cho người cư trú là công dân Việt Nam có tài khoản thanh toán tại VCB."]
+        ]
+      }
+    },
+    {
+      "id": "vcb-sec-7",
+      "subject": "Nghiệp vụ",
+      "title": "Phần 7. Trích lọc & Giải thích 10 Câu hỏi thực tế từ đề thi VCB",
+      "source_page": "6-7",
+      "note": "Đây là 10 câu hỏi dạng Q&A trích lọc thực tế trong Tài liệu ôn thi tuyển dụng Vietcombank (không có 3 phương án nhiễu trong file gốc), giữ nguyên hoàn toàn nội dung gốc và bổ sung giải thích cho 8 câu chưa có giải thích.",
+      "qa_items": [
+        {
+          "id": "vcb-qa-01",
+          "original_ref": "Câu 1 (Tài chính dự án)",
+          "page": 6,
+          "question": "Một dự án đầu tư có dòng tiền thông thường và chỉ có một mức IRR. Nếu IRR thấp hơn lãi suất chiết khấu được sử dụng để đánh giá dự án, kết luận nào phù hợp nhất?",
+          "answer": "C. Giá trị hiện tại ròng (NPV) của dự án âm.",
+          "explanation": "Với dòng tiền thông thường, NPV là hàm nghịch biến theo lãi suất chiết khấu. Tại r = IRR thì NPV = 0; do đó khi r > IRR thì NPV < 0.",
+          "explanation_origin": "tai_lieu"
+        },
+        {
+          "id": "vcb-qa-02",
+          "original_ref": "Câu 2 (Phân tích tài chính)",
+          "page": 6,
+          "question": "Một doanh nghiệp có ROA không thay đổi nhưng ROE tăng đáng kể so với năm trước. Nguyên nhân nào có thể giải thích hiện tượng này?",
+          "answer": "B. Doanh nghiệp gia tăng mức độ sử dụng đòn bẩy tài chính.",
+          "explanation": "ROE = ROA × (Tổng tài sản / VCSH). ROA giữ nguyên mà ROE tăng chứng tỏ Hệ số nhân VCSH tăng, tức doanh nghiệp vay nợ nhiều hơn.",
+          "explanation_origin": "tai_lieu"
+        },
+        {
+          "id": "vcb-qa-03",
+          "original_ref": "Câu 13 (Hộ kinh doanh - Ý 1)",
+          "page": 6,
+          "question": "Chủ hộ kinh doanh đề nghị vay vốn lưu động → xác định khách hàng vay vốn là ai?",
+          "answer": "Câu 13 – A (Cá nhân là chủ hộ kinh doanh).",
+          "explanation": "Giải thích do AI bổ sung: Theo Nghị định 01/2021/NĐ-CP và Thông tư 39/2016/TT-NHNN sửa đổi, hộ kinh doanh không có tư cách pháp nhân. Khi vay vốn ngân hàng phục vụ hoạt động của hộ kinh doanh, chủ thể xác lập hợp đồng vay vốn là cá nhân (chủ hộ kinh doanh).",
+          "explanation_origin": "ai_bo_sung"
+        },
+        {
+          "id": "vcb-qa-04",
+          "original_ref": "Câu 22 (Hộ kinh doanh - Ý 2)",
+          "page": 6,
+          "question": "Việc ủy quyền đại diện hộ kinh doanh (khi các thành viên hộ gia đình cùng đăng ký) thực hiện thế nào?",
+          "answer": "Câu 22 – B (Lập văn bản ủy quyền có công chứng/chứng thực).",
+          "explanation": "Giải thích do AI bổ sung: Theo quy định về Hộ kinh doanh (NĐ 01/2021/NĐ-CP), trường hợp các thành viên hộ gia đình đăng ký hộ kinh doanh thì phải ủy quyền cho một thành viên làm đại diện hộ kinh doanh, và văn bản ủy quyền bắt buộc phải được công chứng hoặc chứng thực.",
+          "explanation_origin": "ai_bo_sung"
+        },
+        {
+          "id": "vcb-qa-05",
+          "original_ref": "Câu 23 (Hộ kinh doanh - Ý 3)",
+          "page": 6,
+          "question": "Chủ hộ kinh doanh thuê người quản lý, điều hành thì ai chịu trách nhiệm về nợ và nghĩa vụ tài sản?",
+          "answer": "Câu 23 – B (Chủ hộ và các thành viên gia đình đăng ký HKD vẫn chịu trách nhiệm).",
+          "explanation": "Giải thích do AI bổ sung: Chủ hộ kinh doanh có quyền thuê người khác quản lý, điều hành hoạt động kinh doanh, nhưng trách nhiệm vô hạn đối với các khoản nợ và nghĩa vụ tài sản phát sinh vẫn thuộc về chủ hộ và các thành viên gia đình đã đăng ký hộ kinh doanh.",
+          "explanation_origin": "ai_bo_sung"
+        },
+        {
+          "id": "vcb-qa-06",
+          "original_ref": "Câu 14 (Bảo lãnh ngân hàng)",
+          "page": 7,
+          "question": "Trong nghiệp vụ bảo lãnh ngân hàng, nghĩa vụ cốt lõi của ngân hàng bảo lãnh là gì?",
+          "answer": "C. Thực hiện nghĩa vụ tài chính thay khách hàng khi các điều kiện thực hiện cam kết bảo lãnh được đáp ứng.",
+          "explanation": "Giải thích do AI bổ sung: Bảo lãnh ngân hàng là hình thức cấp tín dụng theo đó bên bảo lãnh (ngân hàng) cam kết bằng văn bản với bên nhận bảo lãnh sẽ thực hiện nghĩa vụ tài chính thay cho bên được bảo lãnh (khách hàng) khi khách hàng không thực hiện hoặc thực hiện không đầy đủ nghĩa vụ đã cam kết và đáp ứng đúng điều kiện yêu cầu thực hiện bảo lãnh.",
+          "explanation_origin": "ai_bo_sung"
+        },
+        {
+          "id": "vcb-qa-07",
+          "original_ref": "Câu 15 (Phân loại nợ)",
+          "page": 7,
+          "question": "Một khoản vay có thời gian quá hạn gốc 45 ngày (phương pháp định lượng, không thuộc trường hợp đặc biệt). Khoản nợ được xếp vào nhóm nào?",
+          "answer": "D. Nhóm 2 – Nợ cần chú ý (Quá hạn từ 10 đến 90 ngày).",
+          "explanation": "Giải thích do AI bổ sung: Theo Thông tư 31/2024/TT-NHNN về phân loại nợ theo phương pháp định lượng: Nhóm 1 (dưới 10 ngày), Nhóm 2 (từ 10 đến 90 ngày, tỷ lệ trích lập dự phòng cụ thể 5%), Nhóm 3 (91–180 ngày), Nhóm 4 (181–360 ngày), Nhóm 5 (trên 360 ngày). Với 45 ngày quá hạn → thuộc Nhóm 2.",
+          "explanation_origin": "ai_bo_sung"
+        },
+        {
+          "id": "vcb-qa-08",
+          "original_ref": "Câu 16 (Thẩm định tín dụng)",
+          "page": 7,
+          "question": "Doanh nghiệp có TSBĐ lớn hơn dư nợ đề nghị vay, nhưng đang thua lỗ kéo dài và dòng tiền hoạt động âm. Ngân hàng cần nhận định thế nào?",
+          "answer": "D. Khả năng trả nợ vẫn là nội dung trọng tâm, giá trị tài sản bảo đảm không thay thế việc đánh giá dòng tiền.",
+          "explanation": "Giải thích do AI bổ sung: Nguyên tắc thẩm định tín dụng cốt lõi là nguồn trả nợ chính phải đến từ dòng tiền hoạt động kinh doanh lành mạnh của khách hàng; TSBĐ chỉ là nguồn thu nợ thứ cấp phòng ngừa rủi ro chứ không thể thay thế khả năng trả nợ.",
+          "explanation_origin": "ai_bo_sung"
+        },
+        {
+          "id": "vcb-qa-09",
+          "original_ref": "Câu 21 (Tài khoản thanh toán)",
+          "page": 7,
+          "question": "Một cá nhân 16 tuổi, không bị hạn chế/mất năng lực hành vi dân sự, có thể mở tài khoản thanh toán theo phương thức nào?",
+          "answer": "C. Có thể mở tài khoản tại ngân hàng theo thủ tục phù hợp, nhưng không thuộc đối tượng mở tài khoản bằng phương tiện điện tử (eKYC) theo quy định hiện hành.",
+          "explanation": "Giải thích do AI bổ sung: Theo Thông tư 17/2024/TT-NHNN, công dân Việt Nam từ đủ 15 tuổi đến chưa đủ 18 tuổi không bị mất/hạn chế năng lực hành vi dân sự được mở tài khoản thanh toán trực tiếp tại quầy theo thủ tục phù hợp, nhưng eKYC mở tài khoản trực tuyến chỉ áp dụng cho công dân từ đủ 18 tuổi trở lên.",
+          "explanation_origin": "ai_bo_sung"
+        },
+        {
+          "id": "vcb-qa-10",
+          "original_ref": "Câu 38 (Tỷ giá)",
+          "page": 7,
+          "question": "Một cá nhân mang 1 USD tiền mặt đến Vietcombank để đổi sang VND. Ngân hàng áp dụng loại tỷ giá nào?",
+          "answer": "D. Tỷ giá mua tiền mặt USD của ngân hàng.",
+          "explanation": "Giải thích do AI bổ sung: Ngân hàng luôn đứng ở vị thế của mình để yết giá. Khách hàng mang USD tiền mặt đến bán lấy VND tức là ngân hàng đang MUA USD tiền mặt → áp dụng Tỷ giá mua tiền mặt USD (cash buying rate).",
+          "explanation_origin": "ai_bo_sung"
+        }
+      ]
+    }
+  ]
+}

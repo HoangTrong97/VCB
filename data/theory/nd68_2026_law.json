@@ -1,0 +1,247 @@
+{
+  "id": "theory-nd68-2026",
+  "subject": "Kiến thức chung",
+  "title": "Nghị định 68/2026/NĐ-CP: Chính sách thuế & Quản lý thuế đối với Hộ kinh doanh, Cá nhân kinh doanh",
+  "source_file": "68-2026-nd-cp-05032026-signed-17727673940151875228819.pdf",
+  "metadata": {
+    "document_no": "Số: 68/2026/NĐ-CP",
+    "issuer": "CHÍNH PHỦ (TM. Chính phủ, KT. Thủ tướng — Phó Thủ tướng Hồ Đức Phớc ký)",
+    "date": "Hà Nội, ngày 05 tháng 3 năm 2026",
+    "total_pages": 19,
+    "legal_basis": [
+      "Luật Tổ chức Chính phủ số 63/2025/QH15",
+      "Luật Quản lý thuế số 108/2025/QH15",
+      "Luật Thuế giá trị gia tăng số 48/2024/QH15 (sửa đổi, bổ sung bởi Luật số 149/2025/QH15)",
+      "Luật Thuế thu nhập cá nhân số 109/2025/QH15",
+      "Nghị quyết số 198/2025/QH15 của Quốc hội về một số cơ chế, chính sách đặc biệt phát triển kinh tế tư nhân"
+    ]
+  },
+  "key_thresholds": [
+    {"milestone": "Doanh thu ≤ 500 triệu đồng/năm", "rule": "Không chịu thuế GTGT; Không phải nộp thuế TNCN. Thông báo doanh thu thực tế chậm nhất 31/01 năm sau.", "ref": "Điều 3.1, Điều 4.1, Điều 8.1a"},
+    {"milestone": "Doanh thu > 500 triệu đến 03 tỷ đồng/năm", "rule": "Chịu thuế GTGT (trực tiếp % × doanh thu). Thuế TNCN mặc định tính theo thuế suất × doanh thu tính thuế (được trừ 500 triệu/năm trước khi tính thuế); được quyền tự nguyện chọn tính theo thu nhập tính thuế × thuế suất (ổn định 02 năm liên tục).", "ref": "Điều 3.2, Điều 4.3, Điều 4.5a,d"},
+    {"milestone": "Doanh thu > 03 tỷ đồng/năm", "rule": "Bắt buộc tính thuế TNCN theo thu nhập tính thuế (Doanh thu − Chi phí liên quan) × thuế suất (ổn định tối thiểu 02 năm liên tục). Nếu đang nộp theo doanh thu mà cuối năm thực tế vượt 03 tỷ thì từ năm sau phải chuyển sang phương pháp thu nhập.", "ref": "Điều 4.5b,d"},
+    {"milestone": "Doanh thu tính thuế GTGT ≥ 01 tỷ đồng/năm", "rule": "Bắt buộc sử dụng hóa đơn điện tử có mã của cơ quan thuế hoặc hóa đơn điện tử khởi tạo từ máy tính tiền kết nối dữ liệu với cơ quan thuế (theo NĐ 70/2025/NĐ-CP). Trên 500 triệu đến dưới 01 tỷ: không bắt buộc. Mới vượt 01 tỷ trong năm: đăng ký trong 30 ngày kể từ ngày cuối kỳ tính thuế.", "ref": "Điều 8.5"},
+    {"milestone": "Thanh toán không dùng tiền mặt ≥ 05 triệu đồng", "rule": "Khoản chi được trừ khi tính thuế TNCN nếu thanh toán từng lần từ 05 triệu đồng trở lên bắt buộc phải có chứng từ thanh toán không dùng tiền mặt theo Luật Thuế GTGT.", "ref": "Điều 6.1"},
+    {"milestone": "Doanh thu năm ≤ 50 tỷ vs > 50 tỷ đồng", "rule": "Khai, nộp thuế GTGT theo quý nếu doanh thu năm ≤ 50 tỷ đồng; khai, nộp theo tháng nếu > 50 tỷ đồng.", "ref": "Điều 10.1"},
+    {"milestone": "Các mốc thời hạn quan trọng", "rule": "Khai quý: ngày cuối tháng đầu quý sau | Khai tháng: ngày 20 tháng sau | Quyết toán TNCN năm: 31/03 năm sau | Cho thuê BĐS (2 lần/năm): 31/07 và 31/01 năm sau | Thông báo địa điểm KD ngoài trụ sở: 10 ngày làm việc | Chuyển tiếp khai tháng 1, 2, 3/2026: chậm nhất 20/04/2026.", "ref": "Điều 8.3, Điều 8.4đ, Điều 18.1"}
+  ],
+  "chapters": [
+    {
+      "id": "nd68-ch1",
+      "title": "Chương I: QUY ĐỊNH CHUNG (Điều 1 – Điều 2)",
+      "source_page": "1-2",
+      "articles": [
+        {
+          "article": "Điều 1. Phạm vi điều chỉnh",
+          "page": 1,
+          "clauses": [
+            "Quy định về chính sách thuế đối với hộ kinh doanh, cá nhân kinh doanh gồm: thuế giá trị gia tăng (GTGT), thuế thu nhập cá nhân (TNCN) và các loại thuế khác; việc khai thuế, tính thuế, nộp thuế, quyết toán thuế, xử lý tiền thuế, tiền chậm nộp, tiền phạt nộp thừa.",
+            "Quy định phạm vi trách nhiệm và cách thức các chủ quản nền tảng thương mại điện tử, nền tảng số khác thực hiện khấu trừ, kê khai thay, nộp thay số thuế đã khấu trừ của hộ kinh doanh, cá nhân kinh doanh.",
+            "Quy định trách nhiệm khai thay, nộp thuế thay của tổ chức trong các trường hợp: hợp tác kinh doanh với hộ/cá nhân kinh doanh; ký hợp đồng với hộ/cá nhân kinh doanh làm đại lý bán đúng giá đối với xổ số, bảo hiểm, bán hàng đa cấp; việc sử dụng hóa đơn điện tử; và trách nhiệm của tổ chức, cá nhân có liên quan."
+          ]
+        },
+        {
+          "article": "Điều 2. Đối tượng áp dụng",
+          "page": "1-2",
+          "clauses": [
+            "1. Người nộp thuế là hộ kinh doanh, cá nhân kinh doanh.",
+            "2. Cơ quan thuế các cấp và công chức thuế.",
+            "3. Các cơ quan, tổ chức, cá nhân khác có liên quan đến việc thực hiện nghĩa vụ thuế của hộ kinh doanh, cá nhân kinh doanh."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nd68-ch2",
+      "title": "Chương II: CHÍNH SÁCH THUẾ ĐỐI VỚI HỘ KINH DOANH, CÁ NHÂN KINH DOANH (Điều 3 – Điều 7)",
+      "source_page": "2-6",
+      "articles": [
+        {
+          "article": "Điều 3. Thuế giá trị gia tăng",
+          "page": 2,
+          "clauses": [
+            "1. Hộ kinh doanh, cá nhân kinh doanh có hoạt động sản xuất, kinh doanh với mức doanh thu năm từ 500 triệu đồng trở xuống thuộc đối tượng KHÔNG chịu thuế GTGT.",
+            "2. Hộ kinh doanh, cá nhân kinh doanh có mức doanh thu năm trên 500 triệu đồng thuộc đối tượng chịu thuế GTGT, áp dụng phương pháp tính trực tiếp theo doanh thu bằng tỷ lệ % nhân (×) doanh thu. Tỷ lệ % và doanh thu tính thuế thực hiện theo Luật Thuế GTGT số 48/2024/QH15 và các văn bản hướng dẫn."
+          ]
+        },
+        {
+          "article": "Điều 4. Thuế thu nhập cá nhân",
+          "page": "2-3",
+          "clauses": [
+            "1. Cá nhân cư trú có hoạt động sản xuất, kinh doanh (gồm cả cá nhân đăng ký thành lập hộ kinh doanh hoặc người được các thành viên hộ gia đình ủy quyền làm đại diện hộ kinh doanh) có mức doanh thu năm từ 500 triệu đồng trở xuống KHÔNG phải nộp thuế TNCN.",
+            "2. Cá nhân kinh doanh có doanh thu năm trên 500 triệu đồng thực hiện nộp thuế theo khoản 2–4 Điều 7 Luật Thuế TNCN số 109/2025/QH15.",
+            "3. Trường hợp nộp thuế TNCN theo khoản 3 Điều 7 Luật Thuế TNCN (thuế suất × doanh thu) mà có nhiều ngành nghề áp dụng mức thuế suất khác nhau hoặc nhiều địa điểm kinh doanh: được chọn áp dụng mức trừ 500 triệu đồng cho một hoặc một số ngành nghề/địa điểm có lợi nhất, nhưng tổng mức trừ không vượt quá 500 triệu đồng/năm đối với toàn bộ hoạt động kinh doanh. Nếu nơi được chọn chưa trừ đủ 500 triệu đồng thì được trừ tiếp vào ngành nghề/địa điểm khác đến khi đủ 500 triệu đồng.",
+            "4. Đối với cá nhân cho thuê bất động sản (khoản 4 Điều 7 Luật Thuế TNCN): (a) Nếu có nhiều BĐS cho thuê ở các địa điểm khác nhau thì được chọn trừ 500 triệu đồng cho một hoặc một số hợp đồng nhưng tổng mức trừ không quá 500 triệu đồng/năm (chưa đủ 500 triệu được trừ tiếp vào hợp đồng khác); (b) Nếu hợp đồng có quy định bên đi thuê khai thay, nộp thay thuế thì trong hợp đồng phải ghi rõ nội dung khai thay, nộp thay và số tiền được trừ khi tính thuế TNCN (nếu hợp đồng đó chưa trừ đủ 500 triệu thì tiếp tục lựa chọn hợp đồng khác để trừ tiếp).",
+            "5. Phương pháp tính thuế TNCN: (a) Thuế suất (×) doanh thu tính thuế áp dụng cho cá nhân kinh doanh doanh thu năm trên 500 triệu đến 03 tỷ đồng; (b) Thu nhập tính thuế (Doanh thu − Chi phí liên quan) (×) thuế suất áp dụng cho doanh thu năm trên 03 tỷ đồng, hoặc trường hợp doanh thu trên 500 triệu đến 03 tỷ đồng lựa chọn phương pháp này; (c) Doanh thu, chi phí xác định theo Điều 5, Điều 6; (d) Nếu doanh thu trên 03 tỷ hoặc chọn phương pháp thu nhập tính thuế thì thực hiện ổn định 02 năm liên tục kể từ năm đầu tiên áp dụng. Trường hợp đang áp dụng thuế suất × doanh thu nhưng hết năm xác định doanh thu thực tế trên 03 tỷ đồng thì từ năm tiếp theo phải chuyển sang phương pháp thu nhập tính thuế × thuế suất."
+          ]
+        },
+        {
+          "article": "Điều 5. Doanh thu để xác định thuế thu nhập cá nhân",
+          "page": "3-5",
+          "clauses": [
+            "1. Doanh thu là toàn bộ tiền bán hàng, tiền gia công, tiền cung ứng dịch vụ kể cả trợ giá, phụ thu, phụ trội mà hộ/cá nhân kinh doanh được hưởng, không phân biệt đã thu tiền hay chưa; gồm cả khoản thưởng đạt doanh số, hỗ trợ doanh số, khuyến mại, chiết khấu thanh toán, hỗ trợ bằng tiền hoặc không bằng tiền, bồi thường vi phạm hợp đồng và doanh thu khác; KHÔNG bao gồm chiết khấu thương mại, giảm giá hàng bán và giá trị hàng bán bị trả lại.",
+            "2. Doanh thu một số trường hợp cụ thể: (a) Gia công: tiền thu về gia công gồm tiền công, nhiên liệu, động lực, vật liệu phụ và chi phí khác; (b) Bán trả góp, trả chậm: tiền bán hàng hóa, dịch vụ trả tiền một lần (không bao gồm tiền lãi trả góp, tiền lãi trả chậm); (c) Giao đại lý: tổng số tiền bán hàng hóa; (d) Đại lý bán đúng giá hưởng hoa hồng: tiền hoa hồng theo hợp đồng; (đ) Cho thuê tài sản: số tiền bên thuê trả từng kỳ, nếu trả trước cho nhiều năm thì phân bổ cho số năm trả trước hoặc xác định theo doanh thu trả một lần; (e) Dịch vụ khác trả tiền trước nhiều năm: phân bổ theo số năm trả trước hoặc tính một lần; (g) Vận tải: toàn bộ doanh thu vận chuyển hành khách, hàng hóa, hành lý; (h) Xây dựng, lắp đặt: giá trị công trình/hạng mục/khối lượng nghiệm thu (bao gồm nguyên vật liệu, máy móc nếu có bao thầu; không bao gồm nếu không bao thầu).",
+            "3. Thời điểm xác định doanh thu: (a) Bán hàng hóa: thời điểm chuyển giao quyền sở hữu, quyền sử dụng cho người mua; (b) Cung ứng dịch vụ: thời điểm hoàn thành việc cung ứng hoặc hoàn thành từng phần việc cho người mua (trừ các trường hợp tại khoản 2)."
+          ]
+        },
+        {
+          "article": "Điều 6. Các khoản chi được trừ và không được trừ khi xác định thuế TNCN",
+          "page": "5-6",
+          "clauses": [
+            "1. Chi phí được trừ là chi phí thực tế phát sinh liên quan đến SXKD, có đủ hóa đơn, chứng từ theo pháp luật về hóa đơn, chứng từ, kế toán và CHỨNG TỪ THANH TOÁN KHÔNG DÙNG TIỀN MẶT đối với các khoản thanh toán từng lần có giá trị từ 05 triệu đồng trở lên theo Luật Thuế GTGT, gồm: (a) Nguyên liệu, vật liệu, nhiên liệu, năng lượng, hàng hóa; (b) Tiền lương, tiền công, thưởng, phụ cấp, bảo hiểm bắt buộc của người lao động có đóng BH bắt buộc (và khoản trả cho NLĐ dưới 01 tháng); (c) Khấu hao TSCĐ phục vụ SXKD theo mức hợp lý áp dụng đối với doanh nghiệp (tài sản đã khấu hao hết nhưng còn sử dụng thì không trích tiếp); (d) Dịch vụ mua ngoài (điện, nước, điện thoại, internet, vận chuyển, thuê tài sản, sửa chữa, bảo dưỡng); (đ) Trả lãi tiền vay vốn SXKD: của tổ chức tín dụng theo lãi suất thực tế; của đối tượng không phải TCTD không vượt quá mức quy định tại Bộ luật Dân sự; (e) Các khoản chi khác phục vụ trực tiếp SXKD.",
+            "2. Các khoản chi KHÔNG được trừ: (a) Không liên quan đến SXKD; (b) Không có đủ hóa đơn, chứng từ; (c) Tiền lương, tiền công và khoản mang tính tiền lương của chính cá nhân kinh doanh, nhóm cá nhân kinh doanh, các thành viên trong hộ kinh doanh (trừ khoản đóng bảo hiểm bắt buộc), và khoản lương đã tính vào chi phí nhưng thực tế không chi trả hoặc không có chứng từ thanh toán; (d) Phần khấu hao vượt mức hoặc khấu hao TSCĐ không dùng cho SXKD; (đ) Tiền phạt vi phạm hành chính, phạt hợp đồng, bồi thường do lỗi của cá nhân kinh doanh; (e) Đất ở, công trình sinh hoạt trên đất, xe ô tô và tài sản đăng ký sở hữu/sử dụng mang tên cá nhân (trừ xe ô tô và tài sản đăng ký kinh doanh vận tải, du lịch); (g) Chi phí phục vụ nhu cầu cá nhân, gia đình (phải theo dõi tách bạch với chi phí kinh doanh)."
+          ]
+        },
+        {
+          "article": "Điều 7. Các khoản thuế khác",
+          "page": 6,
+          "clauses": [
+            "Trường hợp hộ kinh doanh, cá nhân kinh doanh có hoạt động SXKD hàng hóa, dịch vụ thuộc đối tượng chịu thuế tiêu thụ đặc biệt, thuế tài nguyên, thuế bảo vệ môi trường thì việc xác định nghĩa vụ thuế thực hiện theo quy định của pháp luật về từng loại thuế tương ứng."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nd68-ch3",
+      "title": "Chương III: KHAI THUẾ, TÍNH THUẾ, NỘP THUẾ, KHẤU TRỪ THUẾ, HÓA ĐƠN ĐIỆN TỬ & XỬ LÝ TIỀN THUẾ NỘP THỪA (Điều 8 – Điều 12)",
+      "source_page": "6-13",
+      "articles": [
+        {
+          "article": "Điều 8. Nguyên tắc khai thuế, tính thuế và sử dụng hóa đơn",
+          "page": "6-11",
+          "clauses": [
+            "1. Khai thuế GTGT, TNCN: (a) Doanh thu năm ≤ 500 triệu đồng: thông báo doanh thu thực tế phát sinh trong năm chậm nhất ngày 31/01 năm dương lịch tiếp theo. Nếu trong năm phát sinh doanh thu thực tế vượt trên 500 triệu đồng thì khai, nộp thuế kể từ quý phát sinh vượt 500 triệu. (b) Doanh thu năm > 500 triệu đồng (gồm cả doanh thu đã được tổ chức/cá nhân khấu trừ, khai thay, nộp thay): tính thuế GTGT, TNCN theo Điều 3, Điều 4 và kê khai, nộp thuế theo Điều 10.",
+            "1 (tiếp). Nếu hộ/cá nhân sử dụng HĐĐT có mã hoặc HĐĐT từ máy tính tiền kết nối với cơ quan thuế, hệ thống thông tin quản lý thuế tự động tạo lập tờ khai gợi ý để hỗ trợ khai, tính thuế, nhưng người nộp thuế tự chịu trách nhiệm pháp luật về tính trung thực, chính xác của hồ sơ.",
+            "2. Các loại thuế khác (TTĐB, tài nguyên, BVMT...): tự xác định và khai, nộp cùng kỳ khai thuế GTGT hoặc cùng thời hạn thông báo doanh thu thực tế.",
+            "3. Thời hạn nộp hồ sơ khai thuế, nộp thuế: (a) Khai theo quý: chậm nhất ngày cuối cùng của tháng đầu tiên của quý tiếp theo; (b) Khai theo tháng: chậm nhất ngày thứ 20 của tháng tiếp theo (trừ quy định chuyển tiếp khoản 1 Điều 18); (c) Quyết toán thuế TNCN năm: chậm nhất ngày 31/03 năm dương lịch tiếp theo; (d) Cá nhân trực tiếp khai cho thuê BĐS: chọn khai 2 lần/năm (chậm nhất 31/07 năm tính thuế và 31/01 năm sau) hoặc 1 lần/năm (chậm nhất 31/01 năm sau); (đ) Tổ chức thuê BĐS khai thay/nộp thay: theo kỳ thanh toán tiền thuê; (e) Thời hạn nộp thuế chậm nhất trùng với ngày cuối cùng của thời hạn nộp hồ sơ khai thuế (nếu khai bổ sung thì theo kỳ có sai sót).",
+            "4. Địa điểm khai thuế, nộp thuế: (a) Nộp hồ sơ bằng phương thức điện tử (trường hợp bất khả kháng/đối tượng đặc biệt như người cao tuổi, khuyết tật, vùng ĐBKK không giao dịch điện tử được thì nộp trực tiếp hoặc qua bưu chính đến Trung tâm Phục vụ hành chính công cấp xã); (b) Có nhiều địa điểm kinh doanh (kể cả TMĐT) cùng tỉnh hoặc khác tỉnh: khai tổng hợp chung trên 01 hồ sơ nộp cho cơ quan thuế quản lý trực tiếp trụ sở chính, nhưng nộp thuế cho từng địa điểm kinh doanh (riêng trường hợp nộp TNCN theo thu nhập tính thuế × thuế suất thì nộp thuế TNCN tại trụ sở chính, GTGT nộp theo từng địa điểm); (c) Chỉ kinh doanh trên nền tảng TMĐT/số không có địa điểm kinh doanh: khai, nộp tại cơ quan thuế nơi cư trú (nơi ở hiện tại/tạm trú/thường trú); (d) Cho thuê nhiều BĐS: gửi 01 hồ sơ tổng hợp tại 01 cơ quan thuế lựa chọn nơi có BĐS và nộp thuế theo từng địa điểm có BĐS (trừ tổ chức thuê khai thay); (đ) Thông báo địa điểm kinh doanh ngoài trụ sở chính hoặc thay đổi/tạm ngừng/chấm dứt địa điểm kinh doanh trong thời hạn 10 ngày làm việc.",
+            "5. Sử dụng hóa đơn điện tử: (a) Doanh thu tính thuế GTGT hằng năm từ 01 tỷ đồng trở lên PHẢI áp dụng HĐĐT có mã của cơ quan thuế hoặc HĐĐT khởi tạo từ máy tính tiền có kết nối dữ liệu (khoản 8 Điều 1 NĐ 70/2025/NĐ-CP sửa đổi NĐ 123/2020/NĐ-CP); nhiều cửa hàng dùng chung mã số thuế và ghi rõ địa chỉ từng cửa hàng trên hóa đơn; (b) Doanh thu trên 500 triệu và dưới 01 tỷ đồng KHÔNG bắt buộc dùng HĐĐT (nếu có nhu cầu có thể đăng ký sử dụng hoặc đề nghị cấp từng lần phát sinh); (c) Hộ mới ra KD hoặc năm trước chưa tới 01 tỷ nhưng trong năm lũy kế đạt từ 01 tỷ trở lên phải đăng ký dùng HĐĐT trong 30 ngày kể từ ngày cuối cùng của kỳ tính thuế đạt từ 01 tỷ đồng.",
+            "6. Tạm ngừng, chấm dứt hoạt động: Thực hiện thủ tục theo NĐ 168/2025/NĐ-CP (nếu phải ĐKKD) hoặc thông báo cơ quan thuế quản lý trực tiếp (nếu không phải ĐKKD). Trong thời gian tạm ngừng trọn tháng/trọn quý không phải nộp hồ sơ khai thuế; nếu chấm dứt giữa năm phải thông báo doanh thu lũy kế từ đầu năm đến thời điểm chấm dứt.",
+            "7. Khai thay, nộp thuế thay: Tổ chức thuê BĐS (nếu có thỏa thuận trong hợp đồng), tổ chức hợp tác kinh doanh với HKD, tổ chức ký hợp đồng đại lý bán đúng giá đối với xổ số, bảo hiểm, bán hàng đa cấp có trách nhiệm khai thuế thay, nộp thuế thay khi chi trả thu nhập."
+          ]
+        },
+        {
+          "article": "Điều 9. Khai thuế, nộp thuế đối với hộ kinh doanh, cá nhân kinh doanh mới ra kinh doanh",
+          "page": 11,
+          "clauses": [
+            "1. Bắt đầu hoạt động trong 06 tháng đầu năm mà doanh thu thực tế ≤ 500 triệu đồng: thông báo doanh thu đến hết 30/6 chậm nhất ngày 31/7 và thông báo doanh thu 06 tháng cuối năm chậm nhất ngày 31/01 năm sau. Nếu bắt đầu trong 06 tháng cuối năm và doanh thu thực tế ≤ 500 triệu đồng: thông báo chậm nhất ngày 31/01 năm sau.",
+            "2. Khi có doanh thu lũy kế trên 500 triệu đồng thì thực hiện khai thuế theo quý theo Điều 10 kể từ quý phát sinh doanh thu trên 500 triệu đồng.",
+            "3. Từ năm tiếp theo, căn cứ doanh thu thực tế ≤ 500 triệu (thông báo theo Điều 8) hoặc > 500 triệu (khai thuế theo Điều 10)."
+          ]
+        },
+        {
+          "article": "Điều 10. Khai thuế, nộp thuế đối với hộ kinh doanh, cá nhân kinh doanh có doanh thu năm trên 500 triệu đồng",
+          "page": "11-12",
+          "clauses": [
+            "1. Thuế GTGT: (a) Doanh thu năm từ 50 tỷ đồng trở xuống: khai, nộp thuế GTGT theo quý; (b) Doanh thu năm trên 50 tỷ đồng: khai, nộp thuế GTGT theo tháng.",
+            "2. Thuế TNCN: (a) Nếu nộp theo phương pháp thuế suất × doanh thu tính thuế: khai, nộp theo quý cùng thời hạn khai GTGT; (b) Nếu nộp theo phương pháp thu nhập tính thuế × thuế suất: tạm nộp thuế TNCN theo tháng/quý trên cùng hồ sơ khai GTGT (bằng thuế suất × doanh thu tính thuế của tháng/quý) và khai quyết toán năm. Nếu số đã tạm nộp ít hơn số đã khai tạm nộp hoặc ít hơn số phải nộp khi quyết toán thì nộp bổ sung và KHÔNG phải tính tiền chậm nộp; nếu nộp thừa thì xử lý theo Điều 12."
+          ]
+        },
+        {
+          "article": "Điều 11. Khai thuế, khấu trừ thuế đối với hoạt động kinh doanh trên nền tảng TMĐT, nền tảng số",
+          "page": 12,
+          "clauses": [
+            "1. Chủ quản nền tảng TMĐT, nền tảng số trong nước hoặc nước ngoài CÓ chức năng đặt hàng trực tuyến và chức năng thanh toán: chịu trách nhiệm khấu trừ, khai thay và nộp thay số thuế đã khấu trừ đối với từng giao dịch theo Nghị định 117/2025/NĐ-CP.",
+            "2. Hộ/cá nhân cư trú kinh doanh trên nền tảng KHÔNG có chức năng đặt hàng trực tuyến và thanh toán: tự kê khai, nộp thuế theo Điều 8, 9, 10.",
+            "3. Trường hợp có tổng hợp doanh thu năm trên 03 tỷ đồng (hoặc trên 500 triệu đồng và tự chọn tính theo thu nhập tính thuế × thuế suất): phải tổng hợp toàn bộ doanh thu (cả truyền thống lẫn trên sàn TMĐT) để khai quyết toán thuế TNCN theo năm; số thuế TNCN đã được chủ quản sàn TMĐT khấu trừ, nộp thay được trừ khi xác định số thuế TNCN phải nộp.",
+            "4. Cá nhân không cư trú kinh doanh trên nền tảng không có chức năng đặt hàng/thanh toán tự kê khai, nộp thuế theo NĐ 117/2025/NĐ-CP và không phải thông báo doanh thu năm hay quyết toán năm.",
+            "5. Hồ sơ khai thuế thực hiện theo quy định của Bộ trưởng Bộ Tài chính."
+          ]
+        },
+        {
+          "article": "Điều 12. Xử lý tiền thuế, tiền chậm nộp, tiền phạt nộp thừa",
+          "page": 13,
+          "clauses": [
+            "1. Trường hợp đã bị chủ quản sàn TMĐT hoặc tổ chức khác khấu trừ, nộp thay trong năm nhưng tổng doanh thu thực tế phát sinh cả năm ≤ 500 triệu đồng thì thực hiện thủ tục bù trừ, hoàn trả, hoàn trả kiêm bù trừ thu ngân sách đối với số thuế nộp thừa.",
+            "2. Trường hợp đã tự nộp thuế GTGT, TNCN nhưng doanh thu thực tế cả năm ≤ 500 triệu đồng cũng được xử lý bù trừ, hoàn trả tiền thuế nộp thừa.",
+            "3. Trường hợp số đã nộp hoặc đã bị khấu trừ/nộp thay lớn hơn số phải nộp thì được xử lý bù trừ, hoàn trả khoản nộp thừa.",
+            "4. Hồ sơ, thẩm quyền, trình tự thực hiện theo quy định của Bộ trưởng Bộ Tài chính.",
+            "5. Nơi nộp hồ sơ hoàn thuế: cơ quan thuế nơi nộp hồ sơ khai thuế; riêng trường hợp chỉ kinh doanh trên sàn TMĐT hoặc chỉ có thu nhập đã bị khấu trừ/nộp thay thì nộp tại cơ quan thuế quản lý nơi chủ hộ/cá nhân kinh doanh cư trú."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nd68-ch4",
+      "title": "Chương IV: TRÁCH NHIỆM VÀ TỔ CHỨC THI HÀNH (Điều 13 – Điều 17)",
+      "source_page": "13-18",
+      "articles": [
+        {
+          "article": "Điều 13. Quyền và trách nhiệm của hộ kinh doanh, cá nhân kinh doanh",
+          "page": "13-14",
+          "clauses": [
+            "1. Có quyền yêu cầu cơ quan thuế hướng dẫn, giải đáp, hỗ trợ về khai thuế, tính thuế và nộp thuế.",
+            "2. Hưởng các quyền của người nộp thuế theo pháp luật quản lý thuế.",
+            "3. Tự kê khai đầy đủ, chính xác doanh thu phát sinh để xác định số thuế phải nộp và chịu trách nhiệm trước pháp luật.",
+            "4. THÔNG BÁO CHO CƠ QUAN THUẾ THEO PHƯƠNG THỨC ĐIỆN TỬ TẤT CẢ CÁC SỐ TÀI KHOẢN MỞ TẠI TỔ CHỨC CUNG ỨNG DỊCH VỤ THANH TOÁN, SỐ HIỆU VÍ ĐIỆN TỬ MỞ TẠI TỔ CHỨC TRUNG GIAN THANH TOÁN LIÊN QUAN ĐẾN SẢN XUẤT, KINH DOANH.",
+            "5. Có trách nhiệm sử dụng sổ kế toán theo quy định của pháp luật kế toán và hướng dẫn của Bộ Tài chính; sử dụng hóa đơn theo quy định.",
+            "6. Cung cấp sổ kế toán, hóa đơn, phần mềm quản lý bán hàng và tài liệu liên quan khi cơ quan thuế kiểm tra.",
+            "7. Cá nhân cư trú bán hàng trên sàn TMĐT tự kê khai, nộp thuế TTĐB, BVMT, tài nguyên và các khoản thu khác phải nộp NSNN.",
+            "8. Cung cấp đầy đủ, chính xác cho chủ quản sàn TMĐT thông tin mã số thuế / số định danh cá nhân (công dân VN), số hộ chiếu/định danh nước ngoài (người nước ngoài) và thông tin bắt buộc theo pháp luật về TMĐT."
+          ]
+        },
+        {
+          "article": "Điều 14. Trách nhiệm của tổ chức, cá nhân khai thay, nộp thay, khấu trừ thuế",
+          "page": "14-15",
+          "clauses": [
+            "1. Kê khai đầy đủ, chính xác, đúng thời hạn doanh thu và số thuế phải nộp; nộp thuế vào NSNN theo quy định.",
+            "2. Chịu trách nhiệm trước pháp luật về hành vi chậm kê khai, chậm nộp, kê khai sai, khấu trừ hoặc nộp thuế không đúng quy định theo Luật Quản lý thuế.",
+            "3. Nếu không thực hiện hoặc thực hiện không đúng nghĩa vụ khai thay/nộp thay cho cá nhân thì bị xử lý theo Luật Quản lý thuế."
+          ]
+        },
+        {
+          "article": "Điều 15. Trách nhiệm của Ủy ban nhân dân các cấp",
+          "page": "15-16",
+          "clauses": [
+            "1. UBND cấp tỉnh: Chỉ đạo các sở, ngành và UBND cấp xã thực hiện quản lý HKD, chia sẻ dữ liệu ĐKKD với cơ quan thuế, phối hợp kiểm tra chống thất thu và xử lý vi phạm, bảo đảm hạ tầng triển khai HĐĐT và đôn đốc UBND cấp xã rà soát thực tế.",
+            "2. UBND cấp xã: Phối hợp cơ quan thuế rà soát, cập nhật danh sách HKD (mới mở, tạm ngừng, chấm dứt, đổi ngành nghề/địa điểm, kinh doanh không đăng ký/trái phép); tuyên truyền lưu động và hướng dẫn kê khai, nộp thuế; phối hợp kiểm tra xử lý trốn thuế và báo cáo định kỳ lên UBND cấp tỉnh."
+          ]
+        },
+        {
+          "article": "Điều 16. Trách nhiệm của cơ quan thuế trong quản lý thuế đối với HKD, cá nhân kinh doanh",
+          "page": "16-17",
+          "clauses": [
+            "1. Hỗ trợ, tạo điều kiện thuận lợi: cung cấp thông tin chính sách thuế, hướng dẫn ứng dụng khai/nộp điện tử, thiết lập đường dây nóng/tư vấn, công khai quy trình/thời hạn/tỷ lệ thuế/mức phạt, tiếp nhận xử lý vướng mắc và phải thông báo trước khi kiểm tra trực tiếp.",
+            "2. Quản lý thuế minh bạch, thuận tiện, không phát sinh thêm thủ tục, giấy tờ ngoài quy định pháp luật.",
+            "3. Kiểm tra, giám sát nội bộ chống phiền hà/sách nhiễu; KHÔNG ĐƯỢC yêu cầu HKD cung cấp lại thông tin, hồ sơ đã có trong hệ thống hoặc đã được cơ quan khác xác nhận."
+          ]
+        },
+        {
+          "article": "Điều 17. Trách nhiệm thi hành",
+          "page": "17-18",
+          "clauses": [
+            "1. Bộ trưởng, Thủ trưởng cơ quan ngang bộ triển khai thực hiện Nghị định.",
+            "2. Bộ Công Thương quản lý hoạt động TMĐT và phối hợp Bộ Tài chính hỗ trợ chủ quản nền tảng TMĐT khấu trừ, khai thay, nộp thay.",
+            "3. Bộ Tài chính hướng dẫn, tổ chức giải pháp hỗ trợ chủ quản nền tảng TMĐT/nền tảng số.",
+            "4. Cơ quan thuế rà soát dữ liệu năm 2025 để hướng dẫn: hộ khoán/kê khai năm 2025 có doanh thu trên 500 triệu thực hiện khai, nộp năm 2026 theo Điều 10; doanh thu ≤ 500 triệu thực hiện thông báo doanh thu năm 2026 theo Điều 8.1a.",
+            "5. Quy định KHÔNG HỒI TỐ khi chuyển từ thuế khoán sang kê khai: Đối với HKD nộp thuế khoán từ năm 2025 trở về trước (bao gồm cả trường hợp thay đổi quy mô làm doanh thu khoán thay đổi từ 50% trở lên theo Luật QLT 38/2019/QH14), khi chuyển sang kê khai từ 01/01/2026, cơ quan thuế KHÔNG sử dụng doanh thu khai thuế năm 2026 để xác định lại nghĩa vụ thuế các năm trước và KHÔNG xử phạt vi phạm hành chính đối với nghĩa vụ đã thực hiện theo phương pháp khoán (trừ trường hợp phát hiện hành vi che giấu doanh thu dẫn đến thiếu số thuế phải nộp)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nd68-ch5",
+      "title": "Chương V: ĐIỀU KHOẢN THI HÀNH (Điều 18 – Điều 19)",
+      "source_page": "18-19",
+      "articles": [
+        {
+          "article": "Điều 18. Điều khoản chuyển tiếp",
+          "page": "18-19",
+          "clauses": [
+            "1. Trường hợp khai thuế theo tháng: hồ sơ khai thuế tháng 1, tháng 2, tháng 3 năm 2026 gửi cho cơ quan thuế quản lý trực tiếp chậm nhất là ngày 20 tháng 4 năm 2026; các quy định về khai bổ sung, gia hạn nộp hồ sơ/nộp thuế, khai thay/nộp thay và quản lý thuế khác tiếp tục thực hiện theo Luật QLT 38/2019/QH14 và NĐ 126/2020/NĐ-CP cho đến khi có văn bản thay thế.",
+            "2. Tờ khai, bảng kê và chứng từ khấu trừ thuế đối với hoạt động trên nền tảng TMĐT tiếp tục thực hiện theo NĐ 117/2025/NĐ-CP ngày 09/06/2025.",
+            "3. Hợp đồng cho thuê BĐS phát sinh trước 01/01/2026 có thời hạn còn lại trên 06 tháng nếu đã nộp thuế GTGT, TNCN thì được điều chỉnh mức doanh thu không chịu thuế GTGT (Điều 3.1) và không phải nộp thuế TNCN (Điều 4.1); nếu doanh thu còn lại > 500 triệu thì nộp theo Nghị định này và được xử lý phần nộp thừa theo Điều 12 (nếu có).",
+            "4. Hộ/cá nhân kinh doanh năm 2025 nộp khoán hoặc kê khai có doanh thu từ 03 tỷ đồng trở lên, hoặc từ năm 2026 chọn nộp TNCN theo thu nhập tính thuế × thuế suất, thực hiện xác định, ghi nhận giá trị hàng tồn kho, máy móc, thiết bị đang phục vụ SXKD tại thời điểm 31/12/2025 để làm căn cứ tính chi phí được trừ năm 2026; lập Bảng kê lưu giữ tại HKD và gửi 01 bản điện tử cho cơ quan thuế cùng hồ sơ khai quý I/2026 (khai quý) hoặc chậm nhất 20/04/2026 (khai tháng). Lưu ý: việc tiếp nhận bảng kê không có giá trị pháp lý xác nhận hay hợp thức hóa nguồn gốc, xuất xứ hàng hóa."
+          ]
+        },
+        {
+          "article": "Điều 19. Hiệu lực thi hành",
+          "page": 19,
+          "clauses": [
+            "Nghị định này có hiệu lực thi hành kể từ ngày ký ban hành (ngày 05 tháng 03 năm 2026)."
+          ]
+        }
+      ]
+    }
+  ]
+}

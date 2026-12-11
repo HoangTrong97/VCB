@@ -1,0 +1,117 @@
+{
+  "id": "theory-excel",
+  "subject": "Excel",
+  "title": "Cẩm Nang Ôn Tập Excel Thi Tuyển Ngân Hàng Vietcombank",
+  "source_file": "Cẩm_Nang_Ôn_Tập_Excel_Thi_Tuyển_Ngân_Hàng_Vietcombank.pdf",
+  "exam_tip": "Trong đề thi Vietcombank, câu hỏi Excel không yêu cầu lập trình phức tạp mà chỉ kiểm tra công dụng hàm, kết quả trả về của công thức ngắn (LEN, LEFT, SUMIF, COUNTIF, VLOOKUP, IF, PMT) và cách đọc lỗi.",
+  "note_structure": "Bìa tài liệu ghi 'Hệ thống 7 Nhóm Hàm Trọng Tâm', tiêu đề Phần 2 ghi 'Hệ thống 6 nhóm hàm trọng tâm', nội dung đánh số 5 tiểu mục từ 2.1 đến 2.5 gồm 32 dòng hàm.",
+  "rules": {
+    "id": "excel-lesson-1",
+    "title": "Phần 1. Quy tắc nền tảng & Địa chỉ ô (Bắt buộc nhớ)",
+    "source_page": 1,
+    "items": [
+      {
+        "title": "Bắt đầu công thức",
+        "detail": "Mọi công thức trong Excel đều phải bắt đầu bằng dấu bằng (=). Chuỗi văn bản đặt trong công thức bắt buộc để trong dấu ngoặc kép (ví dụ: \"VCB\", \">100\")."
+      },
+      {
+        "title": "Phân biệt dấu phẩy (,) và dấu hai chấm (:)",
+        "detail": "Dấu : chỉ một vùng liên tục (ví dụ A1:A5 gồm 5 ô A1, A2, A3, A4, A5). Dấu , ngăn cách các đối số rời rạc (ví dụ A1,A5 chỉ gồm 2 ô A1 và A5)."
+      },
+      {
+        "title": "Địa chỉ tương đối (A1)",
+        "detail": "Tự động thay đổi cả cột và hàng khi sao chép công thức sang ô khác. (Nhấn phím tắt F4 để chuyển đổi nhanh giữa các loại địa chỉ)."
+      },
+      {
+        "title": "Địa chỉ tuyệt đối ($A$1)",
+        "detail": "Cố định cả cột A và hàng 1, không thay đổi khi sao chép (thường dùng cho bảng dò VLOOKUP hoặc ô chứa tỷ giá/lãi suất cố định)."
+      },
+      {
+        "title": "Địa chỉ hỗn hợp ($A1 hoặc A$1)",
+        "detail": "Dấu $ đứng trước thành phần nào thì cố định thành phần đó ($A1 cố định cột A; A$1 cố định hàng 1)."
+      }
+    ]
+  },
+  "function_groups": [
+    {
+      "id": "excel-lesson-2-1",
+      "title": "2.1. Nhóm Hàm Tính Toán & Thống Kê Cơ Bản",
+      "source_page": "1-2",
+      "functions": [
+        {"syntax": "=SUM(vùng)", "purpose": "Tính tổng các ô chứa giá trị số", "example": "=SUM(10, 20, 30) → 60", "note": ""},
+        {"syntax": "=AVERAGE(vùng)", "purpose": "Tính trung bình cộng các ô chứa số", "example": "=AVERAGE(10, 20, 30) → 20", "note": ""},
+        {"syntax": "=MAX(vùng) / MIN", "purpose": "Tìm giá trị lớn nhất / nhỏ nhất", "example": "=MAX(5, 12, 8) → 12", "note": ""},
+        {"syntax": "=COUNT(vùng)", "purpose": "Đếm số ô chỉ chứa dữ liệu dạng số", "example": "Vùng có {10, \"A\", 20, rỗng} → 2", "note": ""},
+        {"syntax": "=COUNTA(vùng)", "purpose": "Đếm tất cả các ô không rỗng (cả số và chữ)", "example": "Vùng có {10, \"A\", 20, rỗng} → 3", "note": ""},
+        {"syntax": "=COUNTBLANK(vùng)", "purpose": "Đếm số ô trống (rỗng)", "example": "Vùng có {10, \"A\", 20, rỗng} → 1", "note": ""},
+        {"syntax": "=ROUND(số, n)", "purpose": "Làm tròn số đến n chữ số thập phân (n=0: tròn số nguyên; n=-3: tròn hàng nghìn)", "example": "=ROUND(15.678, 1) → 15.7; =ROUND(12450, -3) → 12000", "note": ""},
+        {"syntax": "=INT(số)", "purpose": "Lấy phần nguyên (làm tròn xuống số nguyên gần nhất)", "example": "=INT(8.9) → 8", "note": ""},
+        {"syntax": "=MOD(số_bị_chia, số_chia)", "purpose": "Lấy số dư của phép chia", "example": "=MOD(10, 3) → 1", "note": ""}
+      ]
+    },
+    {
+      "id": "excel-lesson-2-2",
+      "title": "2.2. Nhóm Hàm Logic & Điều Kiện (Tần suất ra thi rất cao)",
+      "source_page": "2",
+      "functions": [
+        {"syntax": "=IF(đk, đúng, sai)", "purpose": "Kiểm tra điều kiện; trả về giá trị 1 nếu đúng, giá trị 2 nếu sai", "example": "=IF(8>=5, \"Đạt\", \"Trượt\") → Đạt", "note": ""},
+        {"syntax": "=AND(đk1, đk2, ...)", "purpose": "Trả về TRUE khi tất cả điều kiện đều đúng", "example": "=AND(5>2, 3>4) → FALSE", "note": ""},
+        {"syntax": "=OR(đk1, đk2, ...)", "purpose": "Trả về TRUE khi chỉ cần 1 điều kiện đúng", "example": "=OR(5>2, 3>4) → TRUE", "note": ""},
+        {"syntax": "=SUMIF(vùng_đk, đk, [vùng_tổng])", "purpose": "Tính tổng các giá trị thỏa mãn 1 điều kiện xác định", "example": "=SUMIF(A1:A5, \"VCB\", B1:B5) → Tổng cột B ứng với ô cột A là \"VCB\"", "note": ""},
+        {"syntax": "=COUNTIF(vùng, đk)", "purpose": "Đếm số ô trong vùng thỏa mãn 1 điều kiện", "example": "Vùng {10, 25, 30}: =COUNTIF(A1:A3, \">20\") → 2", "note": ""},
+        {"syntax": "=SUMIFS(vùng_tổng, vùng_đk1, đk1, ...)", "purpose": "Tính tổng thỏa mãn nhiều điều kiện (chú ý: vùng tính tổng đặt đầu tiên)", "example": "Tổng dư nợ của KHCN tại chi nhánh Hà Nội", "note": ""}
+      ]
+    },
+    {
+      "id": "excel-lesson-2-3",
+      "title": "2.3. Nhóm Hàm Xử Lý Chuỗi Văn Bản (Hay gặp trong đề VCB)",
+      "source_page": "2",
+      "functions": [
+        {"syntax": "=LEN(chuỗi)", "purpose": "Đếm tổng số ký tự (bao gồm cả dấu cách và chữ số)", "example": "=LEN(2026) → 4; =LEN(\"VCB 1\") → 5", "note": ""},
+        {"syntax": "=LEFT(chuỗi, n)", "purpose": "Cắt n ký tự tính từ bên trái", "example": "=LEFT(\"VIETCOMBANK\", 4) → VIET", "note": ""},
+        {"syntax": "=RIGHT(chuỗi, n)", "purpose": "Cắt n ký tự tính từ bên phải", "example": "=RIGHT(\"VIETCOMBANK\", 4) → BANK", "note": ""},
+        {"syntax": "=MID(chuỗi, vị_trí, n)", "purpose": "Cắt n ký tự từ giữa chuỗi, bắt đầu từ vị_trí", "example": "=MID(\"VIETCOMBANK\", 5, 3) → COM", "note": ""},
+        {"syntax": "=TRIM(chuỗi)", "purpose": "Xóa khoảng trắng thừa ở đầu, cuối và giữa các từ", "example": "=TRIM(\" VCB Bank \") → VCB Bank", "note": ""},
+        {"syntax": "=UPPER / LOWER / PROPER", "purpose": "Viết HOA toàn bộ / viết thường toàn bộ / Viết Hoa Chữ Cái Đầu Mỗi Từ", "example": "=PROPER(\"ngan hang\") → Ngan Hang", "note": ""}
+      ]
+    },
+    {
+      "id": "excel-lesson-2-4",
+      "title": "2.4. Nhóm Hàm Dò Tìm & Tham Chiếu",
+      "source_page": "3",
+      "functions": [
+        {"syntax": "=VLOOKUP(giá_trị_dò, bảng_dò, cột_trả_về, kiểu_dò)", "purpose": "Dò tìm theo cột dọc ở cột đầu tiên bên trái của bảng dò rồi trả về giá trị ở cột chỉ định.", "example": "kiểu_dò = 0 (hoặc FALSE): Dò chính xác tuyệt đối (dùng 99% trường hợp).", "note": "V = Vertical (Dọc)"},
+        {"syntax": "=HLOOKUP(giá_trị_dò, bảng_dò, hàng_trả_về, kiểu_dò)", "purpose": "Dò tìm theo hàng ngang ở hàng đầu tiên trên cùng của bảng dò.", "example": "V = Vertical (Dọc), H = Horizontal (Ngang)", "note": "H = Horizontal (Ngang)"},
+        {"syntax": "=INDEX(vùng, hàng, cột)", "purpose": "Trả về giá trị tại giao điểm của hàng và cột trong vùng dữ liệu.", "example": "Thường kết hợp với MATCH để dò tìm từ phải sang trái.", "note": ""},
+        {"syntax": "=MATCH(giá_trị, vùng, 0)", "purpose": "Trả về vị trí thứ tự (số nguyên) của giá trị trong một hàng hoặc một cột.", "example": "Không trả về nội dung, chỉ trả về số thứ tự (1, 2, 3...).", "note": ""}
+      ]
+    },
+    {
+      "id": "excel-lesson-2-5",
+      "title": "2.5. Nhóm Hàm Ngày Tháng & Hàm Tài Chính Ngân Hàng",
+      "source_page": "3",
+      "functions": [
+        {"syntax": "=TODAY() / =NOW()", "purpose": "TODAY() trả về ngày hiện tại; NOW() trả về cả ngày và giờ hiện tại.", "example": "=TODAY(), =NOW()", "note": ""},
+        {"syntax": "=DAY / MONTH / YEAR", "purpose": "Tách lấy Ngày / Tháng / Năm từ một ô chứa dữ liệu ngày tháng.", "example": "=MONTH(A1)", "note": ""},
+        {"syntax": "=PMT(rate, nper, pv)", "purpose": "Tính số tiền trả góp đều định kỳ (gốc + lãi) cho khoản vay có lãi suất cố định. (rate: lãi suất mỗi kỳ; nper: tổng số kỳ; pv: số tiền vay).", "example": "=PMT(1%, 24, -120000000)", "note": ""},
+        {"syntax": "=PV(rate, nper, pmt, [fv])", "purpose": "Tính Giá trị hiện tại (Present Value) của một dòng tiền hoặc trái phiếu.", "example": "Định giá trái phiếu/khoản vay", "note": ""},
+        {"syntax": "=FV(rate, nper, pmt, [pv])", "purpose": "Tính Giá trị tương lai (Future Value) của khoản tiền gửi tiết kiệm/đầu tư.", "example": "Tư vấn tiết kiệm định kỳ", "note": ""},
+        {"syntax": "=NPV(rate, value1, ...)", "purpose": "Tính Giá trị hiện tại ròng của chuỗi dòng tiền (lưu ý: trong Excel, NPV chiết khấu từ kỳ 1 nên phải trừ thêm vốn đầu tư ban đầu CF0 ở ngoài hàm).", "example": "=NPV(r, CF1:CF5) + CF0 (với CF0 âm)", "note": ""},
+        {"syntax": "=IRR(values)", "purpose": "Tính Tỷ suất sinh lời nội bộ (IRR) của dự án đầu tư (vùng values phải có ít nhất 1 giá trị âm và 1 giá trị dương).", "example": "=IRR(CF0:CF5)", "note": ""}
+      ]
+    }
+  ],
+  "errors_section": {
+    "id": "excel-lesson-3",
+    "title": "Phần 3. Bảng nhận diện 6 lỗi Excel thường gặp nhất",
+    "source_page": "3-4",
+    "errors": [
+      {"code": "#DIV/0!", "cause": "Phép chia cho số 0 hoặc chia cho ô rỗng", "example": "=100/0"},
+      {"code": "#N/A", "cause": "Không tìm thấy giá trị cần dò (Not Available)", "example": "VLOOKUP mã khách hàng không tồn tại"},
+      {"code": "#VALUE!", "cause": "Sai kiểu dữ liệu trong phép tính (ví dụ: cộng số với chữ)", "example": "=10 + \"VCB\""},
+      {"code": "#NAME?", "cause": "Viết sai tên hàm hoặc quên dấu ngoặc kép quanh chuỗi chữ", "example": "=SUMM(A1:A5) (thừa chữ M)"},
+      {"code": "#REF!", "cause": "Tham chiếu đến ô/cột/hàng đã bị xóa mất (Reference error)", "example": "Xóa cột B trong khi công thức đang trỏ vào B1"},
+      {"code": "######", "cause": "Độ rộng cột quá hẹp không hiển thị đủ chữ số (không phải lỗi công thức)", "example": "Kéo rộng cột ra là hiển thị bình thường"}
+    ]
+  }
+}

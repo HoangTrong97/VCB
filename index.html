@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VCB Prep — Ôn Thi Tuyển Dụng Vietcombank</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <a href="#dashboard" class="brand" data-nav="dashboard">
+        <span class="brand-badge">VCB</span>
+        <span class="brand-text">
+          <strong>VCB Exam Prep</strong>
+          <small>Ôn thi &amp; Thi thử Vietcombank</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="btnMenuToggle" aria-label="Mở menu điều hướng" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Điều hướng chính">
+        <a href="#dashboard" class="nav-link active" data-nav="dashboard">Tổng quan</a>
+        <a href="#theory" class="nav-link" data-nav="theory">Lý thuyết</a>
+        <a href="#flashcards" class="nav-link" data-nav="flashcards">Flashcard TA</a>
+        <a href="#exams" class="nav-link" data-nav="exams">Thi thử</a>
+        <a href="#practice" class="nav-link" data-nav="practice">Luyện chủ đề</a>
+        <a href="#mistakes" class="nav-link" data-nav="mistakes">
+          Sổ lỗi sai <span class="nav-badge hidden" id="navMistakeCount">0</span>
+        </a>
+        <a href="#history" class="nav-link" data-nav="history">Lịch sử &amp; Sao lưu</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="btnThemeToggle" title="Chuyển chế độ Sáng/Tối" aria-label="Chuyển chế độ Sáng/Tối">
+          <span id="themeIcon">🌙</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main" id="appMain">
+    <div class="loading-box" id="loadingIndicator">
+      <div class="spinner"></div>
+      <p>Đang tải ngân hàng đề thi &amp; tài liệu ôn tập Vietcombank...</p>
+    </div>
+  </main>
+
+  <footer class="app-footer">
+    <div class="footer-inner">
+      <span>VCB Exam Prep • Chạy hoàn toàn offline trên máy local • Dữ liệu lưu trong trình duyệt (localStorage)</span>
+    </div>
+  </footer>
+
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- Offline fallback bundle (dùng khi mở trực tiếp file://) -->
+  <script src="data/bundle.js"></script>
+  <!-- Application modules -->
+  <script src="js/storage.js"></script>
+  <script src="js/data-loader.js"></script>
+  <script src="js/theory.js"></script>
+  <script src="js/flashcards.js"></script>
+  <script src="js/exam.js"></script>
+  <script src="js/mistakes.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
