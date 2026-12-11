@@ -1,0 +1,877 @@
+[
+  {
+    "id": "nd52-c01",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo Điều 1 Nghị định số 52/2024/NĐ-CP, hoạt động nào sau đây KHÔNG thuộc phạm vi điều chỉnh của Nghị định này?",
+    "options": {
+      "A": "Mở và sử dụng tài khoản thanh toán.",
+      "B": "In, đúc, phát hành và thu hồi tiền mặt lưu thông.",
+      "C": "Dịch vụ thanh toán không dùng tiền mặt và dịch vụ trung gian thanh toán.",
+      "D": "Tổ chức, quản lý và giám sát các hệ thống thanh toán."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo Điều 1 Nghị định 52/2024/NĐ-CP (trang 1), Nghị định quy định về hoạt động thanh toán không dùng tiền mặt gồm 4 nhóm nội dung: mở và sử dụng tài khoản thanh toán; dịch vụ thanh toán không dùng tiền mặt; dịch vụ trung gian thanh toán; tổ chức, quản lý và giám sát các hệ thống thanh toán. Hoạt động in, đúc, phát hành và thu hồi tiền mặt (B) không thuộc phạm vi điều chỉnh của Nghị định này.",
+    "formula_or_steps": "4 nội dung Điều 1: Mở/sử dụng TKTT; DVTT KDT; DV TGTT; Tổ chức, quản lý, giám sát HTTT.",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 1,
+      "original_no": 1
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c02",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo khoản 4 Điều 3 Nghị định số 52/2024/NĐ-CP, chủ thể nào sau đây được phép phát hành thẻ tín dụng nhưng KHÔNG thuộc nhóm 'tổ chức cung ứng dịch vụ thanh toán không dùng tiền mặt'?",
+    "options": {
+      "A": "Quỹ tín dụng nhân dân tại địa bàn nông thôn.",
+      "B": "Tổ chức tài chính vi mô hoạt động hợp pháp.",
+      "C": "Công ty tài chính được phép phát hành thẻ tín dụng.",
+      "D": "Doanh nghiệp cung ứng dịch vụ bưu chính công ích."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 4 Điều 3 Nghị định 52/2024/NĐ-CP (trang 2), tổ chức cung ứng dịch vụ thanh toán gồm: Ngân hàng Nhà nước, ngân hàng, chi nhánh ngân hàng nước ngoài, quỹ tín dụng nhân dân (A), tổ chức tài chính vi mô (B) và doanh nghiệp cung ứng dịch vụ bưu chính công ích (D). Công ty tài chính được phép phát hành thẻ tín dụng chỉ được liệt kê tại khoản 10 Điều 3 là chủ thể phát hành phương tiện thanh toán, không thuộc danh sách tổ chức cung ứng dịch vụ thanh toán tại khoản 4.",
+    "formula_or_steps": "Tổ chức cung ứng DVTT (K4 Đ3) = NHNN + Ngân hàng + CN NHNNg + QTDND + TCTCVM + DN bưu chính công ích.",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 2,
+      "original_no": 2
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c03",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo Nghị định số 52/2024/NĐ-CP, nhận định nào sau đây mô tả ĐÚNG nhất về 'Tiền điện tử' (e-money)?",
+    "options": {
+      "A": "Là giá trị tiền Việt Nam đồng lưu trên phương tiện điện tử, đối ứng với số tiền khách hàng trả trước cho tổ chức cung ứng.",
+      "B": "Là đơn vị tài sản mã hóa phi tập trung phát hành trên nền tảng chuỗi khối, không cần đối ứng bằng tiền Việt Nam đồng.",
+      "C": "Là toàn bộ số dư tiền gửi không kỳ hạn bằng đồng Việt Nam và ngoại tệ trên tài khoản thanh toán tại ngân hàng thương mại.",
+      "D": "Là hạn mức tín dụng tuần hoàn do ngân hàng hoặc công ty tài chính cấp trước cho chủ thẻ để chi tiêu trước, trả tiền sau."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 12 Điều 3 (trang 2) và khoản 1 Điều 6 (trang 6) Nghị định 52/2024/NĐ-CP, tiền điện tử là giá trị tiền Việt Nam đồng lưu trữ trên các phương tiện điện tử (gồm ví điện tử và thẻ trả trước), được cung ứng trên cơ sở đối ứng với số tiền khách hàng đã trả trước cho ngân hàng, chi nhánh ngân hàng nước ngoài hoặc tổ chức cung ứng dịch vụ trung gian thanh toán cung ứng dịch vụ ví điện tử. Đáp án B nhầm với tài sản mã hóa/tiền ảo; C nhầm với số dư TKTT (và không gồm ngoại tệ); D nhầm với hạn mức thẻ tín dụng.",
+    "formula_or_steps": "Tiền điện tử (Đ3 K12 & Đ6 K1): Giá trị VNĐ + đối ứng tiền trả trước + lưu trên ví điện tử/thẻ trả trước.",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 2,
+      "original_no": 3
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c04",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo khoản 21 Điều 3 Nghị định số 52/2024/NĐ-CP, một hệ thống thanh toán có khả năng phát sinh rủi ro hệ thống được xác định là 'hệ thống thanh toán quan trọng' khi đáp ứng điều kiện nào?",
+    "options": {
+      "A": "Phải đáp ứng đồng thời cả ba tiêu chí về tỷ trọng thanh toán, giá trị giao dịch cao và chức năng quyết toán.",
+      "B": "Chỉ cần do Ngân hàng Nhà nước trực tiếp quản lý, vận hành mà không phụ thuộc quy mô hay mức độ rủi ro hệ thống.",
+      "C": "Phải kết nối tối thiểu 50 ngân hàng thương mại và xử lý tối thiểu 10 triệu giao dịch thanh toán mỗi ngày.",
+      "D": "Đáp ứng tối thiểu một trong ba tiêu chí về tỷ trọng lớn, giao dịch giá trị cao hoặc quyết toán hệ thống khác."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 21 Điều 3 Nghị định 52/2024/NĐ-CP (trang 3), hệ thống thanh toán quan trọng giữ vai trò chủ đạo, có khả năng phát sinh rủi ro hệ thống và đáp ứng tối thiểu một trong ba tiêu chí tại các điểm a, b, c khoản 21. Đáp án A sai vì yêu cầu đáp ứng đồng thời cả ba; C nhầm sang điều kiện của tổ chức cung ứng dịch vụ chuyển mạch tài chính, bù trừ điện tử tại Điều 22.",
+    "formula_or_steps": "Điều 3 K21: Đáp ứng >= 1 trong 3 tiêu chí (Tỷ trọng lớn / Giá trị cao / Quyết toán cho HTTT khác hoặc TTTC).",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 3,
+      "original_no": 4
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c05",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo khoản 5 Điều 5 Nghị định số 52/2024/NĐ-CP, tổ chức cung ứng dịch vụ trung gian thanh toán (không phải tổ chức chuyển mạch tài chính) cung ứng dịch vụ cho khách hàng thanh toán hàng hóa, dịch vụ nước ngoài thì việc thanh toán và quyết toán giao dịch quốc tế đó phải thực hiện qua đâu?",
+    "options": {
+      "A": "Thực hiện trực tiếp qua tổ chức vận hành hệ thống thanh toán quốc tế ở nước ngoài không cần qua ngân hàng trong nước.",
+      "B": "Qua ngân hàng thương mại, chi nhánh ngân hàng nước ngoài đã được Ngân hàng Nhà nước chấp thuận hoạt động ngoại hối trên thị trường quốc tế.",
+      "C": "Qua bất kỳ ngân hàng thương mại cổ phần hoặc quỹ tín dụng nhân dân nào tại Việt Nam.",
+      "D": "Qua doanh nghiệp cung ứng dịch vụ bưu chính công ích đã được Ngân hàng Nhà nước chấp thuận."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 5 Điều 5 Nghị định 52/2024/NĐ-CP (trang 5), tổ chức cung ứng dịch vụ trung gian thanh toán (trừ tổ chức cung ứng dịch vụ chuyển mạch tài chính) khi cung ứng dịch vụ cho khách hàng thanh toán hàng hóa, dịch vụ nước ngoài phải thực hiện việc thanh toán và quyết toán các giao dịch quốc tế đó qua ngân hàng thương mại, chi nhánh ngân hàng nước ngoài đã được Ngân hàng Nhà nước chấp thuận hoạt động ngoại hối trên thị trường quốc tế. A sai vì bỏ qua khâu thanh toán/quyết toán qua ngân hàng được phép; C và D sai vì QTDND và DN bưu chính công ích không có chức năng ngoại hối quốc tế.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 5,
+      "original_no": 5
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c06",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo khoản 3 Điều 6 Nghị định số 52/2024/NĐ-CP, tổ chức cung ứng dịch vụ trung gian thanh toán cung ứng dịch vụ ví điện tử chỉ được phép cho khách hàng sử dụng dịch vụ đối với ví điện tử có liên kết với phương tiện nào sau đây?",
+    "options": {
+      "A": "Tài khoản thanh toán hoặc thẻ ghi nợ của chính khách hàng đó.",
+      "B": "Thẻ tín dụng hoặc tài khoản tiền gửi tiết kiệm có kỳ hạn của khách hàng.",
+      "C": "Thẻ trả trước vô danh hoặc tài khoản thanh toán của người thân trong gia đình.",
+      "D": "Bất kỳ tài khoản ngân hàng nào do khách hàng cung cấp số tài khoản mà không cần trùng chủ sở hữu."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 3 Điều 6 Nghị định 52/2024/NĐ-CP (trang 6), tổ chức cung ứng dịch vụ trung gian thanh toán cung ứng dịch vụ ví điện tử chỉ cho phép sử dụng dịch vụ đối với các ví điện tử có liên kết với tài khoản thanh toán hoặc thẻ ghi nợ của chính khách hàng đó; đồng thời phải bảo đảm tổng số dư trên mọi tài khoản đảm bảo thanh toán không thấp hơn tổng số dư toàn bộ ví điện tử đã phát hành. Đáp án B, C, D sai vì liên kết với thẻ tín dụng, tiết kiệm, thẻ vô danh hoặc tài khoản không chính chủ không đúng quy định.",
+    "formula_or_steps": "Đ6 K3: Tổng số dư TKĐBTT >= Tổng số dư ví phát hành; liên kết TKTT hoặc thẻ ghi nợ chính chủ.",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 6,
+      "original_no": 6
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c07",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo khoản 1 Điều 7 Nghị định số 52/2024/NĐ-CP, thành viên tham gia Hệ thống thanh toán quốc gia do Ngân hàng Nhà nước tổ chức, quản lý, vận hành bao gồm những chủ thể nào?",
+    "options": {
+      "A": "Ngân hàng Nhà nước, các tổ chức cung ứng dịch vụ trung gian thanh toán và Kho bạc Nhà nước.",
+      "B": "Ngân hàng thương mại, công ty tài chính, quỹ tín dụng nhân dân và doanh nghiệp bưu chính công ích.",
+      "C": "Ngân hàng Nhà nước, các tổ chức tín dụng, chi nhánh ngân hàng nước ngoài và Kho bạc Nhà nước.",
+      "D": "Chỉ bao gồm các ngân hàng thương mại nhà nước, ngân hàng chính sách và Kho bạc Nhà nước."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 7 Nghị định 52/2024/NĐ-CP (trang 6), Ngân hàng Nhà nước tổ chức, quản lý, vận hành hệ thống thanh toán quốc gia nhằm cung ứng dịch vụ thanh toán cho các thành viên tham gia là Ngân hàng Nhà nước, các tổ chức tín dụng, chi nhánh ngân hàng nước ngoài và Kho bạc Nhà nước; đồng thời thực hiện quyết toán kết quả bù trừ cho các hệ thống thanh toán khác. Đáp án A và B nhầm lẫn khi đưa tổ chức TGTT hoặc DN bưu chính công ích vào thành viên trực tiếp; D thu hẹp sai đối tượng.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 6,
+      "original_no": 7
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c08",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo Điều 8 Nghị định số 52/2024/NĐ-CP về các hành vi bị cấm, phát biểu nào sau đây là ĐÚNG?",
+    "options": {
+      "A": "Nghiêm cấm mua, bán, mở hộ mọi loại thẻ ngân hàng, không có bất kỳ ngoại lệ nào kể cả thẻ trả trước vô danh.",
+      "B": "Tổ chức cung ứng dịch vụ trung gian thanh toán được phép giao đại lý cho doanh nghiệp khác thực hiện hoạt động ghi trong Giấy phép nếu có hợp đồng.",
+      "C": "Chủ tài khoản đã có tài khoản thanh toán tại ngân hàng vẫn được phép cam kết không có tài khoản thanh toán khi giải ngân vốn vay nếu giao dịch bằng tiền mặt.",
+      "D": "Cấm thuê, cho thuê, mua, bán, mở hộ thẻ ngân hàng (trừ trường hợp thẻ trả trước vô danh) và cấm mở hoặc duy trì tài khoản thanh toán, ví điện tử nặc danh, mạo danh."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 5 Điều 8 Nghị định 52/2024/NĐ-CP (trang 6), pháp luật cấm mở hoặc duy trì tài khoản thanh toán, ví điện tử nặc danh, mạo danh; cấm mua, bán, thuê, cho thuê, mượn, cho mượn tài khoản thanh toán, ví điện tử; cấm thuê, cho thuê, mua, bán, mở hộ thẻ ngân hàng (trừ trường hợp thẻ trả trước vô danh). Đáp án A sai vì bỏ sót ngoại lệ thẻ trả trước vô danh; B sai vì khoản 10 Điều 8 cấm ủy thác hoặc giao đại lý thực hiện hoạt động theo Giấy phép TGTT; C sai vì vi phạm khoản 13 Điều 8.",
+    "formula_or_steps": "Ngoại lệ Đ8 K5: Cấm mua/bán/thuê/mở hộ thẻ ngân hàng, TRỪ thẻ trả trước vô danh.",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 6,
+      "original_no": 8
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c09",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo Điều 10 Nghị định số 52/2024/NĐ-CP, tổ chức cung ứng dịch vụ thanh toán có quyền từ chối thực hiện lệnh thanh toán của chủ tài khoản trong trường hợp nào sau đây?",
+    "options": {
+      "A": "Mọi trường hợp số dư Có trên tài khoản không đủ thực hiện lệnh, kể cả khi khách hàng đã ký thỏa thuận vay thấu chi.",
+      "B": "Lệnh không hợp lệ, có cơ sở xác định vi phạm Điều 8, hoặc tài khoản không đủ tiền trừ khi có thỏa thuận khác.",
+      "C": "Chủ tài khoản thực hiện ủy quyền cho cá nhân khác sử dụng tài khoản thanh toán thông qua văn bản hợp lệ.",
+      "D": "Tài khoản thanh toán đang trong thời gian chờ khách hàng gửi đề nghị cung cấp thông tin về số dư và giao dịch."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 5 Điều 10 Nghị định 52/2024/NĐ-CP (trang 7), tổ chức cung ứng dịch vụ thanh toán có quyền từ chối thực hiện lệnh thanh toán khi lệnh không hợp lệ, hoặc có cơ sở pháp lý xác định chủ tài khoản vi phạm hành vi bị cấm tại Điều 8, hoặc tài khoản không đủ tiền trừ trường hợp có thỏa thuận khác (như thấu chi tại khoản 3); khi từ chối phải thông báo lý do cho chủ tài khoản. A sai vì bỏ qua trường hợp có thỏa thuận khác/thấu chi; C sai vì khoản 2 Điều 10 cho phép ủy quyền bằng văn bản.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 7,
+      "original_no": 9
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c10",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo Điều 11 Nghị định số 52/2024/NĐ-CP về phong tỏa tài khoản thanh toán chung (không có thỏa thuận trước bằng văn bản khác giữa ngân hàng và các đồng chủ tài khoản), quy định nào sau đây là CHÍNH XÁC?",
+    "options": {
+      "A": "Việc phong tỏa và việc chấm dứt phong tỏa đều chỉ cần yêu cầu của một trong các chủ tài khoản thanh toán chung.",
+      "B": "Việc phong tỏa và việc chấm dứt phong tỏa đều phải có sự đồng ý bằng văn bản của toàn bộ các chủ tài khoản thanh toán chung.",
+      "C": "Việc phong tỏa được thực hiện khi có yêu cầu của một trong các chủ tài khoản chung, nhưng việc chấm dứt phong tỏa phải có yêu cầu của toàn bộ các chủ tài khoản chung.",
+      "D": "Ngân hàng chỉ được phong tỏa tài khoản chung khi có quyết định của cơ quan có thẩm quyền, không phong tỏa theo yêu cầu của một đồng chủ tài khoản."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm d khoản 1 và điểm d khoản 2 Điều 11 Nghị định 52/2024/NĐ-CP (trang 8), nếu không có thỏa thuận trước bằng văn bản giữa tổ chức cung ứng dịch vụ thanh toán và các chủ tài khoản thanh toán chung, tài khoản bị phong tỏa khi có yêu cầu của MỘT trong các chủ tài khoản thanh toán chung, còn việc chấm dứt phong tỏa chỉ thực hiện khi có yêu cầu của TOÀN BỘ các chủ tài khoản thanh toán chung. Đây là điểm bẫy rất hay gặp trong đề thi Vietcombank so với A, B, D.",
+    "formula_or_steps": "TK chung (Đ11): Phong tỏa = 1 chủ TK yêu cầu; Chấm dứt phong tỏa = TOÀN BỘ chủ TK yêu cầu (nếu không có thỏa thuận khác).",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 8,
+      "original_no": 10
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c11",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo Điều 12 Nghị định số 52/2024/NĐ-CP, khi đóng tài khoản thanh toán của cá nhân bị mất năng lực hành vi dân sự, người có khó khăn trong nhận thức, làm chủ hành vi hoặc người bị hạn chế năng lực hành vi dân sự, số dư trên tài khoản được xử lý như thế nào?",
+    "options": {
+      "A": "Chi trả theo yêu cầu của người đại diện theo pháp luật hoặc người giám hộ phù hợp với quy định pháp luật dân sự.",
+      "B": "Tự động xung công quỹ nhà nước sau 30 ngày kể từ ngày đóng tài khoản thanh toán.",
+      "C": "Chuyển toàn bộ số dư sang tài khoản của tổ chức cung ứng dịch vụ thanh toán để quản lý hộ vô thời hạn.",
+      "D": "Bắt buộc phải chờ quyết định phân chia di sản thừa kế của Tòa án mới được chi trả số dư."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm a khoản 2 Điều 12 Nghị định 52/2024/NĐ-CP (trang 9), trường hợp chủ tài khoản là người mất năng lực hành vi dân sự, người có khó khăn trong nhận thức, làm chủ hành vi, người bị hạn chế năng lực hành vi dân sự, việc chi trả số dư khi đóng tài khoản được thực hiện theo yêu cầu của người đại diện theo pháp luật hoặc người giám hộ phù hợp với quy định pháp luật dân sự. Phương án D chỉ áp dụng cho người thừa kế/đại diện thừa kế khi chủ tài khoản là cá nhân bị chết hoặc bị tuyên bố đã chết.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 9,
+      "original_no": 11
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c12",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo khoản 2 Điều 13 Nghị định số 52/2024/NĐ-CP, trường hợp Việt Nam CHƯA phải là thành viên tham gia điều ước, thỏa thuận quốc tế thì việc Ngân hàng Nhà nước mở tài khoản cho ngân hàng trung ương các nước, ngân hàng nước ngoài, tổ chức tiền tệ quốc tế và ngân hàng quốc tế thực hiện theo quyết định của chủ thể nào?",
+    "options": {
+      "A": "Ủy ban Thường vụ Quốc hội.",
+      "B": "Thống đốc Ngân hàng Nhà nước Việt Nam.",
+      "C": "Chủ tịch nước.",
+      "D": "Thủ tướng Chính phủ."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 13 Nghị định 52/2024/NĐ-CP (trang 10), Ngân hàng Nhà nước mở tài khoản cho ngân hàng trung ương các nước, ngân hàng nước ngoài, tổ chức tiền tệ quốc tế và ngân hàng quốc tế theo các điều ước, thỏa thuận quốc tế mà Việt Nam là thành viên tham gia; trường hợp Việt Nam chưa phải là thành viên tham gia thì việc mở tài khoản thực hiện theo quyết định của Thủ tướng Chính phủ. Bẫy B (Thống đốc NHNN) rất dễ nhầm vì NHNN là nơi trực tiếp mở tài khoản.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 10,
+      "original_no": 12
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c13",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo khoản 3 và khoản 4 Điều 14 Nghị định số 52/2024/NĐ-CP, trong thời hạn bao nhiêu ngày làm việc kể từ khi nhận đủ hồ sơ hợp lệ (hoặc đơn đề nghị đóng tài khoản), Ngân hàng Nhà nước phải xử lý việc mở tài khoản thanh toán và việc đóng tài khoản thanh toán cho tổ chức tín dụng, chi nhánh ngân hàng nước ngoài, Kho bạc Nhà nước?",
+    "options": {
+      "A": "01 ngày làm việc đối với mở tài khoản và 05 ngày làm việc đối với đóng tài khoản.",
+      "B": "05 ngày làm việc đối với mở tài khoản và 10 ngày làm việc đối với đóng tài khoản.",
+      "C": "02 ngày làm việc đối với mở tài khoản và 02 ngày làm việc đối với đóng tài khoản.",
+      "D": "03 ngày làm việc đối với mở tài khoản và 07 ngày làm việc đối với đóng tài khoản."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm c khoản 3 và điểm c khoản 4 Điều 14 Nghị định 52/2024/NĐ-CP (trang 11–12), Ngân hàng Nhà nước phải xử lý việc mở tài khoản thanh toán trong thời hạn 02 ngày làm việc kể từ khi nhận đủ hồ sơ hợp lệ, và xử lý việc đóng tài khoản thanh toán trong thời hạn 02 ngày làm việc kể từ khi nhận được đơn đề nghị đóng tài khoản. Các mốc 01 ngày làm việc (thông báo hồ sơ chưa hợp lệ) và 05 ngày làm việc (tổ chức bổ sung hồ sơ; NHNN thông báo sau khi đóng TK theo điểm c, d, đ khoản 1 Điều 12) là các mốc dễ gây nhầm lẫn ở đáp án A và B.",
+    "formula_or_steps": "Đ14 tại NHNN: Kiểm tra báo thiếu = 01 NLV; Bổ sung = 05 NLV; Xử lý mở = 02 NLV; Xử lý đóng = 02 NLV.",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 11,
+      "original_no": 13
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c14",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo Điều 15 Nghị định số 52/2024/NĐ-CP, quy định nào sau đây áp dụng đối với tài khoản thanh toán mở giữa các tổ chức tín dụng, chi nhánh ngân hàng nước ngoài?",
+    "options": {
+      "A": "Được phép cho vay qua đêm và cấp hạn mức thấu chi trực tiếp trên tài khoản thanh toán này nếu hai bên có thỏa thuận bằng văn bản.",
+      "B": "Chỉ phục vụ mục đích thanh toán, không được cho vay, thấu chi hoặc sử dụng cho các mục đích khác.",
+      "C": "Chỉ được mở bằng đồng Việt Nam, nghiêm cấm mở tài khoản thanh toán bằng ngoại tệ giữa các tổ chức tín dụng trong nước.",
+      "D": "Phải có sự chấp thuận bằng văn bản của Thủ tướng Chính phủ trước khi mở tài khoản giữa hai ngân hàng thương mại."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 15 Nghị định 52/2024/NĐ-CP (trang 13), tài khoản thanh toán mở giữa các tổ chức tín dụng, chi nhánh ngân hàng nước ngoài chỉ phục vụ mục đích thanh toán, không được cho vay, thấu chi hoặc sử dụng cho các mục đích khác. Đáp án A sai vì cấm cho vay, thấu chi trên loại tài khoản này; C sai vì khoản 2 Điều 15 cho phép TCTD, CN NHNNg được phép hoạt động ngoại hối mở TKTT bằng ngoại tệ tại TCTD được phép khác; D không có trong quy định.",
+    "formula_or_steps": "Đ15 K1: TKTT giữa các TCTD/CN NHNNg = CHỈ thanh toán, KHÔNG cho vay, KHÔNG thấu chi.",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 13,
+      "original_no": 14
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c15",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo Điều 17 và Điều 18 Nghị định số 52/2024/NĐ-CP, nhóm tổ chức nào sau đây chỉ được phép cung ứng dịch vụ thanh toán KHÔNG qua tài khoản thanh toán của khách hàng (chuyển tiền, thu hộ, chi hộ) mà không được cung ứng dịch vụ thanh toán qua tài khoản thanh toán?",
+    "options": {
+      "A": "Quỹ tín dụng nhân dân, tổ chức tài chính vi mô và doanh nghiệp cung ứng dịch vụ bưu chính công ích.",
+      "B": "Ngân hàng chính sách, ngân hàng hợp tác xã và chi nhánh ngân hàng nước ngoài.",
+      "C": "Ngân hàng hợp tác xã, tổ chức tài chính vi mô và ngân hàng thương mại cổ phần.",
+      "D": "Ngân hàng Nhà nước, ngân hàng chính sách và doanh nghiệp cung ứng dịch vụ bưu chính công ích."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 17 và khoản 2 Điều 18 Nghị định 52/2024/NĐ-CP (trang 13–14), ngân hàng thương mại, chi nhánh NHNNg, ngân hàng chính sách và ngân hàng hợp tác xã (trong phạm vi Giấy phép) được cung ứng cả dịch vụ thanh toán qua TKTT và không qua TKTT; trong khi quỹ tín dụng nhân dân, tổ chức tài chính vi mô và doanh nghiệp cung ứng dịch vụ bưu chính công ích chỉ được cung ứng dịch vụ thanh toán không qua TKTT (chuyển tiền, thu hộ, chi hộ). Do đó B, C, D đều sai vì lẫn các ngân hàng được phép mở/thanh toán qua TKTT.",
+    "formula_or_steps": "Chỉ DVTT không qua TKTT (Đ18 K2): QTDND + Tổ chức TCVM + DN bưu chính công ích.",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 14,
+      "original_no": 15
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c16",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo khoản 1 và khoản 2 Điều 19 Nghị định số 52/2024/NĐ-CP, doanh nghiệp cung ứng dịch vụ bưu chính công ích muốn cung ứng dịch vụ thanh toán không qua tài khoản thanh toán của khách hàng phải đáp ứng yêu cầu nào về hệ thống thông tin và bằng cấp nhân sự?",
+    "options": {
+      "A": "Hệ thống thông tin cấp độ 4; Tổng Giám đốc có bằng đại học và ít nhất 05 năm kinh nghiệm quản lý trong lĩnh vực tài chính, ngân hàng.",
+      "B": "Hệ thống thông tin cấp độ 2; toàn bộ cán bộ chủ chốt từ Trưởng phòng trở lên và cán bộ kỹ thuật phải có bằng thạc sĩ trở lên.",
+      "C": "Hệ thống thông tin cấp độ 3; người phụ trách chỉ cần bằng cao đẳng và không yêu cầu bằng cấp chuyên môn với cán bộ kỹ thuật.",
+      "D": "Hệ thống thông tin cấp độ 3; lãnh đạo cấp cao có bằng đại học trở lên; cán bộ chủ chốt có bằng cao đẳng trở lên đúng ngành."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 2 Điều 19 Nghị định 52/2024/NĐ-CP (trang 15), doanh nghiệp bưu chính công ích phải có hệ thống thông tin đáp ứng an toàn cấp độ 3; Người đại diện theo pháp luật, Tổng Giám đốc (Giám đốc) và Người phụ trách cung ứng dịch vụ phải có bằng đại học trở lên về kinh tế, quản trị kinh doanh, luật, công nghệ thông tin; các cán bộ chủ chốt (Trưởng phòng/ban hoặc tương đương và cán bộ kỹ thuật) phải có bằng cao đẳng trở lên. Đáp án A là bẫy trộn từ điều kiện của TGTT tại Điều 22 (cấp độ 4 chuyển mạch và yêu cầu 05 năm kinh nghiệm).",
+    "formula_or_steps": "Đ19 (Bưu chính công ích): HTTT cấp độ 3; Lãnh đạo = Đại học+; Cán bộ chủ chốt = Cao đẳng+ (không yêu cầu 05 năm KN).",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 15,
+      "original_no": 16
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c17",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo khoản 3 và khoản 4 Điều 19 Nghị định số 52/2024/NĐ-CP, doanh nghiệp cung ứng dịch vụ bưu chính công ích thực hiện dịch vụ thanh toán không qua tài khoản thanh toán phải bảo đảm nộp tiền mặt thu gom vào tài khoản thanh toán mở tại ngân hàng theo tần suất nào?",
+    "options": {
+      "A": "Định kỳ hằng tuần vào ngày làm việc cuối tuần.",
+      "B": "Trong vòng 48 giờ kể từ thời điểm thu tiền của khách hàng.",
+      "C": "Bảo đảm cuối ngày nộp vào tài khoản thanh toán mở tại ngân hàng.",
+      "D": "Cuối mỗi tháng sau khi đối soát xong tổng mức tồn quỹ tại các bưu cục."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 4 Điều 19 Nghị định 52/2024/NĐ-CP (trang 15), doanh nghiệp cung ứng dịch vụ bưu chính công ích phải có phương án thu gom, vận chuyển tiền mặt bảo đảm cuối ngày nộp vào tài khoản thanh toán mở tại ngân hàng, bảo đảm an ninh, an toàn đối với việc luân chuyển tiền mặt; đồng thời khoản 3 yêu cầu duy trì số dư tài khoản thanh toán tại ngân hàng và tiền mặt lớn hơn số tiền phải trả cho khách hàng tại thời điểm chi trả. Các mốc hằng tuần, 48 giờ, cuối tháng đều sai quy định.",
+    "formula_or_steps": "Đ19 K4: Thu gom, vận chuyển tiền mặt bảo đảm CUỐI NGÀY nộp vào TKTT mở tại ngân hàng.",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 15,
+      "original_no": 17
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c18",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo khoản 2 và khoản 3 Điều 20 Nghị định số 52/2024/NĐ-CP đối với doanh nghiệp cung ứng dịch vụ bưu chính công ích, thời hạn Ngân hàng Nhà nước thẩm định hồ sơ đề nghị chấp thuận lần đầu và thời hạn hiệu lực của văn bản chấp thuận lần lượt là bao lâu?",
+    "options": {
+      "A": "Thẩm định tối đa 90 ngày làm việc; thời hạn hiệu lực 05 năm.",
+      "B": "Thẩm định tối đa 60 ngày làm việc; thời hạn hiệu lực 10 năm.",
+      "C": "Thẩm định tối đa 30 ngày làm việc; thời hạn hiệu lực 10 năm.",
+      "D": "Thẩm định tối đa 60 ngày làm việc; thời hạn hiệu lực không xác định."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm c khoản 2 và khoản 3 Điều 20 Nghị định 52/2024/NĐ-CP (trang 16–17), trong thời hạn 60 ngày làm việc kể từ ngày nhận đủ thành phần hồ sơ hợp lệ, Ngân hàng Nhà nước thẩm định hồ sơ; thời hạn hiệu lực của văn bản chấp thuận là 10 năm tính từ ngày ký (gia hạn cũng 10 năm và xét gia hạn trong 30 ngày làm việc). Bẫy A nhầm 90 ngày làm việc của cấp Giấy phép TGTT (Điều 24); bẫy C nhầm 30 ngày làm việc của thủ tục gia hạn.",
+    "formula_or_steps": "Đ20 (Bưu chính công ích): 03 bộ hồ sơ | Xác nhận 05 NLV | Thẩm định 60 NLV | Hiệu lực 10 năm | Gia hạn: nộp trước >=60 ngày, xét 30 NLV.",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 16,
+      "original_no": 18
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c19",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo khoản 4 và khoản 6 Điều 20 Nghị định số 52/2024/NĐ-CP, doanh nghiệp cung ứng dịch vụ bưu chính công ích bị thu hồi văn bản chấp thuận nếu không thực hiện hoạt động cung ứng dịch vụ trong bao nhiêu tháng liên tục, và sau bao nhiêu năm kể từ ngày bị thu hồi (trừ giải thể, phá sản) mới được đề nghị cung ứng lại?",
+    "options": {
+      "A": "Không thực hiện trong 06 tháng liên tục; sau 03 năm kể từ ngày bị thu hồi mới được đề nghị lại.",
+      "B": "Không thực hiện trong 03 tháng liên tục; sau 02 năm kể từ ngày bị thu hồi mới được đề nghị lại.",
+      "C": "Không thực hiện trong 12 tháng liên tục; sau 05 năm kể từ ngày bị thu hồi mới được đề nghị lại.",
+      "D": "Không thực hiện trong 06 tháng liên tục; sau 01 năm kể từ ngày bị thu hồi mới được đề nghị lại."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm g khoản 4 và khoản 6 Điều 20 Nghị định 52/2024/NĐ-CP (trang 17–18), doanh nghiệp bị thu hồi văn bản chấp thuận nếu trong thời hạn 06 tháng liên tục không thực hiện hoạt động cung ứng dịch vụ thanh toán không qua TKTT; và khi đã hoàn tất nghĩa vụ, sau thời hạn 03 năm kể từ ngày bị thu hồi (trừ điểm a khoản 4 là giải thể, phá sản), doanh nghiệp mới được đề nghị cung ứng dịch vụ trở lại. Chú ý mốc 03 tháng tại điểm đ khoản 4 là thời hạn khắc phục vi phạm điều kiện tại Điều 19.",
+    "formula_or_steps": "Đ20: Không hoạt động 06 tháng liên tục -> thu hồi; Khắc phục vi phạm Đ19 = 03 tháng; Chờ xin lại = 03 năm.",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 18,
+      "original_no": 19
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c20",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo Điều 21 Nghị định số 52/2024/NĐ-CP, điều kiện nào sau đây KHÔNG nằm trong nhóm điều kiện để ngân hàng thương mại, chi nhánh ngân hàng nước ngoài tham gia hệ thống thanh toán quốc tế?",
+    "options": {
+      "A": "Đã được phép thực hiện hoạt động ngoại hối cơ bản trên thị trường trong nước và quốc tế.",
+      "B": "Có chính sách và quy trình quản lý rủi ro về rửa tiền, tài trợ khủng bố, tài trợ phổ biến vũ khí hủy diệt hàng loạt.",
+      "C": "Tổ chức vận hành hệ thống thanh toán quốc tế được thành lập và hoạt động hợp pháp ở nước ngoài.",
+      "D": "Phải có văn bản thỏa thuận kết nối với ít nhất 20 tổ chức cung ứng dịch vụ trung gian thanh toán trong nước."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo Điều 21 Nghị định 52/2024/NĐ-CP (trang 19), NHTM và CN NHNNg tham gia hệ thống thanh toán quốc tế phải đáp ứng 4 điều kiện: (1) được phép hoạt động ngoại hối cơ bản trong nước và quốc tế; (2) có chính sách, quy trình QLRR rửa tiền, tài trợ khủng bố, tài trợ phổ biến vũ khí hủy diệt hàng loạt; (3) hệ thống thông tin đáp ứng quản trị điều hành, an toàn, bảo mật và quy định nội bộ tiêu chuẩn lựa chọn kết nối; (4) tổ chức vận hành HTTTQT thành lập, hoạt động hợp pháp ở nước ngoài. Điều kiện kết nối tối thiểu 20 tổ chức TGTT ở đáp án D là của dịch vụ chuyển mạch tài chính, bù trừ điện tử tại điểm g khoản 2 Điều 22.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 19,
+      "original_no": 20
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c21",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo khoản 1 Điều 22 Nghị định số 52/2024/NĐ-CP, dịch vụ nào sau đây KHÔNG còn được liệt kê trong danh mục các dịch vụ trung gian thanh toán cấp phép mới của Nghị định này?",
+    "options": {
+      "A": "Dịch vụ chuyển mạch tài chính quốc tế.",
+      "B": "Dịch vụ hỗ trợ chuyển tiền điện tử.",
+      "C": "Dịch vụ cổng thanh toán điện tử.",
+      "D": "Dịch vụ hỗ trợ thu hộ, chi hộ và dịch vụ ví điện tử."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 22 Nghị định 52/2024/NĐ-CP (trang 20), dịch vụ trung gian thanh toán gồm 3 nhóm (6 dịch vụ cụ thể): (1) chuyển mạch tài chính, chuyển mạch tài chính quốc tế, bù trừ điện tử; (2) cổng thanh toán điện tử; (3) hỗ trợ thu hộ, chi hộ và ví điện tử. Dịch vụ hỗ trợ chuyển tiền điện tử (theo Thông tư 39/2014/TT-NHNN) không còn trong danh mục tại Điều 22 mà chỉ được xử lý chuyển tiếp tiếp tục thực hiện theo thỏa thuận tại khoản 2 Điều 36 (trang 33).",
+    "formula_or_steps": "3 nhóm DV TGTT (Đ22 K1): (1) Chuyển mạch TC, Chuyển mạch TCQT, Bù trừ điện tử; (2) Cổng TTĐT; (3) Hỗ trợ thu/chi hộ & Ví điện tử.",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 20,
+      "original_no": 21
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c22",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo điểm a và điểm b khoản 2 Điều 22 Nghị định số 52/2024/NĐ-CP, mức vốn điều lệ thực góp hoặc được cấp tối thiểu để tổ chức cung ứng dịch vụ trung gian thanh toán được cấp phép là bao nhiêu?",
+    "options": {
+      "A": "50 tỷ đồng áp dụng thống nhất cho mọi loại hình dịch vụ trung gian thanh toán không phân biệt nhóm dịch vụ.",
+      "B": "100 tỷ đồng cho dịch vụ ví điện tử, cổng thanh toán; 500 tỷ đồng cho dịch vụ chuyển mạch tài chính, bù trừ điện tử.",
+      "C": "50 tỷ đồng cho ví điện tử, hỗ trợ thu chi hộ, cổng TTĐT; 300 tỷ đồng cho chuyển mạch, chuyển mạch QT, bù trừ điện tử.",
+      "D": "30 tỷ đồng cho dịch vụ cổng thanh toán điện tử, hỗ trợ thu chi hộ; 200 tỷ đồng cho dịch vụ bù trừ điện tử."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm b khoản 2 Điều 22 Nghị định 52/2024/NĐ-CP (trang 20), vốn điều lệ thực góp hoặc được cấp tối thiểu là 50 tỷ đồng đối với dịch vụ ví điện tử, hỗ trợ thu hộ, chi hộ và cổng thanh toán điện tử; và 300 tỷ đồng đối với dịch vụ chuyển mạch tài chính, chuyển mạch tài chính quốc tế, bù trừ điện tử. Ngoài ra, theo điểm a khoản 2 Điều 22, tổ chức cung ứng dịch vụ chuyển mạch tài chính, bù trừ điện tử không được kinh doanh ngành nghề khác ngoài hoạt động cung ứng dịch vụ TGTT.",
+    "formula_or_steps": "Vốn TGTT (Đ22 K2b): 50 tỷ (Ví điện tử, Thu/chi hộ, Cổng TTĐT) vs 300 tỷ (Chuyển mạch, Chuyển mạch QT, Bù trừ điện tử).",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 20,
+      "original_no": 22
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c23",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo điểm d và điểm đ khoản 2 Điều 22 Nghị định số 52/2024/NĐ-CP, điều kiện về nhân sự lãnh đạo và an toàn hệ thống thông tin đối với tổ chức đề nghị cấp Giấy phép dịch vụ ví điện tử là gì?",
+    "options": {
+      "A": "Người đại diện theo pháp luật, Tổng Giám đốc (Giám đốc) có bằng đại học trở lên thuộc các ngành quy định và ít nhất 05 năm kinh nghiệm quản lý, điều hành trong lĩnh vực tài chính, ngân hàng; hệ thống thông tin tối thiểu cấp độ 3.",
+      "B": "Người đại diện theo pháp luật, Tổng Giám đốc (Giám đốc) có bằng đại học trở lên và ít nhất 03 năm kinh nghiệm trong lĩnh vực công nghệ thông tin; hệ thống thông tin tối thiểu cấp độ 2.",
+      "C": "Phó Tổng Giám đốc và các cán bộ chủ chốt đều phải có bằng đại học trở lên và tối thiểu 05 năm kinh nghiệm tại ngân hàng thương mại; hệ thống thông tin tối thiểu cấp độ 4.",
+      "D": "Chỉ cần có ít nhất một người đại diện theo pháp luật cư trú tại Việt Nam, không bắt buộc yêu cầu về số năm kinh nghiệm quản lý tài chính, ngân hàng."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm d và điểm đ khoản 2 Điều 22 Nghị định 52/2024/NĐ-CP (trang 20–21), Người đại diện theo pháp luật, Tổng Giám đốc (Giám đốc) phải có bằng đại học trở lên về kinh tế, quản trị kinh doanh, luật, công nghệ thông tin và có ít nhất 05 năm kinh nghiệm là người quản lý, điều hành của tổ chức trong lĩnh vực tài chính, ngân hàng; Phó TGĐ và cán bộ chủ chốt có bằng cao đẳng trở lên; hệ thống thông tin đáp ứng an toàn cấp độ 3 (chỉ riêng chuyển mạch tài chính, bù trừ điện tử mới yêu cầu cấp độ 4).",
+    "formula_or_steps": "Nhân sự TGTT (Đ22 K2d): ĐDPL/TGĐ = ĐH+ & >=05 năm KN quản lý TCNH; Phó TGĐ/chủ chốt = CĐ+; HTTT = cấp độ 3 (chuyển mạch/bù trừ = cấp độ 4).",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 21,
+      "original_no": 23
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c24",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo điểm g khoản 2 Điều 22 Nghị định số 52/2024/NĐ-CP, tổ chức cung ứng dịch vụ chuyển mạch tài chính, dịch vụ bù trừ điện tử phải đáp ứng nhóm điều kiện kỹ thuật và kết nối nào dưới đây?",
+    "options": {
+      "A": "Kết nối >= 30 ngân hàng (> 50% tổng vốn điều lệ hệ thống), >= 15 TGTT; xử lý >= 05 triệu GD/ngày; HTTT cấp độ 3.",
+      "B": "Kết nối >= 40 ngân hàng (> 60% tổng vốn điều lệ hệ thống), >= 20 TGTT; xử lý >= 10 triệu GD/ngày; kết nối <= 03 tổ chức.",
+      "C": "Kết nối >= 50 ngân hàng (> 60% tổng vốn điều lệ hệ thống), >= 10 TGTT; xử lý >= 01 triệu GD/ngày; HTTT cấp độ 4.",
+      "D": "Kết nối >= 50 ngân hàng (> 65% tổng vốn điều lệ hệ thống), >= 20 TGTT; HTTT cấp độ 4; >= 10 triệu GD/ngày; kết nối <= 02 tổ chức."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm g khoản 2 Điều 22 Nghị định 52/2024/NĐ-CP (trang 21), dịch vụ chuyển mạch tài chính, bù trừ điện tử phải đáp ứng đầy đủ các ngưỡng: thỏa thuận kết nối ít nhất 50 ngân hàng, CN NHNNg có tổng vốn điều lệ năm liền kề chiếm trên 65% tổng vốn điều lệ của các ngân hàng, CN NHNNg trong hệ thống TCTD và ít nhất 20 tổ chức TGTT; an toàn HTTT tối thiểu cấp độ 4; năng lực xử lý tối thiểu 10 triệu giao dịch/ngày; và tổ chức tham gia không được kết nối quá 02 tổ chức cung ứng dịch vụ chuyển mạch, bù trừ.",
+    "formula_or_steps": "Chuyển mạch & Bù trừ (Đ22 K2g): >=50 NH (>65% VĐL) + >=20 TGTT | HTTT cấp 4 | >=10 triệu GD/ngày | Kết nối <=02 tổ chức.",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 21,
+      "original_no": 24
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c25",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo Điều 24 Nghị định số 52/2024/NĐ-CP, Giấy phép hoạt động cung ứng dịch vụ trung gian thanh toán có thời hạn bao nhiêu năm kể từ ngày cấp, và tối đa trong bao lâu kể từ ngày được cấp Giấy phép thì tổ chức phải cung ứng dịch vụ ra thị trường?",
+    "options": {
+      "A": "Thời hạn Giấy phép 05 năm; phải cung ứng ra thị trường trong tối đa 12 tháng.",
+      "B": "Thời hạn Giấy phép 10 năm; phải cung ứng ra thị trường trong tối đa 06 tháng.",
+      "C": "Thời hạn Giấy phép 10 năm; phải cung ứng ra thị trường trong tối đa 03 tháng.",
+      "D": "Thời hạn Giấy phép 15 năm; phải cung ứng ra thị trường trong tối đa 06 tháng."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 3 Điều 22 (trang 21), khoản 4 và khoản 5 Điều 24 Nghị định 52/2024/NĐ-CP (trang 25), thời hạn hoạt động ghi trên Giấy phép hoạt động cung ứng dịch vụ trung gian thanh toán là 10 năm tính từ ngày cấp; trong thời hạn tối đa 06 tháng kể từ ngày được cấp Giấy phép (và phải thông báo, cung cấp tài liệu chứng minh tối thiểu 30 ngày làm việc trước ngày dự kiến cung ứng), tổ chức phải triển khai cung ứng dịch vụ ra thị trường. Đáp án A, C, D sai về thời hạn Giấy phép hoặc mốc triển khai.",
+    "formula_or_steps": "Giấy phép TGTT (Đ22 & Đ24): Hiệu lực 10 năm | Triển khai <= 06 tháng | Báo trước >= 30 NLV | NHNN kiểm tra thực tế 15 NLV.",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 25,
+      "original_no": 25
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c26",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo Điều 26 Nghị định số 52/2024/NĐ-CP, trường hợp thay đổi nào sau đây tổ chức cung ứng dịch vụ trung gian thanh toán KHÔNG phải làm thủ tục đề nghị sửa đổi, bổ sung Giấy phép mà chỉ phải gửi thông báo bằng văn bản cho Ngân hàng Nhà nước trong thời hạn 30 ngày?",
+    "options": {
+      "A": "Thay đổi tên gọi của tổ chức trung gian thanh toán hoặc thay đổi địa điểm đặt trụ sở chính.",
+      "B": "Ngừng cung cấp một hoặc một số dịch vụ đã cấp phép, hoặc kết nối thêm hệ thống thanh toán quốc tế.",
+      "C": "Thay đổi người đại diện theo pháp luật, vốn điều lệ, tỷ lệ sở hữu hoặc chia, tách, hợp nhất, sáp nhập.",
+      "D": "Đề nghị gia hạn thời hạn hoạt động khi Giấy phép trung gian thanh toán sắp hết thời hạn 10 năm."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 26 Nghị định 52/2024/NĐ-CP (trang 27), khi thay đổi người đại diện theo pháp luật, vốn điều lệ, tỷ lệ sở hữu vốn điều lệ của chủ sở hữu, hoặc thực hiện chia, tách, hợp nhất, sáp nhập, chuyển đổi doanh nghiệp trong thời hạn hiệu lực Giấy phép, tổ chức TGTT không phải làm thủ tục sửa đổi, bổ sung Giấy phép mà chỉ cần gửi thông báo bằng văn bản và tài liệu chứng minh cho NHNN trong 30 ngày. A và B thuộc khoản 1 Điều 26 phải làm thủ tục sửa đổi, bổ sung Giấy phép; D thuộc khoản 1 Điều 25 phải làm thủ tục cấp lại Giấy phép trước tối thiểu 60 ngày.",
+    "formula_or_steps": "Đ26: Sửa đổi GP (tên, trụ sở, ngừng DV, thêm HTTTQT) vs Thông báo 30 ngày (ĐDPL, VĐL, tỷ lệ sở hữu, tái cấu trúc).",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 27,
+      "original_no": 26
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c27",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo Điều 27 Nghị định số 52/2024/NĐ-CP, hành vi nào liên quan đến ví điện tử dẫn đến việc Ngân hàng Nhà nước xem xét thu hồi Giấy phép hoạt động cung ứng dịch vụ trung gian thanh toán?",
+    "options": {
+      "A": "Tái phạm việc báo cáo không trung thực số dư, số lượng ví điện tử theo quy định.",
+      "B": "Chậm nộp báo cáo thống kê số lượng ví điện tử quá 02 ngày làm việc trong một quý.",
+      "C": "Có tỷ lệ ví điện tử không phát sinh giao dịch trên 20% tổng số ví đã phát hành.",
+      "D": "Không mở rộng mạng lưới liên kết thêm ngân hàng mới sau 01 năm kể từ ngày cấp phép."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm h khoản 1 Điều 27 Nghị định 52/2024/NĐ-CP (trang 28), Ngân hàng Nhà nước xem xét thu hồi Giấy phép khi tổ chức cung ứng dịch vụ TGTT tái phạm việc báo cáo không trung thực số dư, số lượng ví điện tử theo quy định (ngoài các trường hợp giải thể/phá sản, không khắc phục sau 03 tháng, không hoạt động 06 tháng liên tục, lợi dụng dịch vụ đánh bạc/rửa tiền...). Các phương án B, C, D không phải căn cứ thu hồi Giấy phép theo Điều 27.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 28,
+      "original_no": 27
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c28",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo Điều 28 Nghị định số 52/2024/NĐ-CP về trách nhiệm phối hợp thẩm định hồ sơ cấp, cấp lại, sửa đổi, bổ sung và thu hồi Giấy phép trung gian thanh toán, Ngân hàng Nhà nước gửi văn bản lấy ý kiến cơ quan nào và thời hạn cơ quan đó trả lời là bao lâu?",
+    "options": {
+      "A": "Bộ Tài chính và Bộ Tư pháp; thời hạn trả lời bằng văn bản là 30 ngày làm việc kể từ ngày nhận văn bản.",
+      "B": "Bộ Thông tin và Truyền thông và Thanh tra Chính phủ; thời hạn trả lời bằng văn bản là 10 ngày làm việc.",
+      "C": "Ủy ban nhân dân cấp tỉnh nơi đặt trụ sở chính; thời hạn trả lời bằng văn bản là 20 ngày làm việc.",
+      "D": "Bộ Công an và các cơ quan liên quan; thời hạn trả lời bằng văn bản là 15 ngày làm việc kể từ ngày nhận văn bản."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm a và điểm b khoản 1 Điều 28 Nghị định 52/2024/NĐ-CP (trang 29), Ngân hàng Nhà nước có văn bản gửi lấy ý kiến của Bộ Công an và các cơ quan liên quan về việc tuân thủ quy định pháp luật của tổ chức và người đại diện theo pháp luật; trong thời hạn 15 ngày làm việc kể từ ngày nhận được văn bản, các bộ, cơ quan liên quan có ý kiến bằng văn bản gửi Ngân hàng Nhà nước.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 29,
+      "original_no": 28
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c29",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo khoản 3 Điều 29 Nghị định số 52/2024/NĐ-CP, 'giao dịch thanh toán khống' mà tổ chức cung ứng dịch vụ thanh toán và trung gian thanh toán phải có biện pháp quản trị rủi ro để phòng, chống được định nghĩa như thế nào?",
+    "options": {
+      "A": "Là giao dịch chuyển tiền có giá trị vượt quá hạn mức tối đa một lần giao dịch do ngân hàng quy định.",
+      "B": "Là giao dịch thanh toán thực hiện ngoài giờ hành chính hoặc vào ngày lễ mà chưa có xác nhận trực tiếp tại quầy.",
+      "C": "Là giao dịch thanh toán hàng hóa, dịch vụ mà không phát sinh việc mua bán hàng hóa hoặc cung ứng dịch vụ.",
+      "D": "Là giao dịch nạp tiền vào ví điện tử từ tài khoản thanh toán của chính chủ ví rồi rút ngược về tài khoản thanh toán."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 3 Điều 29 Nghị định 52/2024/NĐ-CP (trang 30), tổ chức cung ứng dịch vụ thanh toán, dịch vụ trung gian thanh toán phải có biện pháp quản trị rủi ro, phòng, chống việc lợi dụng phương tiện/dịch vụ để đánh bạc, tổ chức đánh bạc, thực hiện giao dịch thanh toán khống — tức giao dịch thanh toán hàng hóa, dịch vụ mà không phát sinh việc mua bán hàng hóa hoặc cung ứng dịch vụ (thường gặp trong hành vi rút tiền mặt trá hình qua POS hoặc thanh toán giả tạo).",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 30,
+      "original_no": 29
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c30",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo Điều 32 Nghị định số 52/2024/NĐ-CP, tổ chức cung ứng dịch vụ thanh toán và tổ chức cung ứng dịch vụ trung gian thanh toán được phép cung cấp thông tin về tài khoản, ví điện tử, giao dịch và số dư của khách hàng cho tổ chức, cá nhân khác trong trường hợp nào?",
+    "options": {
+      "A": "Khi bên yêu cầu là đối tác thương mại điện tử có ký hợp đồng hợp tác tiếp thị với ngân hàng hoặc tổ chức ví điện tử.",
+      "B": "Khi người thân trong gia đình hoặc công ty nơi khách hàng đang công tác có văn bản đề nghị xác minh số dư.",
+      "C": "Khi có yêu cầu của cơ quan nhà nước có thẩm quyền theo quy định của pháp luật hoặc được sự chấp thuận của khách hàng.",
+      "D": "Khi khoản giao dịch có giá trị nhỏ hơn mức giao dịch phải báo cáo theo quy định phòng, chống rửa tiền."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 2 Điều 32 Nghị định 52/2024/NĐ-CP (trang 31), tổ chức cung ứng dịch vụ thanh toán, trung gian thanh toán có quyền từ chối yêu cầu của tổ chức, cá nhân khác và có nghĩa vụ giữ bí mật thông tin tài khoản, ví điện tử, giao dịch và số dư của khách hàng, trừ trường hợp theo yêu cầu của cơ quan nhà nước có thẩm quyền theo quy định của pháp luật hoặc được sự chấp thuận của khách hàng (hoặc pháp luật có quy định khác). Các trường hợp A, B, D đều vi phạm nghĩa vụ bảo mật.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 31,
+      "original_no": 30
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c31",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo Điều 33 và Điều 34 Nghị định số 52/2024/NĐ-CP, Ngân hàng Nhà nước thực hiện giám sát các hệ thống thanh toán quan trọng và hoạt động cung ứng dịch vụ thanh toán theo nguyên tắc nào?",
+    "options": {
+      "A": "Bằng các biện pháp giám sát từ xa, kiểm tra tại chỗ và các biện pháp khác khi cần thiết theo nguyên tắc không làm cản trở hoạt động bình thường của hệ thống và tổ chức được giám sát.",
+      "B": "Chỉ thực hiện kiểm tra tại chỗ định kỳ hằng năm, không áp dụng giám sát từ xa đối với hệ thống thanh toán quan trọng.",
+      "C": "Tạm dừng toàn bộ hoạt động xử lý giao dịch của tổ chức cung ứng dịch vụ trong suốt thời gian tiến hành kiểm tra giám sát tại chỗ.",
+      "D": "Ủy quyền toàn bộ hoạt động giám sát từ xa và kiểm tra tại chỗ cho tổ chức cung ứng dịch vụ chuyển mạch tài chính thực hiện."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 33 và khoản 2 Điều 34 Nghị định 52/2024/NĐ-CP (trang 32), Ngân hàng Nhà nước giám sát hệ thống thanh toán quan trọng và hoạt động cung ứng dịch vụ thanh toán bằng các biện pháp giám sát từ xa, kiểm tra tại chỗ và các biện pháp khác khi cần thiết theo nguyên tắc không làm cản trở hoạt động bình thường của hệ thống và tổ chức cung ứng dịch vụ. Đáp án B, C, D trái hoàn toàn với nguyên tắc và thẩm quyền giám sát của NHNN.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 32,
+      "original_no": 31
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c32",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo khoản 5 và khoản 6 Điều 35 Nghị định số 52/2024/NĐ-CP về giám sát hoạt động cung ứng dịch vụ trung gian thanh toán, yêu cầu nào sau đây là BẮT BUỘC đối với tổ chức trung gian thanh toán và ngân hàng hợp tác?",
+    "options": {
+      "A": "Tổ chức TGTT chỉ phải cung cấp công cụ giám sát trực tuyến sau khi đã vận hành chính thức trên thị trường đủ 06 tháng.",
+      "B": "Tổ chức TGTT phải cung cấp công cụ giám sát trực tuyến trước khi ra thị trường; ngân hàng hợp tác phải báo cáo tài khoản đảm bảo thanh toán.",
+      "C": "Ngân hàng hợp tác được miễn báo cáo thông tin tài khoản đảm bảo thanh toán vì đây là nghĩa vụ riêng của tổ chức ví điện tử.",
+      "D": "Chỉ tổ chức cung ứng dịch vụ chuyển mạch tài chính phải xây dựng công cụ giám sát trực tuyến, tổ chức ví điện tử được miễn."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 5 Điều 35 Nghị định 52/2024/NĐ-CP (trang 33), tổ chức cung ứng dịch vụ trung gian thanh toán phải xây dựng và cung cấp công cụ giám sát trực tuyến để Ngân hàng Nhà nước giám sát trước khi chính thức cung ứng dịch vụ ra thị trường cho khách hàng. Đồng thời, theo khoản 6 Điều 35, ngân hàng hợp tác có trách nhiệm báo cáo, cung cấp thông tin liên quan đến hoạt động hợp tác và dữ liệu mở, quản lý tài khoản đảm bảo thanh toán cho dịch vụ ví điện tử, hỗ trợ thu hộ, chi hộ theo yêu cầu của NHNN.",
+    "formula_or_steps": "Đ35 K5-6: Công cụ giám sát trực tuyến phải có TRƯỚC khi ra thị trường; NH hợp tác phải báo cáo TK đảm bảo thanh toán.",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 33,
+      "original_no": 32
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c33",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo Điều 36 Nghị định số 52/2024/NĐ-CP về quy định chuyển tiếp, thời hạn chuyển tiếp để ngân hàng thương mại đã tham gia hệ thống thanh toán quốc tế, tổ chức chuyển mạch đã kết nối quốc tế và doanh nghiệp bưu chính công ích đáp ứng điều kiện và hoàn thành thủ tục theo Nghị định mới là bao lâu?",
+    "options": {
+      "A": "12 tháng kể từ ngày Nghị định có hiệu lực thi hành.",
+      "B": "24 tháng kể từ ngày Nghị định có hiệu lực thi hành.",
+      "C": "36 tháng kể từ ngày Nghị định có hiệu lực thi hành.",
+      "D": "06 tháng kể từ ngày Nghị định có hiệu lực thi hành."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo các khoản 1, 3 và 4 Điều 36 Nghị định 52/2024/NĐ-CP (trang 33–34), trong thời hạn 24 tháng kể từ ngày Nghị định có hiệu lực thi hành (tức đến 01/07/2026), ngân hàng thương mại, chi nhánh NHNNg đã tham gia hệ thống thanh toán quốc tế trước ngày có hiệu lực; tổ chức chuyển mạch tài chính đã kết nối quốc tế; và doanh nghiệp bưu chính công ích phải đáp ứng điều kiện kinh doanh và hoàn thành thủ tục chấp thuận/cấp phép theo Nghị định mới, nếu quá thời hạn phải chấm dứt hoạt động chưa được ghi trong Giấy phép/chấp thuận. Riêng tổ chức TGTT đã được cấp phép trước ngày có hiệu lực được tiếp tục đến khi Giấy phép hết thời hạn (khoản 5 Điều 36).",
+    "formula_or_steps": "Chuyển tiếp Đ36: 24 tháng (NHTM tham gia HTTTQT, chuyển mạch kết nối QT, Bưu chính công ích); TGTT giữ GP đến hết hạn.",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 33,
+      "original_no": 33
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c34",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo Điều 37 Nghị định số 52/2024/NĐ-CP, Nghị định này có hiệu lực thi hành từ ngày nào và thay thế trực tiếp những Nghị định nào trước đó?",
+    "options": {
+      "A": "Có hiệu lực từ ngày 01/07/2024; thay thế Nghị định 101/2012/NĐ-CP và Nghị định 80/2016/NĐ-CP, đồng thời bãi bỏ Điều 3 Nghị định 16/2019/NĐ-CP.",
+      "B": "Có hiệu lực từ ngày 15/05/2024; chỉ thay thế Nghị định 101/2012/NĐ-CP và giữ nguyên toàn bộ hiệu lực của Nghị định 80/2016/NĐ-CP.",
+      "C": "Có hiệu lực từ ngày 01/01/2025; thay thế Nghị định 101/2012/NĐ-CP và bãi bỏ toàn bộ Nghị định 16/2019/NĐ-CP.",
+      "D": "Có hiệu lực từ ngày 01/07/2024; sửa đổi, bổ sung một số điều của Nghị định 101/2012/NĐ-CP chứ không thay thế hoàn toàn."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 2 Điều 37 Nghị định 52/2024/NĐ-CP (trang 34), Nghị định có hiệu lực thi hành từ ngày 01/07/2024 (ban hành ngày 15/05/2024 — là bẫy ngày ký ở đáp án B); thay thế Nghị định số 101/2012/NĐ-CP và Nghị định số 80/2016/NĐ-CP về thanh toán không dùng tiền mặt, đồng thời bãi bỏ Điều 3 của Nghị định số 16/2019/NĐ-CP.",
+    "formula_or_steps": "Hiệu lực Đ37: Ký 15/05/2024 | Hiệu lực 01/07/2024 | Thay NĐ 101/2012 & 80/2016 | Bãi bỏ Điều 3 NĐ 16/2019.",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 34,
+      "original_no": 34
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd52-c35",
+    "subject": "Nghiệp vụ",
+    "topic": "NĐ 52/2024/NĐ-CP Thanh toán KDT",
+    "exam": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+    "question": "Theo Phụ lục ban hành kèm theo Nghị định số 52/2024/NĐ-CP, danh mục mẫu văn bản hồ sơ, thủ tục gồm tổng cộng bao nhiêu mẫu, và cặp số hiệu mẫu nào sau đây khớp ĐÚNG với tên gọi tương ứng?",
+    "options": {
+      "A": "Gồm 12 mẫu; Mẫu số 01 là Đơn đề nghị cấp Giấy phép hoạt động cung ứng dịch vụ trung gian thanh toán.",
+      "B": "Gồm 16 mẫu; Mẫu số 07 là Mẫu đơn đề nghị mở tài khoản thanh toán tại Ngân hàng Nhà nước.",
+      "C": "Gồm 14 mẫu; Mẫu số 10 là Mẫu đơn đề nghị sửa đổi, bổ sung Giấy phép hoạt động cung ứng dịch vụ trung gian thanh toán.",
+      "D": "Gồm 16 mẫu; Mẫu số 07 là Mẫu đơn đề nghị cấp Giấy phép hoạt động cung ứng dịch vụ trung gian thanh toán và Mẫu số 10 là Mẫu biên bản nghiệm thu kỹ thuật."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo Phụ lục Nghị định 52/2024/NĐ-CP (trang 36), danh mục có tổng cộng 16 mẫu văn bản hồ sơ, thủ tục (từ Mẫu số 01 đến Mẫu số 16). Trong đó: Mẫu số 01 là đơn đề nghị mở TKTT tại NHNN; Mẫu số 07 là đơn đề nghị cấp Giấy phép hoạt động cung ứng dịch vụ TGTT; Mẫu số 10 là biên bản nghiệm thu kỹ thuật; Mẫu số 12 là đơn đề nghị sửa đổi, bổ sung Giấy phép TGTT. Do đó A, B, C sai cả về tổng số mẫu hoặc ghép sai số hiệu mẫu.",
+    "formula_or_steps": "Phụ lục 16 mẫu: 01-02 (TKTT tại NHNN); 03-06 (DVTT không qua TKTT); 07-16 (Giấy phép TGTT).",
+    "vocab": [],
+    "source": {
+      "file": "52-nd-cp.signed.pdf",
+      "page": 36,
+      "original_no": 35
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  }
+]

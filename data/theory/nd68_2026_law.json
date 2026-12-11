@@ -14,16 +14,45 @@
       "Luật Thuế giá trị gia tăng số 48/2024/QH15 (sửa đổi, bổ sung bởi Luật số 149/2025/QH15)",
       "Luật Thuế thu nhập cá nhân số 109/2025/QH15",
       "Nghị quyết số 198/2025/QH15 của Quốc hội về một số cơ chế, chính sách đặc biệt phát triển kinh tế tư nhân"
-    ]
+    ],
+    "scope": "Chính sách thuế GTGT, thuế TNCN, hóa đơn điện tử, khai/nộp thuế đối với hộ kinh doanh, cá nhân kinh doanh và kinh doanh trên nền tảng TMĐT."
   },
   "key_thresholds": [
-    {"milestone": "Doanh thu ≤ 500 triệu đồng/năm", "rule": "Không chịu thuế GTGT; Không phải nộp thuế TNCN. Thông báo doanh thu thực tế chậm nhất 31/01 năm sau.", "ref": "Điều 3.1, Điều 4.1, Điều 8.1a"},
-    {"milestone": "Doanh thu > 500 triệu đến 03 tỷ đồng/năm", "rule": "Chịu thuế GTGT (trực tiếp % × doanh thu). Thuế TNCN mặc định tính theo thuế suất × doanh thu tính thuế (được trừ 500 triệu/năm trước khi tính thuế); được quyền tự nguyện chọn tính theo thu nhập tính thuế × thuế suất (ổn định 02 năm liên tục).", "ref": "Điều 3.2, Điều 4.3, Điều 4.5a,d"},
-    {"milestone": "Doanh thu > 03 tỷ đồng/năm", "rule": "Bắt buộc tính thuế TNCN theo thu nhập tính thuế (Doanh thu − Chi phí liên quan) × thuế suất (ổn định tối thiểu 02 năm liên tục). Nếu đang nộp theo doanh thu mà cuối năm thực tế vượt 03 tỷ thì từ năm sau phải chuyển sang phương pháp thu nhập.", "ref": "Điều 4.5b,d"},
-    {"milestone": "Doanh thu tính thuế GTGT ≥ 01 tỷ đồng/năm", "rule": "Bắt buộc sử dụng hóa đơn điện tử có mã của cơ quan thuế hoặc hóa đơn điện tử khởi tạo từ máy tính tiền kết nối dữ liệu với cơ quan thuế (theo NĐ 70/2025/NĐ-CP). Trên 500 triệu đến dưới 01 tỷ: không bắt buộc. Mới vượt 01 tỷ trong năm: đăng ký trong 30 ngày kể từ ngày cuối kỳ tính thuế.", "ref": "Điều 8.5"},
-    {"milestone": "Thanh toán không dùng tiền mặt ≥ 05 triệu đồng", "rule": "Khoản chi được trừ khi tính thuế TNCN nếu thanh toán từng lần từ 05 triệu đồng trở lên bắt buộc phải có chứng từ thanh toán không dùng tiền mặt theo Luật Thuế GTGT.", "ref": "Điều 6.1"},
-    {"milestone": "Doanh thu năm ≤ 50 tỷ vs > 50 tỷ đồng", "rule": "Khai, nộp thuế GTGT theo quý nếu doanh thu năm ≤ 50 tỷ đồng; khai, nộp theo tháng nếu > 50 tỷ đồng.", "ref": "Điều 10.1"},
-    {"milestone": "Các mốc thời hạn quan trọng", "rule": "Khai quý: ngày cuối tháng đầu quý sau | Khai tháng: ngày 20 tháng sau | Quyết toán TNCN năm: 31/03 năm sau | Cho thuê BĐS (2 lần/năm): 31/07 và 31/01 năm sau | Thông báo địa điểm KD ngoài trụ sở: 10 ngày làm việc | Chuyển tiếp khai tháng 1, 2, 3/2026: chậm nhất 20/04/2026.", "ref": "Điều 8.3, Điều 8.4đ, Điều 18.1"}
+    {
+      "milestone": "Doanh thu ≤ 500 triệu đồng/năm",
+      "rule": "Không chịu thuế GTGT; Không phải nộp thuế TNCN. Thông báo doanh thu thực tế chậm nhất 31/01 năm sau.",
+      "ref": "Điều 3.1, Điều 4.1, Điều 8.1a"
+    },
+    {
+      "milestone": "Doanh thu > 500 triệu đến 03 tỷ đồng/năm",
+      "rule": "Chịu thuế GTGT (trực tiếp % × doanh thu). Thuế TNCN mặc định tính theo thuế suất × doanh thu tính thuế (được trừ 500 triệu/năm trước khi tính thuế); được quyền tự nguyện chọn tính theo thu nhập tính thuế × thuế suất (ổn định 02 năm liên tục).",
+      "ref": "Điều 3.2, Điều 4.3, Điều 4.5a,d"
+    },
+    {
+      "milestone": "Doanh thu > 03 tỷ đồng/năm",
+      "rule": "Bắt buộc tính thuế TNCN theo thu nhập tính thuế (Doanh thu − Chi phí liên quan) × thuế suất (ổn định tối thiểu 02 năm liên tục). Nếu đang nộp theo doanh thu mà cuối năm thực tế vượt 03 tỷ thì từ năm sau phải chuyển sang phương pháp thu nhập.",
+      "ref": "Điều 4.5b,d"
+    },
+    {
+      "milestone": "Doanh thu tính thuế GTGT ≥ 01 tỷ đồng/năm",
+      "rule": "Bắt buộc sử dụng hóa đơn điện tử có mã của cơ quan thuế hoặc hóa đơn điện tử khởi tạo từ máy tính tiền kết nối dữ liệu với cơ quan thuế (theo NĐ 70/2025/NĐ-CP). Trên 500 triệu đến dưới 01 tỷ: không bắt buộc. Mới vượt 01 tỷ trong năm: đăng ký trong 30 ngày kể từ ngày cuối kỳ tính thuế.",
+      "ref": "Điều 8.5"
+    },
+    {
+      "milestone": "Thanh toán không dùng tiền mặt ≥ 05 triệu đồng",
+      "rule": "Khoản chi được trừ khi tính thuế TNCN nếu thanh toán từng lần từ 05 triệu đồng trở lên bắt buộc phải có chứng từ thanh toán không dùng tiền mặt theo Luật Thuế GTGT.",
+      "ref": "Điều 6.1"
+    },
+    {
+      "milestone": "Doanh thu năm ≤ 50 tỷ vs > 50 tỷ đồng",
+      "rule": "Khai, nộp thuế GTGT theo quý nếu doanh thu năm ≤ 50 tỷ đồng; khai, nộp theo tháng nếu > 50 tỷ đồng.",
+      "ref": "Điều 10.1"
+    },
+    {
+      "milestone": "Các mốc thời hạn quan trọng",
+      "rule": "Khai quý: ngày cuối tháng đầu quý sau | Khai tháng: ngày 20 tháng sau | Quyết toán TNCN năm: 31/03 năm sau | Cho thuê BĐS (2 lần/năm): 31/07 và 31/01 năm sau | Thông báo địa điểm KD ngoài trụ sở: 10 ngày làm việc | Chuyển tiếp khai tháng 1, 2, 3/2026: chậm nhất 20/04/2026.",
+      "ref": "Điều 8.3, Điều 8.4đ, Điều 18.1"
+    }
   ],
   "chapters": [
     {
@@ -243,5 +272,9 @@
         }
       ]
     }
-  ]
+  ],
+  "doc_type": "legal_document",
+  "short_title": "NĐ 68/2026/NĐ-CP (Thuế HKD)",
+  "quiz_exam_id": "exam-nd68-2026",
+  "quiz_button_label": "📝 Làm ngay 25 câu trắc nghiệm NĐ 68/2026/NĐ-CP"
 }

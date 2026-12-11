@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "nd168-c01",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo Điều 8 Nghị định 168/2025/NĐ-CP, quy định nào sau đây ĐÚNG về mã số địa điểm kinh doanh của doanh nghiệp?",
+    "options": {
+      "A": "Là dãy số gồm 10 hoặc 13 chữ số do Hệ thống thuế cấp và đồng thời là mã số thuế của địa điểm kinh doanh.",
+      "B": "Là mã số gồm 5 chữ số cấp theo thứ tự từ 00001 đến 99999 và không phải là mã số thuế của địa điểm kinh doanh.",
+      "C": "Là mã số đơn vị phụ thuộc được cấp cho địa điểm kinh doanh và dùng làm mã số đơn vị tham gia bảo hiểm xã hội.",
+      "D": "Là dãy số gồm 6 chữ số gắn liền với mã số doanh nghiệp của trụ sở chính và không thay đổi khi chuyển địa bàn tỉnh."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 6 Điều 8 Nghị định 168/2025/NĐ-CP (trang 7), mã số địa điểm kinh doanh là mã số gồm 5 chữ số cấp theo thứ tự từ 00001 đến 99999 và không phải là mã số thuế của địa điểm kinh doanh. A, C nhầm với mã số đơn vị phụ thuộc của chi nhánh, văn phòng đại diện (khoản 5 và khoản 10 Điều 8); D sai về số chữ số và bản chất cấp số thứ tự.",
+    "formula_or_steps": "Mã số DN = MST = mã BHXH | Mã ĐVPT (CN/VPĐD) = MST | Mã ĐĐKD = 00001–99999 (KHÔNG phải MST).",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 7,
+      "original_no": 1
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c02",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo Điều 9 và Điều 10 Nghị định 168/2025/NĐ-CP, số lượng hồ sơ đăng ký doanh nghiệp (ĐKDN) phải nộp và nguyên tắc sử dụng ngôn ngữ khi tài liệu được lập bằng cả tiếng Việt và tiếng nước ngoài là gì?",
+    "options": {
+      "A": "Nộp 02 bộ hồ sơ; bắt buộc phải dịch công chứng lại phần tiếng nước ngoài để đối chiếu.",
+      "B": "Nộp 01 bộ hồ sơ; ưu tiên sử dụng nội dung tiếng nước ngoài nếu là doanh nghiệp có vốn đầu tư nước ngoài.",
+      "C": "Nộp 02 bộ hồ sơ; sử dụng song song cả hai bản tiếng Việt và tiếng nước ngoài khi thẩm định.",
+      "D": "Nộp 01 bộ hồ sơ; sử dụng nội dung tiếng Việt trong tài liệu song ngữ để thực hiện thủ tục ĐKDN."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 9 (trang 8), người thành lập doanh nghiệp hoặc doanh nghiệp chỉ nộp 01 bộ hồ sơ khi thực hiện thủ tục ĐKDN. Theo khoản 3 Điều 10 (trang 8), trường hợp giấy tờ, tài liệu được lập bằng cả tiếng Việt và tiếng nước ngoài thì nội dung tiếng Việt được sử dụng để thực hiện thủ tục ĐKDN. A và C sai số lượng hồ sơ (02 bộ); B sai vì không ưu tiên tiếng nước ngoài.",
+    "formula_or_steps": "Số lượng: 01 bộ hồ sơ duy nhất | Tài liệu song ngữ Việt - nước ngoài: dùng nội dung tiếng Việt.",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 8,
+      "original_no": 2
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c03",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo Điều 12 Nghị định 168/2025/NĐ-CP về ủy quyền thực hiện thủ tục đăng ký doanh nghiệp, quy định nào sau đây ĐÚNG?",
+    "options": {
+      "A": "Văn bản ủy quyền cho cá nhân không bắt buộc phải công chứng, chứng thực; người ủy quyền và người được ủy quyền phải xác thực điện tử để được cấp ĐKDN.",
+      "B": "Văn bản ủy quyền cho cá nhân bắt buộc phải công chứng hoặc chứng thực tại UBND cấp xã trước khi nộp hồ sơ.",
+      "C": "Trường hợp ủy quyền cho đơn vị bưu chính không phải bưu chính công ích thì chỉ cần phiếu gửi hồ sơ có chữ ký nhân viên bưu chính.",
+      "D": "Khi người ủy quyền chưa có tài khoản định danh điện tử để xác thực, Cơ quan ĐKKD cấp tỉnh tự động hủy hồ sơ và từ chối tiếp nhận."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 5 Điều 12 Nghị định 168/2025/NĐ-CP (trang 10), văn bản ủy quyền cho cá nhân thực hiện thủ tục ĐKDN không bắt buộc phải công chứng, chứng thực; người ủy quyền và người được ủy quyền phải thực hiện xác thực điện tử để được cấp ĐKDN. B sai vì nhầm với ủy quyền thành viên hộ gia đình làm chủ HKD (Điều 82.1); C sai vì bưu chính không phải công ích áp dụng quy định ủy quyền cho tổ chức (Điều 12.4); D sai vì nếu chưa có tài khoản định danh điện tử thì kèm bản sao thẻ Căn cước/CCCD/hộ chiếu còn hiệu lực của người ủy quyền (Điều 12.5).",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 10,
+      "original_no": 3
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c04",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo khoản 4 Điều 13 Nghị định 168/2025/NĐ-CP, sau khi kết thúc việc cấp đăng ký doanh nghiệp theo quy trình dự phòng (do Hệ thống gặp sự cố, nâng cấp hoặc bất khả kháng), Cơ quan ĐKKD phải cập nhật dữ liệu đã cấp vào Cơ sở dữ liệu quốc gia về ĐKDN trong thời hạn bao nhiêu ngày?",
+    "options": {
+      "A": "Trong thời hạn 03 ngày làm việc kể từ ngày kết thúc việc cấp theo quy trình dự phòng.",
+      "B": "Trong thời hạn 15 ngày kể từ ngày kết thúc việc cấp theo quy trình dự phòng.",
+      "C": "Trong thời hạn 30 ngày kể từ ngày kết thúc việc cấp theo quy trình dự phòng.",
+      "D": "Trong thời hạn 60 ngày kể từ ngày kết thúc việc cấp theo quy trình dự phòng."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 4 Điều 13 Nghị định 168/2025/NĐ-CP (trang 11), trong thời hạn 30 ngày kể từ ngày kết thúc việc cấp đăng ký doanh nghiệp theo quy trình dự phòng, Cơ quan ĐKKD phải cập nhật dữ liệu, thông tin mới đã cấp cho doanh nghiệp vào Cơ sở dữ liệu quốc gia về ĐKDN. A (03 ngày làm việc) là thời hạn xử lý hồ sơ thông thường; D (60 ngày) là thời hạn sửa đổi, bổ sung hồ sơ (Điều 32.3).",
+    "formula_or_steps": "Quy trình dự phòng (DN tại Điều 13.4 & HKD tại Điều 96.4): Cập nhật dữ liệu trong 30 ngày.",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 11,
+      "original_no": 4
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c05",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo khoản 4 và khoản 5 Điều 15 Nghị định 168/2025/NĐ-CP về xử lý tên doanh nghiệp xâm phạm quyền sở hữu công nghiệp, thời hạn Cơ quan ĐKKD ra thông báo yêu cầu đổi tên và thời hạn doanh nghiệp phải đăng ký thay đổi tên lần lượt là bao lâu?",
+    "options": {
+      "A": "01 ngày làm việc kể từ ngày nhận đủ giấy tờ; doanh nghiệp phải đổi tên trong 30 ngày.",
+      "B": "03 ngày làm việc kể từ ngày nhận đủ giấy tờ; doanh nghiệp phải đổi tên trong 60 ngày kể từ ngày ra thông báo.",
+      "C": "03 ngày làm việc kể từ ngày nhận đủ giấy tờ; doanh nghiệp phải đổi tên trong 15 ngày kể từ ngày ra thông báo.",
+      "D": "05 ngày làm việc kể từ ngày nhận đủ giấy tờ; doanh nghiệp phải đổi tên trong 90 ngày kể từ ngày ra thông báo."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 4 và khoản 5 Điều 15 Nghị định 168/2025/NĐ-CP (trang 12), trong thời hạn 03 ngày làm việc kể từ ngày nhận đủ giấy tờ đề nghị hợp lệ, Cơ quan ĐKKD ra thông báo yêu cầu doanh nghiệp có tên xâm phạm phải đăng ký thay đổi tên; doanh nghiệp phải đăng ký thay đổi tên trong thời hạn 60 ngày kể từ ngày Cơ quan ĐKKD ra thông báo. C (15 ngày) là bẫy nhầm với thời hạn hộ kinh doanh phải đăng ký thay đổi tên khi xâm phạm quyền sở hữu công nghiệp tại khoản 4 Điều 86.",
+    "formula_or_steps": "Xâm phạm quyền SHCN: DN đổi tên trong 60 ngày (Đ.15.5) | HKD đổi tên trong 15 ngày (Đ.86.4).",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 12,
+      "original_no": 5
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c06",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo Điều 17 và Điều 18 Nghị định 168/2025/NĐ-CP, tiêu chí tỷ lệ sở hữu để xác định cá nhân là Chủ sở hữu hưởng lợi (CSHHL) của doanh nghiệp có tư cách pháp nhân là mức nào sau đây?",
+    "options": {
+      "A": "Cá nhân sở hữu trực tiếp hoặc gián tiếp từ 25% vốn điều lệ hoặc 25% tổng số cổ phần có quyền biểu quyết trở lên.",
+      "B": "Cá nhân sở hữu trực tiếp hoặc gián tiếp từ 10% vốn điều lệ hoặc 10% tổng số cổ phần có quyền biểu quyết trở lên.",
+      "C": "Tổ chức hoặc cá nhân sở hữu trực tiếp từ 35% vốn điều lệ hoặc tổng số cổ phần phổ thông trở lên.",
+      "D": "Cá nhân sở hữu trực tiếp trên 50% vốn điều lệ hoặc nắm giữ ít nhất 51% tổng số cổ phần biểu quyết."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm a khoản 1 Điều 17 Nghị định 168/2025/NĐ-CP (trang 14), CSHHL của doanh nghiệp có tư cách pháp nhân là cá nhân sở hữu trực tiếp hoặc gián tiếp từ 25% vốn điều lệ hoặc 25% tổng số cổ phần có quyền biểu quyết trở lên (hoặc cá nhân có quyền chi phối việc thông qua các vấn đề trọng yếu tại điểm b khoản 1 Điều 17). B (10%) và D (trên 50%/51%) sai ngưỡng; C sai vì CSHHL theo Điều 17 phải là CÁ NHÂN (cổ đông là tổ chức sở hữu từ 25% cổ phần có quyền biểu quyết trở lên được kê khai theo khoản 3 Điều 18 để phục vụ xác định CSHHL).",
+    "formula_or_steps": "Ngưỡng CSHHL: Cá nhân sở hữu trực tiếp/gián tiếp >= 25% vốn điều lệ hoặc >= 25% CP có quyền biểu quyết (hoặc quyền chi phối).",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 14,
+      "original_no": 6
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c07",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo Điều 20 Nghị định 168/2025/NĐ-CP, Cơ quan đăng ký kinh doanh cấp xã (xã, phường, đặc khu) thực hiện nhiệm vụ đăng ký hộ kinh doanh được tổ chức tại đơn vị nào?",
+    "options": {
+      "A": "Phòng Tài chính - Kế hoạch thuộc Ủy ban nhân dân cấp huyện nơi đặt trụ sở hộ kinh doanh.",
+      "B": "Trung tâm phục vụ hành chính công cấp tỉnh tiếp nhận và giải quyết toàn bộ hồ sơ hộ kinh doanh.",
+      "C": "Phòng Kinh tế (đối với xã, đặc khu) hoặc Phòng Kinh tế, Hạ tầng và Đô thị (đối với phường và đặc khu Phú Quốc) thuộc UBND cấp xã.",
+      "D": "Ủy ban nhân dân cấp xã trực tiếp sử dụng con dấu chung của UBND xã mà không có tài khoản và con dấu riêng."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 20 Nghị định 168/2025/NĐ-CP (trang 15), Cơ quan ĐKKD cấp xã là Phòng Kinh tế (đối với xã, đặc khu) hoặc Phòng Kinh tế, Hạ tầng và Đô thị (đối với phường và đặc khu Phú Quốc) thuộc UBND cấp xã, có tài khoản và con dấu riêng để phục vụ công tác ĐKKD. A sai vì quy định mới chuyển thẩm quyền về cấp xã theo mô hình chính quyền 2 cấp; B sai vì cấp tỉnh ĐKDN còn cấp xã ĐK HKD; D sai vì Cơ quan ĐKKD cấp xã có tài khoản và con dấu riêng.",
+    "formula_or_steps": "Cấp tỉnh: Cơ quan ĐKKD thuộc Sở Tài chính (+ BQL Khu CNC) | Cấp xã: Phòng Kinh tế (xã, đặc khu) / Phòng Kinh tế, Hạ tầng & Đô thị (phường, đặc khu Phú Quốc).",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 15,
+      "original_no": 7
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c08",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo điểm d khoản 9 Điều 21 Nghị định 168/2025/NĐ-CP, khi nhận được thông báo của Ngân hàng Nhà nước Việt Nam theo quy định của Luật Các tổ chức tín dụng, Cơ quan ĐKKD thuộc Sở Tài chính phải cập nhật thông tin vào Hệ thống thông tin quốc gia về ĐKDN trong thời hạn bao lâu?",
+    "options": {
+      "A": "Trong thời hạn 24 giờ kể từ thời điểm tiếp nhận thông báo điện tử.",
+      "B": "Trong thời hạn 01 ngày làm việc kể từ ngày nhận được thông báo.",
+      "C": "Trong thời hạn 05 ngày làm việc kể từ ngày nhận được thông báo.",
+      "D": "Trong thời hạn 03 ngày làm việc kể từ ngày nhận được thông báo."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm d khoản 9 Điều 21 Nghị định 168/2025/NĐ-CP (trang 16), Cơ quan ĐKKD thuộc Sở Tài chính cập nhật thông tin theo thông báo của Ngân hàng Nhà nước Việt Nam (khoản 3 Điều 11, khoản 4 Điều 27, khoản 4 Điều 38 Luật Các tổ chức tín dụng) vào Hệ thống thông tin quốc gia về ĐKDN trong thời hạn 03 ngày làm việc kể từ ngày nhận được thông báo. A, B, C đều sai thời hạn luật định.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 16,
+      "original_no": 8
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c09",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo Điều 23 và Điều 124 Nghị định 168/2025/NĐ-CP, cơ quan nào ban hành biểu mẫu ĐKDN, đăng ký hộ kinh doanh và cơ quan nào quy định mức thu nhập thấp làm căn cứ không phải đăng ký hộ kinh doanh trên địa bàn?",
+    "options": {
+      "A": "Bộ trưởng Bộ Tài chính ban hành biểu mẫu; Ủy ban nhân dân cấp tỉnh quy định mức thu nhập thấp áp dụng trên phạm vi địa phương.",
+      "B": "Bộ trưởng Bộ Kế hoạch và Đầu tư ban hành biểu mẫu; Ủy ban nhân dân cấp xã quy định mức thu nhập thấp tại từng xã.",
+      "C": "Chính phủ ban hành biểu mẫu kèm theo Nghị định; Cục Thuế tỉnh quy định mức thu nhập thấp theo từng ngành nghề.",
+      "D": "Bộ trưởng Bộ Nội vụ ban hành biểu mẫu; Hội đồng nhân dân cấp tỉnh ban hành nghị quyết về mức thu nhập thấp."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 5 Điều 124 (trang 121) và khoản 1 Điều 23 (trang 18), Bộ trưởng Bộ Tài chính ban hành biểu mẫu sử dụng trong ĐKDN, đăng ký HKD (và Bộ Tài chính chủ trì xây dựng, phát triển hai Hệ thống thông tin). Theo khoản 5 Điều 23 (trang 18) và khoản 3 Điều 82 (trang 86), Ủy ban nhân dân cấp tỉnh quy định mức thu nhập thấp áp dụng trên phạm vi địa phương. B sai cơ quan (Bộ KH&ĐT đã hợp nhất vào Bộ Tài chính và thẩm quyền thuộc UBND cấp tỉnh, không phải cấp xã); C, D sai chủ thể ban hành.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 18,
+      "original_no": 9
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c10",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo khoản 2 Điều 24 và khoản 1 Điều 26 Nghị định 168/2025/NĐ-CP, hồ sơ đăng ký thành lập mới công ty TNHH một thành viên và hồ sơ chuyển đổi doanh nghiệp tư nhân (DNTN) thành công ty có điểm lưu ý nào sau đây?",
+    "options": {
+      "A": "Công ty TNHH một thành viên phải nộp danh sách thành viên gồm 01 người; chuyển đổi DNTN không cần cam kết trả nợ cá nhân.",
+      "B": "Công ty TNHH một thành viên được miễn nộp danh sách thành viên; chuyển đổi DNTN phải kèm cam kết chịu trách nhiệm cá nhân vô hạn của chủ DNTN (hoặc người thừa kế) đối với khoản nợ chưa thanh toán.",
+      "C": "Công ty TNHH một thành viên phải nộp thêm Giấy chứng nhận đăng ký đầu tư bản gốc; chuyển đổi DNTN chỉ được chuyển thành công ty TNHH một thành viên.",
+      "D": "Cả hai trường hợp đều phải nộp bản sao thẻ CCCD của chủ sở hữu kể cả khi đã kê khai số định danh cá nhân hợp lệ."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 24 (trang 21), đăng ký công ty TNHH một thành viên được miễn nộp danh sách thành viên. Theo khoản 1 Điều 26 (trang 23), khi chuyển DNTN thành công ty hợp danh, TNHH hoặc cổ phần, hồ sơ phải kèm cam kết chịu trách nhiệm cá nhân vô hạn của chủ DNTN (hoặc người thừa kế) với khoản nợ chưa thanh toán (cùng thỏa thuận tiếp nhận hợp đồng dở dang, sử dụng lao động...). A sai cả hai vế; C sai vì DNTN chuyển được thành hợp danh/TNHH/CTCP; D sai vì khi kê khai số định danh cá nhân theo Điều 11 thì được miễn nộp bản sao giấy tờ pháp lý cá nhân (Điều 24.1).",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 23,
+      "original_no": 10
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c11",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo Điều 27 Nghị định 168/2025/NĐ-CP về đăng ký thành lập doanh nghiệp chuyển đổi từ hộ kinh doanh (HKD), phát biểu nào sau đây ĐÚNG?",
+    "options": {
+      "A": "Người thành lập nộp hồ sơ tại Cơ quan ĐKKD cấp xã nơi đặt trụ sở HKD để làm thủ tục chấm dứt HKD trước, sau đó mới nộp hồ sơ thành lập doanh nghiệp tại cấp tỉnh.",
+      "B": "HKD chỉ chấm dứt hoạt động sau 30 ngày kể từ ngày doanh nghiệp chuyển đổi được cấp Giấy chứng nhận ĐKDN.",
+      "C": "Trong thời hạn 05 ngày làm việc kể từ ngày cấp GCN ĐKDN, Cơ quan ĐKKD cấp tỉnh tự động xóa dữ liệu HKD mà không cần xác nhận của Cơ quan thuế.",
+      "D": "Nộp hồ sơ tại Cơ quan ĐKKD cấp tỉnh; HKD chấm dứt hoạt động ngay từ thời điểm doanh nghiệp chuyển đổi được cấp GCN ĐKDN và cấp xã chuyển trạng thái đã chấm dứt trong 03 ngày làm việc sau khi Cơ quan thuế xác nhận hoàn thành nghĩa vụ thuế."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo Điều 27 Nghị định 168/2025/NĐ-CP (trang 26): (1) Nộp hồ sơ tại Cơ quan ĐKKD cấp tỉnh nơi đặt trụ sở chính; (2) Trong 02 ngày làm việc từ ngày cấp GCN ĐKDN, cấp tỉnh gửi thông tin cho Cơ quan ĐKKD cấp xã; cấp xã thông báo Cơ quan thuế, cập nhật trạng thái đang làm thủ tục chấm dứt và khi Cơ quan thuế xác nhận hoàn thành nghĩa vụ thuế thì trong 03 ngày làm việc chuyển sang trạng thái đã chấm dứt hoạt động; (3) HKD chấm dứt hoạt động ngay từ thời điểm doanh nghiệp chuyển đổi được cấp GCN ĐKDN. A, B, C đều sai thẩm quyền nộp hoặc mốc thời điểm.",
+    "formula_or_steps": "Nộp cấp tỉnh -> Cấp GCN ĐKDN (HKD dừng hoạt động ngay) -> 2 ngày làm việc báo cấp xã -> Thuế xác nhận -> 3 ngày làm việc cấp xã chốt 'đã chấm dứt'.",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 26,
+      "original_no": 11
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c12",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo khoản 2 Điều 28 Nghị định 168/2025/NĐ-CP, khi doanh nghiệp chuyển đổi thành doanh nghiệp xã hội, thay đổi hoặc chấm dứt Cam kết thực hiện mục tiêu xã hội, môi trường, thời hạn doanh nghiệp gửi hồ sơ/thông báo và thời hạn Cơ quan ĐKKD cấp tỉnh cập nhật, đăng tải công khai lần lượt là bao lâu?",
+    "options": {
+      "A": "Doanh nghiệp gửi trong 03 ngày làm việc; Cơ quan ĐKKD cấp tỉnh cập nhật, đăng tải trong 05 ngày làm việc.",
+      "B": "Doanh nghiệp gửi trong 10 ngày; Cơ quan ĐKKD cấp tỉnh cập nhật, đăng tải trong 01 ngày làm việc.",
+      "C": "Doanh nghiệp gửi trong 05 ngày làm việc kể từ ngày quyết định; Cơ quan ĐKKD cấp tỉnh cập nhật, đăng tải công khai trong 03 ngày làm việc.",
+      "D": "Doanh nghiệp gửi trong 15 ngày kể từ ngày quyết định; Cơ quan ĐKKD cấp tỉnh cập nhật, đăng tải trong 07 ngày làm việc."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 28 Nghị định 168/2025/NĐ-CP (trang 27), khi chuyển đổi thành doanh nghiệp xã hội, thay đổi hoặc chấm dứt Cam kết mục tiêu xã hội, môi trường, doanh nghiệp gửi hồ sơ/thông báo trong thời hạn 05 ngày làm việc kể từ ngày quyết định; Cơ quan ĐKKD cấp tỉnh cập nhật và đăng tải công khai trên Cổng thông tin quốc gia trong 03 ngày làm việc. A đảo ngược hai mốc thời gian; B, D sai thời hạn.",
+    "formula_or_steps": "DN xã hội thay đổi/chấm dứt Cam kết: DN báo trong 5 ngày làm việc | Cơ quan ĐKKD xử lý trong 3 ngày làm việc.",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 27,
+      "original_no": 12
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c13",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo khoản 3 và khoản 4 Điều 29 Nghị định 168/2025/NĐ-CP, việc đăng ký phòng giao dịch của công ty chứng khoán và xử lý khi công ty chứng khoán, công ty quản lý quỹ bị thu hồi giấy phép thành lập và hoạt động được thực hiện như thế nào?",
+    "options": {
+      "A": "Phòng giao dịch đăng ký theo thủ tục địa điểm kinh doanh kèm bản sao chấp thuận của UBCKNN; khi bị thu hồi giấy phép, Cơ quan ĐKKD cấp tỉnh ra quyết định thu hồi GCN ĐKDN trong 03 ngày làm việc kể từ ngày nhận thông báo của UBCKNN.",
+      "B": "Phòng giao dịch đăng ký theo thủ tục thành lập chi nhánh độc lập; khi bị thu hồi giấy phép, UBCKNN trực tiếp thu hồi luôn GCN ĐKDN.",
+      "C": "Phòng giao dịch không phải đăng ký với Cơ quan ĐKKD cấp tỉnh nếu đã có văn bản chấp thuận của UBCKNN; thời hạn thu hồi GCN ĐKDN là 10 ngày.",
+      "D": "Phòng giao dịch đăng ký theo thủ tục văn phòng đại diện; thời hạn Cơ quan ĐKKD ra quyết định thu hồi GCN ĐKDN là 05 ngày làm việc."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 3 Điều 29 Nghị định 168/2025/NĐ-CP (trang 30), đăng ký phòng giao dịch của công ty chứng khoán thực hiện theo hồ sơ, trình tự, thủ tục đăng ký địa điểm kinh doanh của doanh nghiệp, kèm bản sao văn bản chấp thuận của Ủy ban Chứng khoán Nhà nước (UBCKNN). Theo khoản 4 Điều 29, trong thời hạn 03 ngày làm việc kể từ ngày nhận được thông báo của UBCKNN về việc thu hồi giấy phép thành lập và hoạt động, Cơ quan ĐKKD cấp tỉnh ra quyết định thu hồi GCN ĐKDN hoặc GCN ĐKHĐ chi nhánh. B, C, D sai loại hình đơn vị phụ thuộc và thẩm quyền/thời hạn thu hồi.",
+    "formula_or_steps": "Phòng giao dịch CTCK = Thủ tục Địa điểm kinh doanh + Chấp thuận UBCKNN | Thu hồi theo thông báo UBCKNN: 03 ngày làm việc.",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 30,
+      "original_no": 13
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c14",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo Điều 30 Nghị định 168/2025/NĐ-CP, thời hạn doanh nghiệp gửi hồ sơ đăng ký chi nhánh, văn phòng đại diện hoặc thông báo lập địa điểm kinh doanh ở TRONG NƯỚC và thời hạn thông báo khi lập chi nhánh, văn phòng đại diện ở NƯỚC NGOÀI lần lượt là bao nhiêu?",
+    "options": {
+      "A": "Trong nước: 05 ngày làm việc; nước ngoài: 15 ngày kể từ ngày chính thức lập.",
+      "B": "Trong nước: 10 ngày kể từ ngày quyết định; nước ngoài: 30 ngày kể từ ngày chính thức lập ở nước ngoài.",
+      "C": "Trong nước: 30 ngày kể từ ngày quyết định; nước ngoài: 10 ngày kể từ ngày chính thức lập ở nước ngoài.",
+      "D": "Trong nước: 10 ngày làm việc; nước ngoài: 60 ngày kể từ ngày chính thức lập ở nước ngoài."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1, khoản 2 và khoản 4 Điều 30 Nghị định 168/2025/NĐ-CP (trang 31), trong thời hạn 10 ngày kể từ ngày quyết định thành lập chi nhánh, VPĐD hoặc quyết định lập địa điểm kinh doanh trong nước, doanh nghiệp gửi hồ sơ/thông báo đến Cơ quan ĐKKD cấp tỉnh nơi đặt đơn vị; đối với chi nhánh, VPĐD ở nước ngoài, thời hạn thông báo đến Cơ quan ĐKKD cấp tỉnh nơi đặt trụ sở chính là 30 ngày kể từ ngày chính thức lập ở nước ngoài. C đảo ngược 30 và 10; A, D sai số ngày.",
+    "formula_or_steps": "Lập CN/VPĐD/ĐĐKD trong nước: 10 ngày | Lập CN/VPĐD ở nước ngoài: 30 ngày (Cơ quan ĐKKD cập nhật trong 03 ngày làm việc).",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 31,
+      "original_no": 14
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c15",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo khoản 3 Điều 32 và khoản 2 Điều 34 Nghị định 168/2025/NĐ-CP, thời hạn để doanh nghiệp sửa đổi, bổ sung hồ sơ ĐKDN kể từ ngày Cơ quan ĐKKD cấp tỉnh ra thông báo yêu cầu là bao lâu và lệ phí ĐKDN có được hoàn trả nếu doanh nghiệp không được cấp đăng ký không?",
+    "options": {
+      "A": "30 ngày kể từ ngày ra thông báo; lệ phí ĐKDN được hoàn trả 100%.",
+      "B": "60 ngày kể từ ngày ra thông báo; lệ phí ĐKDN được hoàn trả 50%.",
+      "C": "60 ngày kể từ ngày ra thông báo; lệ phí ĐKDN không được hoàn trả trong trường hợp không được cấp đăng ký doanh nghiệp.",
+      "D": "90 ngày kể từ ngày ra thông báo; lệ phí ĐKDN không được hoàn trả trong mọi trường hợp."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 3 Điều 32 (trang 33), thời hạn để doanh nghiệp sửa đổi, bổ sung hồ sơ là 60 ngày kể từ ngày Cơ quan ĐKKD cấp tỉnh ra thông báo yêu cầu (quá hạn hồ sơ không còn giá trị và bị hủy trên Hệ thống). Theo khoản 2 Điều 34 (trang 34), lệ phí ĐKDN không được hoàn trả trong trường hợp doanh nghiệp không được cấp ĐKDN (lưu ý bẫy hay nhầm với phí công bố nội dung ĐKDN tại khoản 3 Điều 73 là được hoàn trả nếu không được cấp). A, B, D sai thời hạn hoặc quy định hoàn lệ phí.",
+    "formula_or_steps": "Sửa đổi, bổ sung hồ sơ ĐKDN: 60 ngày | Không được cấp ĐKDN: Lệ phí ĐKDN KHÔNG hoàn (Đ.34.2), Phí công bố ĐƯỢC hoàn (Đ.73.3).",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 33,
+      "original_no": 15
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c16",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo Điều 37 và Điều 38 Nghị định 168/2025/NĐ-CP về đăng ký doanh nghiệp qua mạng thông tin điện tử, nhận định nào sau đây ĐÚNG?",
+    "options": {
+      "A": "Hồ sơ điện tử chỉ có giá trị tham khảo và doanh nghiệp phải nộp bổ sung 01 bộ hồ sơ bản giấy mới được cấp Giấy chứng nhận ĐKDN.",
+      "B": "Người nộp hồ sơ chỉ cần tạo tài khoản email cá nhân thông thường trên Cổng thông tin quốc gia mà không cần tài khoản định danh điện tử.",
+      "C": "Hồ sơ qua mạng không cần kê khai số điện thoại và thư điện tử của người nộp hồ sơ nếu đã ký số.",
+      "D": "Người thành lập hoặc doanh nghiệp sử dụng tài khoản định danh điện tử trên Cổng thông tin quốc gia về ĐKDN; hồ sơ điện tử có giá trị pháp lý tương đương hồ sơ bản giấy."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 37 và khoản 1, khoản 2 Điều 38 Nghị định 168/2025/NĐ-CP (trang 37), ĐKDN qua mạng thông tin điện tử là việc sử dụng tài khoản định danh điện tử thông qua Cổng thông tin quốc gia về ĐKDN; hồ sơ điện tử có giá trị pháp lý tương đương bản giấy và phải bảo đảm 4 yêu cầu, trong đó bắt buộc có thông tin số điện thoại, thư điện tử của người nộp hồ sơ kê khai trên Cổng và được ký số hoặc ký xác thực. A, B, C đều trái trực tiếp với Điều 37–38.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 37,
+      "original_no": 16
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c17",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo khoản 3 Điều 38 Nghị định 168/2025/NĐ-CP, trường hợp hồ sơ ĐKDN qua mạng thông tin điện tử được tiếp nhận trên Hệ thống vào lúc 20 giờ tối thứ Sáu hoặc vào ngày nghỉ, ngày lễ, Tết thì thời hạn trả kết quả giải quyết thủ tục được tính từ thời điểm nào?",
+    "options": {
+      "A": "Được tính từ ngày làm việc kế tiếp của ngày hồ sơ được tiếp nhận.",
+      "B": "Được tính ngay từ ngày thứ Sáu (hoặc ngày lễ) hệ thống ghi nhận gửi hồ sơ thành công.",
+      "C": "Được tính sau 02 ngày làm việc kể từ ngày hệ thống tiếp nhận hồ sơ.",
+      "D": "Hồ sơ nộp ngoài giờ hành chính bị hệ thống từ chối và phải nộp lại vào sáng thứ Hai."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 3 Điều 38 Nghị định 168/2025/NĐ-CP (trang 37), trường hợp hồ sơ được tiếp nhận trên Hệ thống thông tin quốc gia về ĐKDN sau giờ hành chính hoặc vào ngày nghỉ, ngày lễ, Tết theo quy định thì thời hạn trả kết quả giải quyết thủ tục được tính từ ngày làm việc kế tiếp của ngày hồ sơ được tiếp nhận. B, C, D đều không đúng quy định.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 37,
+      "original_no": 17
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c18",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo khoản 5 Điều 39 (dẫn chiếu khoản 6 Điều 31) Nghị định 168/2025/NĐ-CP, khi nộp hồ sơ ĐKDN qua mạng thông tin điện tử nhưng hồ sơ chưa được chấp thuận trên Hệ thống, người thành lập hoặc doanh nghiệp muốn dừng thực hiện thủ tục thì xử lý thế nào?",
+    "options": {
+      "A": "Không được phép dừng thủ tục một khi hồ sơ đã ký số và thanh toán lệ phí trên Cổng thông tin quốc gia.",
+      "B": "Có quyền gửi văn bản đề nghị dừng do người có thẩm quyền ký; Cơ quan ĐKKD cấp tỉnh xem xét ra thông báo dừng thủ tục và hủy hồ sơ trên Hệ thống trong 03 ngày làm việc.",
+      "C": "Có quyền đề nghị dừng thủ tục nhưng phải chờ sau 60 ngày để hồ sơ tự động hết hiệu lực mới được nộp lại.",
+      "D": "Cơ quan ĐKKD cấp tỉnh phải thông báo dừng và hoàn lại toàn bộ lệ phí ĐKDN trong thời hạn 01 ngày làm việc."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 5 Điều 39 (trang 38) và khoản 6 Điều 31 (trang 32) Nghị định 168/2025/NĐ-CP, khi hồ sơ chưa được chấp thuận trên Hệ thống, người thành lập hoặc doanh nghiệp có thể dừng thực hiện thủ tục bằng cách gửi văn bản đề nghị dừng do người có thẩm quyền ký đến Cơ quan ĐKKD cấp tỉnh nơi đã nộp; trong thời hạn 03 ngày làm việc kể từ ngày nhận văn bản đề nghị, Cơ quan ĐKKD cấp tỉnh xem xét ra thông báo dừng thủ tục và hủy hồ sơ trên Hệ thống (nếu từ chối thì nêu rõ lý do bằng văn bản). A, C, D đều sai.",
+    "formula_or_steps": "Dừng thủ tục ĐKDN (khi chưa được chấp thuận): Cơ quan ĐKKD cấp tỉnh xử lý trong 03 ngày làm việc.",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 38,
+      "original_no": 18
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c19",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo Điều 40 Nghị định 168/2025/NĐ-CP, khi doanh nghiệp thay đổi địa chỉ trụ sở chính dẫn đến thay đổi Cơ quan thuế quản lý người nộp thuế, trình tự thực hiện và thời hạn Cơ quan thuế gửi ý kiến hoàn thành thủ tục chuyển địa điểm là gì?",
+    "options": {
+      "A": "Đăng ký với Cơ quan ĐKKD cấp tỉnh trước; sau đó doanh nghiệp tự làm thủ tục chuyển địa điểm thuế trong 10 ngày.",
+      "B": "Làm thủ tục với Cơ quan thuế trước; Cơ quan thuế gửi ý kiến hoàn thành chuyển địa điểm trong 03 ngày làm việc.",
+      "C": "Thực hiện thủ tục chuyển địa điểm với Cơ quan thuế trước khi đăng ký với Cơ quan ĐKKD cấp tỉnh; Cơ quan thuế gửi ý kiến trong 01 ngày làm việc kể từ ngày nhận thông tin.",
+      "D": "Nộp một hồ sơ duy nhất tại Cơ quan ĐKKD cấp tỉnh nơi đặt trụ sở mới mà không cần làm thủ tục trước với Cơ quan thuế."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 3 Điều 40 Nghị định 168/2025/NĐ-CP (trang 38), trường hợp thay đổi địa chỉ trụ sở chính dẫn đến thay đổi Cơ quan thuế quản lý người nộp thuế, doanh nghiệp phải thực hiện các thủ tục chuyển địa điểm với Cơ quan thuế trước khi đăng ký thay đổi địa chỉ trụ sở chính với Cơ quan ĐKKD cấp tỉnh; trong thời hạn 01 ngày làm việc kể từ ngày nhận thông tin từ Cơ quan ĐKKD, Cơ quan thuế gửi ý kiến về việc hoàn thành thủ tục thuế chuyển địa điểm (và Cơ quan ĐKKD cấp GCN ĐKDN trong 03 ngày làm việc). A, D sai trình tự bắt buộc; B sai thời hạn phản hồi của Cơ quan thuế (01 ngày làm việc).",
+    "formula_or_steps": "Đổi trụ sở khác cơ quan thuế: Chuyển thuế TRƯỚC -> Nộp ĐKKD -> Thuế phản hồi 1 ngày làm việc -> ĐKKD cấp GCN trong 3 ngày làm việc.",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 38,
+      "original_no": 19
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c20",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo khoản 1 Điều 43 Nghị định 168/2025/NĐ-CP, trong công ty cổ phần, khi đăng ký thay đổi người đại diện theo pháp luật, trường hợp nào thuộc thẩm quyền quyết định của Hội đồng quản trị (HĐQT) thay vì Đại hội đồng cổ đông (ĐHĐCĐ)?",
+    "options": {
+      "A": "Trong mọi trường hợp thay đổi người đại diện theo pháp luật của công ty cổ phần đều thuộc thẩm quyền của HĐQT.",
+      "B": "Khi người đại diện theo pháp luật mới đồng thời là Chủ tịch HĐQT và nắm giữ trên 50% cổ phần phổ thông.",
+      "C": "Khi công ty chỉ có một người đại diện theo pháp luật và người này bị tạm giam hoặc mất năng lực hành vi dân sự.",
+      "D": "Khi việc thay đổi người đại diện theo pháp luật không làm thay đổi nội dung Điều lệ công ty ngoài thông tin cá nhân và chữ ký của người đại diện theo pháp luật."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 43 Nghị định 168/2025/NĐ-CP (trang 40–41), đối với công ty cổ phần, nghị quyết/quyết định thay đổi người đại diện theo pháp luật là của ĐHĐCĐ nếu làm thay đổi Điều lệ công ty, hoặc của Hội đồng quản trị nếu KHÔNG làm thay đổi nội dung Điều lệ công ty ngoài thông tin cá nhân và chữ ký của người đại diện theo pháp luật theo Điều 24 Luật Doanh nghiệp. A, B, C đều không đúng căn cứ phân định thẩm quyền.",
+    "formula_or_steps": "CTCP đổi NĐDPL: Đổi Điều lệ -> ĐHĐCĐ | Không đổi Điều lệ (trừ thông tin cá nhân & chữ ký NĐDPL) -> HĐQT.",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 40,
+      "original_no": 20
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c21",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo khoản 4 Điều 44 và khoản 2 Điều 48 Nghị định 168/2025/NĐ-CP, yêu cầu đối với công ty giảm vốn điều lệ và thời hạn Cơ quan ĐKKD cấp tỉnh giải quyết đăng ký thay đổi vốn đầu tư của chủ doanh nghiệp tư nhân (DNTN) lần lượt là gì?",
+    "options": {
+      "A": "Doanh nghiệp phải cam kết bảo đảm thanh toán đủ các khoản nợ và nghĩa vụ tài sản khác sau khi giảm vốn; thời hạn xử lý thay đổi vốn đầu tư của chủ DNTN là 01 ngày làm việc.",
+      "B": "Chỉ công ty cổ phần mới phải cam kết thanh toán đủ nợ khi giảm vốn; thời hạn xử lý thay đổi vốn đầu tư của chủ DNTN là 03 ngày làm việc.",
+      "C": "Mọi loại hình công ty giảm vốn đều phải nộp báo cáo kiểm toán; thời hạn xử lý thay đổi vốn đầu tư của chủ DNTN là 05 ngày làm việc.",
+      "D": "Doanh nghiệp giảm vốn không cần cam kết nợ nếu được cơ quan thuế xác nhận; thời hạn xử lý cho chủ DNTN là 03 ngày làm việc."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 4 Điều 44 (trang 42), khi giảm vốn điều lệ, doanh nghiệp phải cam kết bảo đảm thanh toán đủ các khoản nợ và nghĩa vụ tài sản khác sau khi giảm vốn (riêng công ty TNHH 2TV+ giảm vốn theo điểm a, b khoản 3 Điều 68 Luật DN phải kèm báo cáo tài chính gần nhất). Theo khoản 2 Điều 48 (trang 51), Cơ quan ĐKKD cấp tỉnh xem xét cấp GCN ĐKDN cho thay đổi vốn đầu tư của chủ DNTN trong thời hạn 01 ngày làm việc kể từ ngày nhận hồ sơ. B, C, D sai cả điều kiện giảm vốn lẫn thời hạn 01 ngày làm việc đối với DNTN.",
+    "formula_or_steps": "Thay đổi vốn điều lệ công ty: 3 ngày làm việc | Thay đổi vốn đầu tư chủ DNTN (Đ.48.2): 1 ngày làm việc.",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 51,
+      "original_no": 21
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c22",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo Điều 52 Nghị định 168/2025/NĐ-CP, khi có thay đổi thông tin về Chủ sở hữu hưởng lợi (CSHHL) hoặc tỷ lệ sở hữu đã kê khai, thời hạn doanh nghiệp phải thông báo và thời hạn Cơ quan ĐKKD cấp tỉnh cập nhật vào Hệ thống lần lượt là bao lâu?",
+    "options": {
+      "A": "Doanh nghiệp thông báo trong 03 ngày làm việc; Cơ quan ĐKKD cấp tỉnh cập nhật trong 03 ngày làm việc.",
+      "B": "Doanh nghiệp thông báo trong 10 ngày kể từ ngày có thay đổi; Cơ quan ĐKKD cấp tỉnh cập nhật trong 01 ngày làm việc kể từ ngày nhận hồ sơ hợp lệ.",
+      "C": "Doanh nghiệp thông báo trong 15 ngày kể từ ngày có thay đổi; Cơ quan ĐKKD cấp tỉnh cập nhật trong 03 ngày làm việc.",
+      "D": "Doanh nghiệp thông báo trong 30 ngày kể từ ngày có thay đổi; Cơ quan ĐKKD cấp tỉnh cập nhật trong 05 ngày làm việc."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 2 Điều 52 Nghị định 168/2025/NĐ-CP (trang 54), trong thời hạn 10 ngày kể từ ngày có thay đổi thông tin về CSHHL, tỷ lệ sở hữu (hoặc thay đổi cổ đông tổ chức nắm >=25% CP có quyền biểu quyết tại CTCP chưa niêm yết/chưa đăng ký giao dịch), doanh nghiệp phải thông báo với Cơ quan ĐKKD cấp tỉnh; Cơ quan ĐKKD cấp tỉnh cập nhật dữ liệu vào Hệ thống/CSDL quốc gia trong thời hạn 01 ngày làm việc kể từ ngày nhận hồ sơ hợp lệ. A, C, D sai mốc thời hạn.",
+    "formula_or_steps": "Đổi thông tin CSHHL: DN báo trong 10 ngày | Cơ quan ĐKKD cập nhật trong 01 ngày làm việc.",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 54,
+      "original_no": 22
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c23",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo Điều 57 và Điều 59 Nghị định 168/2025/NĐ-CP, phát biểu nào sau đây ĐÚNG về cập nhật địa chỉ do thay đổi địa giới hành chính và việc từ chối cấp ĐKDN khi doanh nghiệp đang giải thể?",
+    "options": {
+      "A": "Doanh nghiệp bắt buộc phải đăng ký đổi địa chỉ trong 10 ngày khi thay đổi địa giới hành chính và phải nộp đủ lệ phí ĐKDN.",
+      "B": "Doanh nghiệp được miễn lệ phí ĐKDN nhưng vẫn phải nộp phí công bố nội dung ĐKDN khi cập nhật địa chỉ do thay đổi địa giới hành chính.",
+      "C": "Doanh nghiệp đang trong quá trình giải thể bị từ chối cấp mọi thủ tục ĐKDN mà không có bất kỳ ngoại lệ nào.",
+      "D": "Doanh nghiệp không bắt buộc đăng ký thay đổi địa chỉ khi thay đổi địa giới hành chính và được miễn cả lệ phí ĐKDN lẫn phí công bố khi cập nhật; doanh nghiệp đang giải thể vẫn được giải quyết thay đổi nếu phục vụ việc giải thể (kèm giải trình được chấp thuận)."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 và khoản 3 Điều 57 Nghị định 168/2025/NĐ-CP (trang 57), khi thay đổi địa giới hành chính làm thay đổi địa chỉ, doanh nghiệp không bắt buộc đăng ký thay đổi địa chỉ và được miễn lệ phí ĐKDN, phí công bố nội dung ĐKDN khi cập nhật bổ sung. Theo điểm b khoản 1 và điểm b khoản 2 Điều 59 (trang 59), Cơ quan ĐKKD cấp tỉnh từ chối cấp ĐKDN nếu doanh nghiệp đang giải thể, trừ trường hợp đăng ký thay đổi nội dung ĐKDN để phục vụ việc giải thể (kèm văn bản giải trình lý do và được chấp thuận). A, B, C đều sai quy định.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 57,
+      "original_no": 23
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c24",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo Điều 60 Nghị định 168/2025/NĐ-CP về tạm ngừng kinh doanh của doanh nghiệp, chi nhánh, địa điểm kinh doanh (hoặc tạm ngừng hoạt động của văn phòng đại diện), quy định nào sau đây ĐÚNG?",
+    "options": {
+      "A": "Phải gửi thông báo chậm nhất 03 ngày làm việc trước ngày tạm ngừng; mỗi lần thông báo không quá 12 tháng; Cơ quan ĐKKD cấp giấy xác nhận trong 01 ngày làm việc kể từ ngày nhận hồ sơ hợp lệ.",
+      "B": "Phải gửi thông báo chậm nhất 15 ngày trước ngày tạm ngừng; mỗi lần thông báo không quá 24 tháng; Cơ quan ĐKKD cấp giấy xác nhận trong 03 ngày làm việc.",
+      "C": "Khi doanh nghiệp tạm ngừng kinh doanh, tình trạng pháp lý của các chi nhánh, văn phòng đại diện vẫn giữ nguyên 'Đang hoạt động' nếu không thông báo riêng.",
+      "D": "Phải gửi thông báo trong thời hạn 05 ngày làm việc sau ngày bắt đầu tạm ngừng kinh doanh; thời hạn tạm ngừng mỗi lần không quá 06 tháng."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1, khoản 4 và khoản 5 Điều 60 Nghị định 168/2025/NĐ-CP (trang 60–61), doanh nghiệp gửi thông báo chậm nhất 03 ngày làm việc trước ngày tạm ngừng (hoặc tiếp tục trước hạn); thời hạn tạm ngừng mỗi lần không quá 12 tháng; Cơ quan ĐKKD cấp tỉnh cấp giấy xác nhận trong 01 ngày làm việc và cập nhật tình trạng pháp lý của doanh nghiệp cùng chi nhánh, VPĐD, ĐĐKD sang 'Tạm ngừng kinh doanh, hoạt động'. B, C, D sai mốc thời hạn hoặc sai tác động đối với đơn vị phụ thuộc.",
+    "formula_or_steps": "Tạm ngừng KD (DN): Báo trước >= 3 ngày làm việc | Tối đa 12 tháng/lần | ĐKKD xác nhận trong 1 ngày làm việc.",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 60,
+      "original_no": 24
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c25",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo Điều 62 Nghị định 168/2025/NĐ-CP, khi bản giấy Giấy chứng nhận ĐKDN hoặc Giấy xác nhận thay đổi nội dung ĐKDN bị mất, cháy, rách, nát hoặc bị tiêu hủy, Cơ quan ĐKKD cấp tỉnh xem xét cấp lại trong thời hạn bao lâu kể từ ngày nhận văn bản đề nghị?",
+    "options": {
+      "A": "Trong thời hạn 05 ngày làm việc.",
+      "B": "Trong thời hạn 03 ngày làm việc.",
+      "C": "Trong thời hạn 01 ngày làm việc.",
+      "D": "Trong thời hạn 07 ngày làm việc."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo Điều 62 Nghị định 168/2025/NĐ-CP (trang 62), Cơ quan ĐKKD cấp tỉnh xem xét cấp lại bản giấy Giấy chứng nhận ĐKDN, Giấy xác nhận thay đổi hoặc giấy chứng nhận của chi nhánh, VPĐD, ĐĐKD trong thời hạn 01 ngày làm việc kể từ ngày nhận văn bản đề nghị (tương tự cấp lại GCN đăng ký HKD tại Điều 110 cũng là 01 ngày làm việc). A, B, D sai thời hạn.",
+    "formula_or_steps": "Cấp lại bản giấy GCN bị mất/cháy/rách (cả DN Đ.62 & HKD Đ.110): 01 ngày làm việc.",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 62,
+      "original_no": 25
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c26",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo Điều 64 Nghị định 168/2025/NĐ-CP về đăng ký giải thể doanh nghiệp tự nguyện, chuỗi mốc thời hạn nào sau đây ĐÚNG?",
+    "options": {
+      "A": "Gửi nghị quyết giải thể trong 10 ngày; nộp hồ sơ giải thể trong 07 ngày làm việc sau khi trả hết nợ; tự động chuyển đã giải thể sau 90 ngày nếu không có hồ sơ và phản đối.",
+      "B": "Gửi nghị quyết giải thể trong 07 ngày làm việc từ ngày thông qua; nộp hồ sơ giải thể trong 05 ngày làm việc từ ngày trả hết nợ; Cơ quan thuế trả lời trong 02 ngày làm việc; chuyển đã giải thể sau 180 ngày nếu không có hồ sơ và phản đối.",
+      "C": "Gửi nghị quyết giải thể trong 03 ngày làm việc; nộp hồ sơ giải thể trong 10 ngày từ ngày trả hết nợ; Cơ quan thuế trả lời trong 05 ngày làm việc; chuyển đã giải thể sau 120 ngày.",
+      "D": "Gửi nghị quyết giải thể trong 15 ngày; doanh nghiệp không phải chấm dứt hoạt động chi nhánh, VPĐD trước khi nộp hồ sơ giải thể công ty mẹ."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo các khoản 1, 3, 4, 5, 6 Điều 64 Nghị định 168/2025/NĐ-CP (trang 64–65): doanh nghiệp gửi nghị quyết/quyết định giải thể trong 07 ngày làm việc từ ngày thông qua; phải chấm dứt hoạt động các chi nhánh, VPĐD, ĐĐKD trước khi nộp hồ sơ giải thể; nộp hồ sơ giải thể trong 05 ngày làm việc từ ngày thanh toán hết nợ; Cơ quan thuế gửi ý kiến trong 02 ngày làm việc; sau 180 ngày không nhận được hồ sơ và ý kiến phản đối bằng văn bản thì Cơ quan ĐKKD chuyển trạng thái đã giải thể trong 03 ngày làm việc. A, C, D sai các mốc thời gian và điều kiện đơn vị phụ thuộc.",
+    "formula_or_steps": "7 NLV (gửi NQ giải thể) -> trả hết nợ -> 5 NLV (nộp HS giải thể) -> Thuế 2 NLV -> ĐKKD 5 NLV (hoặc tự động sau 180 ngày).",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 64,
+      "original_no": 26
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c27",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo Điều 68 và Điều 69 Nghị định 168/2025/NĐ-CP, thời hạn cơ quan có thẩm quyền/cơ quan công an trả lời xác định hồ sơ giả mạo và điểm khác biệt khi doanh nghiệp bị thu hồi GCN ĐKDN theo đề nghị cưỡng chế nợ thuế của Cơ quan quản lý thuế là gì?",
+    "options": {
+      "A": "Trả lời giả mạo trong 15 ngày; doanh nghiệp bị thu hồi do cưỡng chế thuế vẫn phải thực hiện ngay thủ tục giải thể trong 30 ngày.",
+      "B": "Trả lời giả mạo trong 10 ngày làm việc; doanh nghiệp bị thu hồi do cưỡng chế thuế chuyển tình trạng pháp lý sang 'Đang làm thủ tục giải thể'.",
+      "C": "Trả lời giả mạo trong 60 ngày; doanh nghiệp bị thu hồi do cưỡng chế thuế không thể được khôi phục GCN ĐKDN dù đã nộp đủ tiền thuế.",
+      "D": "Trả lời giả mạo trong 30 ngày; doanh nghiệp bị thu hồi theo đề nghị của Cơ quan quản lý thuế không thực hiện thủ tục giải thể, chấm dứt ĐVPT và chuyển sang tình trạng 'Bị thu hồi do cưỡng chế về quản lý thuế'."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 3 Điều 68 (trang 70), cơ quan có thẩm quyền hoặc cơ quan công an trả lời kết quả xác định nội dung kê khai giả mạo trong 30 ngày kể từ ngày nhận văn bản đề nghị. Theo khoản 6 và khoản 7 Điều 69 (trang 73), doanh nghiệp bị thu hồi theo đề nghị của Cơ quan quản lý thuế không thực hiện thủ tục giải thể và chấm dứt hoạt động chi nhánh, VPĐD, ĐĐKD; tình trạng pháp lý chuyển sang 'Bị thu hồi do cưỡng chế về quản lý thuế' (khác với các trường hợp thu hồi khác phải giải thể). C sai vì vẫn khôi phục được theo Điều 70.1.b.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 70,
+      "original_no": 27
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c28",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo Điều 70 và Điều 72 Nghị định 168/2025/NĐ-CP, khi nhận được quyết định mở thủ tục phá sản của Tòa án, Cơ quan ĐKKD cấp tỉnh xử lý tình trạng pháp lý của doanh nghiệp và các đơn vị phụ thuộc trong thời hạn nào và như thế nào?",
+    "options": {
+      "A": "Trong 05 ngày làm việc, chuyển tình trạng pháp lý của cả doanh nghiệp và chi nhánh sang 'đang làm thủ tục giải thể'.",
+      "B": "Trong 01 ngày làm việc, chuyển tình trạng pháp lý của doanh nghiệp sang 'đã phá sản' và chi nhánh sang 'đã chấm dứt hoạt động'.",
+      "C": "Trong 03 ngày làm việc, đăng tải quyết định trên Cổng thông tin quốc gia, chuyển doanh nghiệp sang 'đang làm thủ tục phá sản' và chi nhánh, VPĐD, ĐĐKD sang 'đang làm thủ tục chấm dứt hoạt động'.",
+      "D": "Trong 10 ngày làm việc, chờ danh sách chủ nợ mới đăng tải quyết định mở thủ tục phá sản và cập nhật tình trạng pháp lý."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 72 Nghị định 168/2025/NĐ-CP (trang 79), trong thời hạn 03 ngày làm việc kể từ ngày nhận quyết định mở thủ tục phá sản của Tòa án, Cơ quan ĐKKD cấp tỉnh đăng tải quyết định trên Cổng thông tin quốc gia về ĐKDN, chuyển tình trạng pháp lý của doanh nghiệp sang 'đang làm thủ tục phá sản' và của chi nhánh, VPĐD, địa điểm kinh doanh sang 'đang làm thủ tục chấm dứt hoạt động' trong CSDL quốc gia về ĐKDN. A, B, D sai thời hạn hoặc sai tên tình trạng pháp lý.",
+    "formula_or_steps": "Mở thủ tục phá sản (3 NLV): DN -> 'đang làm thủ tục phá sản' | CN/VPĐD/ĐĐKD -> 'đang làm thủ tục chấm dứt hoạt động'.",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 74,
+      "original_no": 28
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c29",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo Điều 73 và Điều 74 Nghị định 168/2025/NĐ-CP về công bố và cung cấp thông tin đăng ký doanh nghiệp, quy định nào sau đây ĐÚNG?",
+    "options": {
+      "A": "Nếu không được cấp ĐKDN, doanh nghiệp được hoàn trả phí công bố nội dung ĐKDN; tổ chức, cá nhân có nhu cầu cung cấp thông tin có trả phí nhưng trừ thông tin về Chủ sở hữu hưởng lợi.",
+      "B": "Thông tin về Chủ sở hữu hưởng lợi được công bố công khai, miễn phí cho mọi tổ chức, cá nhân tra cứu trên Cổng thông tin quốc gia.",
+      "C": "Phí công bố nội dung ĐKDN không được hoàn trả dù doanh nghiệp bị từ chối cấp ĐKDN; mọi cá nhân trả phí đều được xem thông tin Chủ sở hữu hưởng lợi.",
+      "D": "Cơ quan nhà nước có thẩm quyền vẫn được yêu cầu doanh nghiệp nộp bản sao chứng thực GCN ĐKDN khi làm thủ tục hành chính dù đã kết nối CSDL quốc gia."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 3 Điều 73 (trang 79), trường hợp không được cấp ĐKDN, doanh nghiệp được hoàn trả phí công bố nội dung ĐKDN. Theo khoản 4 và khoản 5 Điều 74 (trang 80), tổ chức, cá nhân có nhu cầu cung cấp thông tin ĐKDN trả phí (TRỪ thông tin về CSHHL của doanh nghiệp); chỉ cơ quan nhà nước có thẩm quyền theo luật mới có quyền đề nghị cung cấp thông tin về CSHHL phục vụ công tác phòng, chống rửa tiền (không phải trả phí). B, C sai về quyền tiếp cận thông tin CSHHL và hoàn phí công bố; D trái khoản 3 Điều 74.",
+    "formula_or_steps": "CSHHL: Không bán/cung cấp cho tổ chức, cá nhân thông thường | Chỉ cung cấp miễn phí cho CQNN phục vụ phòng, chống rửa tiền.",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 80,
+      "original_no": 29
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c30",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo Điều 76 và Điều 77 Nghị định 168/2025/NĐ-CP về chuẩn hóa dữ liệu và hiệu đính thông tin đăng ký doanh nghiệp, hai mốc thời hạn lần lượt đối với doanh nghiệp (gửi thông báo rà soát chuẩn hóa) và Cơ quan ĐKKD cấp tỉnh (hiệu đính thông tin) là bao lâu?",
+    "options": {
+      "A": "Doanh nghiệp gửi trong 60 ngày kể từ ngày gửi thông báo rà soát; Cơ quan ĐKKD hiệu đính trong 01 ngày làm việc.",
+      "B": "Doanh nghiệp gửi trong 90 ngày kể từ ngày gửi thông báo rà soát; Cơ quan ĐKKD hiệu đính trong 03 ngày làm việc.",
+      "C": "Doanh nghiệp gửi trong 30 ngày kể từ ngày gửi thông báo rà soát; Cơ quan ĐKKD hiệu đính trong 05 ngày làm việc.",
+      "D": "Doanh nghiệp gửi trong 90 ngày kể từ ngày gửi thông báo rà soát; Cơ quan ĐKKD hiệu đính trong 07 ngày làm việc."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 76 (trang 81), nếu thông tin hoặc tình trạng pháp lý trong CSDL quốc gia thiếu hoặc chưa chính xác khi rà soát chuẩn hóa dữ liệu, doanh nghiệp gửi thông báo bổ sung, cập nhật trong thời hạn 90 ngày kể từ ngày Cơ quan ĐKKD cấp tỉnh gửi thông báo. Theo các khoản 1, 2, 3, 4 Điều 77 (trang 82), Cơ quan ĐKKD cấp tỉnh cấp GCN ĐKDN hoặc bổ sung, hiệu đính trong CSDL quốc gia trong thời hạn 03 ngày làm việc. A, C, D sai mốc thời hạn.",
+    "formula_or_steps": "Chuẩn hóa dữ liệu (cả DN Đ.76.2 & HKD Đ.114.2): 90 ngày | Hiệu đính thông tin (Đ.77 & Đ.115): 03 ngày làm việc.",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 81,
+      "original_no": 30
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c31",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo Điều 78 và Điều 81 Nghị định 168/2025/NĐ-CP, trách nhiệm cập nhật thông tin doanh nghiệp thành lập theo luật chuyên ngành (như tổ chức tín dụng) và quyền hạn đối với việc chia sẻ thông tin cho cơ quan BHXH, cơ quan quản lý nhà nước về lao động được quy định ra sao?",
+    "options": {
+      "A": "Cơ quan cấp phép chuyên ngành cập nhật trong 10 ngày làm việc; cơ quan BHXH được quyền yêu cầu doanh nghiệp nộp bản sao GCN ĐKDN khi đăng ký lần đầu.",
+      "B": "Cơ quan cấp phép chuyên ngành cập nhật trong 05 ngày làm việc; Bộ Tài chính trực tiếp thu hồ sơ BHXH thay cho cơ quan BHXH.",
+      "C": "Cơ quan cấp phép chuyên ngành cập nhật tự động vào Hệ thống trong 03 ngày làm việc; cơ quan BHXH và cơ quan quản lý lao động không được yêu cầu doanh nghiệp nộp bản sao GCN ĐKDN và thông tin đã chia sẻ (trừ tên và mã số).",
+      "D": "Doanh nghiệp chuyên ngành tự cập nhật lên Cổng thông tin quốc gia trong 03 ngày làm việc; cơ quan lao động vẫn giữ quy trình nộp bản giấy GCN ĐKDN."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 2 Điều 78 (trang 83), cơ quan nhà nước có thẩm quyền cấp, sửa đổi, bổ sung, thu hồi giấy phép của doanh nghiệp thành lập theo luật chuyên ngành phải cập nhật vào Hệ thống thông tin quốc gia về ĐKDN trong 03 ngày làm việc qua kết nối tự động. Theo khoản 4 Điều 81 (trang 85), cơ quan quản lý nhà nước về lao động và cơ quan BHXH không yêu cầu doanh nghiệp, chi nhánh, VPĐD cung cấp bản sao GCN ĐKDN, GCN ĐKHĐ và các thông tin ĐKDN đã được chia sẻ từ Cơ quan ĐKKD cấp tỉnh (trừ tên và mã số). A, B, D đều sai.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 85,
+      "original_no": 31
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c32",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo Điều 83 và Điều 84 Nghị định 168/2025/NĐ-CP về quyền và nghĩa vụ đối với Hộ kinh doanh (HKD), phát biểu nào sau đây ĐÚNG?",
+    "options": {
+      "A": "Một cá nhân được phép đăng ký tối đa 02 HKD ở hai tỉnh khác nhau và được đồng thời làm chủ doanh nghiệp tư nhân.",
+      "B": "Chủ HKD và thành viên hộ gia đình đăng ký HKD không được góp vốn, mua cổ phần trong công ty cổ phần hoặc công ty TNHH.",
+      "C": "Chủ HKD khi thuê người khác quản lý, điều hành hoạt động kinh doanh thì không phải chịu trách nhiệm về các khoản nợ phát sinh.",
+      "D": "Cá nhân, thành viên hộ gia đình chỉ được đăng ký 01 HKD trên toàn quốc; được góp vốn, mua cổ phần trong doanh nghiệp với tư cách cá nhân nhưng không được đồng thời là chủ doanh nghiệp tư nhân."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 83 (trang 86), cá nhân, thành viên hộ gia đình chỉ được đăng ký 01 HKD trong phạm vi toàn quốc. Theo khoản 4 và khoản 5 Điều 84 (trang 87), chủ HKD và thành viên hộ gia đình đăng ký HKD được quyền góp vốn, mua cổ phần, mua phần vốn góp trong doanh nghiệp với tư cách cá nhân, nhưng KHÔNG được đồng thời là chủ doanh nghiệp tư nhân. A sai số lượng HKD và quyền làm chủ DNTN; B sai vì vẫn được góp vốn/mua cổ phần doanh nghiệp; C sai vì theo khoản 2 Điều 84, khi thuê người quản lý thì chủ HKD và thành viên hộ gia đình vẫn phải chịu trách nhiệm đối với các khoản nợ và nghĩa vụ tài sản phát sinh.",
+    "formula_or_steps": "HKD: Tối đa 01 HKD/toàn quốc | Được góp vốn/mua CP DN | CẤM đồng thời là chủ DNTN.",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 86,
+      "original_no": 32
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c33",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo Điều 86 và Điều 87 Nghị định 168/2025/NĐ-CP về tên gọi và địa điểm kinh doanh của Hộ kinh doanh, quy định nào sau đây ĐÚNG?",
+    "options": {
+      "A": "Tên tiếng Việt của HKD không được trùng với tên tiếng Việt của HKD đã đăng ký trong phạm vi cấp xã; một HKD có thể có nhiều địa điểm kinh doanh trên phạm vi cả nước.",
+      "B": "Tên tiếng Việt của HKD không được trùng với tên HKD đã đăng ký trên phạm vi toàn quốc; một HKD chỉ được mở tối đa 01 địa điểm kinh doanh tại nơi đặt trụ sở.",
+      "C": "HKD được phép đặt tên riêng có cụm từ 'doanh nghiệp' hoặc 'tập đoàn' nếu đăng ký tên viết tắt bằng tiếng nước ngoài.",
+      "D": "Tên tiếng Việt của HKD không được trùng trong phạm vi cấp tỉnh; khi mở địa điểm kinh doanh ngoài trụ sở, HKD không cần thông báo cho cơ quan quản lý thị trường."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 6 Điều 86 (trang 89), tên tiếng Việt của HKD không được trùng với tên tiếng Việt của HKD đã đăng ký trong phạm vi cấp xã (trừ HKD đã chấm dứt hoạt động). Theo khoản 2 Điều 87 (trang 90), một HKD có thể có nhiều địa điểm kinh doanh trong phạm vi cả nước và phải thông báo cho Cơ quan quản lý thuế, cơ quan quản lý thị trường nơi đặt địa điểm kinh doanh. B và D sai phạm vi cấm trùng tên (cấp xã, không phải toàn quốc hay cấp tỉnh) và sai số lượng/nghĩa vụ thông báo địa điểm kinh doanh; C sai vì khoản 3 Điều 86 cấm sử dụng 'công ty', 'tổng công ty', 'tập đoàn', 'doanh nghiệp' để đặt tên HKD.",
+    "formula_or_steps": "Tên HKD: Cấm trùng trong CẤP XÃ (DN là toàn quốc) | Địa điểm KD của HKD: Nhiều ĐĐKD trên CẢ NƯỚC + báo Thuế & QLTT.",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 89,
+      "original_no": 33
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c34",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo khoản 2 Điều 88 và Điều 99 Nghị định 168/2025/NĐ-CP về địa điểm nộp hồ sơ, văn bản ủy quyền thành viên hộ gia đình và thời hạn cấp Giấy chứng nhận đăng ký HKD, nhận định nào sau đây ĐÚNG?",
+    "options": {
+      "A": "Chỉ được nộp hồ sơ tại đúng Cơ quan ĐKKD cấp xã nơi HKD đặt trụ sở; văn bản ủy quyền của thành viên hộ gia đình không cần công chứng, chứng thực.",
+      "B": "Có thể nộp hồ sơ và nhận kết quả tại Cơ quan ĐKKD cấp xã bất kỳ trong cùng tỉnh/thành phố nơi đặt trụ sở; văn bản ủy quyền của thành viên hộ gia đình làm chủ HKD phải công chứng hoặc chứng thực; thời hạn giải quyết là 03 ngày làm việc.",
+      "C": "Có thể nộp hồ sơ tại Cơ quan ĐKKD cấp xã bất kỳ trên toàn quốc; thời hạn cấp GCN đăng ký HKD là 05 ngày làm việc.",
+      "D": "Việc giải quyết hồ sơ do Cơ quan ĐKKD cấp xã nơi tiếp nhận thực hiện trực tiếp kể cả khi HKD đặt trụ sở ở xã khác trong cùng tỉnh."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 88 (trang 90), người thành lập HKD, HKD có thể nộp hồ sơ và nhận kết quả tại Cơ quan ĐKKD cấp xã bất kỳ trong phạm vi tỉnh, thành phố trực thuộc trung ương nơi đặt trụ sở (việc giải quyết hồ sơ vẫn do Cơ quan ĐKKD cấp xã nơi đặt trụ sở thực hiện). Theo điểm b khoản 2 và khoản 3 Điều 99 (trang 98) cùng khoản 1 Điều 82 (trang 86), văn bản ủy quyền của thành viên hộ gia đình cho một thành viên làm chủ HKD phải được công chứng hoặc chứng thực; thời hạn cấp GCN đăng ký HKD là 03 ngày làm việc kể từ ngày nhận hồ sơ. A sai nơi nộp và điều kiện công chứng/chứng thực; C sai phạm vi toàn quốc và số ngày; D sai cơ quan giải quyết.",
+    "formula_or_steps": "Nộp/nhận HKD: Xã bất kỳ CÙNG TỈNH | Giải quyết: Xã nơi ĐẶT TRỤ SỞ | Ủy quyền hộ gia đình: Bắt buộc công chứng/chứng thực | Thời hạn: 3 NLV.",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 90,
+      "original_no": 34
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c35",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo Điều 91 và khoản 2 Điều 123 Nghị định 168/2025/NĐ-CP, quy định về mã số hộ kinh doanh và việc chuyển sang sử dụng số định danh cá nhân thay cho mã số thuế của HKD là gì?",
+    "options": {
+      "A": "Mã số HKD gồm 5 chữ số do Cơ quan ĐKKD cấp xã tự sinh độc lập và tách biệt hoàn toàn với mã số thuế.",
+      "B": "Khi sử dụng số định danh cá nhân thay mã số thuế, HKD đang hoạt động bắt buộc phải làm thủ tục cấp lại GCN trong vòng 30 ngày nếu không sẽ bị thu hồi.",
+      "C": "Mã số HKD là dãy số được xác định là mã số thuế do Hệ thống ứng dụng đăng ký thuế truyền sang; HKD có giấy tờ cũ vẫn tiếp tục hoạt động và sẽ được ghi nhận mã số mới khi thực hiện thủ tục thay đổi hoặc tạm ngừng/tiếp tục kinh doanh.",
+      "D": "Chỉ HKD thành lập mới sau 01/07/2025 mới được liên thông thuế, còn HKD cũ phải tự đến Cơ quan thuế để đồng bộ số định danh cá nhân."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 91 (trang 93), mã số HKD là dãy số được xác định là mã số thuế do Hệ thống ứng dụng đăng ký thuế truyền sang Hệ thống thông tin về đăng ký HKD. Theo khoản 2 Điều 123 (trang 119), khi Cơ quan thuế sử dụng mã định danh cá nhân thay cho mã số thuế theo pháp luật về thuế, HKD có giấy tờ cấp trước ngày Nghị định có hiệu lực vẫn tiếp tục hoạt động; khi làm thủ tục đăng ký thay đổi nội dung hoặc tạm ngừng/tiếp tục kinh doanh trước thời hạn thì được cấp GCN đăng ký HKD ghi nhận mã số mới do Hệ thống ứng dụng đăng ký thuế truyền sang. A, B, D đều trái quy định.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 93,
+      "original_no": 35
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c36",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo Điều 101 và Điều 103 Nghị định 168/2025/NĐ-CP, khi nào hộ kinh doanh phải gửi hồ sơ đăng ký tạm ngừng kinh doanh, thời hạn cấp giấy xác nhận là bao lâu và nghĩa vụ bổ sung thông tin nào là bắt buộc khi đăng ký thay đổi nội dung đăng ký HKD?",
+    "options": {
+      "A": "Tạm ngừng từ 30 ngày trở lên phải đăng ký; cấp xác nhận trong 03 ngày làm việc; bắt buộc bổ sung địa chỉ email khi đăng ký thay đổi.",
+      "B": "Tạm ngừng từ 15 ngày trở lên phải đăng ký; cấp xác nhận trong 03 ngày làm việc; không bắt buộc bổ sung số điện thoại nếu đã có số định danh.",
+      "C": "Tạm ngừng từ 07 ngày trở lên phải đăng ký; cấp xác nhận trong 01 ngày làm việc; bắt buộc bổ sung số tài khoản ngân hàng khi đăng ký thay đổi.",
+      "D": "Tạm ngừng từ 15 ngày trở lên phải đăng ký (chậm nhất 03 ngày làm việc trước ngày tạm ngừng); cấp xác nhận trong 01 ngày làm việc; bắt buộc bổ sung số điện thoại liên hệ còn thiếu khi đăng ký thay đổi (nếu không hồ sơ không hợp lệ)."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 2 Điều 103 (trang 102), khi tạm ngừng kinh doanh từ 15 ngày trở lên (hoặc tiếp tục trước hạn), HKD gửi giấy đề nghị đến Cơ quan ĐKKD cấp xã chậm nhất 03 ngày làm việc trước ngày tạm ngừng (mỗi lần không quá 01 năm) và được cấp giấy xác nhận trong 01 ngày làm việc kể từ ngày nhận hồ sơ hợp lệ. Theo khoản 1 Điều 101 (trang 101), khi đăng ký thay đổi nội dung đăng ký HKD, HKD bắt buộc phải bổ sung thông tin còn thiếu về số điện thoại liên hệ; nếu không bổ sung thì hồ sơ được coi là không hợp lệ. A, B, C đều sai mốc ngày hoặc nội dung bắt buộc.",
+    "formula_or_steps": "HKD tạm ngừng >= 15 ngày -> Báo trước >= 3 NLV -> Xã xác nhận trong 1 NLV | Đổi nội dung HKD: Thiếu SĐT = Không hợp lệ.",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 101,
+      "original_no": 36
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c37",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo khoản 4 Điều 105 và Điều 110 Nghị định 168/2025/NĐ-CP, hộ kinh doanh bị thu hồi Giấy chứng nhận đăng ký HKD khi ngừng hoạt động tại địa chỉ đăng ký mà không thông báo trong thời gian bao lâu và thời hạn cấp lại bản giấy GCN đăng ký HKD bị mất, cháy, rách là mấy ngày làm việc?",
+    "options": {
+      "A": "Ngừng hoạt động quá 06 tháng không thông báo; thời hạn cấp lại bản giấy GCN đăng ký HKD là 01 ngày làm việc.",
+      "B": "Ngừng hoạt động 01 năm không thông báo; thời hạn cấp lại bản giấy GCN đăng ký HKD là 03 ngày làm việc.",
+      "C": "Ngừng hoạt động quá 06 tháng không thông báo; thời hạn cấp lại bản giấy GCN đăng ký HKD là 03 ngày làm việc.",
+      "D": "Ngừng hoạt động quá 03 tháng không thông báo; thời hạn cấp lại bản giấy GCN đăng ký HKD là 01 ngày làm việc."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 4 Điều 105 (trang 105), HKD bị thu hồi GCN đăng ký HKD nếu ngừng hoạt động kinh doanh tại địa chỉ đăng ký quá 06 tháng mà không thông báo với Cơ quan ĐKKD cấp xã, Cơ quan thuế quản lý trực tiếp (bẫy kinh điển vì đối với doanh nghiệp tại khoản 3 Điều 69 là ngừng hoạt động 01 năm). Theo Điều 110 (trang 110), Cơ quan ĐKKD cấp xã xem xét cấp lại bản giấy GCN đăng ký HKD bị mất, cháy, rách, nát trong thời hạn 01 ngày làm việc kể từ ngày nhận văn bản đề nghị. B, C, D sai mốc tháng hoặc ngày làm việc.",
+    "formula_or_steps": "Ngừng hoạt động không báo bị thu hồi: Doanh nghiệp = 01 năm (Đ.69.3) | Hộ kinh doanh = quá 06 tháng (Đ.105.4).",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 105,
+      "original_no": 37
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c38",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo Điều 120 Nghị định 168/2025/NĐ-CP (quy định chuyển tiếp đối với tổ chức tín dụng - TCTD, chi nhánh ngân hàng nước ngoài và đơn vị trực thuộc), Giấy chứng nhận ĐKDN, Giấy chứng nhận đăng ký hoạt động đã cấp theo Điều 29 Nghị định 01/2021/NĐ-CP trước ngày Luật Các TCTD năm 2024 có hiệu lực được xử lý như thế nào?",
+    "options": {
+      "A": "Tự động hết hiệu lực từ ngày 01/07/2025 và các TCTD bắt buộc phải cấp đổi tại Cơ quan ĐKKD cấp tỉnh trong vòng 90 ngày.",
+      "B": "Tiếp tục có hiệu lực (trừ nội dung đã được NHNN chấp thuận thay đổi hoặc thay đổi theo pháp luật về TCTD); riêng GCN của TCTD, chi nhánh NH nước ngoài, VPĐD nước ngoài hết hiệu lực toàn bộ khi NHNN cấp đổi hoặc thu hồi Giấy phép.",
+      "C": "Chỉ GCN của chi nhánh, văn phòng đại diện TCTD tiếp tục có hiệu lực, còn GCN ĐKDN của hội sở chính TCTD hết hiệu lực ngay khi Nghị định 168/2025 có hiệu lực.",
+      "D": "Tiếp tục có hiệu lực vô thời hạn ngay cả khi Ngân hàng Nhà nước Việt Nam đã ra quyết định thu hồi Giấy phép thành lập và hoạt động của TCTD."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo các khoản 1, 2 và 3 Điều 120 Nghị định 168/2025/NĐ-CP (trang 118), GCN ĐKDN, GCN đăng ký hoạt động đã cấp cho TCTD, chi nhánh ngân hàng nước ngoài, VPĐD nước ngoài và chi nhánh/VPĐD/ĐĐKD của TCTD theo Điều 29 NĐ 01/2021 trước ngày Luật Các TCTD 2024 có hiệu lực tiếp tục có hiệu lực (trừ nội dung đã được NHNN chấp thuận thay đổi hoặc thay đổi theo pháp luật về các TCTD); đồng thời GCN tại khoản 1 hết hiệu lực toàn bộ khi NHNN cấp đổi hoặc thu hồi Giấy phép thành lập và hoạt động / Giấy phép thành lập. A, C, D đều sai.",
+    "formula_or_steps": "GCN của TCTD cấp trước Luật TCTD 2024: Tiếp tục có hiệu lực | Hết hiệu lực toàn bộ khi NHNN cấp đổi hoặc thu hồi Giấy phép.",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 118,
+      "original_no": 38
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c39",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo Điều 117, Điều 121 và Điều 122 Nghị định 168/2025/NĐ-CP, quy định chuyển tiếp nào sau đây ĐÚNG về hồ sơ nộp trước ngày hiệu lực, giấy chứng nhận ghi số CMND/CCCD cũ và thời hạn tiếp tục sử dụng Tài khoản đăng ký kinh doanh để ký xác thực qua mạng?",
+    "options": {
+      "A": "Hồ sơ nộp trước ngày hiệu lực được giải quyết theo NĐ 01/2021; Tài khoản ĐKKD chấm dứt sử dụng ngay từ 01/07/2025.",
+      "B": "Giấy chứng nhận ghi số CMND/CCCD cũ mất hiệu lực sau 01/07/2025; Tài khoản ĐKKD được dùng đến hết ngày 31/12/2026.",
+      "C": "Hồ sơ đã tiếp nhận nhưng chưa được chấp thuận trước ngày hiệu lực được giải quyết theo NĐ 168/2025; GCN cũ ghi CMND/CCCD giữ nguyên giá trị sử dụng; Tài khoản ĐKKD tiếp tục được dùng để ký xác thực qua mạng đến hết ngày 31/12/2025.",
+      "D": "Tài khoản ĐKKD tiếp tục được sử dụng vô thời hạn song song với tài khoản định danh điện tử đối với doanh nghiệp thành lập trước 01/07/2025."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo Điều 117 (trang 114), hồ sơ ĐKDN hoặc đăng ký HKD đã tiếp nhận nhưng chưa được chấp thuận trước ngày Nghị định có hiệu lực thì giải quyết theo Nghị định 168/2025/NĐ-CP. Theo Điều 121 (trang 118), các loại GCN đã cấp có sử dụng thông tin CMND, CCCD được giữ nguyên giá trị sử dụng. Theo Điều 122 (trang 119), Tài khoản đăng ký kinh doanh tiếp tục được sử dụng để ký xác thực hồ sơ ĐKDN qua mạng thông tin điện tử đến hết ngày 31/12/2025. A, B, D sai thời hạn chuyển tiếp hoặc quy định xử lý hồ sơ tồn.",
+    "formula_or_steps": "Hồ sơ tiếp nhận trước 01/07/2025 chưa chấp thuận -> Giải quyết theo NĐ 168/2025 | Tài khoản ĐKKD dùng đến hết 31/12/2025.",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 119,
+      "original_no": 39
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd168-c40",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD",
+    "exam": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+    "question": "Theo Điều 124 Nghị định 168/2025/NĐ-CP (ban hành ngày 30/06/2025), Nghị định này có hiệu lực thi hành từ ngày nào và thay thế những văn bản nào?",
+    "options": {
+      "A": "Có hiệu lực từ ngày 01/01/2026; thay thế Nghị định 01/2021/NĐ-CP và Nghị định 31/2021/NĐ-CP.",
+      "B": "Có hiệu lực từ ngày 01/07/2025; chỉ thay thế Nghị định 01/2021/NĐ-CP và giữ nguyên hiệu lực của Nghị định 122/2020/NĐ-CP.",
+      "C": "Có hiệu lực từ ngày 15/08/2025; thay thế Nghị định 78/2015/NĐ-CP và Nghị định 122/2020/NĐ-CP.",
+      "D": "Có hiệu lực từ ngày 01/07/2025; thay thế Nghị định 01/2021/NĐ-CP về đăng ký doanh nghiệp và Nghị định 122/2020/NĐ-CP về phối hợp, liên thông thủ tục."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 2 Điều 124 Nghị định 168/2025/NĐ-CP (trang 121), Nghị định này có hiệu lực thi hành từ ngày 01/07/2025 và thay thế Nghị định số 01/2021/NĐ-CP ngày 04/01/2021 về đăng ký doanh nghiệp cùng Nghị định số 122/2020/NĐ-CP ngày 15/10/2020 về phối hợp, liên thông thủ tục đăng ký thành lập doanh nghiệp, chi nhánh, VPĐD, khai trình sử dụng lao động, cấp mã số đơn vị tham gia BHXH, đăng ký sử dụng hóa đơn. Lưu ý tại khoản 3 Điều 124, Nghị định 31/2021/NĐ-CP chỉ bị sửa đổi điểm a khoản 2 Điều 66 chứ không bị thay thế toàn bộ (nên A sai). B, C sai ngày hiệu lực hoặc văn bản thay thế.",
+    "formula_or_steps": "NĐ 168/2025/NĐ-CP: Hiệu lực 01/07/2025 | Thay thế: NĐ 01/2021/NĐ-CP + NĐ 122/2020/NĐ-CP | Sửa đổi: điểm a khoản 2 Đ.66 NĐ 31/2021.",
+    "vocab": [],
+    "source": {
+      "file": "168nd.signed.pdf",
+      "page": 121,
+      "original_no": 40
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  }
+]

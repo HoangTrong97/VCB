@@ -1,0 +1,1386 @@
+{
+  "id": "theory-nd168-2025",
+  "doc_type": "legal_document",
+  "subject": "Kiến thức chung",
+  "short_title": "NĐ 168/2025/NĐ-CP (ĐK Doanh nghiệp)",
+  "title": "Nghị định 168/2025/NĐ-CP về Đăng ký doanh nghiệp & Hộ kinh doanh (124 Điều)",
+  "source_file": "168nd.signed.pdf",
+  "quiz_exam_id": "exam-nd168-2025",
+  "quiz_button_label": "📝 Làm ngay 40 câu trắc nghiệm NĐ 168/2025/NĐ-CP",
+  "metadata": {
+    "document_no": "Nghị định số 168/2025/NĐ-CP",
+    "issuer": "CHÍNH PHỦ (KT. Thủ tướng — Phó Thủ tướng Nguyễn Chí Dũng ký)",
+    "date": "Hà Nội, ngày 30/06/2025 — Hiệu lực từ ngày 01/07/2025",
+    "total_pages": "122 trang, 124 Điều (168nd.signed.pdf)",
+    "scope": "Quy định toàn diện hồ sơ, trình tự, thủ tục ĐKDN, đăng ký qua mạng, kê khai chủ sở hữu hưởng lợi, liên thông thủ tục và quy định mới về ĐĂNG KÝ HỘ KINH DOANH tại Cơ quan ĐKKD cấp xã (thay thế NĐ 01/2021/NĐ-CP và NĐ 122/2020/NĐ-CP)."
+  },
+  "key_thresholds": [
+    {
+      "milestone": "Hiệu lực & Thay thế NĐ 01/2021 và NĐ 122/2020",
+      "rule": "Có hiệu lực từ ngày 01/07/2025; thay thế Nghị định 01/2021/NĐ-CP về đăng ký doanh nghiệp và Nghị định 122/2020/NĐ-CP về phối hợp liên thông.",
+      "ref": "Điều 124.1,2"
+    },
+    {
+      "milestone": "Cơ quan đăng ký hộ kinh doanh: Chuyển về CẤP XÃ",
+      "rule": "Từ NĐ 168/2025, Cơ quan ĐKKD cấp tỉnh tiếp nhận ĐKDN; còn việc đăng ký Hộ kinh doanh do CƠ QUAN ĐĂNG KÝ KINH DOANH CẤP XÃ thực hiện (phù hợp mô hình chính quyền 2 cấp từ 01/07/2025).",
+      "ref": "Điều 20, Chương VIII (Điều 82 – 114)"
+    },
+    {
+      "milestone": "Thời hạn giải quyết cấp Giấy chứng nhận ĐKDN / ĐK HKD",
+      "rule": "Thời hạn chuẩn xử lý và cấp Giấy chứng nhận ĐKDN hoặc Giấy chứng nhận đăng ký hộ kinh doanh là trong vòng 03 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ.",
+      "ref": "Điều 32, Điều 99, Điều 120.3"
+    },
+    {
+      "milestone": "Thời hạn thông báo tạm ngừng / tiếp tục kinh doanh",
+      "rule": "Doanh nghiệp/chi nhánh/VPĐD/HKD thông báo bằng văn bản cho Cơ quan ĐKKD chậm nhất 03 ngày làm việc trước ngày tạm ngừng hoặc tiếp tục kinh doanh trước thời hạn (thời hạn mỗi lần thông báo tạm ngừng không quá 01 năm).",
+      "ref": "Điều 60, Điều 104"
+    },
+    {
+      "milestone": "Khai báo Chủ sở hữu hưởng lợi (CSHHL)",
+      "rule": "Hướng dẫn chi tiết hồ sơ, danh sách thông tin CSHHL của doanh nghiệp khi thành lập mới, thay đổi thông tin (đồng bộ Luật 76/2025/QH15 sửa đổi Luật DN).",
+      "ref": "Điều 17 – Điều 19, Điều 52"
+    },
+    {
+      "milestone": "Sử dụng Số định danh cá nhân thay Mã số thuế HKD",
+      "rule": "Hộ kinh doanh khi dùng số định danh cá nhân làm mã số thuế thì trên Giấy chứng nhận đăng ký hộ kinh doanh ghi nhận mã số mới truyền từ Hệ thống đăng ký thuế.",
+      "ref": "Điều 120.2"
+    },
+    {
+      "milestone": "Liên thông đăng ký giữa DN và Thuế – BHXH – Lao động",
+      "rule": "Một hồ sơ duy nhất trên Cổng thông tin quốc gia về ĐKDN để cấp đồng thời mã số doanh nghiệp, mã số thuế, khai trình lao động, mã đơn vị tham gia BHXH và đăng ký hóa đơn.",
+      "ref": "Chương IV – V"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "nd168-ch1",
+      "title": "Chương I: QUY ĐỊNH CHUNG (Điều 1 – Điều 19)",
+      "source_page": "1-15",
+      "articles": [
+        {
+          "article": "Điều 1. Phạm vi điều chỉnh",
+          "page": 1,
+          "clauses": [
+            "Nghị định 168/2025/NĐ-CP (ban hành ngày 30/6/2025) quy định về hồ sơ, trình tự, thủ tục đăng ký doanh nghiệp (ĐKDN); đăng ký và hoạt động của hộ kinh doanh (HKD); liên thông thủ tục ĐKDN, đăng ký HKD; ĐKDN, đăng ký HKD qua mạng thông tin điện tử; cung cấp, khai thác và chia sẻ thông tin doanh nghiệp; cơ quan đăng ký kinh doanh (ĐKKD) và quản lý nhà nước về ĐKDN, đăng ký HKD."
+          ]
+        },
+        {
+          "article": "Điều 2. Đối tượng áp dụng",
+          "page": 2,
+          "clauses": [
+            "1. Tổ chức, cá nhân trong nước và tổ chức, cá nhân nước ngoài thực hiện ĐKDN, đăng ký HKD theo quy định pháp luật Việt Nam.",
+            "2. Doanh nghiệp.",
+            "3. Hộ kinh doanh.",
+            "4. Cơ quan đăng ký kinh doanh.",
+            "5. Cơ quan quản lý nhà nước về đăng ký kinh doanh.",
+            "6. Cơ quan được giao thẩm quyền quản lý nhà nước về lao động theo Bộ luật Lao động.",
+            "7. Cơ quan bảo hiểm xã hội theo Luật Bảo hiểm xã hội.",
+            "8. Cơ quan quản lý thuế theo Luật Quản lý thuế.",
+            "9. Cơ quan, tổ chức, cá nhân khác liên quan đến việc ĐKDN, đăng ký và hoạt động của HKD."
+          ]
+        },
+        {
+          "article": "Điều 3. Giải thích từ ngữ",
+          "page": 2,
+          "clauses": [
+            "1. Đăng ký doanh nghiệp: việc đăng ký nội dung ĐKKD và đăng ký thuế của DN dự kiến thành lập, đăng ký thay đổi nội dung ĐKDN, đăng ký hoạt động/thay đổi nội dung đăng ký hoạt động chi nhánh, văn phòng đại diện (VPĐD), địa điểm kinh doanh (ĐĐKD), các nghĩa vụ đăng ký, thông báo khác và nghiệp vụ liên quan theo Luật Doanh nghiệp và Nghị định này.",
+            "2. Đăng ký hộ kinh doanh: việc người thành lập HKD đăng ký nội dung ĐKKD và đăng ký thuế của HKD dự kiến thành lập, đăng ký thay đổi nội dung đăng ký HKD và các nghĩa vụ đăng ký khác theo Nghị định này.",
+            "3. Chủ hộ kinh doanh: cá nhân đăng ký thành lập HKD hoặc người được các thành viên hộ gia đình ủy quyền làm người đại diện HKD.",
+            "4. Hệ thống thông tin quốc gia về ĐKDN (khoản 19 Điều 4 Luật Doanh nghiệp): hệ thống thông tin nghiệp vụ chuyên môn về ĐKDN do Bộ Tài chính chủ trì, phối hợp với các cơ quan liên quan xây dựng và vận hành để gửi, nhận, lưu giữ, hiển thị hoặc thực hiện các nghiệp vụ khác đối với dữ liệu phục vụ ĐKDN.",
+            "5. Hệ thống thông tin về đăng ký HKD: một cấu phần của Hệ thống thông tin quốc gia về ĐKDN do Bộ Tài chính chủ trì, phối hợp các cơ quan liên quan xây dựng, vận hành để gửi, nhận, lưu giữ, hiển thị và thực hiện nghiệp vụ đối với dữ liệu phục vụ đăng ký HKD.",
+            "6. Cơ sở dữ liệu quốc gia về ĐKDN: tập hợp dữ liệu ĐKDN trên phạm vi toàn quốc; thông tin trong hồ sơ ĐKDN và tình trạng pháp lý của DN lưu giữ tại đây có giá trị pháp lý là thông tin gốc về ĐKDN.",
+            "7. Cơ sở dữ liệu về đăng ký HKD: thành phần của Cơ sở dữ liệu quốc gia về ĐKDN tập hợp dữ liệu đăng ký HKD trên phạm vi toàn quốc; thông tin trong hồ sơ và tình trạng pháp lý của HKD lưu giữ tại đây có giá trị pháp lý là thông tin gốc về đăng ký HKD.",
+            "8. Bản sao: giấy tờ được sao từ sổ gốc hoặc được chứng thực từ bản chính bởi cơ quan, tổ chức có thẩm quyền hoặc đã được Cơ quan ĐKKD đối chiếu với bản chính.",
+            "9. Văn bản điện tử: văn bản dưới dạng thông điệp dữ liệu tạo lập hoặc số hóa từ văn bản giấy, thể hiện chính xác, toàn vẹn nội dung và thể thức văn bản giấy, định dạng \".pdf\", đặt tên tương ứng tên loại giấy tờ; người ký dùng chữ ký số trực tiếp trên văn bản điện tử hoặc ký trên bản giấy rồi quét (scan) theo chế độ ảnh màu.",
+            "10. Người nộp hồ sơ: người có thẩm quyền ký văn bản đề nghị ĐKDN, đăng ký HKD hoặc người được người có thẩm quyền đó ủy quyền thực hiện thủ tục ĐKDN, đăng ký HKD theo quy định tại Điều 12 và Điều 93 Nghị định này.",
+            "11. Giấy tờ chứng minh việc hoàn tất chuyển nhượng gồm một trong các giấy tờ: (a) bản sao hoặc bản trích sao sổ đăng ký thành viên/cổ đông; (b) bản sao hoặc bản chính biên bản thanh lý hợp đồng chuyển nhượng; (c) giấy xác nhận của ngân hàng về việc đã hoàn tất thanh toán; (d) giấy tờ khác chứng minh đã hoàn tất chuyển nhượng cổ phần, phần vốn góp theo pháp luật.",
+            "12. Giấy tờ chứng minh việc góp vốn gồm một trong các giấy tờ: (a) bản sao hoặc bản trích sao sổ đăng ký thành viên/cổ đông; (b) bản sao giấy chứng nhận phần vốn góp; (c) giấy xác nhận của ngân hàng về việc chuyển tiền vào tài khoản của DN; (d) giấy tờ khác chứng minh đã hoàn tất góp vốn theo pháp luật.",
+            "13. Xác thực điện tử: hoạt động xác thực danh tính người nộp hồ sơ, người ủy quyền thực hiện thủ tục ĐKDN, đăng ký HKD qua Hệ thống/nền tảng định danh và xác thực điện tử bằng mật khẩu sử dụng một lần, phương tiện sinh trắc học, số điện thoại chính chủ hoặc phương tiện khác theo pháp luật về xác thực điện tử."
+          ]
+        },
+        {
+          "article": "Điều 4. Nguyên tắc áp dụng giải quyết thủ tục đăng ký doanh nghiệp",
+          "page": 4,
+          "clauses": [
+            "1. Người thành lập DN hoặc DN tự kê khai hồ sơ ĐKDN và chịu trách nhiệm trước pháp luật về tính hợp pháp, trung thực, chính xác của thông tin kê khai trong hồ sơ ĐKDN và các báo cáo.",
+            "2. Trường hợp công ty TNHH, công ty cổ phần có nhiều hơn một người đại diện theo pháp luật thì người đại diện theo pháp luật thực hiện thủ tục ĐKDN phải bảo đảm và chịu trách nhiệm thực hiện đúng quyền hạn, nghĩa vụ theo khoản 2 Điều 12 Luật Doanh nghiệp.",
+            "3. Cơ quan ĐKKD chịu trách nhiệm về tính hợp lệ của hồ sơ ĐKDN, không chịu trách nhiệm về những vi phạm pháp luật của DN và người thành lập DN.",
+            "4. Cơ quan ĐKKD không giải quyết tranh chấp giữa các thành viên, cổ đông của công ty với nhau hoặc với tổ chức, cá nhân khác, hay giữa DN với tổ chức, cá nhân khác.",
+            "5. DN không bắt buộc phải đóng dấu trong văn bản đề nghị ĐKDN, biên bản họp, nghị quyết hoặc quyết định trong hồ sơ ĐKDN; việc đóng dấu đối với các tài liệu khác thực hiện theo pháp luật liên quan.",
+            "6. DN có thể đồng thời thực hiện thủ tục đăng ký thay đổi nội dung ĐKDN, thông báo thay đổi nội dung ĐKDN, thông báo cập nhật, bổ sung thông tin ĐKDN, hiệu đính thông tin ĐKDN trong một bộ hồ sơ."
+          ]
+        },
+        {
+          "article": "Điều 5. Quyền thành lập doanh nghiệp và nghĩa vụ đăng ký doanh nghiệp",
+          "page": 5,
+          "clauses": [
+            "1. Thành lập DN theo quy định pháp luật là quyền của cá nhân, tổ chức và được Nhà nước bảo hộ.",
+            "2. Người thành lập DN hoặc DN có nghĩa vụ thực hiện đầy đủ, kịp thời nghĩa vụ về ĐKDN, công khai thông tin về thành lập và hoạt động của DN theo Nghị định này và văn bản quy phạm pháp luật liên quan.",
+            "3. Nghiêm cấm Cơ quan ĐKKD và các cơ quan khác gây phiền hà đối với tổ chức, cá nhân khi tiếp nhận hồ sơ và giải quyết thủ tục ĐKDN."
+          ]
+        },
+        {
+          "article": "Điều 6. Giấy chứng nhận đăng ký doanh nghiệp, Giấy chứng nhận đăng ký hoạt động chi nhánh, văn phòng đại diện, Giấy chứng nhận đăng ký địa điểm kinh doanh",
+          "page": 5,
+          "clauses": [
+            "1. Giấy chứng nhận ĐKDN, Giấy chứng nhận đăng ký hoạt động chi nhánh, VPĐD, Giấy chứng nhận đăng ký ĐĐKD được cấp tương ứng cho DN, chi nhánh, VPĐD, ĐĐKD của DN.",
+            "2. Nội dung các Giấy chứng nhận trên được ghi trên cơ sở thông tin trong hồ sơ ĐKDN.",
+            "3. Giấy chứng nhận ĐKDN đồng thời là Giấy chứng nhận đăng ký thuế của DN; Giấy chứng nhận đăng ký hoạt động chi nhánh, VPĐD đồng thời là Giấy chứng nhận đăng ký thuế của chi nhánh, VPĐD; Giấy chứng nhận ĐKDN và Giấy chứng nhận đăng ký hoạt động chi nhánh, VPĐD không phải là giấy phép kinh doanh."
+          ]
+        },
+        {
+          "article": "Điều 7. Ghi ngành, nghề kinh doanh của doanh nghiệp",
+          "page": 6,
+          "clauses": [
+            "1. Khi đăng ký thành lập, thông báo thay đổi ngành, nghề hoặc đề nghị cấp đổi sang Giấy chứng nhận ĐKDN, người thành lập DN/DN chọn ngành kinh tế cấp bốn trong Hệ thống ngành kinh tế Việt Nam để ghi; Cơ quan ĐKKD hướng dẫn, đối chiếu và ghi nhận vào Cơ sở dữ liệu quốc gia về ĐKDN.",
+            "2. Nội dung cụ thể của ngành kinh tế cấp bốn thực hiện theo quyết định của Thủ tướng Chính phủ ban hành Hệ thống ngành kinh tế Việt Nam.",
+            "3. Ngành, nghề đầu tư kinh doanh có điều kiện được quy định tại văn bản quy phạm pháp luật khác thì ghi theo ngành, nghề quy định tại văn bản đó.",
+            "4. Ngành, nghề kinh doanh không có trong Hệ thống ngành kinh tế Việt Nam nhưng được quy định tại văn bản quy phạm pháp luật khác thì ghi theo ngành, nghề quy định tại văn bản đó.",
+            "5. Ngành, nghề kinh doanh không có trong Hệ thống ngành kinh tế Việt Nam và chưa được quy định tại văn bản quy phạm pháp luật khác thì Cơ quan ĐKKD ghi nhận bổ sung nếu không thuộc ngành, nghề cấm đầu tư kinh doanh, đồng thời thông báo Bộ Tài chính để bổ sung ngành, nghề kinh doanh mới.",
+            "6. Trường hợp cần ghi chi tiết hơn ngành cấp bốn, DN chọn một ngành kinh tế cấp bốn trong Hệ thống ngành kinh tế Việt Nam rồi ghi chi tiết bên dưới bảo đảm phù hợp với ngành cấp bốn đã chọn; khi đó ngành, nghề kinh doanh của DN là ngành, nghề chi tiết đã ghi.",
+            "7. Việc ghi ngành, nghề quy định tại khoản 3 và khoản 4 thực hiện theo khoản 6 Điều này, trong đó ngành, nghề chi tiết được ghi theo ngành, nghề quy định tại văn bản quy phạm pháp luật chuyên ngành.",
+            "8. Việc quản lý nhà nước đối với ngành, nghề đầu tư kinh doanh có điều kiện và ngành, nghề tiếp cận thị trường có điều kiện đối với nhà đầu tư nước ngoài thuộc thẩm quyền cơ quan chuyên ngành theo pháp luật chuyên ngành."
+          ]
+        },
+        {
+          "article": "Điều 8. Mã số doanh nghiệp, mã số đơn vị phụ thuộc của doanh nghiệp, mã số địa điểm kinh doanh",
+          "page": 7,
+          "clauses": [
+            "1. Mỗi DN được cấp một mã số duy nhất gọi là mã số doanh nghiệp, đồng thời là mã số thuế của DN.",
+            "2. Mã số DN tồn tại suốt quá trình hoạt động của DN, không được cấp lại cho tổ chức, cá nhân khác và chấm dứt hiệu lực khi DN chấm dứt hoạt động.",
+            "3. Mã số DN được tạo, gửi, nhận tự động bởi Hệ thống thông tin quốc gia về ĐKDN, Hệ thống ứng dụng đăng ký thuế và ghi trên Giấy chứng nhận ĐKDN.",
+            "4. Cơ quan quản lý nhà nước thống nhất sử dụng mã số DN để thực hiện công tác quản lý nhà nước và trao đổi thông tin về DN.",
+            "5. Mã số đơn vị phụ thuộc của DN được cấp cho chi nhánh, VPĐD và đồng thời là mã số thuế của chi nhánh, VPĐD.",
+            "6. Mã số ĐĐKD là mã số gồm 5 chữ số cấp theo thứ tự từ 00001 đến 99999; mã số này không phải là mã số thuế của ĐĐKD.",
+            "7. Trường hợp DN, chi nhánh, VPĐD bị chấm dứt hiệu lực mã số thuế theo Luật Quản lý thuế thì không được sử dụng mã số thuế trong các giao dịch kinh tế kể từ ngày Cơ quan thuế thông báo công khai chấm dứt hiệu lực mã số thuế.",
+            "8. Chi nhánh, VPĐD thành lập trước ngày 01/11/2015 nhưng chưa được cấp mã số đơn vị phụ thuộc thì DN liên hệ trực tiếp Cơ quan thuế để được cấp mã số, sau đó làm thủ tục đăng ký thay đổi nội dung đăng ký hoạt động tại Cơ quan ĐKKD cấp tỉnh.",
+            "9. DN đã thành lập và hoạt động theo Giấy phép đầu tư, Giấy chứng nhận đầu tư (đồng thời là Giấy chứng nhận ĐKKD) hoặc giấy tờ tương đương thì mã số DN là mã số thuế do Cơ quan thuế đã cấp cho DN.",
+            "10. Mã số DN, mã số đơn vị phụ thuộc được sử dụng làm mã số đơn vị tham gia bảo hiểm xã hội."
+          ]
+        },
+        {
+          "article": "Điều 9. Số lượng hồ sơ đăng ký doanh nghiệp",
+          "page": 8,
+          "clauses": [
+            "1. Người thành lập DN hoặc DN nộp 01 bộ hồ sơ khi thực hiện thủ tục ĐKDN.",
+            "2. Cơ quan ĐKKD không được yêu cầu nộp nhiều hơn 01 bộ hồ sơ hoặc giấy tờ khác ngoài các giấy tờ trong hồ sơ ĐKDN theo Luật Doanh nghiệp và Nghị định này."
+          ]
+        },
+        {
+          "article": "Điều 10. Ngôn ngữ sử dụng trong hồ sơ đăng ký doanh nghiệp",
+          "page": 8,
+          "clauses": [
+            "1. Các giấy tờ, tài liệu trong hồ sơ ĐKDN được lập bằng tiếng Việt.",
+            "2. Trường hợp hồ sơ ĐKDN có tài liệu bằng tiếng nước ngoài thì phải có bản dịch tiếng Việt công chứng kèm theo tài liệu tiếng nước ngoài đó.",
+            "3. Trường hợp giấy tờ, tài liệu được lập bằng cả tiếng Việt và tiếng nước ngoài thì nội dung tiếng Việt được sử dụng để thực hiện thủ tục ĐKDN."
+          ]
+        },
+        {
+          "article": "Điều 11. Kê khai thông tin cá nhân trong thực hiện thủ tục đăng ký doanh nghiệp",
+          "page": 8,
+          "clauses": [
+            "1. Nếu đã có số định danh cá nhân, người thực hiện thủ tục kê khai họ, chữ đệm và tên, ngày/tháng/năm sinh, số định danh cá nhân, giới tính của mình và cá nhân liên quan, đồng thời đồng ý chia sẻ thông tin từ Cơ sở dữ liệu quốc gia về dân cư cho Cơ quan ĐKKD/cơ quan quản lý nhà nước; thông tin kê khai được đối chiếu với Cơ sở dữ liệu quốc gia về dân cư và nếu không thống nhất thì cá nhân có trách nhiệm cập nhật, điều chỉnh.",
+            "2. Khi nộp hồ sơ bản giấy, người nộp hồ sơ xuất trình thẻ Căn cước/thẻ CCCD hoặc sử dụng căn cước điện tử; nếu người nộp hồ sơ không có số định danh cá nhân thì kèm theo bản sao hộ chiếu/hộ chiếu nước ngoài hoặc giấy tờ thay thế hộ chiếu nước ngoài còn hiệu lực.",
+            "3. Trường hợp không có số định danh cá nhân thì hồ sơ có yêu cầu kê khai thông tin cá nhân của chủ sở hữu, thành viên, cổ đông, người đại diện theo pháp luật, người đại diện theo ủy quyền của chủ sở hữu/thành viên/cổ đông là tổ chức, người đứng đầu chi nhánh/VPĐD/ĐĐKD phải kèm bản sao hộ chiếu/hộ chiếu nước ngoài hoặc giấy tờ thay thế còn hiệu lực.",
+            "4. Trường hợp kết nối giữa Cơ sở dữ liệu quốc gia về ĐKDN với Cơ sở dữ liệu quốc gia về dân cư bị gián đoạn thì hồ sơ ĐKDN phải kèm bản sao thẻ Căn cước/CCCD/hộ chiếu/hộ chiếu nước ngoài hoặc giấy tờ thay thế còn hiệu lực của người nộp hồ sơ và các cá nhân liên quan nêu tại khoản 3.",
+            "5. Các thông tin cá nhân được Cơ sở dữ liệu quốc gia về dân cư chia sẻ với Cơ sở dữ liệu quốc gia về ĐKDN gồm: (a) Họ, chữ đệm và tên; (b) Ngày, tháng, năm sinh; (c) Số định danh cá nhân; (d) Giới tính; (đ) Dân tộc; (e) Quốc tịch; (g) Nơi thường trú; (h) Nơi ở hiện tại.",
+            "6. Cơ quan ĐKKD, cơ quan quản lý nhà nước về ĐKKD có quyền khai thác thông tin từ Cơ sở dữ liệu quốc gia về dân cư để giải quyết thủ tục ĐKDN, lưu giữ, bảo quản, bảo mật và sao lưu dự phòng bảo đảm đầy đủ, toàn vẹn hồ sơ phục vụ truy cập, kiểm tra, đối chiếu, tra soát, giải quyết khiếu nại và cung cấp thông tin khi có yêu cầu theo quy định."
+          ]
+        },
+        {
+          "article": "Điều 12. Ủy quyền thực hiện thủ tục đăng ký doanh nghiệp",
+          "page": 10,
+          "clauses": [
+            "1. Người có thẩm quyền ký văn bản đề nghị ĐKDN có thể ủy quyền cho cá nhân thực hiện thủ tục ĐKDN; hồ sơ phải kèm văn bản ủy quyền cho cá nhân đó và văn bản ủy quyền này không bắt buộc phải công chứng, chứng thực.",
+            "2. Trường hợp ủy quyền cho tổ chức thực hiện thủ tục ĐKDN, hồ sơ phải kèm bản sao hợp đồng ủy quyền cho tổ chức và giấy giới thiệu hoặc văn bản phân công nhiệm vụ của tổ chức đó cho cá nhân trực tiếp thực hiện thủ tục.",
+            "3. Trường hợp ủy quyền cho đơn vị cung cấp dịch vụ bưu chính công ích, nhân viên bưu chính phải nộp bản sao phiếu gửi hồ sơ theo mẫu do doanh nghiệp cung ứng dịch vụ bưu chính công ích phát hành có chữ ký xác nhận của nhân viên bưu chính và người có thẩm quyền ký văn bản đề nghị ĐKDN.",
+            "4. Trường hợp ủy quyền cho đơn vị cung cấp dịch vụ bưu chính không phải là bưu chính công ích thì việc ủy quyền thực hiện theo quy định ủy quyền cho tổ chức tại khoản 2 Điều này.",
+            "5. Người ủy quyền và người được ủy quyền chịu trách nhiệm trước pháp luật về tính hợp pháp, trung thực, chính xác của việc ủy quyền và phải xác thực điện tử để được cấp ĐKDN (nếu xác thực điện tử bị gián đoạn thì người ủy quyền xác thực sau khi được cấp; nếu không xác nhận hoặc xác nhận không ủy quyền thì Cơ quan ĐKKD cấp tỉnh yêu cầu DN báo cáo theo khoản 5 Điều 21). Trường hợp chưa có tài khoản định danh điện tử thì hồ sơ phải kèm bản sao thẻ Căn cước/CCCD/hộ chiếu/hộ chiếu nước ngoài hoặc giấy tờ thay thế còn hiệu lực của người ủy quyền."
+          ]
+        },
+        {
+          "article": "Điều 13. Cấp đăng ký doanh nghiệp theo quy trình dự phòng",
+          "page": 11,
+          "clauses": [
+            "1. Là việc cấp đăng ký doanh nghiệp không thông qua Hệ thống thông tin quốc gia về đăng ký doanh nghiệp, áp dụng khi: (a) Hệ thống đang trong quá trình xây dựng, nâng cấp; (b) Hệ thống gặp sự cố kỹ thuật; (c) các trường hợp bất khả kháng khác.",
+            "2. Căn cứ kế hoạch xây dựng, nâng cấp (điểm a khoản 1) hoặc thời gian dự kiến khắc phục sự cố (điểm b, điểm c khoản 1), Bộ Tài chính thông báo trước cho Cơ quan đăng ký kinh doanh để thực hiện cấp đăng ký doanh nghiệp theo quy trình dự phòng.",
+            "3. Việc phối hợp giải quyết thủ tục theo quy trình dự phòng giữa Cơ quan đăng ký kinh doanh và Cơ quan thuế thực hiện theo quy trình luân chuyển hồ sơ bằng bản giấy hoặc hình thức khác.",
+            "4. Trong thời hạn 30 ngày kể từ ngày kết thúc việc cấp đăng ký doanh nghiệp theo quy trình dự phòng, Cơ quan đăng ký kinh doanh phải cập nhật dữ liệu, thông tin mới đã cấp cho doanh nghiệp vào Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp."
+          ]
+        },
+        {
+          "article": "Điều 14. Đăng ký tên doanh nghiệp",
+          "page": 11,
+          "clauses": [
+            "1. Người thành lập doanh nghiệp hoặc doanh nghiệp không được đăng ký tên trùng hoặc gây nhầm lẫn với tên doanh nghiệp khác đã đăng ký trong Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp trên phạm vi toàn quốc, trừ doanh nghiệp đã giải thể hoặc đã có quyết định có hiệu lực của Tòa án tuyên bố doanh nghiệp bị phá sản.",
+            "2. Cơ quan đăng ký kinh doanh có quyền chấp thuận hoặc từ chối tên dự kiến đăng ký và ý kiến Cơ quan đăng ký kinh doanh là quyết định cuối cùng; trường hợp không đồng ý, người thành lập doanh nghiệp hoặc doanh nghiệp có thể khởi kiện theo pháp luật về tố tụng hành chính.",
+            "3. Doanh nghiệp hoạt động theo Giấy phép đầu tư, Giấy chứng nhận đầu tư (đồng thời là Giấy chứng nhận đăng ký kinh doanh) hoặc giấy tờ tương đương cấp trước ngày 01 tháng 7 năm 2015 được tiếp tục sử dụng tên đã đăng ký và không bắt buộc đổi tên nếu trùng hoặc gây nhầm lẫn; khuyến khích các doanh nghiệp tự thương lượng để đăng ký đổi tên.",
+            "4. Doanh nghiệp không được đặt tên vi phạm quy định về đặt tên doanh nghiệp tại Luật Chứng khoán, Luật Kinh doanh bảo hiểm, Luật Các tổ chức tín dụng và luật khác."
+          ]
+        },
+        {
+          "article": "Điều 15. Trách nhiệm, phối hợp xử lý trường hợp tên doanh nghiệp, chi nhánh, văn phòng đại diện, địa điểm kinh doanh của doanh nghiệp xâm phạm quyền sở hữu công nghiệp",
+          "page": 12,
+          "clauses": [
+            "1. Doanh nghiệp không được sử dụng tên thương mại, nhãn hiệu, chỉ dẫn địa lý đã được bảo hộ của tổ chức, cá nhân để cấu thành tên riêng, trừ khi có chấp thuận bằng văn bản của chủ sở hữu và không gây nhầm lẫn cho người tiêu dùng; doanh nghiệp tham khảo Cơ sở dữ liệu về sở hữu công nghiệp trước khi đặt tên và tự chịu trách nhiệm trước pháp luật nếu xâm phạm.",
+            "2. Việc xử lý tên doanh nghiệp xâm phạm quyền sở hữu công nghiệp thực hiện theo pháp luật chuyên ngành; căn cứ xác định tên xâm phạm thực hiện theo pháp luật về sở hữu trí tuệ.",
+            "3. Chủ thể quyền sở hữu công nghiệp có quyền gửi văn bản đề nghị Cơ quan đăng ký kinh doanh yêu cầu doanh nghiệp đổi tên, kèm bản sao: (a) văn bản kết luận của cơ quan có thẩm quyền về việc tên doanh nghiệp là yếu tố xâm phạm quyền sở hữu công nghiệp; (b) hợp đồng sử dụng đối tượng quyền sở hữu công nghiệp (nếu người yêu cầu là người được chuyển quyền sử dụng).",
+            "4. Trong thời hạn 03 ngày làm việc kể từ ngày nhận đủ giấy tờ tại khoản 3, Cơ quan đăng ký kinh doanh ra thông báo (kèm theo các giấy tờ tại khoản 3) yêu cầu doanh nghiệp có tên xâm phạm phải đăng ký thay đổi tên.",
+            "5. Doanh nghiệp có tên vi phạm phải đăng ký thay đổi tên doanh nghiệp, chi nhánh, văn phòng đại diện, địa điểm kinh doanh theo Điều 41 và Điều 56 Nghị định này trong thời hạn 60 ngày kể từ ngày Cơ quan đăng ký kinh doanh ra thông báo. Nếu không thực hiện, Cơ quan đăng ký kinh doanh yêu cầu báo cáo theo khoản 5 Điều 21 và thông báo cơ quan có thẩm quyền xử lý vi phạm, đồng thời thông báo kết quả xử lý cho chủ thể quyền sở hữu công nghiệp.",
+            "6. Việc xử lý đối với trường hợp tên chi nhánh, văn phòng đại diện, địa điểm kinh doanh của doanh nghiệp xâm phạm quyền sở hữu công nghiệp thực hiện theo các khoản 1, 2, 3 và 4 Điều này."
+          ]
+        },
+        {
+          "article": "Điều 16. Đăng ký tên chi nhánh, văn phòng đại diện, địa điểm kinh doanh",
+          "page": 13,
+          "clauses": [
+            "1. Tên chi nhánh, văn phòng đại diện, địa điểm kinh doanh thực hiện theo quy định tại Điều 40 Luật Doanh nghiệp.",
+            "2. Ngoài tên bằng tiếng Việt, có thể đăng ký tên bằng tiếng nước ngoài (dịch từ tên tiếng Việt sang một trong những tiếng nước ngoài hệ chữ La-tinh) và tên viết tắt (viết tắt từ tên tiếng Việt hoặc tên bằng tiếng nước ngoài).",
+            "3. Phần tên riêng trong tên chi nhánh, văn phòng đại diện, địa điểm kinh doanh của doanh nghiệp không được sử dụng cụm từ \"công ty\", \"doanh nghiệp\".",
+            "4. Đối với doanh nghiệp 100% vốn nhà nước khi chuyển thành đơn vị hạch toán phụ thuộc do yêu cầu tổ chức lại thì được phép giữ nguyên tên doanh nghiệp nhà nước trước khi tổ chức lại."
+          ]
+        },
+        {
+          "article": "Điều 17. Chủ sở hữu hưởng lợi của doanh nghiệp",
+          "page": 14,
+          "clauses": [
+            "1. Chủ sở hữu hưởng lợi của doanh nghiệp có tư cách pháp nhân là cá nhân đáp ứng một trong các tiêu chí: (a) sở hữu trực tiếp hoặc gián tiếp từ 25% vốn điều lệ hoặc 25% tổng số cổ phần có quyền biểu quyết trở lên; (b) có quyền chi phối việc thông qua ít nhất một trong các vấn đề: bổ nhiệm, miễn nhiệm hoặc bãi nhiệm đa số hoặc tất cả thành viên HĐQT, Chủ tịch HĐQT, Chủ tịch HĐTV, người đại diện theo pháp luật, Giám đốc hoặc Tổng giám đốc; sửa đổi, bổ sung điều lệ; thay đổi cơ cấu tổ chức quản lý công ty; tổ chức lại, giải thể công ty.",
+            "2. Cá nhân sở hữu gián tiếp tại điểm a khoản 1 là cá nhân sở hữu từ 25% vốn điều lệ hoặc 25% tổng số cổ phần có quyền biểu quyết trở lên của doanh nghiệp thông qua tổ chức khác."
+          ]
+        },
+        {
+          "article": "Điều 18. Kê khai thông tin về chủ sở hữu hưởng lợi và thông tin để xác định chủ sở hữu hưởng lợi của doanh nghiệp",
+          "page": 14,
+          "clauses": [
+            "1. Người thành lập doanh nghiệp, doanh nghiệp kê khai, thông báo với Cơ quan đăng ký kinh doanh cấp tỉnh thông tin về chủ sở hữu hưởng lợi gồm: (a) cá nhân là cổ đông sở hữu từ 25% tổng số cổ phần có quyền biểu quyết trở lên; (b) cá nhân là thành viên sở hữu từ 25% vốn điều lệ trở lên của công ty hợp danh, công ty TNHH hai thành viên trở lên; (c) cá nhân là chủ sở hữu công ty TNHH một thành viên.",
+            "2. Người thành lập doanh nghiệp, doanh nghiệp tự xác định chủ sở hữu hưởng lợi quy định tại điểm b khoản 1 Điều 17 Nghị định này và kê khai, thông báo với Cơ quan đăng ký kinh doanh cấp tỉnh (nếu có).",
+            "3. Kê khai, thông báo với Cơ quan đăng ký kinh doanh cấp tỉnh thông tin cổ đông là tổ chức sở hữu từ 25% tổng số cổ phần có quyền biểu quyết trở lên, gồm: tên tổ chức, mã số doanh nghiệp/số quyết định thành lập, ngày cấp, nơi cấp, địa chỉ trụ sở chính và tỷ lệ sở hữu tổng số cổ phần có quyền biểu quyết."
+          ]
+        },
+        {
+          "article": "Điều 19. Lưu giữ thông tin về chủ sở hữu hưởng lợi của doanh nghiệp",
+          "page": 15,
+          "clauses": [
+            "Doanh nghiệp lưu giữ Danh sách chủ sở hữu hưởng lợi của doanh nghiệp đã kê khai, thông báo với Cơ quan đăng ký kinh doanh cấp tỉnh theo quy định tại Nghị định này dưới hình thức văn bản giấy hoặc văn bản điện tử."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nd168-ch2",
+      "title": "Chương II: Nhiệm vụ, quyền hạn của Cơ quan đăng ký kinh doanh và trách nhiệm của các cơ quan quản lý nhà nước trong đăng ký doanh nghiệp, đăng ký hộ kinh doanh (Điều 20 – Điều 23)",
+      "source_page": "15-18",
+      "articles": [
+        {
+          "article": "Điều 20. Cơ quan đăng ký kinh doanh",
+          "page": 15,
+          "clauses": [
+            "1. Cơ quan đăng ký kinh doanh cấp tỉnh (tỉnh, thành phố trực thuộc trung ương) gồm: (a) Cơ quan đăng ký kinh doanh thuộc Sở Tài chính cấp đăng ký doanh nghiệp trong phạm vi địa phương quản lý (trừ điểm b), có thể tổ chức các điểm tiếp nhận hồ sơ và trả kết quả tại các địa điểm khác nhau trên địa bàn cấp tỉnh; (b) Ban quản lý khu công nghệ cao cấp đăng ký cho doanh nghiệp, chi nhánh, văn phòng đại diện, địa điểm kinh doanh có địa chỉ trong khu công nghệ cao; (c) Cơ quan đăng ký kinh doanh cấp tỉnh có tài khoản và con dấu riêng.",
+            "2. Cơ quan đăng ký kinh doanh cấp xã (xã, phường, đặc khu) là Phòng Kinh tế (đối với xã, đặc khu) hoặc Phòng Kinh tế, Hạ tầng và Đô thị (đối với phường và đặc khu Phú Quốc) thuộc Ủy ban nhân dân cấp xã, có tài khoản và con dấu riêng để phục vụ công tác đăng ký kinh doanh."
+          ]
+        },
+        {
+          "article": "Điều 21. Nhiệm vụ, quyền hạn của Cơ quan đăng ký kinh doanh cấp tỉnh",
+          "page": 16,
+          "clauses": [
+            "1. Nhận hồ sơ đăng ký doanh nghiệp; chịu trách nhiệm về tính hợp lệ của hồ sơ; cấp hoặc từ chối cấp đăng ký doanh nghiệp.",
+            "2. Hướng dẫn doanh nghiệp và người thành lập doanh nghiệp về hồ sơ, trình tự, thủ tục đăng ký doanh nghiệp.",
+            "3. Phối hợp xây dựng, quản lý, vận hành Hệ thống thông tin quốc gia về đăng ký doanh nghiệp; thực hiện chuyển đổi, chuẩn hóa và cập nhật dữ liệu đăng ký doanh nghiệp tại địa phương vào Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp.",
+            "4. Cung cấp thông tin đăng ký doanh nghiệp lưu giữ tại Cơ sở dữ liệu quốc gia trong phạm vi địa phương quản lý cho UBND cấp tỉnh, Cơ quan quản lý thuế tại địa phương và theo yêu cầu của cơ quan phòng, chống rửa tiền thuộc Ngân hàng Nhà nước Việt Nam, các cơ quan có liên quan và tổ chức, cá nhân theo quy định pháp luật.",
+            "5. Yêu cầu doanh nghiệp báo cáo về việc tuân thủ các quy định của Luật Doanh nghiệp theo điểm c khoản 1 Điều 216 Luật Doanh nghiệp.",
+            "6. Trực tiếp hoặc đề nghị cơ quan nhà nước có thẩm quyền kiểm tra, giám sát doanh nghiệp theo nội dung trong hồ sơ đăng ký doanh nghiệp.",
+            "7. Yêu cầu doanh nghiệp tạm ngừng hoặc chấm dứt kinh doanh ngành, nghề đầu tư kinh doanh có điều kiện, ngành, nghề tiếp cận thị trường có điều kiện đối với nhà đầu tư nước ngoài khi nhận được văn bản của cơ quan nhà nước có thẩm quyền về việc doanh nghiệp không đáp ứng điều kiện.",
+            "8. Thu hồi, khôi phục Giấy chứng nhận đăng ký doanh nghiệp, Giấy chứng nhận đăng ký hoạt động chi nhánh, văn phòng đại diện và Giấy chứng nhận đăng ký địa điểm kinh doanh theo quy định pháp luật.",
+            "9. Cơ quan đăng ký kinh doanh thuộc Sở Tài chính còn có nhiệm vụ: (a) hướng dẫn Cơ quan đăng ký kinh doanh cấp xã về hồ sơ, trình tự, thủ tục đăng ký hộ kinh doanh; (b) theo dõi, kiểm tra Cơ quan đăng ký kinh doanh cấp xã trong đăng ký hộ kinh doanh; (c) định kỳ báo cáo UBND cấp tỉnh, Bộ Tài chính, các cơ quan liên quan về tình hình đăng ký hộ kinh doanh trên địa bàn; (d) cập nhật thông tin theo thông báo của Ngân hàng Nhà nước Việt Nam (khoản 3 Điều 11, khoản 4 Điều 27, khoản 4 Điều 38 Luật Các tổ chức tín dụng) vào Hệ thống thông tin quốc gia về đăng ký doanh nghiệp trong thời hạn 03 ngày làm việc kể từ ngày nhận được thông báo."
+          ]
+        },
+        {
+          "article": "Điều 22. Nhiệm vụ, quyền hạn của Cơ quan đăng ký kinh doanh cấp xã",
+          "page": 17,
+          "clauses": [
+            "1. Tiếp nhận hồ sơ đăng ký hộ kinh doanh, xem xét tính hợp lệ của hồ sơ và cấp hoặc từ chối cấp đăng ký hộ kinh doanh theo quy định pháp luật.",
+            "2. Hướng dẫn hộ kinh doanh và người thành lập hộ kinh doanh về hồ sơ, trình tự, thủ tục đăng ký hộ kinh doanh.",
+            "3. Phối hợp xây dựng, quản lý, vận hành Hệ thống thông tin về đăng ký hộ kinh doanh trên phạm vi địa bàn; định kỳ báo cáo UBND cấp xã, Cơ quan đăng ký kinh doanh thuộc Sở Tài chính và các cơ quan liên quan về tình hình đăng ký hộ kinh doanh trên địa bàn.",
+            "4. Cung cấp thông tin về đăng ký hộ kinh doanh trên phạm vi địa bàn cho các cơ quan quản lý nhà nước và cơ quan có liên quan khác theo quy định pháp luật.",
+            "5. Trực tiếp theo dõi, kiểm tra hoặc đề nghị cơ quan nhà nước có thẩm quyền theo dõi, kiểm tra hộ kinh doanh theo nội dung trong hồ sơ đăng ký hộ kinh doanh.",
+            "6. Yêu cầu hộ kinh doanh báo cáo về việc tuân thủ các quy định về hộ kinh doanh tại Nghị định này để thực hiện công tác quản lý nhà nước.",
+            "7. Yêu cầu hộ kinh doanh tạm ngừng kinh doanh ngành, nghề đầu tư kinh doanh có điều kiện khi nhận được văn bản của cơ quan nhà nước có thẩm quyền về việc hộ kinh doanh không đáp ứng điều kiện.",
+            "8. Thu hồi, khôi phục Giấy chứng nhận đăng ký hộ kinh doanh theo quy định tại Nghị định này.",
+            "9. Chủ trì, phối hợp với các cơ quan quản lý nhà nước có liên quan thực hiện số hóa, chuẩn hóa, chuyển đổi dữ liệu, cập nhật, bổ sung thông tin liên quan đến đăng ký hộ kinh doanh tại địa phương vào Cơ sở dữ liệu về đăng ký hộ kinh doanh."
+          ]
+        },
+        {
+          "article": "Điều 23. Trách nhiệm của các cơ quan quản lý nhà nước trong đăng ký doanh nghiệp, đăng ký hộ kinh doanh",
+          "page": 18,
+          "clauses": [
+            "1. Bộ Tài chính: Ban hành hoặc trình ban hành VBQPPL, hướng dẫn chuyên môn nghiệp vụ và chế độ báo cáo; tập huấn nghiệp vụ và hướng dẫn số hóa, chuẩn hóa, cập nhật dữ liệu; theo dõi, kiểm tra Cơ quan đăng ký kinh doanh; cung cấp thông tin đăng ký doanh nghiệp, hộ kinh doanh, tình trạng pháp lý, báo cáo tài chính; xây dựng, phát triển Hệ thống thông tin quốc gia về đăng ký doanh nghiệp và Hệ thống thông tin về đăng ký hộ kinh doanh, hỗ trợ kỹ thuật; liên thông thủ tục đăng ký kinh doanh và đăng ký thuế cho doanh nghiệp, hộ kinh doanh, chi nhánh, văn phòng đại diện, địa điểm kinh doanh; chủ trì hướng dẫn mức thu, thu, nộp, quản lý, sử dụng lệ phí, phí cung cấp thông tin và công bố nội dung đăng ký doanh nghiệp; chủ trì phối hợp xây dựng quy chế trao đổi, chia sẻ, kết nối thông tin với các bộ, ngành, UBND cấp tỉnh; hợp tác quốc tế và thực hiện quản lý nhà nước theo thẩm quyền.",
+            "2. Bộ Khoa học và Công nghệ chia sẻ thông tin về tên thương mại, nhãn hiệu, chỉ dẫn địa lý của tổ chức, cá nhân từ Hệ thống quản trị đơn sở hữu công nghiệp và Cơ sở dữ liệu quốc gia về sở hữu công nghiệp.",
+            "3. Bộ Nội vụ có trách nhiệm kết nối, chia sẻ dữ liệu số theo quy định tại khoản 3 Điều 81 Nghị định này.",
+            "4. Các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ: Theo dõi, hướng dẫn, thanh tra, kiểm tra việc chấp hành điều kiện đầu tư kinh doanh và điều kiện tiếp cận thị trường đối với nhà đầu tư nước ngoài; rà soát, công bố trên trang thông tin điện tử danh mục ngành, nghề đầu tư kinh doanh có điều kiện, điều kiện kinh doanh và gửi Bộ Tài chính đăng tải trên Cổng thông tin quốc gia về đăng ký doanh nghiệp; công khai thủ tục hành chính và thông tin về hành vi vi phạm hành chính, xử phạt vi phạm hành chính của doanh nghiệp, hộ kinh doanh.",
+            "5. Ủy ban nhân dân cấp tỉnh: Đôn đốc, chỉ đạo thanh tra, kiểm tra, theo dõi và tổng hợp tình hình quản lý doanh nghiệp, hộ kinh doanh sau đăng ký; ban hành quy chế phối hợp giữa các cơ quan địa phương và quy trình kiểm tra nội dung đăng ký kinh doanh bảo đảm công khai, minh bạch, không chồng chéo, gây phiền hà; chủ trì đào tạo, bồi dưỡng cán bộ; phân bổ đủ nhân lực, kinh phí và nguồn lực cho Cơ quan đăng ký kinh doanh các cấp theo số lượng doanh nghiệp, hộ kinh doanh và vị trí địa lý; tuyên truyền pháp luật và định kỳ tổ chức đối thoại với doanh nghiệp, hộ kinh doanh; quy định mức thu nhập thấp áp dụng trên phạm vi địa phương theo khoản 3 Điều 82 Nghị định này; kết nối, chia sẻ thông tin với Hệ thống thông tin quốc gia về đăng ký doanh nghiệp và Hệ thống thông tin về đăng ký hộ kinh doanh.",
+            "Khoản 6 Điều 23: UBND cấp xã quản lý nhà nước về hộ kinh doanh tại địa phương, kết nối chia sẻ thông tin, chỉ đạo Cơ quan ĐKKD cấp xã và bố trí nhân lực, kinh phí.",
+            "Khoản 7 Điều 23: Bộ, ngành, HĐND, UBND các cấp không được ban hành quy định riêng về ĐKDN/ĐK hộ kinh doanh trái Nghị định này."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nd168-ch3",
+      "title": "Chương III: HỒ SƠ, TRÌNH TỰ, THỦ TỤC ĐĂNG KÝ DOANH NGHIỆP, ĐĂNG KÝ HOẠT ĐỘNG CHI NHÁNH, VĂN PHÒNG ĐẠI DIỆN, ĐỊA ĐIỂM KINH DOANH (Điều 24 – Điều 36)",
+      "source_page": "21-35",
+      "articles": [
+        {
+          "article": "Điều 24. Hồ sơ đăng ký doanh nghiệp tư nhân, công ty hợp danh, công ty TNHH, công ty cổ phần",
+          "page": 21,
+          "clauses": [
+            "1. DNTN, công ty hợp danh, công ty TNHH và công ty cổ phần lập hồ sơ theo các Điều 19–22 Luật Doanh nghiệp (kê khai số định danh cá nhân theo Điều 11 thì được miễn nộp bản sao giấy tờ pháp lý cá nhân).",
+            "2. Đăng ký công ty TNHH một thành viên được miễn nộp danh sách thành viên; nhà đầu tư nước ngoài thành lập tổ chức kinh tế làm dự án đầu tư đặc biệt không cần nộp bản sao GCN ĐK đầu tư nhưng tự chịu trách nhiệm tính hợp pháp khi kê khai."
+          ]
+        },
+        {
+          "article": "Điều 25. Hồ sơ đăng ký doanh nghiệp đối với công ty thành lập do chia, tách, hợp nhất",
+          "page": 22,
+          "clauses": [
+            "1. Chia công ty (TNHH, CTCP theo Điều 198 Luật DN): Nộp bộ hồ sơ tương ứng tại Điều 24 (CTCP không có cổ đông sáng lập thì miễn danh sách CĐSL) kèm nghị quyết/quyết định chia công ty.",
+            "2. Tách công ty (Điều 199 Luật DN): Nộp bộ hồ sơ tương ứng Điều 24 kèm nghị quyết/quyết định tách công ty.",
+            "3. Hợp nhất công ty (Điều 200 Luật DN): Nộp bộ hồ sơ Điều 24 cho loại hình mới kèm hợp đồng hợp nhất và các nghị quyết/quyết định thông qua hợp đồng hợp nhất của các công ty bị hợp nhất."
+          ]
+        },
+        {
+          "article": "Điều 26. Hồ sơ đăng ký doanh nghiệp khi chuyển đổi loại hình doanh nghiệp",
+          "page": 23,
+          "clauses": [
+            "1. Chuyển DNTN thành công ty hợp danh/TNHH/CTCP: Hồ sơ theo Điều 24 kèm cam kết chịu trách nhiệm cá nhân vô hạn của chủ DNTN (hoặc người thừa kế) với khoản nợ chưa thanh toán, thỏa thuận tiếp nhận hợp đồng dở dang, thỏa thuận sử dụng lao động, giấy tờ chuyển nhượng/tặng cho/thừa kế vốn và văn bản chấp thuận của Cơ quan ĐKĐT (nếu có NĐTNN thuộc diện đăng ký góp vốn).",
+            "2. Chuyển TNHH 1TV thành TNHH 2TV+: Hồ sơ TNHH (không cần GCN ĐKĐT) kèm hợp đồng chuyển nhượng/tặng cho/thừa kế phần vốn góp, hợp đồng sáp nhập hoặc nghị quyết huy động vốn + giấy xác nhận đã góp vốn; kèm chấp thuận ĐKĐT nếu có NĐTNN.",
+            "3. Chuyển CTCP hoặc TNHH 2TV+ sang TNHH 1TV (hoặc CTCP sang TNHH 2TV+) do chỉ còn 01 hoặc 02 người góp vốn theo cam kết: Nộp hồ sơ TNHH (miễn GCN ĐKĐT) và văn bản chấp thuận của Cơ quan ĐKĐT (nếu có NĐTNN).",
+            "4. Chuyển đổi khác giữa TNHH 2TV+, CTCP và TNHH 1TV: Nộp hồ sơ TNHH tương ứng kèm hợp đồng chuyển nhượng/tặng cho/thừa kế/sáp nhập/hợp nhất/mua lại cổ phần phần vốn góp và chấp thuận ĐKĐT (nếu có).",
+            "5. Doanh nghiệp có thể đăng ký chuyển đổi loại hình đồng thời với thay đổi nội dung ĐKDN; người có thẩm quyền ký hồ sơ là Chủ tịch HĐTV/Chủ tịch công ty/Chủ tịch HĐQT của công ty sau chuyển đổi."
+          ]
+        },
+        {
+          "article": "Điều 27. Đăng ký thành lập doanh nghiệp chuyển đổi từ hộ kinh doanh",
+          "page": 26,
+          "clauses": [
+            "1. Nộp hồ sơ tại Cơ quan ĐKKD cấp tỉnh nơi đặt trụ sở chính; hồ sơ gồm bản sao Giấy chứng nhận ĐK HKD và giấy tờ Điều 24 tương ứng (miễn GCN ĐKĐT; có văn bản chấp thuận của Cơ quan ĐKĐT nếu có NĐTNN thuộc diện phải làm thủ tục).",
+            "2. Quy trình chấm dứt HKD: Trong 02 ngày làm việc từ ngày cấp GCN ĐKDN, Cơ quan ĐKKD cấp tỉnh gửi thông tin cho Cơ quan ĐKKD cấp xã. Cơ quan ĐKKD cấp xã thông báo Cơ quan thuế và cập nhật trạng thái đang làm thủ tục chấm dứt; khi Cơ quan thuế xác nhận hoàn thành nghĩa vụ thuế, trong 03 ngày làm việc Cơ quan ĐKKD cấp xã chuyển HKD sang trạng thái đã chấm dứt hoạt động.",
+            "3. Hộ kinh doanh chấm dứt hoạt động ngay từ thời điểm doanh nghiệp chuyển đổi được cấp GCN ĐKDN."
+          ]
+        },
+        {
+          "article": "Điều 28. Hồ sơ, trình tự đăng ký doanh nghiệp xã hội",
+          "page": 27,
+          "clauses": [
+            "1. Hồ sơ thành lập DN xã hội ngoài giấy tờ Điều 24 phải kèm Cam kết thực hiện mục tiêu xã hội, môi trường do chủ DNTN / các thành viên hợp danh / thành viên TNHH hoặc cổ đông đồng thuận ký; Cơ quan ĐKKD công khai Cam kết trên Cổng thông tin quốc gia.",
+            "2. Chuyển đổi thành DN xã hội, thay đổi hoặc chấm dứt Cam kết mục tiêu xã hội/môi trường: Doanh nghiệp gửi hồ sơ/thông báo trong thời hạn 05 ngày làm việc kể từ ngày quyết định; Cơ quan ĐKKD cấp tỉnh cập nhật và đăng tải công khai trong 03 ngày làm việc.",
+            "3. Tổ chức lại/giải thể DN xã hội phải xử lý số dư tài sản/tài chính từ nguồn viện trợ, tài trợ; chuyển đổi từ cơ sở bảo trợ xã hội/quỹ xã hội/quỹ từ thiện thì Cơ quan ĐKKD cấp tỉnh gửi thông báo chấm dứt cơ sở cũ trong 02 ngày làm việc sau khi cấp GCN ĐKDN."
+          ]
+        },
+        {
+          "article": "Điều 29. Đăng ký công ty chứng khoán, công ty quản lý quỹ và chi nhánh tổ chức nước ngoài tại Việt Nam",
+          "page": 30,
+          "clauses": [
+            "1. Công ty chứng khoán, công ty quản lý quỹ đầu tư chứng khoán, công ty đầu tư chứng khoán đăng ký thành lập hoặc lập chi nhánh/VPĐD/ĐĐKD nộp hồ sơ tương ứng theo Nghị định này kèm bản sao Giấy phép thành lập và hoạt động hoặc văn bản chấp thuận của Ủy ban Chứng khoán Nhà nước.",
+            "2. Chi nhánh công ty chứng khoán/quản lý quỹ nước ngoài tại Việt Nam thực hiện hồ sơ đăng ký chi nhánh tương tự doanh nghiệp kèm giấy phép hoặc văn bản chấp thuận của Ủy ban Chứng khoán Nhà nước.",
+            "3. Đăng ký phòng giao dịch của công ty chứng khoán thực hiện theo hồ sơ, trình tự, thủ tục đăng ký địa điểm kinh doanh của doanh nghiệp tại Nghị định này, kèm theo bản sao văn bản chấp thuận của Ủy ban Chứng khoán Nhà nước theo pháp luật về chứng khoán.",
+            "4. Khi công ty chứng khoán, công ty quản lý quỹ đầu tư chứng khoán, chi nhánh công ty chứng khoán nước ngoài hoặc chi nhánh công ty quản lý quỹ nước ngoài tại Việt Nam bị thu hồi giấy phép thành lập và hoạt động, Ủy ban Chứng khoán Nhà nước gửi thông báo đến Cơ quan đăng ký kinh doanh cấp tỉnh nơi đặt trụ sở để thu hồi theo khoản 4 Điều 95 Luật Chứng khoán. Trong thời hạn 03 ngày làm việc kể từ ngày nhận được thông báo, Cơ quan đăng ký kinh doanh cấp tỉnh ra quyết định thu hồi Giấy chứng nhận đăng ký doanh nghiệp hoặc Giấy chứng nhận đăng ký hoạt động chi nhánh."
+          ]
+        },
+        {
+          "article": "Điều 30. Hồ sơ, trình tự, thủ tục đăng ký hoạt động chi nhánh, văn phòng đại diện, thông báo lập địa điểm kinh doanh",
+          "page": 31,
+          "clauses": [
+            "1. Trong thời hạn 10 ngày kể từ ngày quyết định thành lập chi nhánh, văn phòng đại diện trong nước, doanh nghiệp gửi hồ sơ đến Cơ quan đăng ký kinh doanh cấp tỉnh nơi đặt đơn vị gồm các giấy tờ theo khoản 2 Điều 45 Luật Doanh nghiệp, trong đó bản sao quyết định thành lập và bản sao biên bản họp (điểm b khoản 2 Điều 45) là của Hội đồng thành viên (công ty TNHH 2 thành viên trở lên, công ty hợp danh), Hội đồng quản trị (công ty cổ phần), hoặc bản sao quyết định của chủ sở hữu công ty (công ty TNHH 1 thành viên). Trường hợp kê khai số định danh cá nhân của người đứng đầu theo khoản 1 Điều 11 Nghị định này thì hồ sơ không bao gồm bản sao giấy tờ pháp lý cá nhân của người đứng đầu.",
+            "2. Thông báo lập địa điểm kinh doanh: (a) Doanh nghiệp có thể lập địa điểm kinh doanh tại địa chỉ khác nơi đặt trụ sở chính hoặc đặt chi nhánh. (b) Trong thời hạn 10 ngày kể từ ngày quyết định lập địa điểm kinh doanh, doanh nghiệp gửi thông báo lập địa điểm kinh doanh đến Cơ quan đăng ký kinh doanh cấp tỉnh nơi đặt địa điểm kinh doanh.",
+            "3. Trong thời hạn 03 ngày làm việc kể từ ngày nhận được hồ sơ hợp lệ, Cơ quan đăng ký kinh doanh cấp tỉnh cấp Giấy chứng nhận đăng ký hoạt động chi nhánh, văn phòng đại diện và cập nhật thông tin địa điểm kinh doanh trong Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp (cấp Giấy chứng nhận đăng ký địa điểm kinh doanh nếu doanh nghiệp có nhu cầu). Nếu hồ sơ chưa hợp lệ, cơ quan này thông báo bằng văn bản nội dung cần sửa đổi, bổ sung.",
+            "4. Việc lập chi nhánh, văn phòng đại diện ở nước ngoài thực hiện theo pháp luật nước đó; trong thời hạn 30 ngày kể từ ngày chính thức lập ở nước ngoài, doanh nghiệp phải thông báo bằng văn bản kèm bản sao giấy chứng nhận đăng ký hoạt động chi nhánh, văn phòng đại diện hoặc giấy tờ tương đương đến Cơ quan đăng ký kinh doanh cấp tỉnh nơi đặt trụ sở chính. Cơ quan này cập nhật thông tin vào Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp trong thời hạn 03 ngày làm việc kể từ ngày nhận thông báo."
+          ]
+        },
+        {
+          "article": "Điều 31. Tiếp nhận, xử lý hồ sơ đăng ký doanh nghiệp trên Hệ thống thông tin quốc gia về đăng ký doanh nghiệp theo phương thức nộp hồ sơ trực tiếp tại Cơ quan đăng ký kinh doanh và đăng ký qua dịch vụ bưu chính",
+          "page": 32,
+          "clauses": [
+            "1. Người nộp hồ sơ nộp tại Cơ quan đăng ký kinh doanh cấp tỉnh nơi doanh nghiệp đặt trụ sở chính; hồ sơ phải được tiếp nhận và giải quyết trên Hệ thống thông tin quốc gia về đăng ký doanh nghiệp.",
+            "2. Hồ sơ được tiếp nhận để nhập thông tin vào Hệ thống thông tin quốc gia về đăng ký doanh nghiệp khi có đủ 4 điều kiện: (a) có đủ giấy tờ theo quy định tại Nghị định này; (b) tên doanh nghiệp đã được điền vào giấy đề nghị đăng ký doanh nghiệp; (c) có số điện thoại của người nộp hồ sơ; (d) đã nộp đủ phí, lệ phí theo quy định.",
+            "3. Sau khi tiếp nhận hồ sơ, Cơ quan đăng ký kinh doanh cấp tỉnh trao giấy tiếp nhận hồ sơ và hẹn trả kết quả cho người nộp hồ sơ.",
+            "4. Cơ quan đăng ký kinh doanh cấp tỉnh nhập đầy đủ, chính xác thông tin trong hồ sơ, số hóa, đặt tên văn bản điện tử tương ứng với tên loại giấy tờ trong hồ sơ bản giấy và đính kèm lên Hệ thống thông tin quốc gia về đăng ký doanh nghiệp.",
+            "5. Các thông tin đăng ký doanh nghiệp trên Hệ thống thông tin quốc gia về đăng ký doanh nghiệp được truyền sang Hệ thống ứng dụng đăng ký thuế để phối hợp, trao đổi thông tin giữa Cơ quan đăng ký kinh doanh cấp tỉnh và Cơ quan thuế.",
+            "6. Khi hồ sơ chưa được chấp thuận trên Hệ thống, người thành lập doanh nghiệp hoặc doanh nghiệp có thể dừng thực hiện thủ tục bằng cách gửi văn bản đề nghị dừng do người có thẩm quyền ký đến Cơ quan đăng ký kinh doanh cấp tỉnh nơi đã nộp hồ sơ. Trong thời hạn 03 ngày làm việc kể từ ngày nhận được văn bản đề nghị, cơ quan này xem xét ra thông báo dừng thủ tục và hủy hồ sơ trên Hệ thống; nếu từ chối thì ra thông báo bằng văn bản nêu rõ lý do."
+          ]
+        },
+        {
+          "article": "Điều 32. Thông báo yêu cầu sửa đổi, bổ sung hồ sơ đăng ký doanh nghiệp",
+          "page": 33,
+          "clauses": [
+            "1. Trường hợp hồ sơ chưa hợp lệ, tên doanh nghiệp yêu cầu đăng ký không đúng quy định hoặc thông tin kê khai không thống nhất, Cơ quan đăng ký kinh doanh cấp tỉnh thông báo bằng văn bản nội dung cần sửa đổi, bổ sung trong thời hạn quy định tại Luật Doanh nghiệp và Nghị định này. Toàn bộ yêu cầu sửa đổi, bổ sung đối với mỗi bộ hồ sơ phải được ghi trong một thông báo.",
+            "2. Nếu quá thời hạn trên mà không được cấp đăng ký doanh nghiệp hoặc không nhận được thông báo yêu cầu sửa đổi, bổ sung, người thành lập doanh nghiệp hoặc doanh nghiệp có quyền khiếu nại, tố cáo theo pháp luật về khiếu nại, tố cáo.",
+            "3. Thời hạn để doanh nghiệp sửa đổi, bổ sung hồ sơ là 60 ngày kể từ ngày Cơ quan đăng ký kinh doanh cấp tỉnh ra thông báo yêu cầu sửa đổi, bổ sung. Sau thời hạn này, nếu doanh nghiệp không nộp hồ sơ sửa đổi, bổ sung thì hồ sơ đăng ký doanh nghiệp không còn giá trị và bị hủy theo quy trình trên Hệ thống thông tin quốc gia về đăng ký doanh nghiệp."
+          ]
+        },
+        {
+          "article": "Điều 33. Cấp Giấy chứng nhận đăng ký doanh nghiệp",
+          "page": 34,
+          "clauses": [
+            "1. Doanh nghiệp được cấp Giấy chứng nhận đăng ký doanh nghiệp khi có đủ các điều kiện theo quy định tại khoản 1 Điều 27 Luật Doanh nghiệp.",
+            "2. Doanh nghiệp có quyền hoạt động kinh doanh kể từ ngày được cấp Giấy chứng nhận đăng ký doanh nghiệp (hoặc kể từ ngày bắt đầu hoạt động đã đăng ký nếu đăng ký sau ngày cấp Giấy chứng nhận), trừ trường hợp kinh doanh ngành, nghề đầu tư kinh doanh có điều kiện.",
+            "3. Khi doanh nghiệp được cấp Giấy chứng nhận đăng ký doanh nghiệp mới thì Giấy chứng nhận đăng ký doanh nghiệp được cấp trước đó không còn hiệu lực."
+          ]
+        },
+        {
+          "article": "Điều 34. Thanh toán lệ phí đăng ký doanh nghiệp",
+          "page": 34,
+          "clauses": [
+            "1. Người nộp hồ sơ đăng ký doanh nghiệp nộp lệ phí đăng ký doanh nghiệp tại thời điểm nộp hồ sơ đăng ký doanh nghiệp.",
+            "2. Lệ phí đăng ký doanh nghiệp không được hoàn trả trong trường hợp doanh nghiệp không được cấp đăng ký doanh nghiệp."
+          ]
+        },
+        {
+          "article": "Điều 35. Tình trạng pháp lý của doanh nghiệp",
+          "page": 34,
+          "clauses": [
+            "1. “Đang hoạt động”: tình trạng pháp lý của doanh nghiệp đã được cấp Giấy chứng nhận đăng ký doanh nghiệp mà không thuộc các tình trạng pháp lý quy định tại các khoản 2, 3, 4, 5, 6 và 7 Điều này.",
+            "2. “Tạm ngừng kinh doanh”: tình trạng pháp lý của doanh nghiệp đang trong thời gian tạm ngừng kinh doanh theo quy định tại Nghị định này.",
+            "3. “Không hoạt động tại địa chỉ đã đăng ký”: doanh nghiệp được Cơ quan thuế lập biên bản xác minh không hoạt động tại địa chỉ đã đăng ký. Việc chuyển và kết thúc tình trạng pháp lý này do Cơ quan thuế quyết định (trừ trường hợp thuộc các khoản 2, 4, 5, 6 và 7 Điều này) và gửi thông tin để Cơ quan đăng ký kinh doanh cấp tỉnh ghi nhận, cập nhật vào Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp.",
+            "4. “Bị thu hồi do cưỡng chế về quản lý thuế”: doanh nghiệp đã bị Cơ quan đăng ký kinh doanh cấp tỉnh ra quyết định thu hồi Giấy chứng nhận đăng ký doanh nghiệp theo đề nghị của Cơ quan quản lý thuế về thực hiện biện pháp cưỡng chế thi hành quyết định hành chính về quản lý thuế.",
+            "5. “Đang làm thủ tục giải thể, bị chia, bị hợp nhất, bị sáp nhập”: doanh nghiệp đã được Cơ quan đăng ký kinh doanh cấp tỉnh ra thông báo đang làm thủ tục giải thể, hoặc doanh nghiệp bị chia, bị hợp nhất, bị sáp nhập và đang làm thủ tục quyết toán, chuyển giao nghĩa vụ thuế với Cơ quan thuế.",
+            "6. “Đang làm thủ tục phá sản”: doanh nghiệp đã có quyết định mở thủ tục phá sản của Tòa án theo pháp luật về phá sản.",
+            "7. “Đã giải thể, phá sản, chấm dứt tồn tại”: doanh nghiệp đã được Cơ quan đăng ký kinh doanh cấp tỉnh ra thông báo về việc giải thể, có quyết định tuyên bố phá sản của Tòa án, hoặc chấm dứt tồn tại do bị chia, bị hợp nhất, bị sáp nhập theo Luật Doanh nghiệp."
+          ]
+        },
+        {
+          "article": "Điều 36. Tình trạng pháp lý của chi nhánh, văn phòng đại diện, địa điểm kinh doanh",
+          "page": 35,
+          "clauses": [
+            "1. “Đang hoạt động”: chi nhánh, văn phòng đại diện, địa điểm kinh doanh đã được cấp Giấy chứng nhận đăng ký hoạt động chi nhánh, văn phòng đại diện hoặc Giấy chứng nhận đăng ký địa điểm kinh doanh mà không thuộc các khoản 2, 3, 4, 5 và 6 Điều này.",
+            "2. “Tạm ngừng kinh doanh, hoạt động”: chi nhánh, địa điểm kinh doanh đang tạm ngừng kinh doanh; văn phòng đại diện đang tạm ngừng hoạt động; hoặc chi nhánh, văn phòng đại diện, địa điểm kinh doanh của doanh nghiệp đang trong thời gian tạm ngừng kinh doanh theo Nghị định này.",
+            "3. “Không hoạt động tại địa chỉ đã đăng ký”: đơn vị được Cơ quan thuế lập biên bản xác minh không hoạt động tại địa chỉ đã đăng ký. Việc chuyển và kết thúc tình trạng này do Cơ quan thuế quyết định (trừ trường hợp thuộc các khoản 2, 4, 5 và 6 Điều này) và gửi thông tin để Cơ quan đăng ký kinh doanh cấp tỉnh ghi nhận, cập nhật vào Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp.",
+            "4. “Bị thu hồi do cưỡng chế về quản lý thuế”: đơn vị thuộc chi nhánh đã bị ra quyết định thu hồi Giấy chứng nhận đăng ký hoạt động chi nhánh, hoặc đơn vị của doanh nghiệp bị ra quyết định thu hồi Giấy chứng nhận đăng ký doanh nghiệp theo đề nghị cưỡng chế thi hành quyết định hành chính về quản lý thuế của Cơ quan quản lý thuế.",
+            "5. “Đang làm thủ tục chấm dứt hoạt động”: đơn vị đã được Cơ quan đăng ký kinh doanh cấp tỉnh ra thông báo đang làm thủ tục chấm dứt hoạt động, hoặc đơn vị của doanh nghiệp đang làm thủ tục phá sản.",
+            "6. “Đã chấm dứt hoạt động”: đơn vị đã được Cơ quan đăng ký kinh doanh cấp tỉnh ra thông báo về việc chấm dứt hoạt động, hoặc đơn vị của doanh nghiệp đã phá sản."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nd168-ch4",
+      "title": "Chương IV: ĐĂNG KÝ DOANH NGHIỆP QUA MẠNG THÔNG TIN ĐIỆN TỬ (Điều 37 – Điều 39)",
+      "source_page": "37-38",
+      "articles": [
+        {
+          "article": "Điều 37. Đăng ký doanh nghiệp qua mạng thông tin điện tử",
+          "page": 37,
+          "clauses": [
+            "1. Đăng ký doanh nghiệp qua mạng thông tin điện tử là việc người thành lập doanh nghiệp hoặc doanh nghiệp sử dụng tài khoản định danh điện tử để thực hiện việc đăng ký doanh nghiệp thông qua Cổng thông tin quốc gia về đăng ký doanh nghiệp.",
+            "2. Cơ quan đăng ký kinh doanh cấp tỉnh tạo điều kiện thuận lợi cho các tổ chức, cá nhân tìm hiểu thông tin và thực hiện đăng ký doanh nghiệp qua mạng thông tin điện tử."
+          ]
+        },
+        {
+          "article": "Điều 38. Hồ sơ đăng ký doanh nghiệp qua mạng thông tin điện tử",
+          "page": 37,
+          "clauses": [
+            "1. Hồ sơ đăng ký doanh nghiệp qua mạng thông tin điện tử gồm các giấy tờ theo Luật Doanh nghiệp và Nghị định này thể hiện dưới dạng văn bản điện tử, có giá trị pháp lý tương đương hồ sơ bằng bản giấy.",
+            "2. Hồ sơ qua mạng thông tin điện tử phải bảo đảm 4 yêu cầu: (a) đầy đủ giấy tờ và nội dung kê khai như bản giấy dưới dạng văn bản điện tử; (b) thông tin kê khai trên Cổng thông tin quốc gia về đăng ký doanh nghiệp đầy đủ, chính xác theo hồ sơ; (c) có thông tin số điện thoại, thư điện tử của người nộp hồ sơ kê khai trên Cổng; (d) được ký số hoặc ký xác thực bởi người có thẩm quyền ký văn bản đề nghị hoặc người được ủy quyền (kèm giấy tờ ủy quyền theo Điều 12 thể hiện dưới dạng văn bản điện tử quy định tại khoản 9 Điều 3 Nghị định này).",
+            "3. Trường hợp hồ sơ được tiếp nhận trên Hệ thống thông tin quốc gia về đăng ký doanh nghiệp sau giờ hành chính hoặc vào ngày nghỉ, ngày lễ, Tết theo quy định thì thời hạn trả kết quả giải quyết thủ tục được tính từ ngày làm việc kế tiếp của ngày hồ sơ được tiếp nhận."
+          ]
+        },
+        {
+          "article": "Điều 39. Trình tự, thủ tục đăng ký doanh nghiệp qua mạng thông tin điện tử",
+          "page": 38,
+          "clauses": [
+            "1. Người nộp hồ sơ sử dụng tài khoản định danh điện tử đăng nhập Cổng thông tin quốc gia về đăng ký doanh nghiệp, kê khai thông tin, tải văn bản điện tử, ký số hoặc ký xác thực hồ sơ và thanh toán phí, lệ phí theo quy trình trên Cổng.",
+            "2. Sau khi hoàn thành gửi hồ sơ, người nộp hồ sơ nhận được giấy tiếp nhận hồ sơ và hẹn trả kết quả điện tử qua tài khoản của người nộp hồ sơ.",
+            "3. Thông tin đăng ký doanh nghiệp trên Hệ thống thông tin quốc gia về đăng ký doanh nghiệp được truyền sang Hệ thống ứng dụng đăng ký thuế để phối hợp, trao đổi thông tin giữa Cơ quan đăng ký kinh doanh cấp tỉnh và Cơ quan thuế.",
+            "4. Nếu hồ sơ đủ điều kiện, Cơ quan đăng ký kinh doanh cấp tỉnh cấp đăng ký doanh nghiệp và thông báo cho doanh nghiệp; nếu chưa đủ điều kiện, gửi thông báo qua mạng thông tin điện tử yêu cầu sửa đổi, bổ sung. Người nộp hồ sơ đăng nhập Hệ thống để nhận phản hồi về kết quả xử lý hồ sơ.",
+            "5. Người thành lập doanh nghiệp hoặc doanh nghiệp thực hiện thủ tục qua mạng thông tin điện tử có thể dừng thực hiện thủ tục đăng ký doanh nghiệp theo quy định tại khoản 6 Điều 31 Nghị định này."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nd168-ch5",
+      "title": "Chương V: HỒ SƠ, TRÌNH TỰ, THỦ TỤC ĐĂNG KÝ THAY ĐỔI, THÔNG BÁO THAY ĐỔI NỘI DUNG ĐĂNG KÝ DOANH NGHIỆP (Điều 40 – Điều 59)",
+      "source_page": "38-59",
+      "articles": [
+        {
+          "article": "Điều 40. Đăng ký thay đổi địa chỉ trụ sở chính của doanh nghiệp",
+          "page": 38,
+          "clauses": [
+            "1. Trường hợp thay đổi địa chỉ trụ sở chính dẫn đến thay đổi Cơ quan thuế quản lý người nộp thuế, doanh nghiệp phải thực hiện các thủ tục chuyển địa điểm với Cơ quan thuế theo pháp luật về thuế trước khi đăng ký thay đổi địa chỉ trụ sở chính với Cơ quan đăng ký kinh doanh cấp tỉnh.",
+            "2. Doanh nghiệp gửi hồ sơ đến Cơ quan đăng ký kinh doanh cấp tỉnh nơi đặt trụ sở mới gồm: (a) Giấy đề nghị đăng ký thay đổi nội dung đăng ký doanh nghiệp; (b) Bản sao hoặc bản chính nghị quyết hoặc quyết định về việc thay đổi địa chỉ trụ sở chính của chủ sở hữu công ty (công ty TNHH 1 thành viên), Hội đồng thành viên (công ty TNHH 2 thành viên trở lên, công ty hợp danh), hoặc Đại hội đồng cổ đông (công ty cổ phần).",
+            "3. Sau khi tiếp nhận hồ sơ, Cơ quan đăng ký kinh doanh cấp tỉnh trao giấy tiếp nhận, hẹn trả kết quả và gửi thông tin chuyển địa chỉ cho Cơ quan thuế. Trong thời hạn 01 ngày làm việc kể từ ngày nhận thông tin, Cơ quan thuế gửi ý kiến về việc hoàn thành thủ tục thuế chuyển địa điểm; trong thời hạn 03 ngày làm việc kể từ ngày nhận hồ sơ, Cơ quan đăng ký kinh doanh cấp tỉnh cấp Giấy chứng nhận đăng ký doanh nghiệp (nếu hợp lệ) hoặc thông báo bằng văn bản nội dung cần sửa đổi, bổ sung (nếu chưa hợp lệ).",
+            "4. Khi thay đổi địa chỉ trụ sở chính, quyền và nghĩa vụ của doanh nghiệp không thay đổi."
+          ]
+        },
+        {
+          "article": "Điều 41. Đăng ký thay đổi tên doanh nghiệp",
+          "page": 39,
+          "clauses": [
+            "1. Doanh nghiệp gửi hồ sơ đến Cơ quan đăng ký kinh doanh cấp tỉnh nơi đặt trụ sở chính gồm: (a) Giấy đề nghị đăng ký thay đổi nội dung đăng ký doanh nghiệp; (b) Bản sao hoặc bản chính nghị quyết hoặc quyết định về việc thay đổi tên doanh nghiệp của chủ sở hữu công ty (công ty TNHH 1 thành viên), Hội đồng thành viên (công ty TNHH 2 thành viên trở lên, công ty hợp danh), hoặc Đại hội đồng cổ đông (công ty cổ phần).",
+            "2. Sau khi tiếp nhận, Cơ quan đăng ký kinh doanh cấp tỉnh trao giấy tiếp nhận hồ sơ và hẹn trả kết quả. Trong thời hạn 03 ngày làm việc kể từ ngày nhận hồ sơ, cơ quan này xem xét tính hợp lệ và cấp Giấy chứng nhận đăng ký doanh nghiệp, hoặc thông báo bằng văn bản nội dung cần sửa đổi, bổ sung nếu chưa hợp lệ.",
+            "3. Việc thay đổi tên doanh nghiệp không làm thay đổi quyền và nghĩa vụ của doanh nghiệp. Doanh nghiệp chịu trách nhiệm đăng ký thay đổi tên chi nhánh, văn phòng đại diện, địa điểm kinh doanh trong thời hạn 10 ngày kể từ ngày được cấp Giấy chứng nhận đăng ký doanh nghiệp."
+          ]
+        },
+        {
+          "article": "Điều 42. Đăng ký thay đổi thành viên hợp danh",
+          "page": 40,
+          "clauses": [
+            "1. Trường hợp chấm dứt tư cách thành viên hợp danh hoặc tiếp nhận thành viên hợp danh mới theo Điều 185 và Điều 186 Luật Doanh nghiệp, công ty hợp danh gửi hồ sơ đến Cơ quan đăng ký kinh doanh cấp tỉnh nơi đặt trụ sở chính gồm: (a) Giấy đề nghị đăng ký thay đổi nội dung đăng ký doanh nghiệp; (b) Danh sách thành viên công ty hợp danh theo Điều 25 Luật Doanh nghiệp (không bao gồm nội dung kê khai về thành viên góp vốn).",
+            "2. Sau khi tiếp nhận, Cơ quan đăng ký kinh doanh cấp tỉnh trao giấy tiếp nhận hồ sơ và hẹn trả kết quả; trong thời hạn 03 ngày làm việc kể từ ngày nhận hồ sơ, xem xét tính hợp lệ và cấp Giấy chứng nhận đăng ký doanh nghiệp, hoặc thông báo bằng văn bản nội dung cần sửa đổi, bổ sung nếu chưa hợp lệ."
+          ]
+        },
+        {
+          "article": "Điều 43. Đăng ký thay đổi người đại diện theo pháp luật của công ty trách nhiệm hữu hạn, công ty cổ phần",
+          "page": 40,
+          "clauses": [
+            "1. Khi thay đổi người đại diện theo pháp luật, công ty gửi hồ sơ đăng ký thay đổi đến Cơ quan đăng ký kinh doanh cấp tỉnh nơi đặt trụ sở chính gồm: (a) Giấy đề nghị đăng ký thay đổi người đại diện theo pháp luật; (b) Bản sao hoặc bản chính nghị quyết hoặc quyết định về việc thay đổi người đại diện theo pháp luật của chủ sở hữu công ty (công ty TNHH 1 thành viên), của Hội đồng thành viên (công ty TNHH 2 thành viên trở lên), hoặc của Đại hội đồng cổ đông (phần tiếp theo của khoản 1 tiếp tục ở trang 41).",
+            "1. (tiếp trang 40) ...của Đại hội đồng cổ đông đối với công ty cổ phần nếu thay đổi người đại diện theo pháp luật làm thay đổi Điều lệ công ty, hoặc của Hội đồng quản trị nếu không làm thay đổi nội dung Điều lệ công ty ngoài thông tin cá nhân và chữ ký của người đại diện theo pháp luật theo Điều 24 Luật Doanh nghiệp.",
+            "2. Người ký giấy đề nghị đăng ký thay đổi người đại diện theo pháp luật gồm: (a) Chủ tịch HĐTV hoặc Chủ tịch công ty (TNHH; nếu người này là NĐDPL thì người ký là Chủ tịch mới được bổ nhiệm/bầu); (b) Chủ tịch HĐQT (CTCP; nếu người này là NĐDPL thì người ký là Chủ tịch HĐQT mới được bầu); (c) Nếu Chủ tịch HĐTV/HĐQT vắng mặt hoặc không thể thực hiện quyền, nghĩa vụ thì người được ủy quyền ký, hoặc người được bầu tạm thời làm Chủ tịch theo khoản 4 Điều 56, khoản 3 Điều 80 và khoản 4 Điều 156 Luật Doanh nghiệp (nếu không có người được ủy quyền hoặc Chủ tịch chết, mất tích, bị tạm giam, phạt tù, xử lý hành chính tại cơ sở cai nghiện/giáo dục bắt buộc, trốn khỏi nơi cư trú, hạn chế/mất năng lực hành vi dân sự, khó khăn nhận thức/làm chủ hành vi, bị Tòa án cấm đảm nhiệm chức vụ/hành nghề/làm công việc nhất định); (d) Với công ty TNHH một thành viên có chủ sở hữu cá nhân rơi vào các trường hợp mất khả năng/hạn chế nêu trên, người ký là người được ủy quyền hoặc người đại diện theo khoản 2 và khoản 5 Điều 78 Luật Doanh nghiệp.",
+            "3. Thay đổi người đại diện theo pháp luật theo khoản 6 Điều 12 Luật Doanh nghiệp: hồ sơ gồm giấy tờ tại khoản 1, trong đó bản sao/bản chính nghị quyết hoặc quyết định của HĐTV được thay bằng bản sao văn bản xác nhận NĐDPL chết, mất tích, bị truy cứu TNHS, bị tạm giam, chấp hành phạt tù, xử lý hành chính tại cơ sở cai nghiện/giáo dục bắt buộc, trốn khỏi nơi cư trú, hạn chế/mất năng lực hành vi dân sự, khó khăn nhận thức/làm chủ hành vi hoặc bị Tòa án cấm đảm nhiệm chức vụ/hành nghề/làm công việc nhất định; thành viên còn lại của công ty có thẩm quyền ký giấy đề nghị.",
+            "4. Trường hợp đăng ký thay đổi người đại diện theo pháp luật đồng thời với đăng ký/thông báo thay đổi, cập nhật, bổ sung hoặc hiệu đính thông tin ĐKDN (trừ đăng ký thay đổi chủ sở hữu công ty TNHH một thành viên), cá nhân quy định tại khoản 2 và khoản 3 có thẩm quyền ký toàn bộ giấy đề nghị, thông báo và văn bản ủy quyền thực hiện thủ tục.",
+            "5. Sau khi tiếp nhận hồ sơ, Cơ quan đăng ký kinh doanh cấp tỉnh trao giấy tiếp nhận và hẹn trả kết quả; trong thời hạn 03 ngày làm việc kể từ ngày nhận hồ sơ, xem xét tính hợp lệ và cấp Giấy chứng nhận đăng ký doanh nghiệp hoặc thông báo bằng văn bản nội dung cần sửa đổi, bổ sung."
+          ]
+        },
+        {
+          "article": "Điều 44. Đăng ký thay đổi vốn điều lệ, phần vốn góp, tỷ lệ phần vốn góp",
+          "page": 42,
+          "clauses": [
+            "1. Công ty TNHH, công ty cổ phần, công ty hợp danh đăng ký thay đổi vốn điều lệ gửi hồ sơ đến Cơ quan đăng ký kinh doanh cấp tỉnh nơi đặt trụ sở chính, gồm: (a) Giấy đề nghị đăng ký thay đổi nội dung ĐKDN; (b) Bản sao/bản chính nghị quyết hoặc quyết định của chủ sở hữu (TNHH 1TV), HĐTV (TNHH 2TV trở lên, công ty hợp danh) hoặc ĐHĐCĐ (CTCP); (c) Bản sao/bản chính biên bản họp HĐTV (với TNHH 2TV trở lên); (d) Bản chính/bản sao giấy tờ chứng minh đã thanh toán phần vốn góp/cổ phần tương ứng mức vốn tăng (nếu tăng vốn); (đ) Bản sao văn bản chấp thuận của Cơ quan đăng ký đầu tư về góp vốn, mua cổ phần/phần vốn góp của NĐT nước ngoài hoặc tổ chức kinh tế có vốn ĐTNN theo Luật Đầu tư (nếu thuộc diện phải thực hiện).",
+            "2. Công ty đăng ký thay đổi phần vốn góp, tỷ lệ phần vốn góp của thành viên TNHH 2TV trở lên hoặc thành viên hợp danh mà không thay đổi thành viên gửi hồ sơ đến Cơ quan ĐKKD cấp tỉnh nơi đặt trụ sở chính, gồm: (a) Giấy đề nghị đăng ký thay đổi nội dung ĐKDN; (b) Danh sách thành viên TNHH 2TV trở lên hoặc danh sách thành viên công ty hợp danh (không gồm kê khai thành viên góp vốn), có chữ ký của thành viên có phần vốn góp thay đổi (không bắt buộc chữ ký thành viên không thay đổi); (c) Hợp đồng chuyển nhượng hoặc giấy tờ chứng minh hoàn tất chuyển nhượng (nếu chuyển nhượng), hoặc hợp đồng tặng cho (nếu tặng cho); (d) Bản sao văn bản chấp thuận của Cơ quan ĐKĐT theo Luật Đầu tư (nếu phải thực hiện).",
+            "3. Trường hợp ĐHĐCĐ thông qua chào bán cổ phần nhiều đợt để tăng vốn điều lệ và giao HĐQT đăng ký tăng vốn sau mỗi đợt, hồ sơ đăng ký tăng vốn gồm: (a) Giấy đề nghị đăng ký thay đổi nội dung ĐKDN; (b) Bản sao/bản chính nghị quyết ĐHĐCĐ nêu rõ số lượng cổ phần chào bán và giao HĐQT đăng ký tăng vốn sau mỗi đợt; (c) Bản sao/bản chính nghị quyết hoặc quyết định của HĐQT về đăng ký tăng vốn sau mỗi đợt bán cổ phần; (d) Bản sao văn bản chấp thuận của Cơ quan ĐKĐT theo Luật Đầu tư (nếu phải thực hiện).",
+            "4. Trường hợp giảm vốn điều lệ, doanh nghiệp phải cam kết bảo đảm thanh toán đủ các khoản nợ và nghĩa vụ tài sản khác sau khi giảm vốn; công ty TNHH 2TV trở lên giảm vốn theo điểm a và điểm b khoản 3 Điều 68 Luật Doanh nghiệp phải kèm theo báo cáo tài chính gần nhất với thời điểm quyết định giảm vốn.",
+            "5. Cơ quan đăng ký kinh doanh cấp tỉnh trao giấy tiếp nhận hồ sơ và hẹn trả kết quả; trong thời hạn 03 ngày làm việc kể từ ngày nhận hồ sơ, xem xét tính hợp lệ để cấp Giấy chứng nhận ĐKDN hoặc thông báo bằng văn bản nội dung cần sửa đổi, bổ sung."
+          ]
+        },
+        {
+          "article": "Điều 45. Đăng ký thay đổi thành viên công ty trách nhiệm hữu hạn hai thành viên trở lên",
+          "page": 44,
+          "clauses": [
+            "1. Thay đổi thành viên do tiếp nhận thành viên mới làm tăng vốn điều lệ hoặc do HĐTV bán phần vốn góp chưa góp theo điểm c khoản 3 Điều 47 Luật Doanh nghiệp: nộp hồ sơ đến Cơ quan ĐKKD cấp tỉnh nơi đặt trụ sở chính gồm: (a) Giấy đề nghị đăng ký thay đổi nội dung ĐKDN; (b) Danh sách thành viên TNHH 2TV trở lên có chữ ký thành viên mới và thành viên có phần vốn góp thay đổi (không bắt buộc thành viên không thay đổi); (c) Bản sao/bản chính nghị quyết hoặc quyết định của HĐTV; (d) Giấy tờ chứng minh việc góp vốn của thành viên mới; (đ) Bản sao giấy tờ pháp lý tổ chức và văn bản cử người đại diện theo ủy quyền nếu thành viên mới là tổ chức (tổ chức nước ngoài phải hợp pháp hóa lãnh sự giấy tờ pháp lý); (e) Bản sao văn bản chấp thuận của Cơ quan ĐKĐT theo Luật Đầu tư (nếu phải thực hiện).",
+            "2. Thay đổi thành viên do chuyển nhượng phần vốn góp: hồ sơ gồm (a) Giấy đề nghị đăng ký thay đổi nội dung ĐKDN; (b) Danh sách thành viên có chữ ký thành viên mới và thành viên có phần vốn góp thay đổi; (c) Hợp đồng chuyển nhượng hoặc giấy tờ chứng minh hoàn tất chuyển nhượng; (d) Bản sao giấy tờ pháp lý tổ chức và văn bản cử người đại diện theo ủy quyền nếu thành viên mới là tổ chức (tổ chức nước ngoài phải hợp pháp hóa lãnh sự); (đ) Bản sao văn bản chấp thuận của Cơ quan ĐKĐT theo Luật Đầu tư (nếu phải thực hiện).",
+            "3. Thay đổi thành viên do thừa kế: hồ sơ gồm (a) Giấy đề nghị đăng ký thay đổi nội dung ĐKDN; (b) Danh sách thành viên có chữ ký thành viên mới và thành viên có phần vốn góp thay đổi; (c) Bản sao văn bản xác nhận quyền thừa kế hợp pháp; (d) Bản sao giấy tờ pháp lý tổ chức và văn bản cử người đại diện theo ủy quyền nếu người thừa kế là tổ chức (tổ chức nước ngoài phải hợp pháp hóa lãnh sự); (đ) Bản sao văn bản chấp thuận của Cơ quan ĐKĐT theo Luật Đầu tư (nếu phải thực hiện).",
+            "4. Thay đổi thành viên do có thành viên chưa góp vốn theo cam kết (điểm a khoản 3 Điều 47 Luật Doanh nghiệp): hồ sơ gồm (a) Giấy đề nghị đăng ký thay đổi nội dung ĐKDN; (b) Danh sách thành viên còn lại (có chữ ký thành viên có phần vốn góp thay đổi, không bắt buộc thành viên không thay đổi); (c) Bản sao/bản chính nghị quyết hoặc quyết định của HĐTV về thay đổi thành viên; (d) Bản sao văn bản chấp thuận của Cơ quan ĐKĐT theo Luật Đầu tư (nếu phải thực hiện).",
+            "5. Thay đổi thành viên do tặng cho phần vốn góp: (a) Nếu người được tặng cho thuộc điểm a khoản 6 Điều 53 Luật Doanh nghiệp thì nộp hồ sơ theo khoản 2 Điều này, thay hợp đồng/giấy tờ chuyển nhượng bằng hợp đồng tặng cho phần vốn góp; (b) Nếu thuộc điểm b khoản 6 Điều 53 Luật Doanh nghiệp thì nộp hồ sơ theo khoản 1 Điều này, thay giấy tờ chứng minh góp vốn của thành viên mới bằng hợp đồng tặng cho phần vốn góp.",
+            "6. Thay đổi thành viên do sử dụng phần vốn góp để trả nợ: (a) Nếu người nhận thanh toán được HĐTV chấp thuận làm thành viên (điểm a khoản 7 Điều 53 Luật Doanh nghiệp) thì nộp hồ sơ theo khoản 1 Điều này, thay giấy tờ chứng minh góp vốn bằng bản sao/bản chính văn bản thỏa thuận sử dụng phần vốn góp để trả nợ; (b) Nếu người nhận thanh toán chào bán, chuyển nhượng cho người khác (điểm b khoản 7 Điều 53 Luật Doanh nghiệp) thì nộp hồ sơ theo khoản 2 Điều này kèm bản sao/bản chính văn bản thỏa thuận sử dụng phần vốn góp để trả nợ.",
+            "7. Thay đổi thành viên do công ty mua lại phần vốn góp của thành viên (Điều 51 Luật Doanh nghiệp): hồ sơ gồm (a) Giấy đề nghị đăng ký thay đổi nội dung ĐKDN; (b) Danh sách thành viên có chữ ký thành viên có phần vốn góp thay đổi; (c) Bản sao/bản chính hợp đồng mua lại phần vốn góp; (d) Bản sao văn bản chấp thuận của Cơ quan ĐKĐT theo Luật Đầu tư (nếu phải thực hiện).",
+            "8. Thay đổi thành viên do công ty có thành viên là tổ chức chia, tách, sáp nhập, hợp nhất: hồ sơ gồm (a) Các giấy tờ tại khoản 1 Điều này và giấy tờ tương ứng theo trường hợp: (b) Chia công ty: điểm b khoản 1 Điều 25; (c) Tách công ty: điểm b khoản 2 Điều 25; (d) Sáp nhập công ty: điểm a khoản 2 Điều 55; (đ) Hợp nhất công ty: điểm b khoản 3 Điều 25 Nghị định này; nghị quyết/quyết định chia, tách hoặc hợp đồng hợp nhất, sáp nhập phải thể hiện nội dung chuyển giao phần vốn góp sang thành viên mới.",
+            "9. Cơ quan đăng ký kinh doanh cấp tỉnh trao giấy tiếp nhận hồ sơ và hẹn trả kết quả; trong thời hạn 03 ngày làm việc kể từ ngày nhận hồ sơ, xem xét tính hợp lệ để cấp Giấy chứng nhận ĐKDN hoặc thông báo bằng văn bản nội dung cần sửa đổi, bổ sung."
+          ]
+        },
+        {
+          "article": "Điều 46. Đăng ký thay đổi chủ sở hữu công ty trách nhiệm hữu hạn một thành viên",
+          "page": 48,
+          "clauses": [
+            "1. Chủ sở hữu chuyển nhượng toàn bộ vốn điều lệ cho một cá nhân hoặc một tổ chức: bên nhận chuyển nhượng nộp hồ sơ đến Cơ quan ĐKKD cấp tỉnh nơi đặt trụ sở chính gồm: (a) Giấy đề nghị đăng ký thay đổi chủ sở hữu công ty TNHH 1TV do chủ sở hữu cũ và chủ sở hữu mới (cá nhân hoặc NĐDPL của tổ chức) cùng ký; (b) Bản sao giấy tờ pháp lý tổ chức và văn bản cử người đại diện theo ủy quyền nếu bên nhận là tổ chức (tổ chức nước ngoài phải hợp pháp hóa lãnh sự); (c) Hợp đồng chuyển nhượng hoặc giấy tờ chứng minh hoàn tất chuyển nhượng; (d) Bản sao văn bản chấp thuận của Cơ quan ĐKĐT theo Luật Đầu tư (nếu phải thực hiện).",
+            "2. Thay đổi chủ sở hữu theo quyết định của cơ quan có thẩm quyền về sắp xếp, đổi mới doanh nghiệp nhà nước: hồ sơ thực hiện theo khoản 1 Điều này, trong đó hợp đồng/giấy tờ hoàn tất chuyển nhượng được thay bằng quyết định của cơ quan có thẩm quyền về thay đổi chủ sở hữu công ty.",
+            "3. Thay đổi chủ sở hữu do thừa kế: người thừa kế nộp hồ sơ đến Cơ quan ĐKKD cấp tỉnh nơi đặt trụ sở chính gồm: (a) Giấy đề nghị do chủ sở hữu cá nhân mới hoặc NĐDPL của chủ sở hữu tổ chức mới ký; (b) Bản sao giấy tờ pháp lý tổ chức và văn bản cử người đại diện theo ủy quyền nếu người thừa kế là tổ chức (tổ chức nước ngoài phải hợp pháp hóa lãnh sự); (c) Bản sao văn bản xác nhận quyền thừa kế hợp pháp; (d) Bản sao văn bản chấp thuận của Cơ quan ĐKĐT theo Luật Đầu tư (nếu phải thực hiện).",
+            "4. Thay đổi chủ sở hữu thông qua hợp đồng tặng cho: hồ sơ gồm các giấy tờ theo khoản 1 Điều này, thay hợp đồng/giấy tờ hoàn tất chuyển nhượng bằng hợp đồng tặng cho phần vốn góp.",
+            "5. Thay đổi chủ sở hữu do chủ sở hữu là tổ chức chia, tách, sáp nhập, hợp nhất công ty: hồ sơ thực hiện theo khoản 1 Điều này, thay hợp đồng/giấy tờ hoàn tất chuyển nhượng phần vốn góp bằng giấy tờ tại: (a) Chia công ty: điểm b khoản 1 Điều 25; (b) Tách công ty: điểm b khoản 2 Điều 25; (c) Sáp nhập công ty: điểm a khoản 2 Điều 55; (d) Hợp nhất công ty: điểm b khoản 3 Điều 25 Nghị định này.",
+            "6. Đăng ký thay đổi chủ sở hữu đồng thời đăng ký thay đổi NĐDPL hoặc đăng ký/thông báo thay đổi, cập nhật, bổ sung, hiệu đính thông tin ĐKDN khác: (a) Người có thẩm quyền ký giấy đề nghị thay đổi chủ sở hữu thực hiện theo điểm a khoản 1 (hoặc điểm a khoản 3 nếu chủ sở hữu cá nhân chết); (b) Người có thẩm quyền ký văn bản ủy quyền thực hiện thủ tục ĐKDN và các giấy đề nghị/thông báo thay đổi nội dung khác là chủ sở hữu mới (cá nhân) hoặc NĐDPL của chủ sở hữu mới (tổ chức).",
+            "7. Cơ quan đăng ký kinh doanh cấp tỉnh trao giấy tiếp nhận hồ sơ và hẹn trả kết quả; trong thời hạn 03 ngày làm việc kể từ ngày nhận hồ sơ, xem xét tính hợp lệ để cấp Giấy chứng nhận ĐKDN hoặc thông báo bằng văn bản nội dung cần sửa đổi, bổ sung."
+          ]
+        },
+        {
+          "article": "Điều 47. Đăng ký thay đổi chủ doanh nghiệp tư nhân trong trường hợp bán, tặng cho doanh nghiệp, chủ doanh nghiệp chết",
+          "page": 50,
+          "clauses": [
+            "1. (phần đầu tại trang 50, tiếp sang trang 51) Trường hợp chủ doanh nghiệp tư nhân bán, tặng cho doanh nghiệp hoặc chủ doanh nghiệp tư nhân chết thì người mua, người được tặng cho, người thừa kế nộp hồ sơ đăng ký thay đổi chủ doanh nghiệp tư nhân đến Cơ quan đăng ký kinh doanh cấp tỉnh nơi doanh nghiệp đặt trụ sở chính, gồm: (a) Giấy đề nghị đăng ký thay đổi chủ doanh nghiệp tư nhân; ...",
+            "1.b) (tiếp - Điều 47) Hợp đồng mua bán hoặc biên bản thanh lý hợp đồng mua bán (trường hợp bán doanh nghiệp tư nhân); hợp đồng tặng cho (trường hợp tặng cho doanh nghiệp tư nhân); bản sao văn bản xác nhận quyền thừa kế hợp pháp của người thừa kế (trường hợp thừa kế).",
+            "2. (Điều 47) Sau khi tiếp nhận hồ sơ đăng ký doanh nghiệp, Cơ quan đăng ký kinh doanh (ĐKKD) cấp tỉnh trao giấy tiếp nhận hồ sơ và hẹn trả kết quả; trong thời hạn 03 ngày làm việc kể từ ngày nhận hồ sơ, xem xét tính hợp lệ và cấp Giấy chứng nhận đăng ký doanh nghiệp (ĐKDN) hoặc thông báo bằng văn bản nội dung cần sửa đổi, bổ sung nếu hồ sơ chưa hợp lệ."
+          ]
+        },
+        {
+          "article": "Điều 48. Đăng ký thay đổi vốn đầu tư của chủ doanh nghiệp tư nhân",
+          "page": 51,
+          "clauses": [
+            "1. Khi tăng, giảm vốn đầu tư đã đăng ký, chủ doanh nghiệp tư nhân phải gửi giấy đề nghị đăng ký thay đổi vốn đầu tư đến Cơ quan ĐKKD cấp tỉnh nơi doanh nghiệp đặt trụ sở chính.",
+            "2. Cơ quan ĐKKD cấp tỉnh trao giấy tiếp nhận hồ sơ và hẹn trả kết quả; trong thời hạn 01 ngày làm việc kể từ ngày nhận hồ sơ, xem xét tính hợp lệ và cấp Giấy chứng nhận ĐKDN theo quy định, hoặc thông báo bằng văn bản nội dung cần sửa đổi, bổ sung nếu hồ sơ chưa hợp lệ."
+          ]
+        },
+        {
+          "article": "Điều 49. Thông báo thay đổi ngành, nghề kinh doanh",
+          "page": 51,
+          "clauses": [
+            "1. Khi thay đổi ngành, nghề kinh doanh, doanh nghiệp gửi hồ sơ thông báo đến Cơ quan ĐKKD cấp tỉnh nơi đặt trụ sở chính gồm: (a) Thông báo thay đổi nội dung ĐKDN; (b) Bản sao hoặc bản chính nghị quyết hoặc quyết định về việc thay đổi ngành, nghề kinh doanh của chủ sở hữu công ty (TNHH một thành viên), Hội đồng thành viên (TNHH hai thành viên trở lên, công ty hợp danh), hoặc Đại hội đồng cổ đông (công ty cổ phần).",
+            "2. Cơ quan ĐKKD cấp tỉnh trao giấy tiếp nhận hồ sơ và hẹn trả kết quả; trong thời hạn 03 ngày làm việc kể từ ngày tiếp nhận hồ sơ, xem xét tính hợp lệ của hồ sơ và điều kiện tiếp cận thị trường đối với ngành, nghề hạn chế tiếp cận thị trường với nhà đầu tư nước ngoài theo pháp luật đầu tư, cập nhật vào Cơ sở dữ liệu (CSDL) quốc gia về ĐKDN (hoặc thông báo bằng văn bản nội dung cần sửa đổi, bổ sung nếu chưa hợp lệ). Nếu doanh nghiệp có nhu cầu, cấp Giấy xác nhận về việc thay đổi nội dung ĐKDN."
+          ]
+        },
+        {
+          "article": "Điều 50. Thông báo thay đổi thông tin cổ đông sáng lập của công ty cổ phần không phải là công ty niêm yết và công ty đăng ký giao dịch chứng khoán",
+          "page": 52,
+          "clauses": [
+            "1. Cổ đông sáng lập theo khoản 4 Điều 4 Luật Doanh nghiệp là cổ đông sở hữu ít nhất 01 cổ phần phổ thông và ký tên trong Danh sách cổ đông sáng lập nộp cho Cơ quan ĐKKD cấp tỉnh tại thời điểm đăng ký thành lập doanh nghiệp.",
+            "2. Việc thông báo thay đổi thông tin cổ đông sáng lập chỉ thực hiện khi cổ đông sáng lập chưa thanh toán hoặc chỉ thanh toán một phần số cổ phần đã đăng ký mua theo Điều 113 Luật Doanh nghiệp. Doanh nghiệp phải thông báo trong thời hạn 30 ngày kể từ ngày kết thúc thời hạn phải thanh toán đủ số cổ phần đã đăng ký mua.",
+            "3. Hồ sơ thông báo gửi đến Cơ quan ĐKKD cấp tỉnh nơi đặt trụ sở chính gồm: (a) Thông báo thay đổi nội dung ĐKDN; (b) Danh sách cổ đông sáng lập công ty cổ phần, trong đó không bao gồm thông tin về cổ đông sáng lập chưa thanh toán số cổ phần đã đăng ký mua.",
+            "4. Cơ quan ĐKKD cấp tỉnh trao giấy tiếp nhận hồ sơ và hẹn trả kết quả; trong thời hạn 03 ngày làm việc kể từ ngày tiếp nhận hồ sơ, xem xét tính hợp lệ và cập nhật thông tin cổ đông sáng lập trong CSDL quốc gia về ĐKDN (hoặc thông báo bằng văn bản nội dung cần sửa đổi, bổ sung nếu chưa hợp lệ). Nếu doanh nghiệp có nhu cầu, cấp Giấy xác nhận về việc thay đổi nội dung ĐKDN."
+          ]
+        },
+        {
+          "article": "Điều 51. Thông báo thay đổi cổ đông là nhà đầu tư nước ngoài của công ty cổ phần không phải là công ty niêm yết và công ty đăng ký giao dịch chứng khoán",
+          "page": 53,
+          "clauses": [
+            "1. Khi công ty cổ phần không phải công ty niêm yết và công ty đăng ký giao dịch chứng khoán thay đổi cổ đông là nhà đầu tư nước ngoài theo khoản 3 Điều 31 Luật Doanh nghiệp, doanh nghiệp nộp hồ sơ đến Cơ quan ĐKKD cấp tỉnh nơi đặt trụ sở chính gồm: (a) Thông báo thay đổi nội dung ĐKDN; (b) Danh sách cổ đông là nhà đầu tư nước ngoài sau khi đã thay đổi (có chữ ký của cổ đông có giá trị cổ phần thay đổi, không bắt buộc chữ ký của cổ đông có giá trị cổ phần không thay đổi); (c) Hợp đồng chuyển nhượng cổ phần hoặc giấy tờ chứng minh hoàn tất chuyển nhượng, hoặc giấy tờ chứng minh góp vốn nếu mua cổ phần chào bán riêng lẻ; (d) Bản sao giấy tờ pháp lý của tổ chức (hợp pháp hóa lãnh sự nếu là tổ chức nước ngoài) và bản sao văn bản cử người đại diện theo ủy quyền nếu cổ đông mới là tổ chức; (đ) Bản sao văn bản chấp thuận của Cơ quan đăng ký đầu tư về góp vốn, mua cổ phần, mua phần vốn góp của nhà đầu tư nước ngoài, tổ chức kinh tế có vốn đầu tư nước ngoài nếu thuộc diện phải đăng ký theo Luật Đầu tư.",
+            "2. Cơ quan ĐKKD cấp tỉnh trao giấy tiếp nhận hồ sơ và hẹn trả kết quả; trong thời hạn 03 ngày làm việc kể từ ngày tiếp nhận hồ sơ, xem xét tính hợp lệ và cập nhật thông tin về cổ đông là nhà đầu tư nước ngoài trong CSDL quốc gia về ĐKDN (hoặc thông báo bằng văn bản nội dung cần sửa đổi, bổ sung nếu chưa hợp lệ). Nếu doanh nghiệp có nhu cầu, cấp Giấy xác nhận về việc thay đổi nội dung ĐKDN."
+          ]
+        },
+        {
+          "article": "Điều 52. Thông báo thay đổi thông tin về chủ sở hữu hưởng lợi của doanh nghiệp và thông báo thông tin để xác định chủ sở hữu hưởng lợi",
+          "page": 54,
+          "clauses": [
+            "1. Trong thời hạn 10 ngày kể từ ngày có thay đổi thông tin về chủ sở hữu hưởng lợi hoặc tỷ lệ sở hữu đã kê khai theo khoản 1, khoản 2 Điều 18 Nghị định này, doanh nghiệp thông báo với Cơ quan ĐKKD cấp tỉnh (gồm: Thông báo thay đổi nội dung ĐKDN và Danh sách chủ sở hữu hưởng lợi). Cơ quan ĐKKD cấp tỉnh trao giấy tiếp nhận, hẹn trả kết quả và cập nhật dữ liệu vào Hệ thống thông tin quốc gia về ĐKDN trong thời hạn 01 ngày làm việc kể từ ngày nhận hồ sơ hợp lệ; cấp Giấy xác nhận thay đổi nội dung ĐKDN nếu có nhu cầu.",
+            "2. Trong thời hạn 10 ngày kể từ ngày có thay đổi cổ đông hoặc thông tin về cổ đông quy định tại khoản 3 Điều 18 Nghị định này, công ty cổ phần (trừ công ty niêm yết và công ty đăng ký giao dịch chứng khoán) thông báo với Cơ quan ĐKKD cấp tỉnh (gồm: Thông báo thay đổi nội dung ĐKDN và Danh sách để xác định chủ sở hữu hưởng lợi). Cơ quan ĐKKD cấp tỉnh cập nhật vào CSDL quốc gia về ĐKDN trong thời hạn 01 ngày làm việc kể từ ngày nhận hồ sơ."
+          ]
+        },
+        {
+          "article": "Điều 53. Thông báo thay đổi nội dung đăng ký thuế",
+          "page": 54,
+          "clauses": [
+            "1. Trường hợp doanh nghiệp thay đổi nội dung đăng ký thuế mà không thay đổi nội dung đăng ký kinh doanh, doanh nghiệp gửi thông báo thay đổi nội dung ĐKDN đến Cơ quan ĐKKD cấp tỉnh nơi đặt trụ sở chính.",
+            "2. Cơ quan ĐKKD cấp tỉnh trao giấy tiếp nhận hồ sơ và hẹn trả kết quả; trong thời hạn 03 ngày làm việc kể từ ngày tiếp nhận hồ sơ, xem xét tính hợp lệ, nhập dữ liệu vào Hệ thống thông tin quốc gia về ĐKDN và truyền thông tin sang Hệ thống thông tin đăng ký thuế (hoặc thông báo bằng văn bản nội dung cần sửa đổi, bổ sung nếu chưa hợp lệ). Nếu doanh nghiệp có nhu cầu, cấp Giấy xác nhận về việc thay đổi nội dung ĐKDN."
+          ]
+        },
+        {
+          "article": "Điều 54. Thông báo thay đổi thông tin cổ đông là nhà đầu tư nước ngoài, thông báo cho thuê doanh nghiệp tư nhân, thông báo thay đổi người đại diện theo ủy quyền của chủ sở hữu, thành viên công ty trách nhiệm hữu hạn là tổ chức, cổ đông là tổ chức nước ngoài",
+          "page": 55,
+          "clauses": [
+            "1. Trong thời hạn 03 ngày làm việc sau khi có thông tin hoặc thay đổi các thông tin (họ tên, quốc tịch, số hộ chiếu, địa chỉ liên lạc, số cổ phần và loại cổ phần của cổ đông cá nhân nước ngoài; tên, mã số doanh nghiệp, địa chỉ trụ sở chính, số cổ phần, loại cổ phần của cổ đông tổ chức nước ngoài và thông tin người đại diện theo ủy quyền), công ty cổ phần không phải công ty niêm yết và công ty đăng ký giao dịch chứng khoán gửi thông báo bổ sung, cập nhật đến Cơ quan ĐKKD cấp tỉnh nơi đặt trụ sở chính theo khoản 3 Điều 176 Luật Doanh nghiệp 2020 (sửa đổi, bổ sung năm 2025).",
+            "2. Trong thời hạn 03 ngày làm việc kể từ ngày hợp đồng cho thuê toàn bộ doanh nghiệp tư nhân có hiệu lực, chủ doanh nghiệp tư nhân phải gửi thông báo cho thuê kèm bản sao hợp đồng cho thuê có công chứng đến Cơ quan ĐKKD cấp tỉnh nơi đặt trụ sở chính theo Điều 191 Luật Doanh nghiệp.",
+            "3. Trong thời hạn 10 ngày kể từ ngày có thay đổi người đại diện theo ủy quyền hoặc thông tin về người đại diện theo ủy quyền của chủ sở hữu, thành viên công ty TNHH là tổ chức, công ty gửi thông báo thay đổi nội dung ĐKDN và danh sách người đại diện theo ủy quyền đến Cơ quan ĐKKD cấp tỉnh nơi đặt trụ sở chính.",
+            "4. Sau khi tiếp nhận hồ sơ theo các khoản 1, 2 và 3 Điều này, Cơ quan ĐKKD cấp tỉnh trao giấy tiếp nhận và hẹn trả kết quả; trong thời hạn 03 ngày làm việc kể từ ngày nhận hồ sơ, xem xét tính hợp lệ và cập nhật vào CSDL quốc gia về ĐKDN (hoặc thông báo bằng văn bản nội dung cần sửa đổi, bổ sung nếu chưa hợp lệ). Nếu doanh nghiệp có nhu cầu, cấp Giấy xác nhận về việc thay đổi nội dung ĐKDN."
+          ]
+        },
+        {
+          "article": "Điều 55. Đăng ký thay đổi nội dung đăng ký doanh nghiệp đối với công ty bị tách, công ty nhận sáp nhập",
+          "page": 56,
+          "clauses": [
+            "1. Trường hợp tách công ty TNHH, công ty cổ phần mà công ty bị tách thay đổi vốn điều lệ, số lượng thành viên, cổ đông là nhà đầu tư nước ngoài giảm xuống tương ứng với phần vốn góp, cổ phần được tách, hồ sơ đăng ký thay đổi của công ty bị tách phải có các giấy tờ tương ứng tại Chương này và các giấy tờ tại điểm b khoản 2 Điều 25 Nghị định này.",
+            "2. Trường hợp sáp nhập một hoặc một số công ty vào công ty khác, hồ sơ đăng ký thay đổi của công ty nhận sáp nhập gồm các giấy tờ tương ứng tại Chương này và: (a) Hợp đồng sáp nhập theo Điều 201 Luật Doanh nghiệp; (b) Bản sao hoặc bản chính nghị quyết hoặc quyết định thông qua hợp đồng sáp nhập của công ty nhận sáp nhập (chủ sở hữu công ty TNHH 1TV; Hội đồng thành viên công ty TNHH 2TV trở lên, công ty hợp danh; Đại hội đồng cổ đông công ty cổ phần); (c) Bản sao hoặc bản chính nghị quyết hoặc quyết định thông qua hợp đồng sáp nhập của công ty bị sáp nhập.",
+            "3. Cơ quan ĐKKD cấp tỉnh trao giấy tiếp nhận hồ sơ và hẹn trả kết quả; trong thời hạn 03 ngày làm việc kể từ ngày nhận hồ sơ, xem xét tính hợp lệ và cấp Giấy chứng nhận ĐKDN, Giấy xác nhận về việc thay đổi nội dung ĐKDN (hoặc thông báo bằng văn bản nội dung cần sửa đổi, bổ sung nếu chưa hợp lệ)."
+          ]
+        },
+        {
+          "article": "Điều 56. Đăng ký thay đổi nội dung đăng ký hoạt động chi nhánh, văn phòng đại diện, địa điểm kinh doanh",
+          "page": 56,
+          "clauses": [
+            "1. Khi thay đổi nội dung đăng ký hoạt động chi nhánh, văn phòng đại diện, địa điểm kinh doanh, doanh nghiệp đăng ký thay đổi với Cơ quan ĐKKD cấp tỉnh nơi đặt chi nhánh, văn phòng đại diện, địa điểm kinh doanh trong thời hạn 10 ngày kể từ ngày có thay đổi.",
+            "2. Trường hợp thay đổi địa chỉ chi nhánh, văn phòng đại diện, địa điểm kinh doanh, doanh nghiệp gửi hồ sơ đăng ký thay đổi đến Cơ quan ĐKKD cấp tỉnh nơi chi nhánh, văn phòng đại diện, địa điểm kinh doanh dự định chuyển đến.",
+            "3. Nếu thay đổi địa chỉ chi nhánh, văn phòng đại diện dẫn đến thay đổi Cơ quan thuế quản lý người nộp thuế, doanh nghiệp phải thực hiện các thủ tục với Cơ quan thuế về chuyển địa điểm theo pháp luật thuế trước khi đăng ký thay đổi địa chỉ với Cơ quan ĐKKD cấp tỉnh.",
+            "4. Hồ sơ đăng ký thay đổi gồm giấy đề nghị đăng ký thay đổi nội dung đăng ký hoạt động chi nhánh, văn phòng đại diện, địa điểm kinh doanh.",
+            "5. Cơ quan ĐKKD cấp tỉnh trao giấy tiếp nhận hồ sơ và hẹn trả kết quả; trong thời hạn 03 ngày làm việc kể từ ngày nhận hồ sơ, xem xét tính hợp lệ và cấp Giấy chứng nhận đăng ký hoạt động chi nhánh, văn phòng đại diện, Giấy chứng nhận đăng ký địa điểm kinh doanh hoặc Giấy xác nhận thay đổi nếu doanh nghiệp có nhu cầu (hoặc thông báo bằng văn bản nội dung cần sửa đổi, bổ sung và nêu rõ lý do nếu chưa hợp lệ).",
+            "6. Sau khi công ty TNHH chuyển đổi thành công ty cổ phần và ngược lại, doanh nghiệp tư nhân chuyển đổi thành công ty TNHH, công ty cổ phần, công ty hợp danh thì các chi nhánh, văn phòng đại diện, địa điểm kinh doanh của các doanh nghiệp này thực hiện đăng ký thay đổi nội dung đăng ký hoạt động theo Điều này."
+          ]
+        },
+        {
+          "article": "Điều 57. Thông báo cập nhật, bổ sung thông tin trong hồ sơ đăng ký doanh nghiệp",
+          "page": 57,
+          "clauses": [
+            "1. Khi cập nhật, bổ sung thông tin về chức danh, thông tin cá nhân của người đại diện theo pháp luật và các thông tin khác trong hồ sơ ĐKDN không thuộc các trường hợp từ Điều 40 đến Điều 55 Nghị định này, doanh nghiệp gửi thông báo đến Cơ quan ĐKKD cấp tỉnh nơi đặt trụ sở chính. Cơ quan ĐKKD cấp tỉnh trao giấy tiếp nhận, hẹn trả kết quả; trong thời hạn 01 ngày làm việc kể từ ngày nhận hồ sơ, xem xét tính hợp lệ và cập nhật vào CSDL quốc gia về ĐKDN (hoặc thông báo bằng văn bản nội dung cần sửa đổi, bổ sung nếu chưa hợp lệ); nếu cập nhật, bổ sung các thông tin trên Giấy chứng nhận ĐKDN thì cấp Giấy mới.",
+            "2. Trường hợp thay đổi địa giới hành chính làm thay đổi địa chỉ trụ sở chính, chi nhánh, văn phòng đại diện, địa điểm kinh doanh, doanh nghiệp không bắt buộc phải làm thủ tục đăng ký thay đổi địa chỉ. Doanh nghiệp gửi thông báo đề nghị bổ sung, cập nhật thông tin đến Cơ quan ĐKKD cấp tỉnh để được xem xét cấp Giấy chứng nhận ĐKDN, Giấy chứng nhận đăng ký hoạt động chi nhánh, văn phòng đại diện, địa điểm kinh doanh đã cập nhật địa chỉ khi có nhu cầu hoặc khi đăng ký thay đổi, thông báo thay đổi nội dung ĐKDN.",
+            "3. Doanh nghiệp không phải trả lệ phí ĐKDN và phí công bố nội dung ĐKDN khi cập nhật, bổ sung: (a) Số điện thoại, số fax, thư điện tử, website; (b) Địa chỉ trụ sở chính, chi nhánh, văn phòng đại diện, địa điểm kinh doanh do thay đổi địa giới hành chính; (c) Thông tin trong hồ sơ ĐKDN không làm thay đổi nội dung các Giấy chứng nhận nêu trên và không thuộc các trường hợp thông báo thay đổi từ Điều 49 đến Điều 54 Nghị định này."
+          ]
+        },
+        {
+          "article": "Điều 58. Hồ sơ đăng ký doanh nghiệp trong trường hợp doanh nghiệp thông qua nghị quyết hoặc quyết định theo hình thức lấy ý kiến bằng văn bản",
+          "page": 58,
+          "clauses": [
+            "1. Trường hợp Hội đồng thành viên công ty TNHH hoặc Đại hội đồng cổ đông, Hội đồng quản trị công ty cổ phần thông qua nghị quyết hoặc quyết định theo hình thức lấy ý kiến bằng văn bản theo Luật Doanh nghiệp, bản sao hoặc bản chính biên bản họp trong hồ sơ ĐKDN quy định tại Nghị định này được thay thế bằng bản sao hoặc bản chính báo cáo kết quả kiểm phiếu của Hội đồng thành viên (đối với công ty TNHH) hoặc biên bản kiểm phiếu của Hội đồng quản trị, Đại hội đồng cổ đông (đối với công ty cổ phần)."
+          ]
+        },
+        {
+          "article": "Điều 59. Các trường hợp Cơ quan đăng ký kinh doanh cấp tỉnh từ chối cấp đăng ký doanh nghiệp",
+          "page": 59,
+          "clauses": [
+            "1. Cơ quan ĐKKD cấp tỉnh từ chối cấp ĐKDN nếu doanh nghiệp thuộc một trong các trường hợp: (a) Đã bị Cơ quan ĐKKD cấp tỉnh ra thông báo vi phạm thuộc trường hợp thu hồi hoặc đã bị ra quyết định thu hồi Giấy chứng nhận ĐKDN; (b) Đang trong quá trình giải thể theo quyết định của doanh nghiệp; (c) Đang trong tình trạng pháp lý \"Không hoạt động tại địa chỉ đã đăng ký\".",
+            "2. Cơ quan ĐKKD cấp tỉnh tiếp tục giải quyết thủ tục ĐKDN đối với các trường hợp tại khoản 1 khi: (a) Doanh nghiệp đã khắc phục vi phạm theo yêu cầu trong thông báo vi phạm và được Cơ quan ĐKKD cấp tỉnh chấp thuận hoặc đã được khôi phục Giấy chứng nhận ĐKDN sau khi bị ra quyết định thu hồi; (b) Doanh nghiệp phải đăng ký thay đổi nội dung ĐKDN để phục vụ việc giải thể (hồ sơ kèm văn bản giải trình lý do và được Cơ quan ĐKKD cấp tỉnh chấp thuận); (c) Doanh nghiệp không còn trong tình trạng pháp lý \"Không hoạt động tại địa chỉ đã đăng ký\".",
+            "3. Trường hợp Tòa án; Cơ quan thi hành án; Cơ quan điều tra, Thủ trưởng, Phó Thủ trưởng Cơ quan điều tra, Điều tra viên theo Bộ luật Tố tụng hình sự yêu cầu bằng văn bản về việc doanh nghiệp không được thực hiện một hoặc một số thủ tục ĐKDN thì Cơ quan ĐKKD cấp tỉnh từ chối cấp ĐKDN đối với thủ tục đó cho đến khi có ý kiến chấp thuận bằng văn bản của các tổ chức, cá nhân nêu trên cho phép tiếp tục thực hiện."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nd168-ch6",
+      "title": "Chương VI: HỒ SƠ, TRÌNH TỰ, THỦ TỤC THÔNG BÁO TẠM NGỪNG KINH DOANH, CẤP LẠI GIẤY CHỨNG NHẬN ĐĂNG KÝ DOANH NGHIỆP, GIẢI THỂ DOANH NGHIỆP, THU HỒI GIẤY CHỨNG NHẬN ĐĂNG KÝ DOANH NGHIỆP (Điều 60 – Điều 72)",
+      "source_page": "60-79",
+      "articles": [
+        {
+          "article": "Điều 60. Thông báo tạm ngừng kinh doanh, tiếp tục kinh doanh trước thời hạn đã thông báo đối với doanh nghiệp, chi nhánh, địa điểm kinh doanh; thông báo tạm ngừng hoạt động, tiếp tục hoạt động trước thời hạn đã thông báo đối với văn phòng đại diện",
+          "page": 60,
+          "clauses": [
+            "1. Khi doanh nghiệp, chi nhánh, địa điểm kinh doanh tạm ngừng kinh doanh hoặc tiếp tục kinh doanh trước thời hạn đã thông báo (hoặc văn phòng đại diện tạm ngừng hoạt động, tiếp tục hoạt động trước thời hạn), doanh nghiệp gửi hồ sơ thông báo đến Cơ quan ĐKKD cấp tỉnh nơi đặt trụ sở chậm nhất 03 ngày làm việc trước ngày tạm ngừng hoặc tiếp tục trước thời hạn. Nếu có nhu cầu tiếp tục tạm ngừng sau khi hết thời hạn đã thông báo, phải gửi thông báo chậm nhất 03 ngày làm việc trước ngày tiếp tục tạm ngừng. Thời hạn tạm ngừng của mỗi lần thông báo không được quá 12 tháng.",
+            "2. (trích trang 60) Hồ sơ thông báo tạm ngừng kinh doanh của doanh nghiệp, chi nhánh, địa điểm kinh doanh, tạm ngừng hoạt động của văn phòng đại diện gồm: (a) Thông báo tạm ngừng kinh doanh, tạm ngừng hoạt động; (b) Bản sao hoặc bản chính nghị quyết hoặc quyết định về việc tạm ngừng kinh doanh trong trường hợp thông báo tạm ngừng kinh doanh của doanh nghiệp (của chủ sở hữu đối với công ty TNHH 1TV; Hội đồng thành viên đối với công ty TNHH 2TV trở lên, công ty hợp danh; Hội đồng quản trị đối với công ty cổ phần). (Phần còn lại chuyển sang trang 61).",
+            "3. Hồ sơ thông báo tiếp tục kinh doanh, tiếp tục hoạt động trước thời hạn đã thông báo của doanh nghiệp, chi nhánh, văn phòng đại diện, địa điểm kinh doanh gồm thông báo tiếp tục kinh doanh, tiếp tục hoạt động trước thời hạn đã thông báo.",
+            "4. Trong thời hạn 01 ngày làm việc kể từ ngày nhận hồ sơ (đã trao giấy tiếp nhận và hẹn trả kết quả), Cơ quan đăng ký kinh doanh cấp tỉnh xem xét tính hợp lệ và cấp giấy xác nhận về việc thông báo tạm ngừng hoặc thông báo tiếp tục kinh doanh/hoạt động trước thời hạn; nếu chưa hợp lệ thì thông báo bằng văn bản nội dung cần sửa đổi, bổ sung.",
+            "5. Trường hợp doanh nghiệp thông báo tạm ngừng kinh doanh, Cơ quan đăng ký kinh doanh cấp tỉnh cập nhật tình trạng pháp lý của doanh nghiệp và chi nhánh, văn phòng đại diện, địa điểm kinh doanh từ \"Đang hoạt động\" sang \"Tạm ngừng kinh doanh, hoạt động\".",
+            "6. Doanh nghiệp có thể thông báo tiếp tục kinh doanh trước thời hạn đồng thời cho doanh nghiệp và các chi nhánh, văn phòng đại diện, địa điểm kinh doanh; Cơ quan đăng ký kinh doanh cấp tỉnh cập nhật đồng thời tình trạng pháp lý trong Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp."
+          ]
+        },
+        {
+          "article": "Điều 61. Tạm ngừng kinh doanh, đình chỉ hoạt động, chấm dứt kinh doanh theo yêu cầu của cơ quan nhà nước có thẩm quyền",
+          "page": 61,
+          "clauses": [
+            "1. Trong thời hạn 03 ngày làm việc kể từ ngày nhận được văn bản của cơ quan nhà nước có thẩm quyền về việc doanh nghiệp kinh doanh ngành, nghề đầu tư kinh doanh có điều kiện hoặc tiếp cận thị trường có điều kiện đối với nhà đầu tư nước ngoài nhưng không đáp ứng điều kiện, Cơ quan đăng ký kinh doanh cấp tỉnh ra thông báo yêu cầu tạm ngừng hoặc chấm dứt kinh doanh ngành, nghề đó. Nếu doanh nghiệp không thực hiện, Cơ quan đăng ký kinh doanh cấp tỉnh yêu cầu doanh nghiệp báo cáo theo điểm c khoản 1 Điều 216 Luật Doanh nghiệp.",
+            "2. Trong thời hạn 03 ngày làm việc kể từ ngày nhận được văn bản của cơ quan nhà nước có thẩm quyền về việc doanh nghiệp bị yêu cầu tạm ngừng kinh doanh, đình chỉ hoạt động, chấm dứt kinh doanh hoặc đã chấp hành xong hình phạt, biện pháp tư pháp theo pháp luật chuyên ngành, Cơ quan đăng ký kinh doanh cấp tỉnh cập nhật thông tin vào Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp và công bố trên Cổng thông tin quốc gia về đăng ký doanh nghiệp."
+          ]
+        },
+        {
+          "article": "Điều 62. Cấp lại Giấy chứng nhận đăng ký doanh nghiệp, Giấy xác nhận về việc thay đổi nội dung đăng ký doanh nghiệp",
+          "page": 62,
+          "clauses": [
+            "Doanh nghiệp đã được cấp bản giấy Giấy chứng nhận đăng ký doanh nghiệp, Giấy xác nhận thay đổi nội dung đăng ký doanh nghiệp, Giấy chứng nhận đăng ký hoạt động chi nhánh/văn phòng đại diện, Giấy chứng nhận đăng ký địa điểm kinh doanh hoặc Giấy xác nhận thay đổi nội dung đăng ký hoạt động chi nhánh/văn phòng đại diện/địa điểm kinh doanh bị mất, cháy, rách, nát hoặc bị tiêu hủy dưới hình thức khác thì gửi văn bản đề nghị cấp lại đến Cơ quan đăng ký kinh doanh cấp tỉnh nơi đặt trụ sở. Cơ quan đăng ký kinh doanh cấp tỉnh xem xét cấp lại trong thời hạn 01 ngày làm việc kể từ ngày nhận văn bản đề nghị."
+          ]
+        },
+        {
+          "article": "Điều 63. Xử lý các trường hợp thực hiện không đúng quy định về hồ sơ, trình tự, thủ tục hoặc nội dung kê khai trong hồ sơ không trung thực, không chính xác",
+          "page": 62,
+          "clauses": [
+            "1. Trường hợp thực hiện thủ tục đăng ký doanh nghiệp không đúng quy định về hồ sơ, trình tự, thủ tục, Cơ quan đăng ký kinh doanh cấp tỉnh thông báo cho doanh nghiệp, thực hiện lại thủ tục theo đúng quy định và chịu trách nhiệm trước pháp luật về việc thực hiện và thực hiện lại đó.",
+            "2. Xử lý nội dung kê khai không trung thực, không chính xác: (a) Với hồ sơ đăng ký thành lập doanh nghiệp, chi nhánh, văn phòng đại diện hoặc thông báo lập địa điểm kinh doanh: thông báo Giấy chứng nhận đã cấp không có hiệu lực, đăng tải trên Cổng thông tin quốc gia về đăng ký doanh nghiệp, thông báo cho Cơ quan quản lý thuế và cơ quan nhà nước có thẩm quyền; yêu cầu doanh nghiệp nộp hồ sơ mới thay thế trong 30 ngày kể từ ngày ra thông báo (có thể gộp các thay đổi hợp pháp của các lần sau vào một bộ hồ sơ), nếu không nộp thì yêu cầu báo cáo theo khoản 5 Điều 21 Nghị định này. (b) Với hồ sơ/thông báo thay đổi nội dung đăng ký doanh nghiệp, chi nhánh, văn phòng đại diện, địa điểm kinh doanh: thông báo cho Cơ quan quản lý thuế và cơ quan nhà nước có thẩm quyền; thông báo Giấy chứng nhận/Giấy xác nhận đã cấp trên cơ sở hồ sơ đó không có hiệu lực, đăng tải trên Cổng thông tin quốc gia về đăng ký doanh nghiệp, và cấp lại trên cơ sở hồ sơ hợp lệ liền kề trước đó (doanh nghiệp có thể gộp các thay đổi hợp pháp của hồ sơ đó và các lần sau vào một bộ hồ sơ mới). (c) Nếu liên quan đến nhiều Cơ quan đăng ký kinh doanh cấp tỉnh: nơi doanh nghiệp đang đặt trụ sở chính xử lý theo thẩm quyền nội dung thay đổi đã chấp thuận và thông báo Cơ quan thuế liên quan; nơi doanh nghiệp chuyển đến chuyển thông tin doanh nghiệp, kết quả xử lý và tài liệu liên quan đến nơi chuyển đi để tiếp tục xử lý."
+          ]
+        },
+        {
+          "article": "Điều 64. Đăng ký giải thể doanh nghiệp đối với trường hợp quy định tại các điểm a, b và c khoản 1 Điều 207 Luật Doanh nghiệp năm 2020 được sửa đổi, bổ sung năm 2025",
+          "page": 64,
+          "clauses": [
+            "1. Trong thời hạn 07 ngày làm việc kể từ ngày thông qua nghị quyết hoặc quyết định giải thể (khoản 1 Điều 208 Luật Doanh nghiệp), doanh nghiệp gửi đến Cơ quan đăng ký kinh doanh cấp tỉnh nơi đặt trụ sở chính: (a) Nghị quyết/quyết định giải thể của chủ doanh nghiệp tư nhân, chủ sở hữu công ty TNHH một thành viên, Hội đồng thành viên (TNHH hai thành viên trở lên, hợp danh) hoặc Đại hội đồng cổ đông (công ty cổ phần); (b) Biên bản họp Hội đồng thành viên hoặc Đại hội đồng cổ đông; (c) Phương án giải quyết nợ (nếu có).",
+            "2. Trong thời hạn 03 ngày làm việc kể từ ngày nhận nghị quyết hoặc quyết định giải thể, Cơ quan đăng ký kinh doanh cấp tỉnh: (a) Đăng tải nghị quyết/quyết định giải thể và thông báo tình trạng doanh nghiệp đang làm thủ tục giải thể, chi nhánh/văn phòng đại diện/địa điểm kinh doanh đang làm thủ tục chấm dứt hoạt động trên Cổng thông tin quốc gia về đăng ký doanh nghiệp; (b) Chuyển tình trạng pháp lý sang đang làm thủ tục giải thể hoặc đang làm thủ tục chấm dứt hoạt động trong Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp; (c) Gửi thông tin cho Cơ quan thuế và cơ quan thi hành án dân sự.",
+            "3. Trong thời hạn 05 ngày làm việc kể từ ngày thanh toán hết các khoản nợ, doanh nghiệp gửi hồ sơ đăng ký giải thể (gồm các giấy tờ tại khoản 1 Điều 210 Luật Doanh nghiệp) đến Cơ quan đăng ký kinh doanh cấp tỉnh nơi đặt trụ sở chính.",
+            "4. Trước khi nộp hồ sơ đăng ký giải thể doanh nghiệp, doanh nghiệp phải thực hiện thủ tục chấm dứt hoạt động chi nhánh, văn phòng đại diện, địa điểm kinh doanh tại Cơ quan đăng ký kinh doanh cấp tỉnh nơi đặt các đơn vị này.",
+            "5. Sau khi tiếp nhận hồ sơ đăng ký giải thể, Cơ quan đăng ký kinh doanh cấp tỉnh gửi thông tin cho Cơ quan thuế; trong thời hạn 02 ngày làm việc kể từ ngày nhận thông tin, Cơ quan thuế gửi ý kiến về việc hoàn thành nghĩa vụ nộp thuế. Trong thời hạn 05 ngày làm việc kể từ ngày nhận hồ sơ đăng ký giải thể, Cơ quan đăng ký kinh doanh cấp tỉnh chuyển tình trạng pháp lý sang đã giải thể và đăng tải thông báo trên Cổng thông tin quốc gia nếu không có ý kiến hoặc Cơ quan thuế xác nhận hoàn thành nghĩa vụ thuế; nếu Cơ quan thuế từ chối do chưa hoàn thành nghĩa vụ thuế thì thông báo cho doanh nghiệp.",
+            "6. Sau 180 ngày kể từ ngày nhận nghị quyết/quyết định giải thể mà không nhận được hồ sơ đăng ký giải thể, hồ sơ chấm dứt hoạt động đơn vị phụ thuộc và ý kiến phản đối bằng văn bản của Cơ quan quản lý thuế hoặc tổ chức, cá nhân có liên quan khác, Cơ quan đăng ký kinh doanh cấp tỉnh chuyển tình trạng pháp lý sang đã giải thể/đã chấm dứt hoạt động và ra thông báo trong thời hạn 03 ngày làm việc kể từ ngày kết thúc thời hạn 180 ngày.",
+            "7. Trong 180 ngày kể từ ngày nhận nghị quyết/quyết định giải thể (Điều 208 Luật Doanh nghiệp) mà chưa chuyển sang đã giải thể, nếu không tiếp tục giải thể, doanh nghiệp gửi thông báo hủy bỏ kèm nghị quyết/quyết định hủy bỏ của chủ thể có thẩm quyền tương ứng. Trong thời hạn 01 ngày làm việc kể từ ngày nhận thông báo hủy bỏ, Cơ quan đăng ký kinh doanh cấp tỉnh đăng tải thông báo và nghị quyết/quyết định hủy bỏ trên Cổng thông tin quốc gia, khôi phục tình trạng pháp lý của doanh nghiệp và các đơn vị phụ thuộc, và gửi thông tin cho Cơ quan thuế.",
+            "8. Doanh nghiệp sử dụng con dấu do cơ quan công an cấp có trách nhiệm trả con dấu và Giấy chứng nhận đã đăng ký mẫu con dấu cho cơ quan công an theo quy định."
+          ]
+        },
+        {
+          "article": "Điều 65. Đăng ký giải thể doanh nghiệp trong trường hợp bị thu hồi Giấy chứng nhận đăng ký doanh nghiệp hoặc theo quyết định của Tòa án",
+          "page": 66,
+          "clauses": [
+            "1. Trong thời hạn 03 ngày làm việc kể từ ngày ra quyết định thu hồi Giấy chứng nhận đăng ký doanh nghiệp hoặc nhận quyết định giải thể của Tòa án đã có hiệu lực pháp luật, Cơ quan đăng ký kinh doanh cấp tỉnh: (a) Đăng tải quyết định trên Cổng thông tin quốc gia và thông báo tình trạng doanh nghiệp đang làm thủ tục giải thể, chi nhánh/văn phòng đại diện/địa điểm kinh doanh đang làm thủ tục chấm dứt hoạt động (trừ trường hợp thu hồi theo đề nghị của Cơ quan quản lý thuế); (b) Chuyển tình trạng pháp lý sang đang làm thủ tục giải thể/chấm dứt hoạt động trong Cơ sở dữ liệu quốc gia (trừ trường hợp thu hồi theo đề nghị của Cơ quan quản lý thuế); (c) Gửi thông tin cho Cơ quan thuế và cơ quan thi hành án dân sự.",
+            "2. Trong thời hạn 05 ngày làm việc kể từ ngày thanh toán hết các khoản nợ, người đại diện theo pháp luật gửi hồ sơ đăng ký giải thể đến Cơ quan đăng ký kinh doanh cấp tỉnh nơi đặt trụ sở chính; hồ sơ, trình tự, thủ tục thực hiện theo các khoản 3, 4 và 5 Điều 64 Nghị định này.",
+            "3. Sau 180 ngày kể từ ngày thông báo tình trạng đang làm thủ tục giải thể trên Cổng thông tin quốc gia mà không nhận được hồ sơ đăng ký giải thể, hồ sơ chấm dứt hoạt động đơn vị phụ thuộc và ý kiến phản đối bằng văn bản của Cơ quan quản lý thuế hoặc tổ chức, cá nhân, bên liên quan khác, Cơ quan đăng ký kinh doanh cấp tỉnh chuyển tình trạng pháp lý sang đã giải thể/đã chấm dứt hoạt động và ra thông báo trong thời hạn 03 ngày làm việc kể từ ngày kết thúc thời hạn 180 ngày."
+          ]
+        },
+        {
+          "article": "Điều 66. Đăng ký chấm dứt hoạt động chi nhánh, văn phòng đại diện, địa điểm kinh doanh",
+          "page": 67,
+          "clauses": [
+            "1. Trước khi đăng ký chấm dứt hoạt động chi nhánh, văn phòng đại diện, doanh nghiệp, chi nhánh, văn phòng đại diện phải thực hiện thủ tục với Cơ quan thuế để hoàn thành nghĩa vụ nộp thuế theo pháp luật về thuế.",
+            "2. Trong thời hạn 10 ngày kể từ ngày quyết định chấm dứt hoạt động chi nhánh, văn phòng đại diện, địa điểm kinh doanh, doanh nghiệp gửi hồ sơ đến Cơ quan đăng ký kinh doanh cấp tỉnh nơi đặt đơn vị đó, gồm: (a) Thông báo chấm dứt hoạt động; (b) Bản sao hoặc bản chính nghị quyết/quyết định chấm dứt hoạt động chi nhánh, văn phòng đại diện (của chủ sở hữu công ty TNHH một thành viên, Hội đồng thành viên công ty TNHH hai thành viên trở lên/hợp danh hoặc Hội đồng quản trị công ty cổ phần).",
+            "3. Khi tiếp nhận hồ sơ chấm dứt hoạt động chi nhánh, văn phòng đại diện, Cơ quan đăng ký kinh doanh cấp tỉnh gửi thông tin cho Cơ quan thuế; trong thời hạn 02 ngày làm việc, Cơ quan thuế gửi ý kiến về việc hoàn thành nghĩa vụ nộp thuế. Trong thời hạn 05 ngày làm việc kể từ ngày nhận hồ sơ, Cơ quan đăng ký kinh doanh cấp tỉnh chuyển tình trạng pháp lý sang đã chấm dứt hoạt động và ra thông báo nếu không nhận được ý kiến hoặc Cơ quan thuế xác nhận hoàn thành nghĩa vụ thuế; nếu Cơ quan thuế từ chối do chưa hoàn thành nghĩa vụ thuế thì thông báo cho doanh nghiệp.",
+            "4. Với chấm dứt hoạt động địa điểm kinh doanh, trong thời hạn 03 ngày làm việc kể từ ngày nhận hồ sơ, Cơ quan đăng ký kinh doanh cấp tỉnh xem xét tính hợp lệ và chuyển tình trạng pháp lý sang đã chấm dứt hoạt động; thông tin được truyền sang Hệ thống ứng dụng đăng ký thuế để cập nhật.",
+            "5. Trước khi chấm dứt hoạt động chi nhánh, doanh nghiệp phải thực hiện thủ tục chấm dứt hoạt động tất cả địa điểm kinh doanh trực thuộc chi nhánh tại Cơ quan đăng ký kinh doanh cấp tỉnh nơi đặt địa điểm kinh doanh.",
+            "6. Chấm dứt hoạt động chi nhánh, văn phòng đại diện ở nước ngoài thực hiện theo pháp luật nước đó; trong 30 ngày kể từ ngày chính thức chấm dứt hoạt động ở nước ngoài, doanh nghiệp gửi thông báo bằng văn bản đến Cơ quan đăng ký kinh doanh cấp tỉnh nơi đặt trụ sở chính để cập nhật trong thời hạn 03 ngày làm việc kể từ ngày nhận thông báo.",
+            "7. Kết thúc 180 ngày kể từ ngày thông báo tình trạng chi nhánh, văn phòng đại diện, địa điểm kinh doanh đang làm thủ tục chấm dứt hoạt động trên Cổng thông tin quốc gia mà không nhận được hồ sơ đăng ký chấm dứt hoạt động và ý kiến phản đối bằng văn bản của Cơ quan quản lý thuế hoặc tổ chức, cá nhân, bên liên quan khác, Cơ quan đăng ký kinh doanh cấp tỉnh thực hiện chấm dứt hoạt động trong Cơ sở dữ liệu quốc gia, ra thông báo và truyền thông tin sang Hệ thống ứng dụng đăng ký thuế để cập nhật."
+          ]
+        },
+        {
+          "article": "Điều 67. Chấm dứt tồn tại của công ty bị chia, công ty bị hợp nhất, công ty bị sáp nhập",
+          "page": 69,
+          "clauses": [
+            "1. Sau khi công ty mới thành lập (trên cơ sở chia, hợp nhất) hoặc công ty nhận sáp nhập được cấp đăng ký doanh nghiệp, Cơ quan đăng ký kinh doanh cấp tỉnh chuyển tình trạng pháp lý của doanh nghiệp bị chia, bị hợp nhất, bị sáp nhập sang \"Đang làm thủ tục giải thể, bị chia, bị hợp nhất, bị sáp nhập\", chuyển chi nhánh/văn phòng đại diện/địa điểm kinh doanh sang đang làm thủ tục chấm dứt hoạt động và gửi thông tin cho Cơ quan thuế để xác nhận hoàn thành quyết toán và chuyển giao nghĩa vụ thuế.",
+            "2. Trong thời hạn 03 ngày làm việc kể từ ngày nhận được thông tin của Cơ quan thuế về việc doanh nghiệp bị chia, bị hợp nhất, bị sáp nhập và các đơn vị phụ thuộc đã hoàn thành quyết toán và chuyển giao nghĩa vụ thuế, Cơ quan đăng ký kinh doanh cấp tỉnh chấm dứt tồn tại doanh nghiệp và chấm dứt hoạt động chi nhánh, văn phòng đại diện, địa điểm kinh doanh trong Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp.",
+            "3. Trước khi chấm dứt tồn tại doanh nghiệp bị chia, bị hợp nhất, bị sáp nhập thì tất cả chi nhánh, văn phòng đại diện, địa điểm kinh doanh của doanh nghiệp đó phải được chấm dứt hoạt động.",
+            "4. Trường hợp sau khi sáp nhập mà nội dung đăng ký doanh nghiệp của công ty nhận sáp nhập không thay đổi, trong thời hạn 10 ngày làm việc kể từ ngày hoàn thành sáp nhập, công ty nhận sáp nhập gửi thông báo bằng văn bản đến Cơ quan đăng ký kinh doanh cấp tỉnh nơi đặt trụ sở chính kèm các giấy tờ quy định tại các điểm a, b và c khoản 2 Điều 55 Nghị định này để thực hiện chấm dứt tồn tại của công ty bị sáp nhập."
+          ]
+        },
+        {
+          "article": "Điều 68. Xác định nội dung kê khai trong hồ sơ đăng ký doanh nghiệp là giả mạo",
+          "page": 70,
+          "clauses": [
+            "1. Khi có căn cứ xác định nội dung kê khai trong hồ sơ đăng ký doanh nghiệp là giả mạo, tổ chức, cá nhân liên quan gửi văn bản đề nghị thu hồi đến Cơ quan đăng ký kinh doanh cấp tỉnh kèm một trong các giấy tờ tại khoản 2 Điều này; trong thời hạn 03 ngày làm việc kể từ ngày nhận văn bản đề nghị, Cơ quan đăng ký kinh doanh cấp tỉnh xử lý theo khoản 1 Điều 69 và khoản 2 Điều 71 Nghị định này.",
+            "2. Giấy tờ xác định nội dung kê khai là giả mạo gồm: (a) Bản sao hoặc bản chính văn bản trả lời của cơ quan nhà nước có thẩm quyền về việc văn bản do cơ quan đó cấp bị giả mạo; hoặc (b) Bản sao hoặc bản chính văn bản trả lời của cơ quan công an về việc nội dung kê khai trong hồ sơ đăng ký doanh nghiệp là giả mạo.",
+            "3. Trường hợp cần xác định nội dung kê khai là giả mạo, Cơ quan đăng ký kinh doanh cấp tỉnh gửi văn bản kèm hồ sơ đăng ký doanh nghiệp đến cơ quan có thẩm quyền hoặc cơ quan công an theo pháp luật về giám định tư pháp; các cơ quan này trả lời bằng văn bản kết quả xác định trong thời hạn 30 ngày kể từ ngày nhận văn bản đề nghị."
+          ]
+        },
+        {
+          "article": "Điều 69. Trình tự, thủ tục thu hồi Giấy chứng nhận đăng ký doanh nghiệp, Giấy xác nhận về việc thay đổi nội dung đăng ký doanh nghiệp, Giấy xác nhận thông báo tạm ngừng kinh doanh, Giấy xác nhận thông báo tiếp tục kinh doanh trước thời hạn đã thông báo, Thông báo doanh nghiệp đang làm thủ tục giải thể, Thông báo về việc giải thể của doanh nghiệp",
+          "page": 70,
+          "clauses": [
+            "1. Trường hợp nội dung kê khai trong hồ sơ đăng ký doanh nghiệp là giả mạo: (a) Nếu nội dung kê khai trong hồ sơ đăng ký thành lập doanh nghiệp là giả mạo, Cơ quan đăng ký kinh doanh cấp tỉnh ra thông báo vi phạm và quyết định thu hồi Giấy chứng nhận đăng ký doanh nghiệp trong thời hạn 03 ngày làm việc kể từ ngày nhận được giấy tờ quy định tại khoản 2 Điều 68 Nghị định này (phần tiếp theo của Điều 69 ở trang sau).",
+            "1.b) Nếu nội dung kê khai trong hồ sơ đăng ký thay đổi hoặc thông báo thay đổi nội dung ĐKDN là giả mạo: trong thời hạn 03 ngày làm việc kể từ ngày nhận giấy tờ quy định tại khoản 2 Điều 68, Cơ quan ĐKKD cấp tỉnh ra thông báo vi phạm, quyết định thu hồi GCNĐKDN của lần thay đổi hoặc Giấy xác nhận thay đổi được cấp trên cơ sở giả mạo và cấp lại theo hồ sơ hợp lệ liền kề trước đó; doanh nghiệp có thể gộp nội dung thay đổi hợp pháp của hồ sơ đó và các lần thay đổi sau vào một bộ hồ sơ để được cấp mới.",
+            "1.c) Nếu nội dung kê khai trong hồ sơ thông báo tạm ngừng kinh doanh, nghị quyết/quyết định giải thể hoặc hồ sơ đăng ký giải thể là giả mạo: trong thời hạn 03 ngày làm việc kể từ ngày nhận giấy tờ tại khoản 2 Điều 68, Cơ quan ĐKKD cấp tỉnh ra thông báo vi phạm, thu hồi Giấy xác nhận tạm ngừng kinh doanh, Giấy xác nhận tiếp tục kinh doanh trước thời hạn, Thông báo đang làm thủ tục giải thể hoặc Thông báo giải thể liên quan và khôi phục tình trạng pháp lý của doanh nghiệp, chi nhánh, VPĐD, địa điểm kinh doanh trong CSDL quốc gia về ĐKDN.",
+            "1.d) Nếu việc xử lý nội dung kê khai giả mạo liên quan đến nhiều Cơ quan ĐKKD cấp tỉnh: Cơ quan ĐKKD cấp tỉnh nơi doanh nghiệp đang đặt trụ sở chính xử lý theo thẩm quyền và thông báo kết quả cho Cơ quan thuế; Cơ quan ĐKKD cấp tỉnh nơi chuyển đến chuyển thông tin doanh nghiệp, kết quả xử lý và tài liệu liên quan đến Cơ quan ĐKKD cấp tỉnh nơi chuyển đi để tiếp tục xử lý.",
+            "2. Doanh nghiệp do người bị cấm thành lập doanh nghiệp (khoản 2 Điều 17 Luật Doanh nghiệp 2020 sửa đổi, bổ sung năm 2025): (a) Với DNTN, công ty TNHH một thành viên: Cơ quan ĐKKD cấp tỉnh nơi đặt trụ sở chính ra thông báo vi phạm đồng thời quyết định thu hồi GCNĐKDN. (b) Với công ty TNHH hai thành viên trở lên, CTCP, công ty hợp danh: thông báo yêu cầu đăng ký thay đổi thành viên hoặc thông báo thay đổi cổ đông là nhà đầu tư nước ngoài (hoặc báo cáo thay đổi cổ đông không phải nhà đầu tư nước ngoài theo khoản 5 Điều 21) trong thời hạn 30 ngày kể từ ngày thông báo; quá hạn không thực hiện thì trong 03 ngày làm việc kể từ ngày hết hạn ra thông báo vi phạm và quyết định thu hồi GCNĐKDN.",
+            "3. Doanh nghiệp ngừng hoạt động kinh doanh 01 năm không thông báo với Cơ quan ĐKKD và Cơ quan thuế: Cơ quan ĐKKD cấp tỉnh thông báo vi phạm và yêu cầu người đại diện theo pháp luật đến trụ sở giải trình (phối hợp với cơ quan quản lý nhà nước liên quan và thực hiện khoản 6 Điều 21 nếu cần xác định rõ vi phạm). Hết hạn giải trình không đến hoặc giải trình không được chấp thuận thì trong 03 ngày làm việc kể từ ngày kết thúc thời hạn giải trình ban hành quyết định thu hồi GCNĐKDN.",
+            "4. Doanh nghiệp không gửi báo cáo theo điểm c khoản 1 Điều 216 Luật Doanh nghiệp: trong thời hạn 10 ngày làm việc kể từ ngày kết thúc thời hạn tại điểm d khoản 1 Điều 212 Luật Doanh nghiệp, Cơ quan ĐKKD cấp tỉnh thông báo vi phạm và yêu cầu người đại diện theo pháp luật đến giải trình (phối hợp cơ quan liên quan xem xét giải trình). Hết hạn giải trình không đến hoặc giải trình không được chấp thuận thì trong 03 ngày làm việc kể từ ngày kết thúc thời hạn giải trình ban hành quyết định thu hồi GCNĐKDN.",
+            "5. Trường hợp nhận được quyết định của Tòa án về thu hồi GCNĐKDN: Cơ quan ĐKKD cấp tỉnh ra quyết định thu hồi GCNĐKDN trong thời hạn 03 ngày làm việc kể từ ngày nhận được quyết định.",
+            "6. Trường hợp nhận được văn bản đề nghị thu hồi GCNĐKDN của cơ quan có thẩm quyền theo luật: Cơ quan ĐKKD cấp tỉnh ra thông báo vi phạm và quyết định thu hồi trong thời hạn 10 ngày kể từ ngày nhận được văn bản đề nghị. Doanh nghiệp bị thu hồi theo đề nghị của Cơ quan quản lý thuế không thực hiện thủ tục giải thể và chấm dứt hoạt động chi nhánh, VPĐD, địa điểm kinh doanh; tình trạng pháp lý chuyển sang \"Bị thu hồi do cưỡng chế về quản lý thuế\".",
+            "7. Trừ trường hợp thu hồi để cưỡng chế nợ thuế theo đề nghị của Cơ quan quản lý thuế, đồng thời với quyết định thu hồi GCNĐKDN, Cơ quan ĐKKD cấp tỉnh thông báo tình trạng đang làm thủ tục giải thể (doanh nghiệp) và đang làm thủ tục chấm dứt hoạt động (chi nhánh, VPĐD, địa điểm kinh doanh) trên Cổng thông tin quốc gia về ĐKDN; doanh nghiệp phải giải thể theo Điều 209 Luật Doanh nghiệp và chấm dứt hoạt động đơn vị phụ thuộc theo Điều 66 Nghị định này.",
+            "8. Cơ quan ĐKKD cấp tỉnh thông báo vi phạm cho Cơ quan quản lý thuế và cơ quan có thẩm quyền để xử lý; đăng tải thông báo vi phạm, quyết định thu hồi các giấy tờ liên quan trên Cổng thông tin quốc gia về ĐKDN và trong thời hạn 03 ngày làm việc kể từ ngày ban hành gửi thông báo vi phạm, quyết định thu hồi đến trụ sở chính của doanh nghiệp.",
+            "9. Doanh nghiệp hoạt động theo Giấy phép đầu tư, Giấy chứng nhận đầu tư (đồng thời là GCNĐKKD) hoặc giấy tờ tương đương bị thu hồi nội dung ĐKKD trong các trường hợp tại khoản 1 Điều 212 Luật Doanh nghiệp theo trình tự các khoản 1–8 Điều này nhưng không thu hồi Giấy phép đầu tư/GCNĐT; nội dung dự án đầu tư xử lý theo pháp luật về đầu tư và trong 03 ngày làm việc kể từ ngày ra quyết định thu hồi phải gửi quyết định đến Cơ quan đăng ký đầu tư."
+          ]
+        },
+        {
+          "article": "Điều 70. Trình tự, thủ tục hủy bỏ quyết định thu hồi và khôi phục Giấy chứng nhận đăng ký doanh nghiệp",
+          "page": 74,
+          "clauses": [
+            "1. Cơ quan ĐKKD cấp tỉnh ra quyết định hủy bỏ quyết định thu hồi và khôi phục GCNĐKDN trên Hệ thống thông tin quốc gia về ĐKDN khi: (a) Xác định doanh nghiệp không thuộc trường hợp bị thu hồi GCNĐKDN; hoặc (b) Nhận được văn bản của cơ quan quản lý thuế đề nghị khôi phục tình trạng pháp lý sau khi doanh nghiệp đã bị thu hồi theo đề nghị của cơ quan quản lý thuế.",
+            "2. Trong thời hạn 03 ngày làm việc kể từ ngày xác định doanh nghiệp không thuộc trường hợp bị thu hồi hoặc nhận được văn bản đề nghị của Cơ quan quản lý thuế, Cơ quan ĐKKD cấp tỉnh ra quyết định hủy bỏ quyết định thu hồi, khôi phục GCNĐKDN, cập nhật tình trạng pháp lý của doanh nghiệp, chi nhánh, VPĐD, địa điểm kinh doanh trong CSDL quốc gia về ĐKDN và chịu trách nhiệm trước pháp luật về quyết định này.",
+            "3. Trong thời hạn 03 ngày làm việc kể từ ngày ra quyết định hủy bỏ quyết định thu hồi GCNĐKDN, Cơ quan ĐKKD cấp tỉnh gửi quyết định đến trụ sở chính của doanh nghiệp, thông báo khôi phục cho Cơ quan quản lý thuế và đăng tải thông báo, quyết định trên Cổng thông tin quốc gia về ĐKDN."
+          ]
+        },
+        {
+          "article": "Điều 71. Trình tự, thủ tục thu hồi Giấy chứng nhận đăng ký hoạt động chi nhánh, văn phòng đại diện, Giấy chứng nhận đăng ký địa điểm kinh doanh, Giấy xác nhận thông báo tạm ngừng kinh doanh, tạm ngừng hoạt động, thông báo tiếp tục kinh doanh, tiếp tục hoạt động, Thông báo chi nhánh, văn phòng đại diện, địa điểm kinh doanh đang làm thủ tục chấm dứt hoạt động, Thông báo về việc chi nhánh, văn phòng đại diện, địa điểm kinh doanh chấm dứt hoạt động, hủy bỏ quyết định thu hồi và khôi phục Giấy chứng nhận đăng ký hoạt động chi nhánh, văn phòng đại diện, Giấy chứng nhận đăng ký địa điểm kinh doanh",
+          "page": 75,
+          "clauses": [
+            "1. Chi nhánh, VPĐD, địa điểm kinh doanh bị thu hồi GCN đăng ký hoạt động hoặc GCN đăng ký địa điểm kinh doanh khi: (a) Nội dung kê khai trong hồ sơ đăng ký hoạt động hoặc đăng ký thay đổi là giả mạo; (b) Ngừng hoạt động trên 12 tháng không thông báo với Cơ quan ĐKKD cấp tỉnh và Cơ quan thuế; (c) Theo quyết định của Tòa án; (d) Theo đề nghị của cơ quan nhà nước có thẩm quyền theo quy định của luật.",
+            "2. Trường hợp nội dung kê khai là giả mạo: (a) Giả mạo hồ sơ đăng ký hoạt động: trong 03 ngày làm việc kể từ ngày nhận giấy tờ tại khoản 2 Điều 68, Cơ quan ĐKKD cấp tỉnh thông báo vi phạm và thu hồi GCNĐKHĐ CN/VPĐD hoặc GCNĐKĐĐKD. (b) Giả mạo hồ sơ đăng ký thay đổi: trong 03 ngày làm việc, thông báo vi phạm, thu hồi giấy tờ của lần thay đổi giả mạo và cấp lại theo hồ sơ hợp lệ liền kề trước đó (doanh nghiệp có thể gộp nội dung thay đổi hợp pháp đó và các lần sau vào một bộ hồ sơ để được cấp mới). (c) Giả mạo hồ sơ tạm ngừng, tiếp tục hoạt động hoặc chấm dứt hoạt động: trong 03 ngày làm việc, thông báo vi phạm, thu hồi các giấy xác nhận/thông báo liên quan và khôi phục tình trạng pháp lý của CN, VPĐD, ĐĐKD (kể cả ĐĐKD trực thuộc chi nhánh) trong CSDL quốc gia về ĐKDN. (d) Nếu liên quan nhiều Cơ quan ĐKKD cấp tỉnh: nơi đặt trụ sở chính hiện tại xử lý và thông báo Cơ quan thuế; nơi chuyển đến chuyển thông tin, kết quả xử lý và tài liệu cho nơi chuyển đi để tiếp tục xử lý.",
+            "3. Chi nhánh, VPĐD ngừng hoạt động trên 12 tháng không thông báo với Cơ quan ĐKKD cấp tỉnh và Cơ quan thuế: Cơ quan ĐKKD cấp tỉnh thông báo vi phạm và yêu cầu người đại diện theo pháp luật của doanh nghiệp đến giải trình (phối hợp cơ quan quản lý nhà nước liên quan và thực hiện khoản 6 Điều 21 nếu cần xác định rõ vi phạm). Hết hạn giải trình không đến hoặc giải trình không được chấp thuận thì trong 03 ngày làm việc kể từ ngày kết thúc thời hạn giải trình ra quyết định thu hồi GCNĐKHĐ chi nhánh, VPĐD.",
+            "4. Nhận được quyết định của Tòa án về thu hồi GCNĐKHĐ chi nhánh, VPĐD hoặc GCNĐK địa điểm kinh doanh: Cơ quan ĐKKD cấp tỉnh ra quyết định thu hồi trong thời hạn 03 ngày làm việc kể từ ngày nhận được quyết định.",
+            "5. Nhận được văn bản đề nghị thu hồi của cơ quan có thẩm quyền theo luật: Cơ quan ĐKKD cấp tỉnh ra thông báo vi phạm và quyết định thu hồi GCNĐKHĐ chi nhánh, VPĐD trong thời hạn 10 ngày kể từ ngày nhận văn bản đề nghị.",
+            "6. Cơ quan ĐKKD cấp tỉnh thông báo vi phạm cho Cơ quan quản lý thuế và cơ quan có thẩm quyền để phối hợp quản lý, xử lý; đăng tải thông báo vi phạm, quyết định thu hồi các giấy tờ liên quan trên Cổng thông tin quốc gia về ĐKDN và trong 03 ngày làm việc kể từ ngày ban hành gửi thông báo vi phạm, quyết định thu hồi đến trụ sở chính của doanh nghiệp.",
+            "7. Đồng thời với quyết định thu hồi GCNĐKHĐ chi nhánh, VPĐD hoặc GCNĐK địa điểm kinh doanh, Cơ quan ĐKKD cấp tỉnh ra thông báo và cập nhật tình trạng pháp lý của chi nhánh, VPĐD, địa điểm kinh doanh (và địa điểm kinh doanh thuộc chi nhánh) sang trạng thái đang làm thủ tục chấm dứt hoạt động, trừ trường hợp thu hồi để cưỡng chế nợ thuế theo đề nghị của cơ quan quản lý thuế.",
+            "8. Sau khi có quyết định thu hồi, doanh nghiệp phải thực hiện thủ tục chấm dứt hoạt động chi nhánh, VPĐD, địa điểm kinh doanh (và địa điểm kinh doanh thuộc chi nhánh) theo Điều 66 Nghị định này, trừ trường hợp thu hồi GCNĐKHĐ chi nhánh, VPĐD để thực hiện biện pháp cưỡng chế nợ thuế theo đề nghị của cơ quan quản lý thuế.",
+            "9. Chi nhánh, VPĐD, địa điểm kinh doanh hoạt động theo Giấy phép đầu tư, GCNĐT (đồng thời là GCNĐKKD) hoặc GCNĐKHĐ do Cơ quan đăng ký đầu tư cấp bị thu hồi nội dung đăng ký hoạt động theo khoản 1 Điều này thực hiện theo trình tự các khoản 2–8 nhưng không thu hồi Giấy phép đầu tư/GCNĐT/GCNĐKHĐ do Cơ quan đăng ký đầu tư cấp; phần dự án đầu tư xử lý theo pháp luật về đầu tư và trong 03 ngày làm việc kể từ ngày ra quyết định thu hồi phải gửi quyết định đến Cơ quan đăng ký đầu tư.",
+            "10. Việc hủy bỏ quyết định thu hồi và khôi phục GCNĐKHĐ chi nhánh, VPĐD, GCNĐK địa điểm kinh doanh thực hiện theo trình tự, thủ tục quy định tại Điều 70 Nghị định này."
+          ]
+        },
+        {
+          "article": "Điều 72. Đăng tải quyết định mở thủ tục phá sản, danh sách chủ nợ, quyết định tuyên bố doanh nghiệp phá sản của Tòa án",
+          "page": 79,
+          "clauses": [
+            "1. Trong thời hạn 03 ngày làm việc kể từ ngày nhận quyết định mở thủ tục phá sản của Tòa án, Cơ quan ĐKKD cấp tỉnh đăng tải quyết định trên Cổng thông tin quốc gia về ĐKDN, chuyển tình trạng pháp lý của doanh nghiệp sang \"đang làm thủ tục phá sản\" và của chi nhánh, VPĐD, địa điểm kinh doanh sang \"đang làm thủ tục chấm dứt hoạt động\" trong CSDL quốc gia về ĐKDN.",
+            "2. Trong thời hạn 03 ngày làm việc kể từ ngày nhận danh sách chủ nợ, Cơ quan ĐKKD cấp tỉnh đăng tải danh sách chủ nợ trên Cổng thông tin quốc gia về ĐKDN.",
+            "3. Trong thời hạn 03 ngày làm việc kể từ ngày nhận quyết định tuyên bố doanh nghiệp phá sản của Tòa án, Cơ quan ĐKKD cấp tỉnh đăng tải quyết định trên Cổng thông tin quốc gia về ĐKDN, chuyển tình trạng pháp lý của doanh nghiệp sang \"đã phá sản\" và của chi nhánh, VPĐD, địa điểm kinh doanh sang \"đã chấm dứt hoạt động\" trong CSDL quốc gia về ĐKDN.",
+            "4. Thông tin về việc doanh nghiệp đang làm thủ tục phá sản hoặc đã phá sản và chi nhánh, VPĐD, địa điểm kinh doanh đang làm hoặc đã chấm dứt hoạt động được truyền sang Hệ thống ứng dụng đăng ký thuế để cập nhật."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nd168-ch7",
+      "title": "Chương VII: CÔNG BỐ, CUNG CẤP THÔNG TIN ĐĂNG KÝ DOANH NGHIỆP, LIÊN THÔNG, KẾT NỐI VÀ CHIA SẺ THÔNG TIN (Điều 73 – Điều 81)",
+      "source_page": "79-85",
+      "articles": [
+        {
+          "article": "Điều 73. Công bố nội dung đăng ký doanh nghiệp",
+          "page": 79,
+          "clauses": [
+            "1. Các nội dung công bố thực hiện theo quy định tại khoản 1 và khoản 2 Điều 32 Luật Doanh nghiệp.",
+            "2. Thông tin công bố nội dung đăng ký doanh nghiệp được đăng tải trên Cổng thông tin quốc gia về đăng ký doanh nghiệp.",
+            "3. Việc đề nghị công bố và nộp phí công bố nội dung ĐKDN được thực hiện tại thời điểm doanh nghiệp nộp hồ sơ ĐKDN; trường hợp không được cấp đăng ký doanh nghiệp, doanh nghiệp được hoàn trả phí công bố nội dung ĐKDN."
+          ]
+        },
+        {
+          "article": "Điều 74. Cung cấp thông tin đăng ký doanh nghiệp",
+          "page": 80,
+          "clauses": [
+            "1. Thông tin cung cấp công khai, miễn phí trên Cổng thông tin quốc gia về ĐKDN (https://dangkykinhdoanh.gov.vn) bao gồm: (a) Doanh nghiệp: tên, mã số doanh nghiệp, địa chỉ trụ sở chính, ngành nghề kinh doanh, họ tên người đại diện theo pháp luật, tình trạng pháp lý; (b) Chi nhánh, VPĐD, địa điểm kinh doanh: tên, mã số, địa chỉ, họ tên người đứng đầu, tình trạng pháp lý và ngành nghề kinh doanh (của chi nhánh, địa điểm kinh doanh).",
+            "2. Cơ quan quản lý nhà nước về ĐKKD cung cấp thông tin lưu trữ trên Hệ thống thông tin quốc gia về ĐKDN; Cơ quan ĐKKD cấp tỉnh cung cấp thông tin lưu trữ tại CSDL quốc gia về ĐKDN trong phạm vi địa phương quản lý.",
+            "3. Cơ quan nhà nước có thẩm quyền được khai thác thông tin trong CSDL quốc gia về ĐKDN phục vụ quản lý nhà nước, thủ tục hành chính và không được yêu cầu doanh nghiệp nộp bản sao GCNĐKDN, GCNĐKHĐ chi nhánh/VPĐD, GCNĐK địa điểm kinh doanh khi thực hiện thủ tục hành chính, dịch vụ công.",
+            "4. Tổ chức, cá nhân có nhu cầu cung cấp thông tin ĐKDN (trừ thông tin về chủ sở hữu hưởng lợi của doanh nghiệp) gửi đề nghị đến cơ quan quản lý nhà nước về ĐKKD hoặc Cơ quan ĐKKD cấp tỉnh và trả phí, chi phí theo quy định.",
+            "5. Cơ quan nhà nước có thẩm quyền theo quy định của pháp luật có quyền đề nghị cơ quan quản lý nhà nước về ĐKKD cung cấp thông tin về chủ sở hữu hưởng lợi của doanh nghiệp lưu giữ trên Hệ thống thông tin quốc gia về ĐKDN để phục vụ công tác phòng, chống rửa tiền và không phải trả phí."
+          ]
+        },
+        {
+          "article": "Điều 75. Chuyển đổi dữ liệu đăng ký doanh nghiệp",
+          "page": 81,
+          "clauses": [
+            "1. Thông tin trong Giấy chứng nhận (GCN) đăng ký kinh doanh (ĐKKD), GCN ĐKKD và đăng ký thuế lưu giữ tại tất cả Cơ quan ĐKKD cấp tỉnh cùng nội dung ĐKKD trong Giấy phép đầu tư/GCN đầu tư (đồng thời là GCN ĐKKD) hoặc giấy tờ có giá trị pháp lý tương đương đều phải chuyển đổi vào Hệ thống thông tin quốc gia về đăng ký doanh nghiệp (ĐKDN); thông tin tại Cơ quan ĐKKD cấp tỉnh và Cơ quan đăng ký đầu tư là thông tin gốc.",
+            "2. Công tác chuyển đổi, bổ sung dữ liệu ĐKDN được thực hiện theo kế hoạch của Cơ quan ĐKKD cấp tỉnh."
+          ]
+        },
+        {
+          "article": "Điều 76. Chuẩn hóa dữ liệu đăng ký doanh nghiệp",
+          "page": 81,
+          "clauses": [
+            "1. Chuẩn hóa dữ liệu là việc rà soát, kiểm tra, đối chiếu và bổ sung, cập nhật thông tin ĐKDN, tình trạng pháp lý của doanh nghiệp đã lưu giữ trong Cơ sở dữ liệu (CSDL) quốc gia về ĐKDN.",
+            "2. Cơ quan ĐKKD cấp tỉnh gửi thông báo rà soát đến doanh nghiệp trong phạm vi địa phương quản lý; nếu thông tin hoặc tình trạng pháp lý trong CSDL quốc gia thiếu hoặc chưa chính xác so với GCN ĐKDN hoặc hồ sơ bản giấy, doanh nghiệp gửi thông báo bổ sung, cập nhật theo khoản 1 Điều 57 Nghị định này trong thời hạn 90 ngày kể từ ngày gửi thông báo và chịu trách nhiệm về tính trung thực, chính xác.",
+            "3. Đối với dữ liệu đã chuyển đổi vào CSDL quốc gia về ĐKDN nhưng hồ sơ chưa số hóa, Cơ quan ĐKKD cấp tỉnh chịu trách nhiệm số hóa, đặt tên văn bản điện tử tương ứng với loại giấy tờ và lưu giữ đầy đủ vào CSDL quốc gia về ĐKDN.",
+            "4. Công tác số hóa hồ sơ, chuẩn hóa dữ liệu, cập nhật và bổ sung thông tin ĐKDN thực hiện theo kế hoạch của Cơ quan ĐKKD cấp tỉnh."
+          ]
+        },
+        {
+          "article": "Điều 77. Hiệu đính thông tin đăng ký doanh nghiệp",
+          "page": 82,
+          "clauses": [
+            "1. Khi doanh nghiệp phát hiện nội dung trên GCN ĐKDN chưa chính xác so với hồ sơ ĐKDN, doanh nghiệp gửi văn bản đề nghị hiệu đính tới Cơ quan ĐKKD cấp tỉnh nơi đặt trụ sở chính; cơ quan này cấp GCN ĐKDN trong thời hạn 03 ngày làm việc kể từ ngày nhận đề nghị nếu thông tin đề nghị là chính xác.",
+            "2. Khi doanh nghiệp phát hiện thông tin trong CSDL quốc gia về ĐKDN thiếu hoặc chưa chính xác so với hồ sơ giấy do chuyển đổi dữ liệu, doanh nghiệp gửi văn bản đề nghị kèm bản sao GCN ĐKDN, GCN ĐKKD, GCN ĐKKD và đăng ký thuế, GCN đầu tư (đồng thời là GCN ĐKKD), Giấy phép đầu tư/giấy tờ tương đương hoặc Giấy phép thành lập và hoạt động kinh doanh chứng khoán; Cơ quan ĐKKD cấp tỉnh bổ sung, hiệu đính trong thời hạn 03 ngày làm việc kể từ ngày tiếp nhận.",
+            "3. Nếu Cơ quan ĐKKD cấp tỉnh phát hiện nội dung trên GCN ĐKDN chưa chính xác so với hồ sơ ĐKDN, cơ quan gửi thông báo hiệu đính đến doanh nghiệp và cấp GCN ĐKDN trong thời hạn 03 ngày làm việc kể từ ngày gửi thông báo.",
+            "4. Nếu Cơ quan ĐKKD cấp tỉnh phát hiện thông tin trong CSDL quốc gia không có hoặc không chính xác so với hồ sơ giấy do chuyển đổi dữ liệu, cơ quan bổ sung, hiệu đính trong CSDL quốc gia trong thời hạn 03 ngày làm việc kể từ khi phát hiện.",
+            "5. Thông tin trên GCN ĐKDN sau khi hiệu đính theo khoản 1 và khoản 3 Điều này được đăng tải công khai trên Cổng thông tin quốc gia về ĐKDN.",
+            "6. Việc hiệu đính Giấy xác nhận về việc thay đổi nội dung ĐKDN, GCN đăng ký hoạt động chi nhánh, văn phòng đại diện (VPĐD), GCN đăng ký địa điểm kinh doanh và các thông tin ĐKDN lưu giữ tại CSDL quốc gia thực hiện tương tự khoản 1, 2, 3 và 4 Điều này."
+          ]
+        },
+        {
+          "article": "Điều 78. Cập nhật thông tin của doanh nghiệp thành lập và hoạt động theo luật chuyên ngành",
+          "page": 83,
+          "clauses": [
+            "1. Cơ quan nhà nước có thẩm quyền cấp, sửa đổi, bổ sung, thu hồi GCN ĐKKD hoặc giấy tờ có giá trị pháp lý tương đương, giải thể doanh nghiệp thành lập và hoạt động theo luật chuyên ngành có trách nhiệm cập nhật thông tin vào Hệ thống thông tin quốc gia về ĐKDN trong thời hạn 03 ngày làm việc kể từ ngày cấp đăng ký thành lập, thay đổi nội dung hoặc thu hồi, giải thể.",
+            "2. Việc cập nhật thực hiện thông qua kết nối, tích hợp, chia sẻ dữ liệu tự động giữa hệ thống thông tin của cơ quan nhà nước tại khoản 1 với Hệ thống thông tin quốc gia về ĐKDN."
+          ]
+        },
+        {
+          "article": "Điều 79. Nguyên tắc thực hiện kết nối, chia sẻ thông tin",
+          "page": 83,
+          "clauses": [
+            "1. Thông tin kết nối, chia sẻ với CSDL quốc gia về ĐKDN nhằm nâng cao hiệu lực quản lý nhà nước về doanh nghiệp phải bảo đảm tính cập nhật, chính xác theo quy định pháp luật.",
+            "2. Việc kết nối, chia sẻ không ảnh hưởng tới quyền lợi, trách nhiệm của tổ chức, cá nhân liên quan; phải sử dụng đúng mục đích và tuân thủ quy định về bảo mật, an ninh, an toàn thông tin mạng.",
+            "3. Cơ quan chủ quản CSDL quốc gia và CSDL chuyên ngành quản lý thông tin, quản trị dữ liệu và bảo đảm khả năng sẵn sàng kết nối, chia sẻ với CSDL quốc gia về ĐKDN theo Nghị định này và pháp luật liên quan.",
+            "4. Cơ quan chủ sở hữu dữ liệu, cơ quan chủ quản CSDL quốc gia và CSDL chuyên ngành xây dựng quy chế phối hợp quản lý, chia sẻ kết nối thông tin doanh nghiệp với 05 nội dung chính: (a) danh mục trường thông tin chia sẻ; (b) định dạng dữ liệu, định nghĩa và mô tả thuộc tính liên quan; (c) phương thức, tần suất kết nối, chia sẻ; (d) điều kiện bảo đảm (hạ tầng CNTT, nhân lực, tài chính); (đ) quy định sử dụng và bảo mật thông tin được cung cấp."
+          ]
+        },
+        {
+          "article": "Điều 80. Phạm vi và các loại thông tin được cung cấp, chia sẻ",
+          "page": 84,
+          "clauses": [
+            "1. Cơ quan chủ quản dữ liệu của Nhà nước kết nối, chia sẻ thông tin với CSDL quốc gia về ĐKDN để kiểm tra, theo dõi, tổng hợp tình hình doanh nghiệp sau đăng ký thành lập, gồm: (a) cấp mới, thay đổi, thu hồi, chấm dứt giấy phép kinh doanh, GCN đủ điều kiện kinh doanh, chứng chỉ hành nghề, văn bản chấp thuận điều kiện kinh doanh và quyết định xử phạt vi phạm hành chính; (b) tình hình nộp thuế trong hồ sơ khai thuế, xuất nhập khẩu trong hồ sơ hải quan, báo cáo tài chính; (c) số lượng lao động đóng BHXH, BHTN và tình trạng nợ, chậm đóng, trốn đóng BHXH, BHTN; (d) tình hình sử dụng lao động; (đ) tình hình đầu tư; (e) công nghệ, chuyển đổi số, sở hữu trí tuệ, đổi mới sáng tạo và thông tin khác.",
+            "2. Các cơ quan quản lý nhà nước liên quan có trách nhiệm chia sẻ thông tin về chủ sở hữu hưởng lợi của doanh nghiệp (nếu có) với CSDL quốc gia về ĐKDN để phục vụ công tác phòng, chống rửa tiền."
+          ]
+        },
+        {
+          "article": "Điều 81. Chia sẻ thông tin đăng ký doanh nghiệp cho cơ quan bảo hiểm xã hội và cơ quan được giao thẩm quyền quản lý nhà nước về lao động",
+          "page": 85,
+          "clauses": [
+            "1. Cơ quan ĐKKD cấp tỉnh là đầu mối tiếp nhận hồ sơ và trả kết quả thủ tục đăng ký thành lập doanh nghiệp, đăng ký hoạt động chi nhánh, VPĐD và khai trình việc sử dụng lao động; sau thành lập, khi thay đổi thông tin liên quan, doanh nghiệp, chi nhánh, VPĐD thực hiện đăng ký hoặc thông báo thay đổi với Cơ quan ĐKKD cấp tỉnh và cơ quan BHXH theo quy định pháp luật.",
+            "2. Chia sẻ thông tin với cơ quan BHXH: (a) sau khi cấp đăng ký thành lập mới, Cơ quan ĐKKD cấp tỉnh chia sẻ thông tin về GCN ĐKDN, GCN đăng ký hoạt động chi nhánh/VPĐD cùng tổng số lao động dự kiến, ngành nghề kinh doanh và phương thức đóng BHXH; (b) khi thay đổi nội dung đăng ký, chia sẻ thông tin về GCN ĐKDN, GCN đăng ký hoạt động chi nhánh/VPĐD.",
+            "3. Chia sẻ thông tin với cơ quan quản lý nhà nước về lao động: Cơ quan ĐKKD cấp tỉnh chia sẻ tên, mã số, địa chỉ, người đại diện theo pháp luật của doanh nghiệp, người đứng đầu chi nhánh/VPĐD, ngành nghề kinh doanh chính và tổng số lao động dự kiến cho Sở Nội vụ và Bộ Nội vụ.",
+            "4. Cơ quan quản lý nhà nước về lao động và cơ quan BHXH không yêu cầu doanh nghiệp, chi nhánh, VPĐD cung cấp bản sao GCN ĐKDN, GCN đăng ký hoạt động và các thông tin ĐKDN đã được chia sẻ từ Cơ quan ĐKKD cấp tỉnh (trừ tên và mã số doanh nghiệp, chi nhánh, VPĐD) khi thực hiện thủ tục hành chính liên quan."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nd168-ch8",
+      "title": "Chương VIII: HỘ KINH DOANH VÀ ĐĂNG KÝ HỘ KINH DOANH (Điều 82 – Điều 116)",
+      "source_page": "86-113",
+      "articles": [
+        {
+          "article": "Điều 82. Quyền thành lập hộ kinh doanh",
+          "page": 86,
+          "clauses": [
+            "1. Hộ kinh doanh (HKD) do một cá nhân hoặc các thành viên hộ gia đình đăng ký thành lập và chịu trách nhiệm bằng toàn bộ tài sản của mình đối với hoạt động kinh doanh; nếu do các thành viên hộ gia đình thành lập thì phải ủy quyền bằng văn bản được công chứng hoặc chứng thực cho một thành viên làm người đại diện HKD.",
+            "2. Cá nhân, thành viên hộ gia đình là công dân Việt Nam có năng lực hành vi dân sự đầy đủ theo Bộ luật Dân sự có quyền thành lập HKD, trừ: (a) người đang bị truy cứu trách nhiệm hình sự, bị tạm giam, đang chấp hành hình phạt tù, đang chấp hành biện pháp xử lý hành chính tại cơ sở cai nghiện bắt buộc, cơ sở giáo dục bắt buộc hoặc bị Tòa án cấm đảm nhiệm chức vụ, cấm hành nghề hoặc làm công việc nhất định; (b) người không được thành lập HKD theo quy định của luật.",
+            "3. Hộ gia đình sản xuất nông, lâm, ngư nghiệp, làm muối và những người bán hàng rong, quà vặt, buôn chuyến, kinh doanh lưu động, kinh doanh thời vụ, làm dịch vụ có thu nhập thấp không phải đăng ký HKD (trừ kinh doanh ngành, nghề đầu tư kinh doanh có điều kiện); UBND cấp tỉnh quy định mức thu nhập thấp áp dụng tại địa phương.",
+            "4. Trường hợp có nhu cầu thành lập HKD, các đối tượng tại khoản 3 Điều này đăng ký HKD theo quy định tại Nghị định này."
+          ]
+        },
+        {
+          "article": "Điều 83. Nghĩa vụ đăng ký hộ kinh doanh",
+          "page": 86,
+          "clauses": [
+            "1. Cá nhân, thành viên hộ gia đình quy định tại khoản 2 Điều 82 Nghị định này chỉ được đăng ký 01 hộ kinh doanh trong phạm vi toàn quốc.",
+            "2. Người thành lập HKD và HKD có nghĩa vụ đăng ký HKD, báo cáo và các nghĩa vụ khác theo Nghị định này; không được hoạt động dưới danh nghĩa HKD mà không đăng ký.",
+            "3. Trường hợp HKD do các thành viên hộ gia đình đăng ký thành lập, chủ HKD thực hiện thủ tục đăng ký khi được tất cả thành viên thông qua nội dung đăng ký."
+          ]
+        },
+        {
+          "article": "Điều 84. Quyền và nghĩa vụ của chủ hộ kinh doanh và thành viên hộ gia đình đăng ký hộ kinh doanh",
+          "page": 87,
+          "clauses": [
+            "1. Chủ HKD và các thành viên hộ gia đình đăng ký HKD thực hiện hoạt động kinh doanh theo pháp luật và chịu trách nhiệm liên đới đối với các hoạt động kinh doanh của HKD.",
+            "2. Chủ HKD có thể trực tiếp hoặc thuê người khác quản lý, điều hành hoạt động kinh doanh; khi thuê người khác, chủ HKD và thành viên hộ gia đình đăng ký vẫn phải chịu trách nhiệm đối với các khoản nợ và nghĩa vụ tài sản khác phát sinh.",
+            "3. Chủ HKD thực hiện nghĩa vụ thuế, tài chính, đại diện HKD với tư cách người yêu cầu giải quyết việc dân sự, nguyên đơn, bị đơn, người có quyền lợi, nghĩa vụ liên quan trước Trọng tài, Tòa án, thi hành quyết định xử phạt vi phạm hành chính và các quyền, nghĩa vụ khác theo pháp luật.",
+            "4. Chủ HKD và các thành viên hộ gia đình đăng ký HKD được quyền góp vốn, mua cổ phần, mua phần vốn góp trong doanh nghiệp với tư cách cá nhân.",
+            "5. Chủ HKD và thành viên hộ gia đình đăng ký HKD không được đồng thời là chủ doanh nghiệp tư nhân.",
+            "6. Chủ HKD và thành viên hộ gia đình đăng ký HKD có các quyền, nghĩa vụ khác theo quy định pháp luật.",
+            "7. Quyền trong trường hợp đặc biệt: (a) Chủ hộ bị tạm giam, chấp hành phạt tù hoặc biện pháp xử lý hành chính tại cơ sở cai nghiện bắt buộc, cơ sở giáo dục bắt buộc: HKD do 01 cá nhân thành lập thì chủ hộ ủy quyền cho người khác; HKD do hộ gia đình thành lập thì các thành viên còn lại ủy quyền cho thành viên khác làm chủ hộ (thực hiện trong phạm vi được ủy quyền theo pháp luật dân sự). (b) Chủ hộ là cá nhân bị Tòa án tuyên bố hạn chế/mất năng lực hành vi dân sự hoặc có khó khăn trong nhận thức, làm chủ hành vi: HKD 01 cá nhân thực hiện thông qua người đại diện; HKD hộ gia đình thì các thành viên còn lại ủy quyền cho thành viên khác làm chủ hộ (nếu hộ có 02 thành viên thì thành viên còn lại là chủ hộ), thực hiện trong phạm vi đại diện theo pháp luật dân sự."
+          ]
+        },
+        {
+          "article": "Điều 85. Giấy chứng nhận đăng ký hộ kinh doanh",
+          "page": 88,
+          "clauses": [
+            "1. Giấy chứng nhận đăng ký HKD là văn bản bản giấy hoặc bản điện tử do Cơ quan ĐKKD cấp xã cấp cho HKD, ghi thông tin đăng ký do người thành lập/HKD đăng ký và đồng thời là Giấy chứng nhận đăng ký thuế của HKD.",
+            "2. HKD được cấp GCN đăng ký HKD khi đáp ứng đủ 04 điều kiện: (a) ngành, nghề kinh doanh không bị cấm đầu tư kinh doanh; (b) tên HKD đặt đúng quy định tại Điều 86 Nghị định này; (c) có hồ sơ đăng ký HKD hợp lệ; (d) nộp đủ lệ phí theo quy định pháp luật về phí và lệ phí.",
+            "3. GCN đăng ký HKD được cấp trên cơ sở thông tin trong hồ sơ do người thành lập HKD hoặc HKD tự kê khai và tự chịu trách nhiệm.",
+            "4. HKD có quyền hoạt động kinh doanh kể từ ngày được cấp GCN đăng ký HKD (trừ ngành, nghề đầu tư kinh doanh có điều kiện), hoặc từ ngày bắt đầu hoạt động kinh doanh đã đăng ký nếu ngày đó sau ngày được cấp GCN; GCN đăng ký HKD không phải là giấy phép kinh doanh.",
+            "5. Khi HKD được cấp GCN đăng ký HKD mới, GCN đăng ký HKD của các lần trước đó không còn hiệu lực.",
+            "6. Nếu sau thời hạn quy định mà Cơ quan ĐKKD cấp xã không cấp GCN đăng ký HKD hoặc không ra thông báo yêu cầu sửa đổi, bổ sung hồ sơ, người thành lập HKD hoặc HKD có quyền khiếu nại, tố cáo theo pháp luật về khiếu nại, tố cáo."
+          ]
+        },
+        {
+          "article": "Điều 86. Tên hộ kinh doanh",
+          "page": 89,
+          "clauses": [
+            "1. Tên HKD gồm 02 thành tố theo thứ tự: (a) cụm từ \"Hộ kinh doanh\"; (b) tên riêng của HKD viết bằng chữ cái trong bảng chữ cái tiếng Việt, các chữ F, J, Z, W, có thể kèm theo chữ số, ký hiệu.",
+            "2. Không được sử dụng từ ngữ, ký hiệu vi phạm truyền thống lịch sử, văn hóa, đạo đức và thuần phong mỹ tục của dân tộc để đặt tên riêng cho HKD.",
+            "3. Không được sử dụng các cụm từ \"công ty\", \"tổng công ty\", \"tập đoàn\", \"doanh nghiệp\" để đặt tên HKD.",
+            "4. Không được sử dụng tên thương mại, nhãn hiệu, chỉ dẫn địa lý đã được bảo hộ của tổ chức, cá nhân, HKD khác để cấu thành tên riêng trừ khi được chủ sở hữu chấp thuận; HKD tự chịu trách nhiệm nếu xâm phạm quyền sở hữu công nghiệp, phải đăng ký thay đổi tên trong thời hạn 15 ngày kể từ ngày cơ quan có thẩm quyền xử lý vi phạm yêu cầu, nếu không Cơ quan ĐKKD cấp xã yêu cầu HKD báo cáo theo khoản 6 Điều 22 Nghị định này.",
+            "5. Ngoài tên tiếng Việt, HKD có thể đăng ký tên bằng tiếng nước ngoài (dịch từ tên tiếng Việt sang tiếng nước ngoài hệ chữ La-tinh, tên riêng giữ nguyên hoặc dịch theo nghĩa) hoặc tên viết tắt (viết tắt từ tên tiếng Việt hoặc tên bằng tiếng nước ngoài).",
+            "6. Tên tiếng Việt của HKD không được trùng với tên tiếng Việt của HKD đã đăng ký trong phạm vi cấp xã (trừ những HKD đã chấm dứt hoạt động); tên trùng là tên tiếng Việt được viết hoàn toàn giống nhau, không kể chữ hoa hay chữ thường.",
+            "7. Việc thay đổi tên HKD không làm thay đổi quyền và nghĩa vụ của HKD.",
+            "8. Cơ quan ĐKKD cấp xã có quyền chấp thuận hoặc từ chối tên dự kiến đăng ký theo pháp luật và ý kiến đó là quyết định cuối cùng; nếu không đồng ý, người thành lập HKD hoặc HKD có thể khởi kiện theo pháp luật về tố tụng hành chính."
+          ]
+        },
+        {
+          "article": "Điều 87. Trụ sở và địa điểm kinh doanh của hộ kinh doanh",
+          "page": 90,
+          "clauses": [
+            "1. Trụ sở của HKD là nơi thực hiện hoạt động kinh doanh và là địa chỉ liên lạc đăng ký với cơ quan nhà nước, xác định theo địa giới đơn vị hành chính trên lãnh thổ Việt Nam; HKD có thể hoạt động kinh doanh ngoài trụ sở.",
+            "2. Địa điểm kinh doanh của HKD là nơi tiến hành hoạt động kinh doanh cụ thể ngoài trụ sở; một HKD có thể có nhiều địa điểm kinh doanh trong phạm vi cả nước và phải thông báo cho Cơ quan quản lý thuế, cơ quan quản lý thị trường nơi đặt địa điểm kinh doanh.",
+            "3. Đối với HKD không có địa điểm kinh doanh cố định thì chọn một địa chỉ để đăng ký trụ sở và đăng ký không hoạt động kinh doanh tại trụ sở; sau thành lập, nếu phát sinh hoạt động tại một địa điểm cố định thì phải đăng ký trụ sở tại nơi đó."
+          ]
+        },
+        {
+          "article": "Điều 88. Nguyên tắc áp dụng trong đăng ký hộ kinh doanh",
+          "page": 90,
+          "clauses": [
+            "1. Người thành lập HKD hoặc HKD tự kê khai hồ sơ đăng ký HKD và chịu trách nhiệm trước pháp luật về tính hợp pháp, trung thực và chính xác của các thông tin kê khai trong hồ sơ và các báo cáo.",
+            "2. Người thành lập hộ kinh doanh, hộ kinh doanh có thể nộp hồ sơ và nhận kết quả tại Cơ quan đăng ký kinh doanh cấp xã bất kỳ trong phạm vi tỉnh, thành phố trực thuộc trung ương nơi đặt trụ sở; việc giải quyết hồ sơ do Cơ quan đăng ký kinh doanh cấp xã nơi hộ kinh doanh đặt trụ sở thực hiện.",
+            "3. Cơ quan đăng ký kinh doanh cấp xã chịu trách nhiệm về tính hợp lệ của hồ sơ (có đầy đủ giấy tờ và kê khai đầy đủ nội dung theo Nghị định này), không chịu trách nhiệm về vi phạm pháp luật của người thành lập hộ kinh doanh, hộ kinh doanh xảy ra trước và sau khi đăng ký.",
+            "4. Cơ quan đăng ký kinh doanh cấp xã không giải quyết tranh chấp giữa các thành viên hộ gia đình đăng ký hộ kinh doanh với nhau, với tổ chức, cá nhân khác hoặc giữa hộ kinh doanh với tổ chức, cá nhân khác.",
+            "5. Nghiêm cấm Cơ quan đăng ký kinh doanh cấp xã và các cơ quan khác gây phiền hà đối với tổ chức, cá nhân trong khi tiếp nhận hồ sơ và giải quyết thủ tục đăng ký hộ kinh doanh."
+          ]
+        },
+        {
+          "article": "Điều 89. Ngành, nghề kinh doanh của hộ kinh doanh",
+          "page": 91,
+          "clauses": [
+            "1. Hộ kinh doanh được tự do kinh doanh ngành, nghề mà luật không cấm; đối với ngành, nghề đầu tư kinh doanh có điều kiện chỉ được kinh doanh khi đáp ứng đủ và phải duy trì đủ điều kiện đó trong suốt quá trình hoạt động.",
+            "2. Khi đăng ký thành lập, thay đổi ngành, nghề hoặc đề nghị cấp đổi sang Giấy chứng nhận đăng ký hộ kinh doanh, phải chọn 01 ngành kinh tế cấp bốn trong Hệ thống ngành kinh tế Việt Nam làm ngành, nghề kinh doanh chính (các ngành, nghề khác không phải ghi theo cấp bốn; ngành, nghề có điều kiện ở văn bản quy phạm pháp luật khác ghi theo văn bản đó). Cơ quan đăng ký kinh doanh cấp xã hướng dẫn, đối chiếu và ghi nhận vào Cơ sở dữ liệu về đăng ký hộ kinh doanh.",
+            "3. Việc ghi ngành, nghề kinh doanh chính thực hiện theo quy định: (a) nội dung cụ thể của ngành kinh tế cấp bốn theo Hệ thống ngành kinh tế Việt Nam hiện hành; (b) ngành, nghề đầu tư kinh doanh có điều kiện tại văn bản quy phạm pháp luật khác ghi theo văn bản đó; (c) ngành, nghề chưa có cụ thể trong Hệ thống ngành kinh tế Việt Nam nhưng có tại văn bản quy phạm pháp luật khác ghi theo văn bản đó; (d) ngành, nghề chưa có ở cả hai nơi mà không thuộc ngành, nghề cấm đầu tư kinh doanh thì Cơ quan đăng ký kinh doanh cấp xã ghi nhận vào Cơ sở dữ liệu và thông báo Bộ Tài chính nghiên cứu bổ sung; (đ) nếu có nhu cầu ghi chi tiết hơn cấp bốn thì chọn 01 ngành cấp bốn rồi ghi chi tiết bên dưới thuộc ngành cấp bốn đó (ngành, nghề của hộ kinh doanh là ngành chi tiết đã ghi); (e) việc ghi tại điểm b, c thực hiện theo điểm đ với ngành chi tiết ghi theo văn bản quy phạm pháp luật chuyên ngành.",
+            "4. Việc quản lý nhà nước đối với ngành, nghề đầu tư kinh doanh có điều kiện và kiểm tra chấp hành điều kiện thuộc thẩm quyền của cơ quan chuyên ngành theo pháp luật chuyên ngành."
+          ]
+        },
+        {
+          "article": "Điều 90. Số lượng hồ sơ đăng ký hộ kinh doanh",
+          "page": 92,
+          "clauses": [
+            "1. Người thành lập hộ kinh doanh hoặc hộ kinh doanh nộp 01 bộ hồ sơ khi thực hiện thủ tục đăng ký hộ kinh doanh.",
+            "2. Cơ quan đăng ký kinh doanh cấp xã không được yêu cầu nộp thêm hồ sơ hoặc giấy tờ khác ngoài các giấy tờ trong hồ sơ đăng ký hộ kinh doanh quy định tại Nghị định này."
+          ]
+        },
+        {
+          "article": "Điều 91. Mã số hộ kinh doanh",
+          "page": 93,
+          "clauses": [
+            "1. Mã số hộ kinh doanh là dãy số được xác định là mã số thuế do Hệ thống ứng dụng đăng ký thuế truyền sang Hệ thống thông tin về đăng ký hộ kinh doanh để cấp khi đăng ký hộ kinh doanh và được ghi trên Giấy chứng nhận đăng ký hộ kinh doanh.",
+            "2. Quy trình truyền nhận thông tin: (a) hồ sơ đủ điều kiện cấp Giấy chứng nhận thì Hệ thống thông tin về đăng ký hộ kinh doanh truyền thông tin sang Hệ thống ứng dụng đăng ký thuế; (b) Hệ thống thuế tự động kiểm tra sự phù hợp theo pháp luật đăng ký thuế — nếu phù hợp thì truyền mã số hộ kinh doanh và Cơ quan thuế quản lý trực tiếp (đối với thành lập hộ kinh doanh), nếu không phù hợp thì tự động phản hồi để Cơ quan đăng ký kinh doanh cấp xã thông báo cho hộ kinh doanh; (c) trên cơ sở thông tin do Hệ thống thuế cung cấp, Cơ quan đăng ký kinh doanh cấp xã cấp Giấy chứng nhận đăng ký hộ kinh doanh và thông báo Cơ quan thuế quản lý trực tiếp khi thành lập.",
+            "3. Cơ quan quản lý nhà nước thống nhất sử dụng mã số hộ kinh doanh để thực hiện công tác quản lý nhà nước và trao đổi thông tin về hộ kinh doanh."
+          ]
+        },
+        {
+          "article": "Điều 92. Kê khai thông tin cá nhân trong thực hiện thủ tục đăng ký hộ kinh doanh",
+          "page": 93,
+          "clauses": [
+            "1. Chủ hộ kinh doanh có nghĩa vụ kê khai chính xác họ, chữ đệm và tên, ngày, tháng, năm sinh, số định danh cá nhân, giới tính của mình và thành viên hộ gia đình đăng ký hộ kinh doanh khớp với Cơ sở dữ liệu quốc gia về dân cư và đồng ý chia sẻ thông tin từ Cơ sở dữ liệu này cho Cơ quan đăng ký kinh doanh cấp xã, cơ quan quản lý nhà nước về đăng ký kinh doanh; nếu có sai khác phải liên hệ cơ quan có thẩm quyền quản lý Cơ sở dữ liệu quốc gia về dân cư hiệu chỉnh trước khi đăng ký.",
+            "2. Trường hợp nộp hồ sơ bằng bản giấy, người nộp hồ sơ xuất trình thẻ Căn cước công dân, thẻ Căn cước hoặc sử dụng căn cước điện tử.",
+            "3. Trường hợp kết nối giữa Cơ sở dữ liệu về đăng ký hộ kinh doanh với Cơ sở dữ liệu quốc gia về dân cư bị gián đoạn, hồ sơ có yêu cầu kê khai thông tin cá nhân của chủ hộ kinh doanh, thành viên hộ gia đình phải kèm theo bản sao thẻ Căn cước công dân hoặc thẻ Căn cước còn hiệu lực của cá nhân đó.",
+            "4. Các thông tin cá nhân được Cơ sở dữ liệu quốc gia về dân cư chia sẻ gồm 08 trường: (a) Họ, chữ đệm và tên; (b) Ngày, tháng, năm sinh; (c) Số định danh cá nhân; (d) Giới tính; (đ) Dân tộc; (e) Quốc tịch; (g) Nơi thường trú; (h) Nơi ở hiện tại.",
+            "5. Cơ quan đăng ký kinh doanh cấp xã và cơ quan quản lý nhà nước về đăng ký kinh doanh được khai thác thông tin cá nhân trong Cơ sở dữ liệu quốc gia về dân cư để giải quyết thủ tục và phải lưu giữ, bảo quản, bảo mật, sao lưu dự phòng bảo đảm đầy đủ, toàn vẹn phục vụ truy cập, kiểm tra, đối chiếu, tra soát, khiếu nại và cung cấp thông tin khi có yêu cầu."
+          ]
+        },
+        {
+          "article": "Điều 93. Ủy quyền thực hiện thủ tục đăng ký hộ kinh doanh",
+          "page": 94,
+          "clauses": [
+            "1. Chủ hộ kinh doanh có thể ủy quyền cho tổ chức, cá nhân khác thực hiện thủ tục. Trường hợp ủy quyền cho cá nhân: hồ sơ phải kèm văn bản ủy quyền cho cá nhân thực hiện thủ tục liên quan đến đăng ký hộ kinh doanh; văn bản ủy quyền này không bắt buộc phải công chứng, chứng thực.",
+            "2. Trường hợp ủy quyền cho tổ chức: hồ sơ phải kèm bản sao hợp đồng cung cấp dịch vụ với tổ chức làm dịch vụ và giấy giới thiệu của tổ chức đó cho cá nhân trực tiếp thực hiện thủ tục.",
+            "3. Trường hợp ủy quyền cho đơn vị cung cấp dịch vụ bưu chính công ích: nhân viên bưu chính phải nộp bản sao phiếu gửi hồ sơ theo mẫu do doanh nghiệp cung ứng dịch vụ bưu chính công ích phát hành có chữ ký xác nhận của nhân viên bưu chính và chủ hộ kinh doanh.",
+            "4. Trường hợp ủy quyền cho đơn vị cung cấp dịch vụ bưu chính không phải bưu chính công ích thì việc ủy quyền thực hiện theo quy định tại khoản 2 Điều này.",
+            "5. Người ủy quyền và người được ủy quyền chịu trách nhiệm trước pháp luật về tính hợp pháp, trung thực, chính xác của việc ủy quyền và phải thực hiện xác thực điện tử để được cấp đăng ký hộ kinh doanh (nếu bị gián đoạn thì người ủy quyền xác thực điện tử sau khi được cấp; nếu người ủy quyền không xác nhận hoặc xác nhận không ủy quyền thì Cơ quan đăng ký kinh doanh cấp xã yêu cầu hộ kinh doanh báo cáo theo khoản 6 Điều 22 Nghị định này). Trường hợp chưa có tài khoản định danh điện tử để xác thực điện tử, hồ sơ phải kèm bản sao thẻ Căn cước hoặc thẻ Căn cước công dân còn hiệu lực của người ủy quyền."
+          ]
+        },
+        {
+          "article": "Điều 94. Phương thức đăng ký hộ kinh doanh",
+          "page": 95,
+          "clauses": [
+            "1. Chủ hộ kinh doanh hoặc người được ủy quyền đăng ký hộ kinh doanh với Cơ quan đăng ký kinh doanh cấp xã theo một trong ba phương thức, thứ nhất là đăng ký trực tiếp tại Cơ quan đăng ký kinh doanh cấp xã.",
+            "2. Đăng ký qua dịch vụ bưu chính.",
+            "3. Đăng ký qua mạng thông tin điện tử."
+          ]
+        },
+        {
+          "article": "Điều 95. Tiếp nhận, xử lý hồ sơ đăng ký hộ kinh doanh trên Hệ thống thông tin về đăng ký hộ kinh doanh theo phương thức đăng ký trực tiếp và đăng ký qua dịch vụ bưu chính",
+          "page": 96,
+          "clauses": [
+            "1. Cơ quan đăng ký kinh doanh cấp xã tiếp nhận hồ sơ vào Hệ thống thông tin về đăng ký hộ kinh doanh khi đáp ứng đủ 04 điều kiện: (a) có đủ giấy tờ theo Nghị định này; (b) thông tin hộ kinh doanh được kê khai đầy đủ; (c) có số điện thoại của người nộp hồ sơ; (d) đã nộp đủ lệ phí theo pháp luật về phí và lệ phí.",
+            "2. Cơ quan đăng ký kinh doanh cấp xã nhập đầy đủ, chính xác thông tin trong hồ sơ, số hóa, đặt tên văn bản điện tử tương ứng với tên loại giấy tờ bản giấy và đính kèm lên Hệ thống thông tin về đăng ký hộ kinh doanh.",
+            "3. Các thông tin đăng ký hộ kinh doanh trên Hệ thống được truyền sang Hệ thống ứng dụng đăng ký thuế để phối hợp, trao đổi thông tin giữa Cơ quan đăng ký kinh doanh cấp xã và Cơ quan thuế.",
+            "4. Thời hạn để hộ kinh doanh sửa đổi, bổ sung hồ sơ là 60 ngày kể từ ngày Cơ quan đăng ký kinh doanh cấp xã ra thông báo yêu cầu; quá thời hạn mà không nộp hồ sơ sửa đổi, bổ sung thì hồ sơ không còn giá trị và Cơ quan đăng ký kinh doanh cấp xã hủy hồ sơ theo quy trình trên Hệ thống.",
+            "5. Hộ kinh doanh có thể dừng thực hiện thủ tục khi hồ sơ chưa được chấp thuận trên Hệ thống bằng văn bản đề nghị gửi Cơ quan đăng ký kinh doanh cấp xã nơi đã nộp. Trong thời hạn 03 ngày làm việc kể từ ngày nhận văn bản đề nghị, Cơ quan đăng ký kinh doanh cấp xã xem xét ra thông báo dừng thực hiện thủ tục và hủy hồ sơ trên Hệ thống; nếu từ chối thì thông báo bằng văn bản và nêu rõ lý do."
+          ]
+        },
+        {
+          "article": "Điều 96. Cấp đăng ký hộ kinh doanh theo quy trình dự phòng",
+          "page": 97,
+          "clauses": [
+            "1. Cấp đăng ký hộ kinh doanh theo quy trình dự phòng là việc cấp không thực hiện qua Hệ thống thông tin về đăng ký hộ kinh doanh, áp dụng khi: (a) Hệ thống đang xây dựng, nâng cấp; (b) Hệ thống gặp sự cố kỹ thuật; (c) các trường hợp bất khả kháng khác.",
+            "2. Căn cứ kế hoạch xây dựng, nâng cấp (điểm a) và thời gian dự kiến khắc phục sự cố (điểm b, c khoản 1), Bộ Tài chính thông báo trước cho Cơ quan đăng ký kinh doanh cấp xã để thực hiện theo quy trình dự phòng.",
+            "3. Việc phối hợp giải quyết thủ tục theo quy trình dự phòng giữa Cơ quan đăng ký kinh doanh cấp xã và Cơ quan thuế thực hiện theo quy trình luân chuyển hồ sơ bằng bản giấy.",
+            "4. Trong thời hạn 30 ngày kể từ ngày nhận thông báo của Bộ Tài chính về việc Hệ thống hoàn thành xây dựng, nâng cấp hoặc khắc phục sự cố, Cơ quan đăng ký kinh doanh cấp xã phải cập nhật, bổ sung dữ liệu, thông tin đã cấp theo quy trình dự phòng vào Hệ thống thông tin về đăng ký hộ kinh doanh."
+          ]
+        },
+        {
+          "article": "Điều 97. Thanh toán lệ phí đăng ký kinh doanh",
+          "page": 97,
+          "clauses": [
+            "1. Người nộp hồ sơ đăng ký hộ kinh doanh nộp lệ phí tại thời điểm nộp hồ sơ (trực tiếp tại bộ phận tiếp nhận, chuyển vào tài khoản Cơ quan đăng ký kinh doanh cấp xã hoặc thanh toán trực tuyến trên Cổng dịch vụ công quốc gia); lệ phí không được hoàn trả trong trường hợp hộ kinh doanh không được cấp đăng ký hộ kinh doanh.",
+            "2. Lệ phí đăng ký kinh doanh không bao gồm tiền sử dụng dịch vụ thanh toán điện tử.",
+            "3. Việc giải quyết các lỗi giao dịch phát sinh khi dùng dịch vụ thanh toán trực tuyến trên Cổng dịch vụ công quốc gia thực hiện theo pháp luật về giải quyết thủ tục hành chính qua mạng thông tin điện tử và quy chế quản lý, vận hành, khai thác Cổng dịch vụ công quốc gia.",
+            "4. Cơ quan đăng ký kinh doanh cấp xã có trách nhiệm phối hợp với tổ chức trung gian thanh toán hoặc ngân hàng thương mại đối soát dữ liệu thanh toán qua hệ thống thanh toán trực tuyến của Cổng dịch vụ công quốc gia."
+          ]
+        },
+        {
+          "article": "Điều 98. Tình trạng pháp lý của hộ kinh doanh",
+          "page": 98,
+          "clauses": [
+            "1. “Đang hoạt động”: hộ kinh doanh đã được cấp Giấy chứng nhận đăng ký hộ kinh doanh mà không thuộc các tình trạng pháp lý quy định tại khoản 2, 3, 4, 5 và 6 Điều này.",
+            "2. “Tạm ngừng kinh doanh”: hộ kinh doanh đang trong thời gian tạm ngừng kinh doanh theo quy định tại Nghị định này.",
+            "3. “Bị thu hồi do cưỡng chế về quản lý thuế”: hộ kinh doanh đã bị Cơ quan đăng ký kinh doanh cấp xã ra quyết định thu hồi Giấy chứng nhận đăng ký hộ kinh doanh theo đề nghị của Cơ quan quản lý thuế về thực hiện biện pháp cưỡng chế thi hành quyết định hành chính về quản lý thuế.",
+            "4. “Không hoạt động tại địa chỉ đã đăng ký”: hộ kinh doanh được Cơ quan thuế lập biên bản xác minh không hoạt động tại địa chỉ đã đăng ký; việc chuyển và kết thúc tình trạng pháp lý này do Cơ quan thuế quyết định (trừ trường hợp thuộc khoản 2, 3, 5, 6 Điều này), gửi thông tin cho Cơ quan đăng ký kinh doanh cấp xã ghi nhận, cập nhật vào Cơ sở dữ liệu.",
+            "5. “Đang làm thủ tục chấm dứt hoạt động”: hộ kinh doanh đã được Cơ quan đăng ký kinh doanh cấp xã ra thông báo đang làm thủ tục chấm dứt hoạt động.",
+            "6. “Đã chấm dứt hoạt động”: hộ kinh doanh đã được Cơ quan đăng ký kinh doanh cấp xã ra thông báo về việc chấm dứt hoạt động hộ kinh doanh."
+          ]
+        },
+        {
+          "article": "Điều 99. Hồ sơ, trình tự, thủ tục đăng ký thành lập hộ kinh doanh",
+          "page": 98,
+          "clauses": [
+            "1. Chủ hộ kinh doanh hoặc người được ủy quyền gửi hồ sơ đăng ký thành lập hộ kinh doanh đến Cơ quan đăng ký kinh doanh cấp xã nơi hộ kinh doanh đăng ký trụ sở.",
+            "2. Hồ sơ đăng ký hộ kinh doanh gồm: (a) Giấy đề nghị đăng ký hộ kinh doanh; (b) Bản sao văn bản ủy quyền của thành viên hộ gia đình cho một thành viên làm chủ hộ kinh doanh đối với trường hợp do các thành viên hộ gia đình đăng ký thành lập (văn bản ủy quyền này phải được công chứng hoặc chứng thực theo quy định pháp luật).",
+            "3. Sau khi tiếp nhận hồ sơ, Cơ quan đăng ký kinh doanh cấp xã trao giấy tiếp nhận hồ sơ và hẹn trả kết quả, kiểm tra điều kiện cấp Giấy chứng nhận theo khoản 2 Điều 85 Nghị định này; trong thời hạn 03 ngày làm việc kể từ ngày nhận hồ sơ: nếu đủ điều kiện thì cấp Giấy chứng nhận đăng ký hộ kinh doanh và gửi thông báo về Cơ quan thuế quản lý trực tiếp; nếu không đủ điều kiện thì thông báo bằng văn bản nêu rõ lý do và các yêu cầu sửa đổi, bổ sung."
+          ]
+        },
+        {
+          "article": "Điều 100. Hồ sơ, trình tự, thủ tục đăng ký thay đổi nội dung đăng ký hộ kinh doanh",
+          "page": 99,
+          "clauses": [
+            "1. Chủ hộ kinh doanh có trách nhiệm đăng ký thay đổi với Cơ quan đăng ký kinh doanh cấp xã trong thời hạn 10 ngày kể từ ngày có thay đổi một trong các nội dung: (a) Tên hộ kinh doanh; (b) Địa chỉ trụ sở; (c) Chủ hộ kinh doanh; (d) Thành viên hộ gia đình đăng ký hộ kinh doanh; (đ) Vốn kinh doanh; (e) Ngành, nghề kinh doanh; (g) Nội dung đăng ký thuế của hộ kinh doanh, trừ phương pháp tính thuế.",
+            "2. Khi thay đổi nội dung tại điểm a, b, đ, e, g khoản 1: nộp hồ sơ gồm giấy đề nghị đăng ký thay đổi nội dung đăng ký hộ kinh doanh do chủ hộ kinh doanh ký; trường hợp thay đổi địa chỉ trụ sở dẫn đến thay đổi Cơ quan thuế quản lý trực tiếp thì phải thực hiện thủ tục chuyển trụ sở với Cơ quan thuế trước khi đăng ký thay đổi địa chỉ trụ sở với Cơ quan đăng ký kinh doanh cấp xã.",
+            "3. Trường hợp thay đổi chủ hộ kinh doanh do các thành viên hộ gia đình ủy quyền cho một thành viên còn lại làm chủ: hồ sơ gồm (a) Giấy đề nghị đăng ký thay đổi nội dung đăng ký hộ kinh doanh và (b) Bản sao văn bản ủy quyền của các thành viên hộ gia đình cho một thành viên làm chủ hộ kinh doanh (phải được công chứng hoặc chứng thực theo quy định pháp luật).",
+            "4. Trường hợp hộ kinh doanh do thành viên hộ gia đình đăng ký thành lập thay đổi chủ hộ do chủ hộ chết hoặc bị Tòa án tuyên bố đã chết, mất tích, bị hạn chế hoặc mất năng lực hành vi dân sự, có khó khăn trong nhận thức, làm chủ hành vi: hồ sơ gồm các giấy tờ tại khoản 3 Điều này kèm bản sao giấy chứng tử hoặc quyết định của Tòa án tuyên bố tương ứng.",
+            "5. Trường hợp hộ kinh doanh có 02 thành viên mà thành viên là chủ hộ kinh doanh chết hoặc bị Tòa án tuyên bố đã chết, mất tích, bị hạn chế hoặc mất năng lực hành vi dân sự, có khó khăn trong nhận thức, làm chủ hành vi thì thành viên còn lại là chủ hộ kinh doanh; hồ sơ gồm giấy đề nghị đăng ký thay đổi nội dung đăng ký hộ kinh doanh và bản sao giấy chứng tử hoặc quyết định của Tòa án tuyên bố tương ứng.",
+            "6. Trường hợp thay đổi thành viên hộ gia đình đăng ký hộ kinh doanh: hồ sơ gồm (a) Giấy đề nghị đăng ký thay đổi nội dung đăng ký hộ kinh doanh và (b) Bản sao văn bản ủy quyền của thành viên mới cho chủ hộ kinh doanh nếu tiếp nhận thành viên mới (phải được công chứng hoặc chứng thực theo quy định pháp luật).",
+            "7. Sau khi tiếp nhận hồ sơ đăng ký thay đổi, Cơ quan đăng ký kinh doanh cấp xã trao giấy tiếp nhận hồ sơ và hẹn trả kết quả; trong thời hạn 03 ngày làm việc kể từ ngày nhận hồ sơ, xem xét tính hợp lệ và cập nhật thông tin thay đổi vào Cơ sở dữ liệu về đăng ký hộ kinh doanh (nếu chưa hợp lệ thì thông báo bằng văn bản nội dung cần sửa đổi, bổ sung). Trường hợp thay đổi các nội dung tại các điểm a, b, c, d, đ và e khoản 1 Điều 100, Cơ quan đăng ký kinh doanh cấp xã cấp Giấy chứng nhận đăng ký hộ kinh doanh cho hộ kinh doanh."
+          ]
+        },
+        {
+          "article": "Điều 101. Đăng ký cập nhật, bổ sung thông tin trong hồ sơ đăng ký hộ kinh doanh",
+          "page": 101,
+          "clauses": [
+            "1. Khi đăng ký thay đổi nội dung đăng ký hộ kinh doanh, hộ kinh doanh bắt buộc phải bổ sung thông tin còn thiếu về số điện thoại liên hệ trong hồ sơ đăng ký; nếu không bổ sung thì hồ sơ được coi là không hợp lệ.",
+            "2. Trường hợp cập nhật, bổ sung thông tin không thuộc Điều 100 Nghị định này, hộ kinh doanh gửi giấy đề nghị đăng ký thay đổi đến Cơ quan đăng ký kinh doanh cấp xã; trong thời hạn 01 ngày làm việc kể từ ngày nhận hồ sơ, cơ quan này xem xét tính hợp lệ và cập nhật vào Cơ sở dữ liệu (nếu chưa hợp lệ thì thông báo bằng văn bản nội dung cần sửa đổi, bổ sung). Nếu thông tin cập nhật, bổ sung có trên Giấy chứng nhận đăng ký hộ kinh doanh thì cấp Giấy chứng nhận cho hộ kinh doanh.",
+            "3. Trường hợp thay đổi địa giới hành chính làm thay đổi địa chỉ trụ sở thì hộ kinh doanh được tiếp tục hoạt động theo Giấy chứng nhận đã cấp mà không bắt buộc đăng ký thay đổi địa chỉ trụ sở. Khi có nhu cầu hoặc khi đăng ký thay đổi nội dung đăng ký, hộ kinh doanh gửi giấy đề nghị để được cập nhật địa chỉ trụ sở và cấp Giấy chứng nhận đăng ký hộ kinh doanh."
+          ]
+        },
+        {
+          "article": "Điều 102. Các trường hợp Cơ quan đăng ký kinh doanh cấp xã từ chối cấp đăng ký hộ kinh doanh",
+          "page": 102,
+          "clauses": [
+            "1. Cơ quan đăng ký kinh doanh cấp xã từ chối cấp đăng ký nếu hộ kinh doanh thuộc một trong các trường hợp: (a) đã bị ra thông báo về hành vi vi phạm thuộc trường hợp thu hồi Giấy chứng nhận đăng ký hộ kinh doanh hoặc đã bị ra quyết định thu hồi; (b) đang trong tình trạng pháp lý \"Không hoạt động tại địa chỉ đã đăng ký\".",
+            "2. Việc giải quyết thủ tục đăng ký được tiếp tục thực hiện khi: (a) hộ kinh doanh đã khắc phục vi phạm theo yêu cầu trong thông báo và được Cơ quan đăng ký kinh doanh cấp xã chấp nhận hoặc đã được khôi phục tình trạng pháp lý sau khi bị quyết định thu hồi; (b) hộ kinh doanh đăng ký thay đổi để phục vụ việc chấm dứt hoạt động hộ kinh doanh (hồ sơ phải kèm văn bản giải trình lý do và được chấp nhận); (c) hộ kinh doanh không còn trong tình trạng pháp lý \"Không hoạt động tại địa chỉ đã đăng ký\".",
+            "3. Trường hợp Tòa án, Cơ quan thi hành án, Cơ quan điều tra, Thủ trưởng, Phó Thủ trưởng Cơ quan điều tra hoặc Điều tra viên theo Bộ luật Tố tụng hình sự yêu cầu bằng văn bản không cho phép thực hiện một hoặc một số thủ tục đăng ký, hộ kinh doanh không được thực hiện thủ tục đó cho đến khi có ý kiến chấp thuận bằng văn bản cho phép tiếp tục của các tổ chức, cá nhân nêu trên."
+          ]
+        },
+        {
+          "article": "Điều 103. Hồ sơ, trình tự, thủ tục đăng ký tạm ngừng kinh doanh, tiếp tục kinh doanh trước thời hạn đã đăng ký của hộ kinh doanh",
+          "page": 102,
+          "clauses": [
+            "1. Khi tạm ngừng kinh doanh từ 15 ngày trở lên hoặc tiếp tục kinh doanh trước thời hạn đã đăng ký, hộ kinh doanh gửi hồ sơ (giấy đề nghị tương ứng) đến Cơ quan đăng ký kinh doanh cấp xã chậm nhất 03 ngày làm việc trước ngày tạm ngừng hoặc tiếp tục kinh doanh trước thời hạn. Nếu có nhu cầu tiếp tục tạm ngừng sau khi hết thời hạn đã đăng ký thì phải gửi giấy đề nghị chậm nhất 03 ngày làm việc trước ngày tiếp tục tạm ngừng; thời hạn tạm ngừng của mỗi lần đăng ký không được quá một năm.",
+            "2. Sau khi tiếp nhận hồ sơ, Cơ quan đăng ký kinh doanh cấp xã trao giấy tiếp nhận và hẹn trả kết quả; trong thời hạn 01 ngày làm việc kể từ ngày nhận được hồ sơ hợp lệ, cấp giấy xác nhận về việc đăng ký tạm ngừng kinh doanh hoặc đăng ký tiếp tục kinh doanh trước thời hạn đã đăng ký.",
+            "3. Trường hợp hộ kinh doanh đăng ký tạm ngừng kinh doanh, Cơ quan đăng ký kinh doanh cấp xã cập nhật tình trạng pháp lý của hộ kinh doanh trong Cơ sở dữ liệu sang tình trạng tạm ngừng kinh doanh.",
+            "4. Khi nhận được văn bản của cơ quan nhà nước có thẩm quyền về việc hộ kinh doanh kinh doanh ngành, nghề đầu tư kinh doanh có điều kiện nhưng không đáp ứng điều kiện pháp luật, Cơ quan đăng ký kinh doanh cấp xã thông báo yêu cầu tạm ngừng ngành, nghề đó; nếu hộ kinh doanh không tạm ngừng thì yêu cầu báo cáo theo khoản 6 Điều 22 Nghị định này."
+          ]
+        },
+        {
+          "article": "Điều 104. Hồ sơ, trình tự, thủ tục đăng ký chấm dứt hoạt động hộ kinh doanh",
+          "page": 103,
+          "clauses": [
+            "1. Trình tự, thủ tục gồm: (a) hộ kinh doanh phải thanh toán đầy đủ các khoản nợ, gồm cả nợ thuế và nghĩa vụ tài chính khác trước khi nộp hồ sơ chấm dứt hoạt động, trừ trường hợp có thỏa thuận khác với chủ nợ; (b) trong thời hạn 05 ngày làm việc kể từ ngày thanh toán hết nợ, gửi hồ sơ (thông báo chấm dứt hoạt động hộ kinh doanh) đến Cơ quan đăng ký kinh doanh cấp xã; (c) cơ quan này gửi thông tin cho Cơ quan thuế (Cơ quan thuế trả lời trong 02 ngày làm việc); trong thời hạn 05 ngày làm việc kể từ ngày nhận hồ sơ chấm dứt hoạt động, chuyển tình trạng pháp lý sang đã chấm dứt hoạt động và đăng tải thông báo trên Cổng thông tin quốc gia về đăng ký doanh nghiệp nếu không nhận được ý kiến hoặc Cơ quan thuế xác nhận hoàn thành nghĩa vụ thuế (nếu Cơ quan thuế từ chối do chưa hoàn thành nghĩa vụ thuế thì thông báo cho hộ kinh doanh).",
+            "2. Sau 180 ngày kể từ ngày thông báo tình trạng đang làm thủ tục chấm dứt hoạt động trên Cổng thông tin quốc gia theo khoản 8 Điều 107 mà không nhận được hồ sơ chấm dứt hoạt động và ý kiến phản đối bằng văn bản của Cơ quan quản lý thuế hoặc tổ chức, cá nhân liên quan, Cơ quan đăng ký kinh doanh cấp xã chấm dứt hoạt động hộ kinh doanh trong Cơ sở dữ liệu, ra thông báo chấm dứt hoạt động và truyền thông tin sang Hệ thống ứng dụng đăng ký thuế để cập nhật.",
+            "3. Chủ hộ kinh doanh chịu trách nhiệm trước pháp luật về tính trung thực, chính xác của hồ sơ đăng ký chấm dứt hoạt động hộ kinh doanh và các hệ quả phát sinh do hồ sơ không trung thực, không chính xác gây ra.",
+            "4. Nếu hộ kinh doanh do một cá nhân thành lập mà cá nhân đó chết hoặc bị Tòa án tuyên bố đã chết thì hộ kinh doanh chấm dứt hoạt động; người thừa kế hoặc người quản lý tài sản nộp thông báo chấm dứt hoạt động kèm bản sao giấy chứng tử hoặc quyết định của Tòa án. Trong thời hạn 03 ngày làm việc kể từ ngày nhận hồ sơ hợp lệ, Cơ quan đăng ký kinh doanh cấp xã thực hiện chấm dứt hoạt động trong Cơ sở dữ liệu và truyền sang Hệ thống ứng dụng đăng ký thuế; việc xử lý nợ (gồm nợ thuế và nghĩa vụ tài chính khác) thực hiện theo Nghị định này, pháp luật dân sự và pháp luật liên quan."
+          ]
+        },
+        {
+          "article": "Điều 105. Các trường hợp thu hồi Giấy chứng nhận đăng ký hộ kinh doanh",
+          "page": 105,
+          "clauses": [
+            "1. Nội dung kê khai trong hồ sơ đăng ký thành lập hộ kinh doanh là giả mạo.",
+            "2. Hộ kinh doanh do những người không được quyền thành lập hộ kinh doanh thành lập.",
+            "3. Hộ kinh doanh không gửi báo cáo theo khoản 6 Điều 22 Nghị định này đến Cơ quan đăng ký kinh doanh cấp xã trong thời hạn 30 ngày kể từ ngày hết thời hạn gửi báo cáo.",
+            "4. Ngừng hoạt động kinh doanh tại địa chỉ đăng ký quá 06 tháng mà không thông báo với Cơ quan đăng ký kinh doanh cấp xã, Cơ quan thuế quản lý trực tiếp.",
+            "5. Theo yêu cầu của Tòa án.",
+            "6. Theo đề nghị của cơ quan có thẩm quyền theo quy định của luật."
+          ]
+        },
+        {
+          "article": "Điều 106. Xác định nội dung kê khai trong hồ sơ đăng ký hộ kinh doanh là giả mạo",
+          "page": 105,
+          "clauses": [
+            "1. Khi có căn cứ xác định nội dung kê khai trong hồ sơ đăng ký hộ kinh doanh là giả mạo, tổ chức, cá nhân, hộ kinh doanh, thành viên hộ gia đình có quyền đề nghị Cơ quan đăng ký kinh doanh cấp xã thu hồi và có trách nhiệm cung cấp một trong các giấy tờ tại khoản 2 Điều này.",
+            "2. Văn bản xác định nội dung kê khai là giả mạo gồm: (a) bản sao văn bản của cơ quan nhà nước có thẩm quyền cấp văn bản trả lời văn bản do cơ quan đó cấp bị giả mạo; hoặc (b) bản sao văn bản trả lời của cơ quan công an về việc nội dung kê khai trong hồ sơ đăng ký hộ kinh doanh là giả mạo.",
+            "3. Trường hợp cần xác định nội dung kê khai là giả mạo, Cơ quan đăng ký kinh doanh cấp xã gửi văn bản kèm hồ sơ đến cơ quan quy định tại khoản 2 Điều này theo pháp luật về giám định tư pháp; các cơ quan này có trách nhiệm trả lời bằng văn bản trong thời hạn 30 ngày kể từ ngày nhận được văn bản đề nghị."
+          ]
+        },
+        {
+          "article": "Điều 107. Trình tự, thủ tục thu hồi Giấy chứng nhận đăng ký hộ kinh doanh",
+          "page": 106,
+          "clauses": [
+            "1. Trường hợp nội dung kê khai giả mạo: (a) nếu giả mạo hồ sơ thành lập, trong 03 ngày làm việc kể từ ngày nhận giấy tờ tại khoản 2 Điều 106, Cơ quan đăng ký kinh doanh cấp xã ra thông báo vi phạm và quyết định thu hồi; (b) nếu giả mạo hồ sơ thay đổi nội dung, trong 03 ngày làm việc kể từ ngày nhận giấy tờ tại khoản 2 Điều 106, ra thông báo vi phạm, quyết định thu hồi Giấy chứng nhận của các lần đăng ký thay đổi trên cơ sở giả mạo, đăng tải thông báo trên Cổng thông tin quốc gia, thông báo Cơ quan quản lý thuế và cơ quan có thẩm quyền, đồng thời cấp Giấy chứng nhận theo hồ sơ hợp lệ gần nhất trước đó (hộ kinh doanh có thể nộp lại hồ sơ hoặc gộp các thay đổi hợp pháp sau đó vào một bộ hồ sơ); (c) nếu liên quan nhiều Cơ quan đăng ký kinh doanh cấp xã, cơ quan nơi đặt trụ sở chính xử lý theo thẩm quyền và thông báo kết quả cho Cơ quan thuế liên quan, còn cơ quan nơi chuyển đến chuyển thông tin, kết quả xử lý và tài liệu cho cơ quan nơi chuyển đi để tiếp tục xử lý.",
+            "2. Trường hợp hộ kinh doanh thành lập bởi người không được quyền thành lập: (a) nếu do một cá nhân không có quyền theo khoản 2 Điều 82 thành lập, ra thông báo vi phạm và ban hành quyết định thu hồi; (b) nếu do các thành viên hộ gia đình thành lập và có thành viên không được quyền theo khoản 2 Điều 82, ra thông báo yêu cầu đăng ký thay đổi cá nhân đó trong thời hạn 15 ngày kể từ ngày ra thông báo, quá hạn không thay đổi thì ra thông báo vi phạm và quyết định thu hồi.",
+            "3. Trường hợp không gửi báo cáo theo khoản 6 Điều 22: trong thời hạn 03 ngày làm việc kể từ ngày kết thúc thời hạn 30 ngày tại khoản 3 Điều 105, Cơ quan đăng ký kinh doanh cấp xã thông báo bằng văn bản về vi phạm và yêu cầu chủ hộ kinh doanh đến giải trình; hết hạn giải trình mà không đến hoặc giải trình không được chấp thuận thì ra quyết định thu hồi trong thời hạn 03 ngày làm việc kể từ ngày kết thúc thời hạn giải trình.",
+            "4. Trường hợp ngừng hoạt động kinh doanh tại địa chỉ đăng ký quá 06 tháng không thông báo với Cơ quan đăng ký kinh doanh cấp xã, Cơ quan thuế quản lý trực tiếp: thông báo bằng văn bản về vi phạm và yêu cầu chủ hộ kinh doanh đến giải trình; hết hạn giải trình không đến hoặc giải trình không được chấp thuận thì ra quyết định thu hồi trong thời hạn 03 ngày làm việc kể từ ngày kết thúc thời hạn giải trình (phối hợp với cơ quan quản lý nhà nước liên quan xem xét giải trình; nếu cần xác định rõ vi phạm thì thực hiện nhiệm vụ, quyền hạn tại Điều 22).",
+            "5. Trường hợp Tòa án yêu cầu thu hồi: Cơ quan đăng ký kinh doanh cấp xã ra quyết định thu hồi trong thời hạn 03 ngày làm việc kể từ ngày nhận được yêu cầu của Tòa án.",
+            "6. Trường hợp cơ quan nhà nước có thẩm quyền đề nghị thu hồi theo quy định của luật: trong thời hạn 10 ngày kể từ ngày nhận được văn bản đề nghị, thực hiện thu hồi theo trình tự, thủ tục tại điểm a khoản 1 Điều này.",
+            "7. Trong thời hạn 01 ngày làm việc kể từ ngày ra thông báo vi phạm, quyết định thu hồi, Cơ quan đăng ký kinh doanh cấp xã gửi văn bản đến trụ sở hộ kinh doanh, đồng thời gửi sang Cơ quan thuế để cập nhật và phối hợp quản lý.",
+            "8. Cơ quan đăng ký kinh doanh cấp xã ban hành quyết định thu hồi đồng thời ra thông báo đang làm thủ tục chấm dứt hoạt động, cập nhật tình trạng pháp lý sang đang làm thủ tục chấm dứt hoạt động (trừ trường hợp thu hồi để cưỡng chế nợ thuế theo đề nghị của Cơ quan quản lý thuế), và đăng tải thông báo vi phạm, quyết định thu hồi, thông báo đang làm thủ tục chấm dứt hoạt động trên Cổng thông tin quốc gia về đăng ký doanh nghiệp.",
+            "9. Sau khi có quyết định thu hồi Giấy chứng nhận đăng ký hộ kinh doanh, hộ kinh doanh không được tiếp tục hoạt động kinh doanh và phải thực hiện thủ tục chấm dứt hoạt động theo Điều 104 Nghị định này."
+          ]
+        },
+        {
+          "article": "Điều 108. Khôi phục Giấy chứng nhận đăng ký hộ kinh doanh sau khi hộ kinh doanh bị ra quyết định thu hồi",
+          "page": 108,
+          "clauses": [
+            "1. Cơ quan đăng ký kinh doanh cấp xã ra quyết định hủy bỏ quyết định thu hồi và khôi phục Giấy chứng nhận trên Hệ thống thông tin về đăng ký hộ kinh doanh khi: (a) xác định hộ kinh doanh không thuộc trường hợp bị thu hồi; hoặc (b) nhận được văn bản của Cơ quan quản lý thuế đề nghị khôi phục sau khi thu hồi do cưỡng chế nợ thuế trong trường hợp hộ kinh doanh chưa chuyển sang tình trạng pháp lý đã chấm dứt hoạt động trong Cơ sở dữ liệu.",
+            "2. Cơ quan đăng ký kinh doanh cấp xã ra quyết định hủy bỏ quyết định thu hồi và khôi phục Giấy chứng nhận trong thời hạn 03 ngày làm việc kể từ ngày xác định không thuộc trường hợp bị thu hồi hoặc nhận được văn bản đề nghị của Cơ quan quản lý thuế.",
+            "3. Trong thời hạn 01 ngày làm việc kể từ ngày ra quyết định hủy bỏ quyết định thu hồi, gửi quyết định đến trụ sở hộ kinh doanh, gửi thông báo hủy bỏ và khôi phục tình trạng pháp lý cho Cơ quan quản lý thuế, đồng thời đăng tải thông báo, quyết định trên Cổng thông tin quốc gia về đăng ký doanh nghiệp."
+          ]
+        },
+        {
+          "article": "Điều 109. Xử lý các trường hợp thực hiện không đúng quy định hồ sơ, trình tự, thủ tục hoặc thông tin trong hồ sơ là không trung thực, không chính xác",
+          "page": 109,
+          "clauses": [
+            "1. Trường hợp Cơ quan đăng ký kinh doanh cấp xã xử lý hồ sơ hoặc ra thông báo, quyết định không đúng quy định về hồ sơ, trình tự, thủ tục tại Nghị định này thì thông báo tới hộ kinh doanh để biết, đồng thời thực hiện lại theo đúng quy định.",
+            "2. Xử lý hồ sơ kê khai không trung thực, không chính xác: (a) đối với hồ sơ thành lập, thông báo cho Cơ quan quản lý thuế, cơ quan có thẩm quyền để phối hợp xử lý, thông báo và đăng tải trên Cổng thông tin quốc gia rằng Giấy chứng nhận đã cấp không có hiệu lực, đồng thời yêu cầu nộp hồ sơ mới thay thế trong thời hạn 30 ngày kể từ ngày ra thông báo (có thể gộp các nội dung thay đổi hợp pháp vào một bộ hồ sơ; nếu không nộp thì yêu cầu báo cáo theo khoản 6 Điều 22); (b) đối với hồ sơ thay đổi nội dung, thông báo Cơ quan quản lý thuế, cơ quan có thẩm quyền, thông báo và đăng tải Giấy chứng nhận cấp trên cơ sở không trung thực, không chính xác không có hiệu lực và cấp Giấy chứng nhận theo hồ sơ hợp lệ liền kề trước đó (hộ kinh doanh có thể nộp hồ sơ mới hoặc gộp các thay đổi hợp pháp liền kề sau đó); (c) nếu liên quan nhiều Cơ quan đăng ký kinh doanh cấp xã, cơ quan nơi đặt trụ sở chính xử lý theo thẩm quyền và thông báo Cơ quan thuế liên quan, còn cơ quan nơi chuyển đến chuyển thông tin, kết quả xử lý và tài liệu cho cơ quan nơi chuyển đi để tiếp tục xử lý."
+          ]
+        },
+        {
+          "article": "Điều 110. Cấp lại Giấy chứng nhận đăng ký hộ kinh doanh",
+          "page": 110,
+          "clauses": [
+            "Hộ kinh doanh đã được cấp bản giấy Giấy chứng nhận đăng ký hộ kinh doanh có nhu cầu cấp lại do bị mất, cháy, rách, nát hoặc bị tiêu hủy dưới hình thức khác thì gửi văn bản đề nghị cấp lại đến Cơ quan đăng ký kinh doanh cấp xã. Cơ quan này xem xét cấp lại trong thời hạn 01 ngày làm việc kể từ ngày nhận được văn bản đề nghị; khi được cấp lại, hộ kinh doanh phải nộp lệ phí theo quy định của pháp luật."
+          ]
+        },
+        {
+          "article": "Điều 111. Đăng ký hộ kinh doanh qua mạng thông tin điện tử",
+          "page": 111,
+          "clauses": [
+            "1. Chủ hộ kinh doanh hoặc người được ủy quyền dùng tài khoản định danh điện tử để thực hiện đăng ký hộ kinh doanh trên Hệ thống thông tin về đăng ký hộ kinh doanh.",
+            "2. Cơ quan đăng ký kinh doanh cấp xã có trách nhiệm tạo điều kiện thuận lợi cho tổ chức, cá nhân tìm hiểu thông tin và đăng ký hộ kinh doanh trực tuyến."
+          ]
+        },
+        {
+          "article": "Điều 112. Hồ sơ đăng ký hộ kinh doanh qua mạng thông tin điện tử",
+          "page": 111,
+          "clauses": [
+            "1. Hồ sơ điện tử gồm đầy đủ giấy tờ quy định dưới dạng văn bản điện tử và có giá trị pháp lý tương đương hồ sơ bản giấy.",
+            "2. Hồ sơ phải đáp ứng 4 yêu cầu: (a) đủ giấy tờ, kê khai đúng như bản giấy và đặt tên tệp tương ứng; (b) nhập đầy đủ, chính xác thông tin trên Hệ thống khớp với hồ sơ; (c) có số điện thoại và email của người nộp kê khai trên Cổng thông tin quốc gia về ĐKDN; (d) được ký số bởi chủ hộ kinh doanh hoặc người được ủy quyền (kèm văn bản điện tử về ủy quyền theo Điều 93 và khoản 9 Điều 3 nếu ủy quyền).",
+            "3. Thời hạn sửa đổi, bổ sung hồ sơ trực tuyến là 60 ngày kể từ ngày Cơ quan ĐKKD cấp xã ra thông báo yêu cầu; quá hạn không nộp lại thì hồ sơ hết giá trị và bị hủy trên Hệ thống."
+          ]
+        },
+        {
+          "article": "Điều 113. Trình tự, thủ tục đăng ký hộ kinh doanh qua mạng thông tin điện tử",
+          "page": 112,
+          "clauses": [
+            "1. Người nộp sử dụng tài khoản định danh điện tử để đăng nhập vào Hệ thống thông tin về đăng ký hộ kinh doanh.",
+            "2. Thực hiện kê khai thông tin, tải lên văn bản điện tử, ký số hồ sơ và thanh toán lệ phí trực tuyến theo quy trình trên Hệ thống.",
+            "3. Sau khi hoàn tất gửi hồ sơ, người nộp được cấp giấy tiếp nhận và hẹn trả kết quả qua mạng.",
+            "4. Thông tin đăng ký được truyền sang Hệ thống ứng dụng đăng ký thuế để phối hợp trao đổi giữa Cơ quan ĐKKD cấp xã và Cơ quan thuế.",
+            "5. Nếu hồ sơ đủ điều kiện, Cơ quan ĐKKD cấp xã cấp đăng ký hộ kinh doanh và thông báo kết quả; nếu chưa đủ điều kiện thì gửi thông báo điện tử yêu cầu sửa đổi, bổ sung.",
+            "6. Hộ kinh doanh được quyền dừng thực hiện thủ tục đăng ký trực tuyến theo quy định tại khoản 5 Điều 95 Nghị định này."
+          ]
+        },
+        {
+          "article": "Điều 114. Chuẩn hóa dữ liệu đăng ký hộ kinh doanh",
+          "page": 112,
+          "clauses": [
+            "1. Chuẩn hóa dữ liệu là quá trình rà soát, kiểm tra đối chiếu và bổ sung, hiệu đính thông tin đăng ký hộ kinh doanh trong Cơ sở dữ liệu về đăng ký hộ kinh doanh.",
+            "2. Dựa trên dữ liệu đã chuyển đổi, Cơ quan ĐKKD cấp xã gửi thông báo rà soát để hộ kinh doanh đối chiếu; nếu thiếu hoặc sai so với bản giấy GCN ĐKHKD, hộ kinh doanh gửi giấy đề nghị đăng ký thay đổi nội dung trong thời hạn 90 ngày kể từ ngày ra thông báo để bổ sung, hiệu đính theo khoản 3 Điều 115."
+          ]
+        },
+        {
+          "article": "Điều 115. Bổ sung, hiệu đính thông tin đăng ký hộ kinh doanh",
+          "page": 113,
+          "clauses": [
+            "1. Khi hộ kinh doanh phát hiện nội dung trên GCN ĐKHKD chưa khớp hồ sơ đăng ký và gửi giấy đề nghị thay đổi, Cơ quan ĐKKD cấp xã cấp lại GCN ĐKHKD trong thời hạn 03 ngày làm việc kể từ ngày nhận đề nghị nếu thông tin chính xác.",
+            "2. Khi Cơ quan ĐKKD cấp xã tự phát hiện sai sót trên GCN ĐKHKD so với hồ sơ, cơ quan này gửi thông báo hiệu đính và cấp GCN ĐKHKD cho hộ kinh doanh trong thời hạn 03 ngày làm việc kể từ ngày gửi thông báo.",
+            "3. Khi hộ kinh doanh phát hiện dữ liệu trong Cơ sở dữ liệu thiếu hoặc sai so với bản giấy GCN ĐKHKD, GCN đăng ký thuế, hộ gửi giấy đề nghị thay đổi kèm bản sao hai giấy chứng nhận này; Cơ quan ĐKKD cấp xã bổ sung, hiệu đính dữ liệu trong thời hạn 03 ngày làm việc kể từ ngày nhận hồ sơ nếu thông tin chính xác.",
+            "4. Khi Cơ quan ĐKKD cấp xã tự phát hiện dữ liệu trong Cơ sở dữ liệu thiếu hoặc sai so với bản giấy GCN ĐKHKD, GCN đăng ký thuế, cơ quan này phải bổ sung, hiệu đính trong thời hạn 03 ngày làm việc kể từ khi phát hiện."
+          ]
+        },
+        {
+          "article": "Điều 116. Cung cấp thông tin đăng ký hộ kinh doanh",
+          "page": 113,
+          "clauses": [
+            "1. Tổ chức, cá nhân được tra cứu miễn phí thông tin đăng ký hộ kinh doanh trên Cổng thông tin quốc gia về ĐKDN (www.dangkykinhdoanh.gov.vn), bao gồm: tên hộ kinh doanh, mã số hộ kinh doanh, địa chỉ trụ sở, ngành nghề kinh doanh và họ tên chủ hộ kinh doanh."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nd168-ch9",
+      "title": "Chương IX: ĐIỀU KHOẢN THI HÀNH (Điều 117 – Điều 124)",
+      "source_page": "114-121",
+      "articles": [
+        {
+          "article": "Điều 117. Xử lý hồ sơ tiếp nhận trước ngày Nghị định này có hiệu lực thi hành",
+          "page": 114,
+          "clauses": [
+            "1. Hồ sơ đăng ký doanh nghiệp hoặc đăng ký hộ kinh doanh đã được tiếp nhận nhưng chưa được Cơ quan ĐKKD chấp thuận trước ngày Nghị định này có hiệu lực thi hành thì giải quyết theo quy định của Nghị định này."
+          ]
+        },
+        {
+          "article": "Điều 118. Quy định chuyển tiếp đối với các doanh nghiệp hoạt động theo Giấy chứng nhận đăng ký kinh doanh hoặc Giấy chứng nhận đăng ký kinh doanh và đăng ký thuế",
+          "page": 114,
+          "clauses": [
+            "Nguyên tắc chung: Doanh nghiệp có GCN ĐKKD hoặc GCN ĐKKD và đăng ký thuế được tiếp tục hoạt động, không bắt buộc cấp đổi sang GCN ĐKDN và chỉ thực hiện cấp đổi trong các trường hợp tại Điều này.",
+            "1. Khi đăng ký hoặc thông báo thay đổi nội dung ĐKDN, doanh nghiệp nộp hồ sơ tương ứng (kèm bản sao GCN đăng ký thuế nếu đang dùng GCN ĐKKD) tại Cơ quan ĐKKD cấp tỉnh nơi đặt trụ sở chính để được xem xét cấp GCN ĐKDN và giấy xác nhận thay đổi.",
+            "2. Khi làm thủ tục tạm ngừng, tiếp tục kinh doanh trước hạn hoặc đăng ký thành lập, thay đổi, tạm ngừng, chấm dứt chi nhánh, VPĐD, địa điểm kinh doanh cùng tỉnh/thành phố với trụ sở chính, doanh nghiệp nộp hồ sơ tương ứng kèm giấy đề nghị cấp đổi GCN ĐKDN (và bản sao GCN đăng ký thuế nếu đang dùng GCN ĐKKD) tại Cơ quan ĐKKD cấp tỉnh nơi đặt trụ sở chính để được cấp đồng thời GCN ĐKDN và các giấy chứng nhận, xác nhận liên quan.",
+            "3. Trường hợp chi nhánh, VPĐD, địa điểm kinh doanh khác tỉnh/thành phố với trụ sở chính, doanh nghiệp phải hoàn tất thủ tục cấp đổi theo khoản 1 trước khi thực hiện thủ tục đăng ký, thay đổi, tạm ngừng hoặc chấm dứt hoạt động đối với các đơn vị phụ thuộc đó."
+          ]
+        },
+        {
+          "article": "Điều 119. Quy định chuyển tiếp đối với các doanh nghiệp hoạt động theo Giấy phép đầu tư, Giấy chứng nhận đầu tư (đồng thời là Giấy chứng nhận đăng ký kinh doanh) hoặc giấy tờ có giá trị pháp lý tương đương",
+          "page": 115,
+          "clauses": [
+            "1. Doanh nghiệp đã có Giấy phép đầu tư, GCN đầu tư (đồng thời là GCN ĐKKD) hoặc giấy tờ tương đương được tiếp tục hoạt động và không bắt buộc phải cấp đổi sang GCN ĐKDN.",
+            "2. Việc chuyển sang hoạt động theo GCN ĐKDN thực hiện tại Cơ quan ĐKKD cấp tỉnh nơi đặt trụ sở chính trong 4 trường hợp: (a) có nhu cầu cấp đổi không thay đổi nội dung ĐKKD: nộp văn bản đề nghị cập nhật, bản sao Giấy phép/GCN đầu tư/giấy tờ tương đương và bản sao GCN đăng ký thuế; (b) đăng ký/thông báo thay đổi nội dung ĐKKD, tạm ngừng, tiếp tục trước hạn hoặc lập chi nhánh, VPĐD, địa điểm kinh doanh cùng tỉnh: nộp hồ sơ tương ứng kèm giấy tờ tại điểm a; (c) xin cấp GCN ĐKHĐ chi nhánh/VPĐD hoặc địa điểm kinh doanh thay thế nội dung trên Giấy phép/GCN đầu tư hoặc giấy do Cơ quan ĐKĐT cấp mà không thay đổi nội dung hoạt động cùng tỉnh: nộp giấy tờ tại điểm a, văn bản đề nghị cập nhật thông tin đơn vị phụ thuộc, bản sao giấy của Cơ quan ĐKĐT và bản sao GCN đăng ký thuế của chi nhánh/VPĐD; (d) thay đổi nội dung, tạm ngừng, tiếp tục trước hạn hoặc chấm dứt chi nhánh/VPĐD/địa điểm kinh doanh cùng tỉnh thuộc các giấy tờ trên: nộp hồ sơ tương ứng kèm giấy tờ tại điểm c.",
+            "3. Nếu chi nhánh, VPĐD, địa điểm kinh doanh khác tỉnh với trụ sở chính, doanh nghiệp phải cấp đổi sang GCN ĐKDN theo điểm a khoản 2 tại Cơ quan ĐKKD cấp tỉnh nơi đặt trụ sở chính trước khi làm thủ tục thành lập, thay đổi, tạm ngừng hoặc chấm dứt tại Cơ quan ĐKKD cấp tỉnh nơi đặt đơn vị phụ thuộc (hồ sơ tại nơi đặt đơn vị thực hiện theo điểm b, c, d khoản 2 nhưng không gồm giấy tờ tại điểm a).",
+            "4. Doanh nghiệp hoạt động theo Giấy phép/GCN đầu tư/giấy tờ tương đương khi đăng ký giải thể không bắt buộc cấp đổi sang GCN ĐKDN; hồ sơ giải thể gồm giấy tờ theo khoản 1 Điều 210 Luật Doanh nghiệp và giấy tờ tại điểm a khoản 2 Điều này.",
+            "5. Trường hợp Giấy phép/GCN đầu tư/giấy tờ tương đương có thông tin địa điểm kinh doanh, khi cấp đổi sang GCN ĐKDN hoặc GCN ĐKHĐ chi nhánh/VPĐD, doanh nghiệp được cấp GCN đăng ký địa điểm kinh doanh nếu có nhu cầu.",
+            "6. Khi nhận hồ sơ, Cơ quan ĐKKD cấp tỉnh trao giấy tiếp nhận và hẹn trả kết quả, xem xét tính hợp lệ để cấp GCN ĐKDN, GCN ĐKHĐ chi nhánh/VPĐD, GCN đăng ký địa điểm kinh doanh và các giấy xác nhận tương ứng."
+          ]
+        },
+        {
+          "article": "Điều 120. Quy định chuyển tiếp đối với giấy chứng nhận đăng ký doanh nghiệp, giấy chứng nhận đăng ký hoạt động đã cấp cho tổ chức tín dụng, chi nhánh ngân hàng nước ngoài, văn phòng đại diện của tổ chức tín dụng nước ngoài, tổ chức nước ngoài khác có hoạt động ngân hàng (văn phòng đại diện nước ngoài), chi nhánh, văn phòng đại diện, địa điểm kinh doanh của tổ chức tín dụng",
+          "page": 118,
+          "clauses": [
+            "1. Giấy chứng nhận đăng ký doanh nghiệp, giấy chứng nhận đăng ký hoạt động do Cơ quan đăng ký kinh doanh cấp cho tổ chức tín dụng, chi nhánh ngân hàng nước ngoài, văn phòng đại diện nước ngoài theo Điều 29 Nghị định 01/2021/NĐ-CP trước ngày Luật Các tổ chức tín dụng năm 2024 có hiệu lực tiếp tục có hiệu lực, trừ nội dung đã được Ngân hàng Nhà nước Việt Nam chấp thuận thay đổi hoặc được thay đổi theo pháp luật về các tổ chức tín dụng.",
+            "2. Giấy chứng nhận quy định tại khoản 1 Điều này hết hiệu lực toàn bộ khi Ngân hàng Nhà nước Việt Nam cấp đổi hoặc thu hồi Giấy phép thành lập và hoạt động của tổ chức tín dụng, Giấy phép thành lập chi nhánh ngân hàng nước ngoài hoặc Giấy phép thành lập văn phòng đại diện nước ngoài.",
+            "3. Giấy chứng nhận đăng ký hoạt động chi nhánh, văn phòng đại diện và Giấy chứng nhận đăng ký địa điểm kinh doanh của tổ chức tín dụng đã cấp theo Điều 29 Nghị định 01/2021/NĐ-CP trước ngày Luật Các tổ chức tín dụng năm 2024 có hiệu lực tiếp tục có hiệu lực, trừ nội dung đã được Ngân hàng Nhà nước Việt Nam chấp thuận thay đổi hoặc được thay đổi theo pháp luật về các tổ chức tín dụng."
+          ]
+        },
+        {
+          "article": "Điều 121. Quy định chuyển tiếp đối với trường hợp Giấy chứng nhận đăng ký kinh doanh, Giấy chứng nhận đăng ký kinh doanh và đăng ký thuế, Giấy chứng nhận đăng ký doanh nghiệp, Giấy chứng nhận đăng ký hoạt động chi nhánh, văn phòng đại diện, Giấy chứng nhận đăng ký địa điểm kinh doanh đã được cấp có sử dụng thông tin từ chứng minh nhân dân, căn cước công dân",
+          "page": 118,
+          "clauses": [
+            "Các loại Giấy chứng nhận đăng ký kinh doanh, đăng ký kinh doanh và đăng ký thuế, đăng ký doanh nghiệp, đăng ký hoạt động chi nhánh/văn phòng đại diện, đăng ký địa điểm kinh doanh đã cấp có sử dụng thông tin CMND, CCCD của chủ doanh nghiệp tư nhân, chủ sở hữu, thành viên, cổ đông sáng lập, người đại diện theo pháp luật, người đại diện theo ủy quyền của thành viên/cổ đông sáng lập là tổ chức, người đứng đầu chi nhánh/văn phòng đại diện/địa điểm kinh doanh được giữ nguyên giá trị sử dụng.",
+            "Khi có nhu cầu hoặc khi thực hiện thủ tục đăng ký doanh nghiệp theo Nghị định này, doanh nghiệp gửi giấy đề nghị đăng ký thay đổi nội dung đăng ký doanh nghiệp đến Cơ quan đăng ký kinh doanh cấp tỉnh để cập nhật thông tin về thẻ Căn cước của các đối tượng nêu trên."
+          ]
+        },
+        {
+          "article": "Điều 122. Quy định chuyển tiếp về việc sử dụng tài khoản đăng ký kinh doanh để thực hiện thủ tục đăng ký doanh nghiệp qua mạng thông tin điện tử",
+          "page": 119,
+          "clauses": [
+            "Tài khoản đăng ký kinh doanh tiếp tục được sử dụng để ký xác thực hồ sơ đăng ký doanh nghiệp qua mạng thông tin điện tử (quy định tại điểm d khoản 2 Điều 38 và khoản 1 Điều 39 Nghị định này) đến hết ngày 31/12/2025."
+          ]
+        },
+        {
+          "article": "Điều 123. Quy định chuyển tiếp về đăng ký hộ kinh doanh",
+          "page": 119,
+          "clauses": [
+            "1. Hộ kinh doanh (HKD) đã có giấy chứng nhận đăng ký kinh doanh hoặc giấy chứng nhận đăng ký HKD trước ngày Nghị định này có hiệu lực tiếp tục hoạt động theo giấy tờ cũ; được cấp Giấy chứng nhận đăng ký HKD theo Nghị định này khi thực hiện: (a) đăng ký thay đổi nội dung đăng ký HKD hoặc (b) đăng ký tạm ngừng kinh doanh, tiếp tục kinh doanh trước thời hạn đã đăng ký (kèm giấy đề nghị đăng ký thay đổi nội dung đăng ký HKD). Cả hai trường hợp đều nộp hồ sơ tại Cơ quan đăng ký kinh doanh cấp xã và được xem xét cấp Giấy chứng nhận trong thời hạn 03 ngày làm việc kể từ ngày nhận hồ sơ hợp lệ.",
+            "2. Khi Cơ quan thuế sử dụng mã định danh cá nhân thay cho mã số thuế theo pháp luật về thuế, HKD có giấy tờ cấp trước ngày Nghị định có hiệu lực vẫn tiếp tục hoạt động; khi làm thủ tục tại điểm a hoặc điểm b khoản 1 Điều này sẽ được cấp Giấy chứng nhận đăng ký HKD ghi nhận mã số mới do Hệ thống ứng dụng đăng ký thuế truyền sang.",
+            "3. Trường hợp mua bán, tặng cho, thừa kế HKD thực hiện trước ngày Nghị định có hiệu lực, HKD nộp hồ sơ thay đổi chủ HKD đến Cơ quan đăng ký kinh doanh cấp xã gồm: thông báo thay đổi chủ HKD; hợp đồng mua bán/giấy tờ chứng minh hoàn tất mua bán, hợp đồng tặng cho, hoặc bản sao văn bản xác nhận quyền thừa kế hợp pháp; bản sao văn bản ủy quyền có công chứng/chứng thực của thành viên hộ gia đình (nếu do hộ gia đình thành lập). Trong thời hạn 03 ngày làm việc kể từ ngày tiếp nhận hồ sơ, Cơ quan đăng ký kinh doanh cấp xã cấp Giấy chứng nhận nếu hợp lệ hoặc thông báo bằng văn bản nêu rõ lý do và yêu cầu sửa đổi, bổ sung.",
+            "4. HKD do hộ gia đình, nhóm cá nhân thành lập đã được cấp giấy chứng nhận đăng ký HKD trước ngày Nghị định này có hiệu lực được tiếp tục hoạt động mà không bắt buộc phải đăng ký lại.",
+            "5. HKD do nhóm cá nhân thành lập trước ngày Nghị định có hiệu lực khi đăng ký thay đổi nội dung, tạm ngừng, tiếp tục kinh doanh trước thời hạn hoặc chấm dứt hoạt động: hồ sơ không cần bản sao văn bản ủy quyền của thành viên hộ gia đình cho một thành viên làm chủ HKD, nhưng phải kèm biên bản họp nhóm cá nhân tham gia HKD về nội dung đăng ký; chỉ thực hiện thủ tục đăng ký thay đổi thành viên nếu có thành viên không tiếp tục tham gia HKD.",
+            "6. Giấy chứng nhận đăng ký HKD đã cấp có sử dụng thông tin CMND, CCCD của chủ HKD, thành viên hộ gia đình được giữ nguyên giá trị sử dụng; khi có nhu cầu hoặc khi làm thủ tục đăng ký HKD theo Nghị định này, HKD gửi giấy đề nghị đăng ký thay đổi nội dung đăng ký HKD đến Cơ quan đăng ký kinh doanh cấp xã để cập nhật thông tin thẻ Căn cước."
+          ]
+        },
+        {
+          "article": "Điều 124. Điều khoản thi hành",
+          "page": 121,
+          "clauses": [
+            "1. Nghị định này có hiệu lực thi hành từ ngày 01/7/2025.",
+            "2. Thay thế Nghị định số 01/2021/NĐ-CP ngày 04/01/2021 về đăng ký doanh nghiệp và Nghị định số 122/2020/NĐ-CP ngày 15/10/2020 về phối hợp, liên thông thủ tục đăng ký thành lập doanh nghiệp, chi nhánh, văn phòng đại diện, khai trình sử dụng lao động, cấp mã số đơn vị tham gia BHXH, đăng ký sử dụng hóa đơn.",
+            "3. Sửa đổi điểm a khoản 2 Điều 66 Nghị định số 31/2021/NĐ-CP ngày 26/3/2021 (hướng dẫn Luật Đầu tư) về nội dung văn bản đăng ký góp vốn, mua cổ phần, mua phần vốn góp: thông tin đăng ký doanh nghiệp của tổ chức kinh tế có nhà đầu tư nước ngoài dự kiến góp vốn/mua cổ phần/mua phần vốn góp; ngành, nghề kinh doanh; danh sách chủ sở hữu, thành viên, cổ đông sáng lập và danh sách chủ sở hữu, thành viên, cổ đông là nhà đầu tư nước ngoài (nếu có); tỷ lệ sở hữu vốn điều lệ của nhà đầu tư nước ngoài trước và sau giao dịch; giá trị giao dịch thực tế của hợp đồng; thông tin về dự án đầu tư của tổ chức kinh tế (nếu có).",
+            "4. Căn cứ điều kiện kết nối, chia sẻ thông tin giữa Hệ thống thông tin quốc gia về đăng ký doanh nghiệp và Hệ thống định danh và xác thực điện tử, việc áp dụng xác thực điện tử tại khoản 5 Điều 12 và khoản 5 Điều 93 Nghị định này thực hiện theo lộ trình thông báo trên Cổng thông tin quốc gia về đăng ký doanh nghiệp.",
+            "5. Bộ trưởng Bộ Tài chính ban hành biểu mẫu sử dụng trong đăng ký doanh nghiệp, đăng ký hộ kinh doanh theo quy định tại Nghị định này.",
+            "6. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch UBND các tỉnh, thành phố trực thuộc trung ương, Chủ tịch UBND xã, phường, đặc khu và các đối tượng áp dụng của Nghị định chịu trách nhiệm thi hành Nghị định này."
+          ]
+        }
+      ]
+    }
+  ]
+}

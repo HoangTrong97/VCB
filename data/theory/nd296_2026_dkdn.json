@@ -1,0 +1,242 @@
+{
+  "id": "theory-nd296-2026",
+  "doc_type": "legal_document",
+  "subject": "Kiến thức chung",
+  "short_title": "NĐ 296/2026/NĐ-CP (Sửa NĐ 168)",
+  "title": "Nghị định 296/2026/NĐ-CP sửa đổi Nghị định 168/2025/NĐ-CP về Đăng ký doanh nghiệp (22 Điều)",
+  "source_file": "296_2026_nd-cp_23072026-signed.signed.pdf",
+  "quiz_exam_id": "exam-nd296-2026",
+  "quiz_button_label": "📝 Làm ngay 20 câu trắc nghiệm NĐ 296/2026/NĐ-CP",
+  "metadata": {
+    "document_no": "Nghị định số 296/2026/NĐ-CP",
+    "issuer": "CHÍNH PHỦ (KT. Thủ tướng — Phó Thủ tướng Nguyễn Văn Thắng ký)",
+    "date": "Hà Nội, ngày 23/07/2026 — Hiệu lực thi hành từ ngày 23/07/2026",
+    "total_pages": "14 trang, 22 Điều (296_2026_nd-cp_23072026-signed.signed.pdf)",
+    "scope": "Sửa đổi, bổ sung một số điều của Nghị định 168/2025/NĐ-CP ngày 30/06/2025 về đăng ký doanh nghiệp và đăng ký hộ kinh doanh."
+  },
+  "key_thresholds": [
+    {
+      "milestone": "Hiệu lực thi hành",
+      "rule": "Nghị định 296/2026/NĐ-CP có hiệu lực thi hành ngay từ ngày ký 23/07/2026.",
+      "ref": "Điều 22.1"
+    },
+    {
+      "milestone": "Cấm đứng tên hộ để góp vốn vào doanh nghiệp",
+      "rule": "Người thành lập DN tự kê khai, chịu trách nhiệm tính hợp pháp/trung thực; chủ sở hữu/cổ đông/thành viên không được đứng tên thay người khác để góp vốn vào doanh nghiệp.",
+      "ref": "Điều 1.1"
+    },
+    {
+      "milestone": "Khai thác CSDL quốc gia không yêu cầu nộp bản sao giấy tờ",
+      "rule": "Cơ quan ĐKKD cấp tỉnh tự khai thác thông tin từ CSDL quốc gia về ĐKDN và CSDL chuyên ngành, không yêu cầu nộp bản sao Giấy chứng nhận ĐKDN/HTX/ĐK đầu tư đã có trên hệ thống.",
+      "ref": "Điều 1.2"
+    },
+    {
+      "milestone": "Cập nhật quy trình đăng ký, tạm ngừng, thu hồi, hộ kinh doanh",
+      "rule": "Sửa đổi đồng bộ nhiều quy định tại NĐ 168/2025 liên quan đến hồ sơ điện tử, xác nhận tiếp tục kinh doanh khi hết thời hạn tạm ngừng (Điều 11 NĐ 168), chia sẻ dữ liệu với thuế và CSDL dân cư.",
+      "ref": "Điều 2 – Điều 21"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "nd296-ch1",
+      "title": "Chương I: SỬA ĐỔI, BỔ SUNG NGHỊ ĐỊNH 168/2025/NĐ-CP (Điều 1 – Điều 22)",
+      "source_page": "1-14",
+      "articles": [
+        {
+          "article": "Điều 1. Sửa đổi, bổ sung một số khoản của Điều 4",
+          "page": 1,
+          "clauses": [
+            "1. Sửa đổi, bổ sung khoản 1 như sau: “1. Người thành lập doanh nghiệp hoặc doanh nghiệp tự kê khai hồ sơ đăng ký doanh nghiệp và chịu trách nhiệm trước pháp luật về tính hợp pháp, trung thực và chính xác của các thông tin kê khai trong hồ sơ đăng ký doanh nghiệp và các báo cáo. Chủ sở hữu, cổ đông, thành viên của công ty thực hiện đầy đủ quy định về tài sản góp vốn tại khoản 2 Điều 34 Luật Doanh nghiệp, không đứng tên thay người khác để góp vốn vào doanh nghiệp.”.",
+            "2. Bổ sung khoản 7 và khoản 8 vào sau khoản 6 như sau: “7. Cơ quan đăng ký kinh doanh cấp tỉnh khai thác, sử dụng thông tin đã có trong Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp và các cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành khác và không yêu cầu cá nhân, tổ chức thực hiện thủ tục đăng ký doanh nghiệp nộp bản sao Giấy chứng nhận đăng ký doanh nghiệp, Giấy chứng nhận đăng ký hợp tác xã, Giấy chứng nhận đăng ký hộ kinh doanh, Giấy chứng nhận đăng ký thuế, Giấy chứng nhận đăng ký đầu tư, văn bản của cơ quan đăng ký đầu tư chấp thuận về việc góp vốn, mua cổ phần, mua phần vốn góp của nhà đầu tư nước ngoài, tổ chức kinh tế có vốn đầu tư nước ngoài, giấy phép thành lập và hoạt động hoặc bản sao văn bản chấp thuận của Ủy ban Chứng khoán Nhà nước, quyết định của Tòa án đã có hiệu lực pháp luật và các giấy tờ khác trong hồ sơ đăng ký doanh nghiệp quy định tại Luật Doanh nghiệp và Nghị định này. Trường hợp không khai thác được thông tin hoặc thông tin khai thác được không đầy đủ, không chính xác thì Cơ quan đăng ký kinh doanh cấp tỉnh yêu cầu cá nhân, tổ chức bổ sung bản sao các giấy tờ nêu trên theo quy định tại Luật Doanh nghiệp và Nghị định này để giải quyết thủ tục đăng ký doanh nghiệp. Cá nhân, tổ chức thực hiện cập nhật, điều chỉnh thông tin trong các cơ sở dữ liệu theo quy định của pháp luật. Việc khai thác, sử dụng thông tin đã có trong các cơ sở dữ liệu để thay thế thành phần hồ sơ đăng ký doanh nghiệp trên cơ sở kết nối, chia sẻ thông tin giữa Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp và các cơ sở dữ liệu khác thực hiện theo thông báo trên Cổng thông tin quốc gia về đăng ký doanh nghiệp. 8. Đối với công ty trách nhiệm hữu hạn một thành viên do Nhà nước nắm giữ 100% vốn điều lệ, bản sao hoặc bản chính nghị quyết hoặc quyết định của chủ sở hữu công ty, văn bản cử người đại diện theo ủy quyền của chủ sở hữu là tổ chức trong hồ sơ đăng ký doanh nghiệp theo quy định tại Luật Doanh nghiệp và Nghị định này được thay thế bằng văn bản của tổ chức, cá nhân có thẩm quyền theo quy định pháp luật về quản lý và đầu tư vốn nhà nước tại doanh nghiệp và pháp luật khác có liên quan.”."
+          ]
+        },
+        {
+          "article": "Điều 2. Sửa đổi, bổ sung khoản 5 Điều 12",
+          "page": 2,
+          "clauses": [
+            "“5. Người ủy quyền và người được ủy quyền thực hiện thủ tục đăng ký doanh nghiệp chịu trách nhiệm trước pháp luật về tính hợp pháp, trung thực và chính xác của việc ủy quyền. Người ủy quyền và người được ủy quyền phải xác thực điện tử để được cấp đăng ký doanh nghiệp khi thực hiện thủ tục đăng ký thành lập doanh nghiệp, đăng ký thay đổi người đại diện theo pháp luật, chủ sở hữu, thành viên của công ty trách nhiệm hữu hạn, thông tin cổ đông sáng lập, cổ đông là nhà đầu tư nước ngoài của công ty cổ phần không phải là công ty niêm yết và công ty đăng ký giao dịch chứng khoán, chủ doanh nghiệp tư nhân, thành viên hợp danh.",
+            "Trường hợp việc xác thực điện tử bị gián đoạn thì người ủy quyền thực hiện việc xác thực điện tử sau khi được cấp đăng ký doanh nghiệp. Trường hợp người ủy quyền không xác nhận hoặc xác nhận không ủy quyền thực hiện thủ tục đăng ký doanh nghiệp thì Cơ quan đăng ký kinh doanh cấp tỉnh yêu cầu doanh nghiệp báo cáo theo quy định tại khoản 5 Điều 21 Nghị định này.",
+            "Trường hợp chưa có tài khoản định danh điện tử để thực hiện xác thực điện tử thì hồ sơ đăng ký doanh nghiệp phải kèm theo bản sao thẻ Căn cước hoặc thẻ Căn cước công dân hoặc hộ chiếu hoặc hộ chiếu nước ngoài hoặc các giấy tờ có giá trị thay thế hộ chiếu nước ngoài còn hiệu lực của người ủy quyền."
+          ]
+        },
+        {
+          "article": "Điều 3. Sửa đổi, bổ sung Điều 17",
+          "page": 3,
+          "clauses": [
+            "“Điều 17. Chủ sở hữu hưởng lợi của doanh nghiệp Chủ sở hữu hưởng lợi của một doanh nghiệp có tư cách pháp nhân là một hoặc nhiều cá nhân trực tiếp hoặc gián tiếp sở hữu hoặc kiểm soát cuối cùng trên thực tế đối với doanh nghiệp đó, không bao gồm cá nhân đại diện cho vốn nhà nước trong doanh nghiệp (sau đây gọi là chủ sở hữu hưởng lợi của doanh nghiệp). Chủ sở hữu hưởng lợi là một hoặc nhiều cá nhân được xác định như sau:",
+            "1. Cá nhân trực tiếp hoặc gián tiếp hoặc vừa trực tiếp và gián tiếp sở hữu từ 25% vốn điều lệ hoặc từ 25% tổng số cổ phần có quyền biểu quyết trở lên của doanh nghiệp. Chủ sở hữu gián tiếp là cá nhân sở hữu từ 25% trở lên vốn điều lệ hoặc từ 25% trở lên tổng số cổ phần có quyền biểu quyết của doanh nghiệp thông qua các tổ chức hoặc các thỏa thuận pháp lý khác. Trường hợp nhóm cá nhân có mối quan hệ gia đình theo quy định tại khoản 22 Điều 4 Luật Doanh nghiệp hoặc hợp đồng cùng nhau sở hữu trực tiếp hoặc gián tiếp hoặc vừa trực tiếp và gián tiếp từ 25% trở lên vốn điều lệ hoặc từ 25% trở lên tổng số cổ phần có quyền biểu quyết của doanh nghiệp, doanh nghiệp xác định các cá nhân trong nhóm này là chủ sở hữu hưởng lợi của doanh nghiệp. Đối với công ty hợp danh, tất cả thành viên hợp danh là chủ sở hữu hưởng lợi của doanh nghiệp không phụ thuộc vào tỷ lệ góp vốn điều lệ hay quyền biểu quyết của họ tại doanh nghiệp.",
+            "2. Trường hợp cá nhân không đáp ứng tiêu chí quy định tại khoản 1 Điều này, hoặc có căn cứ cho thấy cá nhân được xác định theo tiêu chí quy định tại khoản 1 Điều này không phải là chủ sở hữu hưởng lợi của doanh nghiệp, doanh nghiệp xác định chủ sở hữu hưởng lợi thông qua các phương thức khác theo pháp luật hoặc trên thực tế. Việc kiểm soát được thông qua một hoặc nhiều các quyền sau: Quyền bổ nhiệm, miễn nhiệm hoặc bãi nhiệm đa số hoặc tất cả thành viên hoặc chủ tịch hội đồng quản trị, đa số hoặc tất cả thành viên hoặc chủ tịch hội đồng thành viên, Giám đốc, Tổng giám đốc; sửa đổi, bổ sung điều lệ của doanh nghiệp; thay đổi cơ cấu tổ chức; quyết định chính sách tài chính, đầu tư và hoạt động của doanh nghiệp; tổ chức lại, giải thể doanh nghiệp.",
+            "3. Trong trường hợp không có cá nhân đáp ứng tiêu chí tại khoản 1, 2 Điều này, doanh nghiệp xác định một cá nhân là người quản lý doanh nghiệp có quyền hạn lớn nhất để hành động thay mặt cho doanh nghiệp, trừ trường hợp cá nhân đại diện vốn nhà nước trong doanh nghiệp.”."
+          ]
+        },
+        {
+          "article": "Điều 4. Sửa đổi, bổ sung Điều 18",
+          "page": 4,
+          "clauses": [
+            "“Điều 18. Kê khai, thông báo thông tin về chủ sở hữu hưởng lợi của doanh nghiệp",
+            "1. Người thành lập doanh nghiệp, doanh nghiệp có trách nhiệm xác định chủ sở hữu hưởng lợi của doanh nghiệp theo quy định tại Điều 17 Nghị định này và kê khai, thông báo với Cơ quan đăng ký kinh doanh thông tin về chủ sở hữu hưởng lợi của doanh nghiệp. Người thành lập doanh nghiệp, doanh nghiệp có trách nhiệm xác định chủ sở hữu hưởng lợi của doanh nghiệp thông qua việc rà soát từng cấp trong cơ cấu sở hữu của doanh nghiệp cho đến khi xác định được cá nhân có quyền sở hữu hoặc quyền kiểm soát cuối cùng trên thực tế. Trường hợp trong cơ cấu sở hữu có thỏa thuận pháp lý theo quy định của pháp luật về phòng, chống rửa tiền thì chủ sở hữu hưởng lợi của thỏa thuận pháp lý được xác định theo quy định của pháp luật về phòng, chống rửa tiền.",
+            "2. Việc kê khai thông tin về chủ sở hữu hưởng lợi được thực hiện theo thứ tự sau: a) Người thành lập doanh nghiệp, doanh nghiệp kê khai, thông báo với Cơ quan đăng ký kinh doanh thông tin của cá nhân đáp ứng tiêu chí về quyền sở hữu quy định tại khoản 1 Điều 17 Nghị định này; b) Trường hợp cá nhân không đáp ứng tiêu chí quy định tại khoản 1 Điều 17, hoặc có căn cứ cho thấy cá nhân được xác định theo tiêu chí quy định tại khoản 1 Điều 17 không phải là chủ sở hữu hưởng lợi của doanh nghiệp, người thành lập doanh nghiệp, doanh nghiệp kê khai, thông báo với Cơ quan đăng ký kinh doanh thông tin của một hoặc nhiều cá nhân đáp ứng tiêu chí về quyền thực tế chi phối quy định tại khoản 2 Điều 17 Nghị định này; c) Trường hợp không có cá nhân đáp ứng tiêu chí quy định tại khoản 1, 2 Điều 17 thì người thành lập doanh nghiệp, doanh nghiệp kê khai, thông báo với Cơ quan đăng ký kinh doanh thông tin của cá nhân được quy định tại khoản 3 Điều 17 Nghị định này.”."
+          ]
+        },
+        {
+          "article": "Điều 5. Sửa đổi, bổ sung khoản 2 Điều 20",
+          "page": 4,
+          "clauses": [
+            "“2. Ở cấp xã: a) Trường hợp đơn vị hành chính cấp xã thành lập phòng chuyên môn thì cơ quan đăng ký kinh doanh giải quyết thủ tục đăng ký hộ kinh doanh là phòng chuyên môn thuộc Ủy ban nhân dân cấp xã có chức năng, nhiệm vụ đăng ký hộ kinh doanh theo quyết định của Ủy ban nhân dân cấp tỉnh, thành phố trực thuộc trung ương; b) Trường hợp đơn vị hành chính cấp xã không thành lập phòng chuyên môn thì cơ quan đăng ký kinh doanh giải quyết thủ tục đăng ký hộ kinh doanh là Ủy ban nhân dân cấp xã; c) Cơ quan đăng ký kinh doanh giải quyết thủ tục đăng ký hộ kinh doanh quy định tại điểm a và điểm b khoản này (sau đây gọi là Cơ quan đăng ký kinh doanh cấp xã) có tài khoản và con dấu.”."
+          ]
+        },
+        {
+          "article": "Điều 6. Bổ sung khoản 8a vào sau khoản 8 Điều 21",
+          "page": 5,
+          "clauses": [
+            "“8a. Cập nhật, lưu trữ thông tin về cổ đông của công ty cổ phần không phải là công ty niêm yết và công ty đăng ký giao dịch chứng khoán trong Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp trong thời hạn 06 năm kể từ ngày công ty giải thể theo quy định tại Nghị định này.”."
+          ]
+        },
+        {
+          "article": "Điều 7. Bổ sung khoản 6 vào sau khoản 5 Điều 24",
+          "page": 5,
+          "clauses": [
+            "“6. Trường hợp nhà đầu tư nước ngoài thành lập doanh nghiệp trước khi thực hiện thủ tục cấp, điều chỉnh Giấy chứng nhận đăng ký đầu tư theo quy định của pháp luật về đầu tư thì hồ sơ đăng ký doanh nghiệp không bao gồm bản sao Giấy chứng nhận đăng ký đầu tư quy định tại khoản 5 Điều 20, điểm c khoản 4 Điều 21 và điểm c khoản 4 Điều 22 Luật Doanh nghiệp. Trong trường hợp này, giấy đề nghị đăng ký doanh nghiệp bao gồm nội dung cam kết đáp ứng điều kiện tiếp cận thị trường đối với nhà đầu tư nước ngoài theo quy định của pháp luật.”."
+          ]
+        },
+        {
+          "article": "Điều 8. Sửa đổi, bổ sung một số điểm, khoản của Điều 38",
+          "page": 5,
+          "clauses": [
+            "1. Sửa đổi, bổ sung khoản 1 như sau: “1. Hồ sơ đăng ký doanh nghiệp qua mạng thông tin điện tử bao gồm các giấy tờ theo quy định tại Luật Doanh nghiệp năm 2020 được sửa đổi, bổ sung năm 2025 và Nghị định này được thể hiện dưới dạng văn bản điện tử hoặc dữ liệu điện tử theo quy định pháp luật. Hồ sơ đăng ký doanh nghiệp qua mạng thông tin điện tử có giá trị pháp lý tương đương hồ sơ đăng ký doanh nghiệp bằng bản giấy.”.",
+            "2. Sửa đổi, bổ sung điểm a khoản 2 như sau: “a) Có đầy đủ các giấy tờ và nội dung các giấy tờ đó được kê khai đầy đủ theo quy định như hồ sơ bằng bản giấy và được thể hiện dưới dạng văn bản điện tử hoặc dữ liệu điện tử có đầy đủ thông tin theo quy định như hồ sơ đăng ký bằng bản giấy;”.",
+            "3. Sửa đổi, bổ sung điểm d khoản 2 như sau: “d) Trường hợp ủy quyền thực hiện thủ tục đăng ký doanh nghiệp, hồ sơ đăng ký doanh nghiệp qua mạng thông tin điện tử phải kèm theo các giấy tờ, tài liệu quy định tại Điều 12 Nghị định này và được thể hiện dưới dạng văn bản điện tử hoặc dữ liệu điện tử quy định tại điểm a khoản này.”."
+          ]
+        },
+        {
+          "article": "Điều 9. Sửa đổi, bổ sung Điều 39",
+          "page": 6,
+          "clauses": [
+            "“Điều 39. Trình tự, thủ tục đăng ký doanh nghiệp qua mạng thông tin điện tử",
+            "1. Người nộp hồ sơ đăng nhập Cổng dịch vụ công quốc gia hoặc Ứng dụng định danh quốc gia bằng tài khoản định danh điện tử để truy cập Hệ thống thông tin quốc gia về đăng ký doanh nghiệp. Người nộp hồ sơ thực hiện thủ tục đăng ký doanh nghiệp theo quy trình trên Hệ thống thông tin quốc gia về đăng ký doanh nghiệp như sau: a) Trường hợp người nộp hồ sơ là người có thẩm quyền ký văn bản đề nghị đăng ký doanh nghiệp Người nộp hồ sơ kê khai thông tin trên Hệ thống thông tin quốc gia về đăng ký doanh nghiệp. Đối với các giấy đề nghị hoặc thông báo có nội dung được kê khai trên Hệ thống thông tin quốc gia về đăng ký doanh nghiệp và chỉ yêu cầu người nộp hồ sơ ký thì người nộp hồ sơ không phải thực hiện ký số hoặc ký trực tiếp theo quy định và không phải tải lên Hệ thống thông tin quốc gia về đăng ký doanh nghiệp. Đối với các giấy tờ khác trong thành phần hồ sơ đăng ký theo quy định, người nộp hồ sơ phải bảo đảm các giấy tờ này được ký số hoặc ký trực tiếp theo quy định, được thể hiện dưới dạng văn bản điện tử và tải các giấy tờ này lên Hệ thống thông tin quốc gia về đăng ký doanh nghiệp. Đối với các giấy đề nghị hoặc thông báo có nội dung được kê khai trên Hệ thống thông tin quốc gia về đăng ký doanh nghiệp yêu cầu nhiều người ký và giấy tờ khác trong thành phần hồ sơ đăng ký theo quy định, người nộp hồ sơ phải bảo đảm các giấy tờ này được ký số hoặc ký trực tiếp theo quy định, được thể hiện dưới dạng văn bản điện tử và tải các giấy tờ này lên Hệ thống thông tin quốc gia về đăng ký doanh nghiệp. Người nộp hồ sơ thanh toán phí, lệ phí (nếu có) và thực hiện xác thực điện tử theo quy định để nộp hồ sơ. Sau khi hoàn thành việc gửi hồ sơ, người nộp hồ sơ sẽ nhận được giấy tiếp nhận hồ sơ và hẹn trả kết quả điện tử; b) Trường hợp người nộp hồ sơ là người được ủy quyền thực hiện thủ tục đăng ký doanh nghiệp Người nộp hồ sơ kê khai thông tin và tải các giấy tờ trong thành phần hồ sơ đăng ký theo quy định lên Hệ thống thông tin quốc gia về đăng ký doanh nghiệp. Các giấy tờ này phải được ký số hoặc ký trực tiếp theo quy định và được thể hiện dưới dạng văn bản điện tử. Người nộp hồ sơ thanh toán phí, lệ phí (nếu có) và thực hiện xác thực điện tử theo quy định để nộp hồ sơ. Sau khi hoàn thành việc gửi hồ sơ, người nộp hồ sơ sẽ nhận được giấy tiếp nhận hồ sơ và hẹn trả kết quả điện tử.",
+            "2. Các thông tin đăng ký doanh nghiệp trên Hệ thống thông tin quốc gia về đăng ký doanh nghiệp được truyền sang Hệ thống ứng dụng đăng ký thuế để phối hợp, trao đổi thông tin giữa Cơ quan đăng ký kinh doanh cấp tỉnh và Cơ quan thuế.",
+            "3. Cơ quan đăng ký kinh doanh cấp tỉnh xem xét tính hợp lệ của hồ sơ và trả kết quả giải quyết hồ sơ cho doanh nghiệp theo quy định tại Luật Doanh nghiệp và Nghị định này. Người nộp hồ sơ đăng nhập vào Hệ thống thông tin quốc gia về đăng ký doanh nghiệp để nhận thông tin phản hồi về kết quả xử lý hồ sơ.",
+            "4. Người thành lập doanh nghiệp hoặc doanh nghiệp thực hiện thủ tục đăng ký qua mạng thông tin điện tử có thể dừng thực hiện thủ tục đăng ký doanh nghiệp theo quy định tại khoản 6 Điều 31 Nghị định này.”."
+          ]
+        },
+        {
+          "article": "Điều 10. Sửa đổi, bổ sung điểm c khoản 1 Điều 51",
+          "page": 7,
+          "clauses": [
+            "“c) Bản sao hoặc bản chính hợp đồng chuyển nhượng cổ phần hoặc giấy tờ chứng minh việc hoàn tất chuyển nhượng trong trường hợp chuyển nhượng cổ phần; giấy tờ chứng minh việc góp vốn trong trường hợp cổ đông là nhà đầu tư nước ngoài mua cổ phần chào bán riêng lẻ; hợp đồng tặng cho cổ phần trong trường hợp tặng cho cổ phần;”."
+          ]
+        },
+        {
+          "article": "Điều 11. Sửa đổi, bổ sung một số điểm, khoản của Điều 60",
+          "page": 7,
+          "clauses": [
+            "1. Sửa đổi, bổ sung khoản 1 như sau: “1. Trường hợp doanh nghiệp, chi nhánh, địa điểm kinh doanh tạm ngừng kinh doanh hoặc tiếp tục kinh doanh trước thời hạn đã thông báo, văn phòng đại diện tạm ngừng hoạt động hoặc tiếp tục hoạt động trước thời hạn đã thông báo, doanh nghiệp gửi hồ sơ thông báo đến Cơ quan đăng ký kinh doanh cấp tỉnh nơi doanh nghiệp, chi nhánh, văn phòng đại diện, địa điểm kinh doanh đặt trụ sở chậm nhất 03 ngày làm việc trước ngày tạm ngừng kinh doanh, tạm ngừng hoạt động hoặc tiếp tục kinh doanh, tiếp tục hoạt động trước thời hạn đã thông báo. Trường hợp doanh nghiệp, chi nhánh, địa điểm kinh doanh có nhu cầu tiếp tục tạm ngừng kinh doanh, văn phòng đại diện có nhu cầu tiếp tục tạm ngừng hoạt động sau khi hết thời hạn đã thông báo thì phải gửi hồ sơ thông báo tạm ngừng đến Cơ quan đăng ký kinh doanh cấp tỉnh chậm nhất 03 ngày làm việc trước ngày tiếp tục tạm ngừng. Thời hạn tạm ngừng của mỗi lần thông báo không được quá 12 tháng. Tổng thời gian tạm ngừng kinh doanh liên tiếp không được quá 24 tháng.”.",
+            "2. Sửa đổi, bổ sung điểm a khoản 2 như sau: “a) Thông báo tạm ngừng kinh doanh, tạm ngừng hoạt động, trong đó bao gồm thông tin về số điện thoại và địa chỉ thư điện tử của người đại diện theo pháp luật của doanh nghiệp;”.",
+            "3. Bổ sung khoản 7 (tiếp Điều 11): Trong thời gian tạm ngừng kinh doanh, nếu có thay đổi thông tin ĐKDN theo Điều 30 và Điều 31 Luật Doanh nghiệp 2020 (sửa đổi, bổ sung năm 2025) và Nghị định này, doanh nghiệp vẫn phải đăng ký hoặc thông báo thay đổi theo quy định.",
+            "3 (tiếp). Bổ sung khoản 8 (tiếp Điều 11): Trong 05 ngày làm việc kể từ ngày kết thúc thời hạn tạm ngừng đã thông báo, người đại diện theo pháp luật phải xác nhận hoạt động trở lại và cam kết hoàn thành nghĩa vụ ĐKDN với Cơ quan ĐKKD cấp tỉnh qua Hệ thống thông tin quốc gia về ĐKDN. Nếu quá hạn không xác nhận, trong 10 ngày làm việc tiếp theo Cơ quan ĐKKD cấp tỉnh gửi văn bản yêu cầu báo cáo theo điểm c khoản 1 Điều 216 Luật Doanh nghiệp (đồng gửi cơ quan quản lý thuế); quá 06 tháng kể từ ngày hết hạn gửi báo cáo mà không nộp thì bị thu hồi GCN ĐKDN theo Điều 69 và phải giải thể theo Điều 65 Nghị định này."
+          ]
+        },
+        {
+          "article": "Điều 12. Bổ sung khoản 3 vào sau khoản 2 Điều 61",
+          "page": 8,
+          "clauses": [
+            "3 (bổ sung). Khi đang tạm ngừng kinh doanh, bị đình chỉ hoạt động hoặc chấm dứt kinh doanh theo yêu cầu của cơ quan nhà nước có thẩm quyền, nếu phát sinh thay đổi thông tin ĐKDN theo Điều 30 và Điều 31 Luật Doanh nghiệp 2020 (sửa đổi, bổ sung năm 2025) và Nghị định này, doanh nghiệp vẫn phải đăng ký hoặc thông báo thay đổi nội dung ĐKDN."
+          ]
+        },
+        {
+          "article": "Điều 13. Sửa đổi, bổ sung khoản 3 Điều 64",
+          "page": 8,
+          "clauses": [
+            "3 (sửa đổi). Trong 05 ngày làm việc kể từ ngày thanh toán hết các khoản nợ, doanh nghiệp nộp hồ sơ đăng ký giải thể gồm các giấy tờ tại khoản 1 Điều 210 Luật Doanh nghiệp tới Cơ quan ĐKKD cấp tỉnh nơi đặt trụ sở chính. Riêng công ty cổ phần không phải công ty niêm yết và không phải công ty đăng ký giao dịch chứng khoán phải kèm bản sao sổ đăng ký cổ đông trong thông báo giải thể."
+          ]
+        },
+        {
+          "article": "Điều 14. Sửa đổi, bổ sung Điều 72",
+          "page": 9,
+          "clauses": [
+            "1. Chuyển tình trạng pháp lý sau quyết định phá sản (Điều 72 - thời hạn thực hiện của Cơ quan ĐKKD cấp tỉnh đều là 03 ngày làm việc kể từ ngày nhận quyết định của Tòa án trên CSDL quốc gia về ĐKDN): (a) Quyết định mở thủ tục phá sản: chuyển doanh nghiệp sang trạng thái đang làm thủ tục phá sản; chuyển chi nhánh, VPĐD, địa điểm kinh doanh sang đang làm thủ tục chấm dứt hoạt động. (b) Quyết định hoặc trích lục quyết định tuyên bố phá sản: chuyển doanh nghiệp sang đã phá sản; chuyển đơn vị phụ thuộc sang đã chấm dứt hoạt động. (c) Quyết định không mở thủ tục phá sản: lưu giữ thông tin trên hệ thống.",
+            "2. Đình chỉ thủ tục phá sản: Trong 03 ngày làm việc từ ngày nhận quyết định đình chỉ của Tòa án, Cơ quan ĐKKD cấp tỉnh khôi phục tình trạng pháp lý của doanh nghiệp và các chi nhánh, VPĐD, địa điểm kinh doanh về trạng thái trước thời điểm có quyết định mở thủ tục phá sản.",
+            "3. Xem xét lại hoặc kiến nghị quyết định đình chỉ thủ tục phá sản: Trong 03 ngày làm việc từ ngày nhận quyết định giải quyết của Tòa án, Cơ quan ĐKKD cấp tỉnh lưu giữ thông tin nếu giữ nguyên quyết định đình chỉ; nếu Tòa án hủy quyết định đình chỉ và giao Thẩm phán giải quyết tiếp thì chuyển doanh nghiệp sang đang làm thủ tục phá sản và các đơn vị phụ thuộc sang đang làm thủ tục chấm dứt hoạt động.",
+            "4. Hủy quyết định tuyên bố phá sản (trang 9-10): Trong 03 ngày làm việc từ ngày nhận quyết định hủy và giao hồ sơ cho TAND cấp dưới có thẩm quyền giải quyết lại, Cơ quan ĐKKD cấp tỉnh chuyển doanh nghiệp sang đang làm thủ tục phá sản và chi nhánh, VPĐD, địa điểm kinh doanh sang đang làm thủ tục chấm dứt hoạt động.",
+            "5. Liên thông thuế (trang 10): Thông tin về trạng thái đang làm thủ tục hoặc đã phá sản của doanh nghiệp và trạng thái đang làm thủ tục hoặc đã chấm dứt hoạt động của các đơn vị phụ thuộc được truyền sang Hệ thống ứng dụng đăng ký thuế để cập nhật."
+          ]
+        },
+        {
+          "article": "Điều 15. Sửa đổi, bổ sung khoản 5 Điều 93",
+          "page": 10,
+          "clauses": [
+            "5 (sửa đổi). Người ủy quyền và người được ủy quyền chịu trách nhiệm pháp lý về tính hợp pháp, trung thực, chính xác của việc ủy quyền và phải xác thực điện tử để được cấp đăng ký khi thành lập hộ kinh doanh, thay đổi chủ hộ hoặc thay đổi thành viên hộ gia đình. Nếu xác thực điện tử bị gián đoạn, người ủy quyền thực hiện sau khi được cấp đăng ký; nếu không xác nhận hoặc xác nhận không ủy quyền thì Cơ quan ĐKKD cấp xã yêu cầu hộ kinh doanh báo cáo theo khoản 6 Điều 22 Nghị định này; trường hợp chưa có tài khoản định danh điện tử, hồ sơ phải kèm bản sao thẻ Căn cước hoặc CCCD còn hiệu lực của người ủy quyền."
+          ]
+        },
+        {
+          "article": "Điều 16. Bổ sung khoản 5 vào sau khoản 4 Điều 103",
+          "page": 10,
+          "clauses": [
+            "5 (bổ sung). Trong thời gian tạm ngừng kinh doanh, hộ kinh doanh vẫn phải đăng ký thay đổi nội dung đăng ký hộ kinh doanh khi phát sinh thay đổi thông tin theo Điều 100 Nghị định này."
+          ]
+        },
+        {
+          "article": "Điều 17. Sửa đổi, bổ sung một số điểm, khoản của Điều 112",
+          "page": 10,
+          "clauses": [
+            "1. Sửa đổi khoản 1: Hồ sơ đăng ký hộ kinh doanh qua mạng điện tử gồm đầy đủ giấy tờ theo quy định dưới dạng văn bản điện tử hoặc dữ liệu điện tử và có giá trị pháp lý tương đương bản giấy.",
+            "2. Sửa đổi điểm a khoản 2 (trang 10-11): Hồ sơ điện tử phải có đủ thành phần giấy tờ, kê khai đầy đủ thông tin như bản giấy và tên văn bản điện tử phải đặt tương ứng với tên loại giấy tờ trong hồ sơ bản giấy.",
+            "3. Sửa đổi điểm d khoản 2 (trang 11): Trường hợp ủy quyền thực hiện thủ tục, hồ sơ đăng ký hộ kinh doanh qua mạng phải đính kèm đầy đủ giấy tờ, tài liệu theo Điều 93 Nghị định này dưới dạng văn bản điện tử hoặc dữ liệu điện tử.",
+            "4. Bổ sung khoản 4 vào sau khoản 3 (trang 11): Hồ sơ tiếp nhận trên Hệ thống thông tin về đăng ký hộ kinh doanh ngoài giờ hành chính hoặc vào ngày nghỉ, ngày lễ, Tết thì thời hạn trả kết quả giải quyết được tính từ ngày làm việc kế tiếp của ngày tiếp nhận."
+          ]
+        },
+        {
+          "article": "Điều 18. Sửa đổi, bổ sung Điều 113",
+          "page": 11,
+          "clauses": [
+            "1a. Người nộp là người có thẩm quyền ký văn bản đề nghị (Điều 113 - đăng nhập Cổng DVC quốc gia hoặc Ứng dụng định danh quốc gia bằng tài khoản định danh điện tử): Kê khai trên hệ thống và không cần ký số, tải lên đối với giấy đề nghị/thông báo chỉ cần chữ ký của người nộp. Các giấy tờ yêu cầu nhiều người ký hoặc tài liệu khác phải được ký số hoặc ký trực tiếp dạng văn bản điện tử để tải lên, sau đó nộp phí/lệ phí (nếu có) và xác thực điện tử để nhận giấy tiếp nhận và hẹn trả kết quả điện tử.",
+            "1b. Người nộp là người được ủy quyền (trang 12): Kê khai thông tin và tải toàn bộ giấy tờ trong thành phần hồ sơ (đã ký số hoặc ký trực tiếp dạng văn bản điện tử) lên hệ thống; thanh toán phí/lệ phí (nếu có) và xác thực điện tử để nhận giấy tiếp nhận và hẹn trả kết quả điện tử.",
+            "2. Liên thông dữ liệu thuế (trang 12): Thông tin đăng ký hộ kinh doanh trên hệ thống được truyền sang Hệ thống ứng dụng đăng ký thuế để phối hợp, trao đổi thông tin giữa Cơ quan ĐKKD cấp xã và cơ quan thuế.",
+            "3. Thẩm định và phản hồi kết quả (trang 12): Cơ quan ĐKKD cấp xã xem xét tính hợp lệ của hồ sơ và trả kết quả theo quy định; người nộp đăng nhập vào Hệ thống thông tin về đăng ký hộ kinh doanh để nhận thông tin phản hồi xử lý.",
+            "4. Dừng thực hiện thủ tục (trang 12): Hộ kinh doanh nộp hồ sơ qua mạng điện tử có thể dừng thực hiện thủ tục đăng ký theo quy định tại khoản 5 Điều 95 Nghị định này."
+          ]
+        },
+        {
+          "article": "Điều 19. Thay thế, bãi bỏ một số cụm từ, khoản",
+          "page": 12,
+          "clauses": [
+            "1. Thay cụm từ “bản dịch tiếng Việt công chứng” bằng “bản dịch tiếng Việt được chứng thực chữ ký người dịch” tại khoản 2 Điều 10.",
+            "2. Thay cụm từ “các khoản 1, 2, 3, 4, 5, 6, 7 và 8 Điều này” bằng “các khoản 1, 2, 3, 4, 5, 6, 7, 8 và 8a Điều này” tại khoản 9 Điều 21.",
+            "3. Rút ngắn thời hạn “03 ngày làm việc” thành “02 ngày làm việc” tại khoản 6 Điều 31, khoản 5 Điều 56, khoản 4 Điều 66, các khoản 1, 2, 3, 4 Điều 77, khoản 5 Điều 95 và các khoản 1, 2, 3, 4 Điều 115.",
+            "4. Thay cụm từ “Hệ thống thông tin đăng ký thuế” bằng “Hệ thống ứng dụng đăng ký thuế” tại khoản 2 Điều 53.",
+            "5. Thay cụm từ “nơi đặt địa điểm kinh doanh” bằng “theo quy định pháp luật” tại khoản 2 Điều 87.",
+            "6. Bãi bỏ cụm từ “và danh sách người đại diện theo ủy quyền” tại khoản 3 Điều 54 (trang 13).",
+            "7. Bãi bỏ cụm từ “nơi đã nộp hồ sơ” tại khoản 5 Điều 95 (trang 13).",
+            "8. Bãi bỏ cụm từ “nơi hộ kinh doanh đăng ký trụ sở” tại khoản 1 Điều 99 (trang 13).",
+            "9. Bãi bỏ toàn bộ Điều 37, khoản 2 Điều 52, Điều 111 và khoản 3 Điều 124 (trang 13)."
+          ]
+        },
+        {
+          "article": "Điều 20. Xử lý hồ sơ tiếp nhận trước ngày Nghị định này có hiệu lực thi hành",
+          "page": 13,
+          "clauses": [
+            "1. Hồ sơ đăng ký giải thể và thông báo tạm ngừng kinh doanh đã tiếp nhận nhưng chưa được Cơ quan ĐKKD cấp tỉnh chấp thuận trước ngày Nghị định có hiệu lực thì giải quyết theo Nghị định này.",
+            "2. Trừ các trường hợp tại khoản 1, những hồ sơ ĐKDN khác đã tiếp nhận nhưng chưa được Cơ quan ĐKKD cấp tỉnh chấp thuận trước ngày Nghị định có hiệu lực tiếp tục giải quyết theo Nghị định số 168/2025/NĐ-CP.",
+            "3. Hồ sơ đăng ký hộ kinh doanh đã tiếp nhận nhưng chưa được Cơ quan ĐKKD cấp xã chấp thuận trước ngày Nghị định có hiệu lực tiếp tục giải quyết theo Nghị định số 168/2025/NĐ-CP."
+          ]
+        },
+        {
+          "article": "Điều 21. Điều khoản chuyển tiếp",
+          "page": 13,
+          "clauses": [
+            "1. Áp dụng trần 24 tháng tạm ngừng kinh doanh liên tiếp (theo khoản 1 Điều 11 Nghị định này) đối với doanh nghiệp đã thông báo trước ngày Nghị định có hiệu lực: (a) Nếu đến hết thời hạn tạm ngừng gần nhất chưa quá 24 tháng, doanh nghiệp được đăng ký tạm ngừng tiếp nhưng tổng thời gian liên tiếp (gồm cả thời gian đã đăng ký trước hiệu lực) không được vượt quá 24 tháng; (b) Nếu đến hết thời hạn tạm ngừng gần nhất đã vượt quá 24 tháng, doanh nghiệp không được tiếp tục đăng ký tạm ngừng sau khi hết hạn đó.",
+            "2. Xác nhận tiếp tục kinh doanh trở lại (trang 14): Quy định tại khoản 3 Điều 11 Nghị định này chỉ áp dụng đối với doanh nghiệp thông báo tạm ngừng kinh doanh kể từ ngày Nghị định có hiệu lực thi hành."
+          ]
+        },
+        {
+          "article": "Điều 22. Điều khoản thi hành",
+          "page": 14,
+          "clauses": [
+            "1. Hiệu lực thi hành: Nghị định có hiệu lực từ ngày 23 tháng 7 năm 2026.",
+            "2. Trách nhiệm thi hành: Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch UBND tỉnh/thành phố trực thuộc trung ương, Chủ tịch UBND xã, phường, đặc khu và các đối tượng áp dụng chịu trách nhiệm thi hành Nghị định."
+          ]
+        }
+      ]
+    }
+  ]
+}

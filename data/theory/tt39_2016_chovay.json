@@ -1,0 +1,407 @@
+{
+  "id": "theory-tt39-2016",
+  "doc_type": "legal_document",
+  "subject": "Nghiệp vụ",
+  "short_title": "TT 39/2016/TT-NHNN (Cho vay)",
+  "title": "Thông tư 39/2016/TT-NHNN về Hoạt động Cho vay của TCTD đối với Khách hàng (4 Chương / 35 Điều)",
+  "source_file": "39-nhnn.signed.pdf",
+  "quiz_exam_id": "exam-tt39-2016",
+  "quiz_button_label": "📝 Làm ngay 30 câu trắc nghiệm TT 39/2016/TT-NHNN",
+  "metadata": {
+    "document_no": "Thông tư số 39/2016/TT-NHNN",
+    "issuer": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "date": "Hà Nội, ngày 30/12/2016 (Có hiệu lực từ ngày 15/03/2017)",
+    "total_pages": "17 trang nội dung, 35 Điều (39-nhnn.signed.pdf)",
+    "scope": "Quy định nguyên tắc, điều kiện, nhu cầu vốn không được cho vay, đồng tiền cho vay, lãi suất, thời hạn, phương thức cho vay, thỏa thuận cho vay và quản lý khoản vay của TCTD đối với khách hàng."
+  },
+  "key_thresholds": [
+    {
+      "milestone": "Nguyên tắc vay vốn (Điều 4)",
+      "rule": "2 nguyên tắc cốt lõi: (1) Sử dụng vốn vay đúng mục đích đã thỏa thuận; (2) Hoàn trả nợ gốc và lãi tiền vay đúng thời hạn đã thỏa thuận.",
+      "ref": "Điều 4"
+    },
+    {
+      "milestone": "5 Điều kiện vay vốn đối với khách hàng (Điều 7)",
+      "rule": "(1) Pháp nhân có NLPLDS hoặc cá nhân đủ 18 tuổi trở lên có NLHVDS đầy đủ (hoặc từ đủ 15 đến dưới 18 tuổi không bị mất/hạn chế NLHVDS); (2) Nhu cầu vay vốn vào mục đích hợp pháp; (3) Phương án sử dụng vốn khả thi; (4) Có khả năng tài chính để trả nợ; (5) Đáp ứng quy định bảo đảm tiền vay nếu có.",
+      "ref": "Điều 7"
+    },
+    {
+      "milestone": "Các nhu cầu vốn KHÔNG được cho vay (Điều 8)",
+      "rule": "Kinh doanh ngành nghề cấm đầu tư KD; thanh toán chi phí giao dịch/hành vi pháp luật cấm; mua hàng hóa/dịch vụ thuộc ngành nghề cấm; mua vàng miếng; trả nợ khoản cấp tín dụng tại chính TCTD cho vay (trừ trả lãi phát sinh trong quá trình thi công xây dựng); trả nợ khoản vay tại TCTD khác/nước ngoài (trừ trường hợp đáp ứng đủ điều kiện tái tài trợ).",
+      "ref": "Điều 8"
+    },
+    {
+      "milestone": "Trần lãi suất cho vay ngắn hạn 05 lĩnh vực ưu tiên & Quá hạn",
+      "rule": "Lãi suất thỏa thuận; nếu thuộc 05 lĩnh vực ưu tiên ngắn hạn không vượt trần Thống đốc NHNN từng thời kỳ. Nợ gốc quá hạn: tối đa ≤ 150% lãi suất cho vay trong hạn tại thời điểm chuyển nợ quá hạn. Lãi chậm trả lãi: tối đa ≤ 10%/năm tính trên số dư lãi chậm trả.",
+      "ref": "Điều 13"
+    },
+    {
+      "milestone": "Miễn phương án khả thi cho khoản vay nhỏ",
+      "rule": "Khoản cho vay phục vụ nhu cầu đời sống mức nhỏ (theo ngưỡng gốc TT 39 là ≤ 100 triệu đồng; nay đã nâng theo Luật TCTD 2024 & TT 29/2026) không phải lập phương án sử dụng vốn khả thi.",
+      "ref": "Điều 9"
+    },
+    {
+      "milestone": "Thời hạn thông báo chuyển nợ quá hạn & Thứ tự thu nợ",
+      "rule": "Khi chuyển nợ quá hạn, TCTD phải thông báo cho khách hàng chậm nhất 10 ngày làm việc/theo thỏa thuận; thu nợ quá hạn ưu tiên thu NỢ GỐC trước, lãi sau.",
+      "ref": "Điều 18, Điều 20"
+    },
+    {
+      "milestone": "9 Phương thức cho vay (Điều 27)",
+      "rule": "Cho vay từng lần; theo hạn mức; theo hạn mức dự phòng; theo hạn mức thấu chi trên TKTT; hợp vốn; lưu vụ; quay vòng; trả góp; và cho vay bằng phương tiện điện tử/khác phù hợp.",
+      "ref": "Điều 27"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "tt39-ch1",
+      "title": "Chương I: QUY ĐỊNH CHUNG (Điều 1 – Điều 26)",
+      "source_page": "1-12",
+      "articles": [
+        {
+          "article": "Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng",
+          "page": 1,
+          "clauses": [
+            "1. Quy định về hoạt động cho vay của tổ chức tín dụng (TCTD), chi nhánh ngân hàng nước ngoài (gọi chung là TCTD) đối với khách hàng.",
+            "2. Loại trừ: Thông tư này không điều chỉnh hoạt động cho vay giữa các TCTD với nhau."
+          ]
+        },
+        {
+          "article": "Điều 2. Giải thích từ ngữ",
+          "page": 1,
+          "clauses": [
+            "1. Cho vay: là hình thức cấp tín dụng, theo đó TCTD giao hoặc cam kết giao cho khách hàng một khoản tiền để sử dụng vào mục đích xác định trong thời gian nhất định theo thỏa thuận, với nguyên tắc có hoàn trả cả gốc và lãi.",
+            "2. TCTD cho vay (thành lập và hoạt động theo Luật Các TCTD) gồm 6 nhóm: (a) Ngân hàng thương mại; (b) Ngân hàng hợp tác xã; (c) TCTD phi ngân hàng; (d) Tổ chức tài chính vi mô; (đ) Quỹ tín dụng nhân dân; (e) Chi nhánh ngân hàng nước ngoài.",
+            "3. Khách hàng vay vốn tại TCTD là pháp nhân hoặc cá nhân, gồm: (a) Pháp nhân thành lập và hoạt động tại Việt Nam, hoặc pháp nhân thành lập ở nước ngoài hoạt động hợp pháp tại Việt Nam; (b) Cá nhân có quốc tịch Việt Nam hoặc quốc tịch nước ngoài.",
+            "4. Cho vay phục vụ nhu cầu đời sống: là việc TCTD cho cá nhân vay để thanh toán các chi phí cho mục đích tiêu dùng, sinh hoạt của cá nhân đó và gia đình.",
+            "5. Cho vay phục vụ hoạt động kinh doanh, hoạt động khác (gọi tắt là hoạt động kinh doanh): là cho vay đối với pháp nhân, cá nhân đáp ứng nhu cầu vốn ngoài khoản 4, bao gồm nhu cầu vốn của hộ kinh doanh và doanh nghiệp tư nhân mà cá nhân đó là chủ.",
+            "6. Phương án sử dụng vốn: là tập hợp thông tin về việc sử dụng vốn, bắt buộc gồm: (a) Tổng nguồn vốn cần sử dụng, chi tiết từng loại nguồn vốn (trong đó có nguồn vốn cần vay tại TCTD), mục đích và thời gian sử dụng vốn; (b) Nguồn trả nợ; (c) Phương án, dự án thực hiện hoạt động kinh doanh (trừ nhu cầu vốn phục vụ đời sống).",
+            "7. Khả năng tài chính: là khả năng về vốn, tài sản và các nguồn tài chính hợp pháp khác của khách hàng.",
+            "8. Thời hạn cho vay: tính từ ngày tiếp theo ngày TCTD giải ngân vốn vay đến thời điểm khách hàng phải trả hết nợ gốc và lãi theo thỏa thuận. Nếu ngày cuối cùng là ngày lễ hoặc ngày nghỉ hằng tuần thì chuyển sang ngày làm việc tiếp theo; nếu thời hạn không đủ 01 ngày thì áp dụng quy định Bộ luật Dân sự về thời điểm bắt đầu thời hạn.",
+            "9. Kỳ hạn trả nợ: là các khoảng thời gian trong thời hạn cho vay đã thỏa thuận mà tại cuối mỗi khoảng thời gian đó, khách hàng phải trả một phần hoặc toàn bộ nợ gốc và/hoặc lãi tiền vay.",
+            "10. Cơ cấu lại thời hạn trả nợ gồm: (a) Điều chỉnh kỳ hạn trả nợ: kéo dài thêm thời gian trả một phần hoặc toàn bộ nợ gốc và/hoặc lãi của kỳ hạn đã thỏa thuận (kể cả khi không đổi số kỳ hạn), thời hạn cho vay không đổi; (b) Gia hạn nợ: kéo dài thêm thời gian trả nợ gốc và/hoặc lãi vượt quá thời hạn cho vay đã thỏa thuận.",
+            "11. Dư nợ gốc bị quá hạn gồm: (a) Số dư nợ gốc bị chuyển nợ quá hạn theo Điều 20 Thông tư này; (b) Số dư nợ gốc mà khách hàng không trả được nợ trước hạn khi TCTD chấm dứt cho vay, thu hồi nợ trước hạn theo khoản 1 Điều 21 Thông tư này."
+          ]
+        },
+        {
+          "article": "Điều 3. Quyền tự chủ của tổ chức tín dụng",
+          "page": 3,
+          "clauses": [
+            "1. TCTD có quyền tự chủ trong hoạt động cho vay và tự chịu trách nhiệm về quyết định cho vay của mình; không tổ chức, cá nhân nào được can thiệp trái pháp luật vào hoạt động này.",
+            "2. TCTD có quyền từ chối các yêu cầu của khách hàng không đúng với quy định tại Thông tư này và thỏa thuận cho vay."
+          ]
+        },
+        {
+          "article": "Điều 4. Nguyên tắc cho vay, vay vốn",
+          "page": 3,
+          "clauses": [
+            "1. Hoạt động cho vay được thực hiện theo thỏa thuận giữa TCTD và khách hàng, phù hợp với Thông tư này và các quy định pháp luật có liên quan, bao gồm cả pháp luật về bảo vệ môi trường.",
+            "2. Khách hàng vay vốn phải bảo đảm sử dụng vốn vay đúng mục đích và hoàn trả nợ gốc, lãi tiền vay đúng thời hạn đã thỏa thuận."
+          ]
+        },
+        {
+          "article": "Điều 5. Áp dụng các văn bản pháp luật có liên quan",
+          "page": 3,
+          "clauses": [
+            "1. Hoạt động cho vay của TCTD thực hiện theo Luật Các TCTD, Thông tư này và các quy định pháp luật liên quan.",
+            "2. Các hoạt động cho vay đặc thù có văn bản riêng của Chính phủ, Thủ tướng Chính phủ, NHNN thì thực hiện theo văn bản riêng đó; nếu văn bản riêng không quy định hoặc có quy định áp dụng Thông tư này thì thực hiện theo Thông tư này. Bao gồm: (a) Cho vay hợp vốn; (b) Cho vay để đầu tư ra nước ngoài; (c) Cho vay hoạt động kinh doanh thuộc chính sách, chương trình kinh tế - xã hội của Chính phủ, Thủ tướng Chính phủ; (d) Cho vay bằng ngoại tệ đối với người cư trú; (đ) Cho vay, thu nợ nước ngoài đối với người không cư trú; (e) Cho vay của quỹ tín dụng nhân dân, tổ chức tài chính vi mô; (g) Cho vay tiêu dùng của công ty tài chính; (h) Các hoạt động cho vay cụ thể khác theo văn bản riêng của Chính phủ, Thủ tướng Chính phủ và NHNN."
+          ]
+        },
+        {
+          "article": "Điều 6. Sử dụng ngôn ngữ",
+          "page": 4,
+          "clauses": [
+            "1. Thỏa thuận cho vay được lập bằng tiếng Việt hoặc lập đồng thời bằng tiếng Việt và tiếng nước ngoài.",
+            "2. Đối với các tài liệu khác trong hoạt động cho vay bằng tiếng nước ngoài, khi cơ quan có thẩm quyền yêu cầu dịch sang tiếng Việt thì bản dịch phải có xác nhận của người có thẩm quyền của TCTD hoặc phải được công chứng, chứng thực."
+          ]
+        },
+        {
+          "article": "Điều 7. Điều kiện vay vốn",
+          "page": 4,
+          "clauses": [
+            "1. Tư cách chủ thể: Pháp nhân có năng lực pháp luật dân sự theo quy định pháp luật. Cá nhân từ đủ 18 tuổi trở lên có năng lực hành vi dân sự đầy đủ, hoặc từ đủ 15 tuổi đến chưa đủ 18 tuổi không bị mất hoặc hạn chế năng lực hành vi dân sự theo quy định pháp luật.",
+            "2. Nhu cầu vay vốn để sử dụng vào mục đích hợp pháp.",
+            "3. Có phương án sử dụng vốn khả thi.",
+            "4. Có khả năng tài chính để trả nợ.",
+            "5. Điều kiện bổ sung khi vay theo lãi suất ưu đãi tại khoản 2 Điều 13: khách hàng phải được TCTD đánh giá có tình hình tài chính minh bạch, lành mạnh."
+          ]
+        },
+        {
+          "article": "Điều 8. Những nhu cầu vốn không được cho vay",
+          "page": 4,
+          "clauses": [
+            "1. Thực hiện các hoạt động đầu tư kinh doanh thuộc ngành, nghề mà pháp luật cấm đầu tư kinh doanh.",
+            "2. Thanh toán các chi phí, đáp ứng các nhu cầu tài chính của các giao dịch, hành vi mà pháp luật cấm.",
+            "3. Mua, sử dụng các hàng hóa, dịch vụ thuộc ngành, nghề mà pháp luật cấm đầu tư kinh doanh.",
+            "4. Mua vàng miếng.",
+            "5. Trả nợ khoản nợ vay tại chính TCTD cho vay, trừ ngoại lệ cho vay để thanh toán lãi tiền vay phát sinh trong quá trình thi công xây dựng công trình mà chi phí lãi tiền vay được tính trong dự toán xây dựng công trình đã được cấp có thẩm quyền phê duyệt theo pháp luật.",
+            "6. Trả nợ khoản nợ vay tại TCTD khác và trả nợ khoản vay nước ngoài, trừ ngoại lệ cho vay để trả nợ trước hạn khoản vay đáp ứng đủ 3 điều kiện: (a) Là khoản vay phục vụ hoạt động kinh doanh; (b) Thời hạn cho vay không vượt quá thời hạn cho vay còn lại của khoản vay cũ; (c) Là khoản vay chưa thực hiện cơ cấu lại thời hạn trả nợ."
+          ]
+        },
+        {
+          "article": "Điều 9. Hồ sơ đề nghị vay vốn",
+          "page": 5,
+          "clauses": [
+            "Khi có nhu cầu vay vốn, khách hàng phải gửi cho TCTD các tài liệu chứng minh đủ điều kiện vay vốn theo quy định tại Điều 7 Thông tư này và các tài liệu khác theo hướng dẫn của TCTD."
+          ]
+        },
+        {
+          "article": "Điều 10. Loại cho vay",
+          "page": 5,
+          "clauses": [
+            "1. Cho vay ngắn hạn: các khoản vay có thời hạn cho vay tối đa 01 (một) năm.",
+            "2. Cho vay trung hạn: các khoản vay có thời hạn cho vay trên 01 (một) năm và tối đa 05 (năm) năm.",
+            "3. Cho vay dài hạn: các khoản vay có thời hạn cho vay trên 05 (năm) năm."
+          ]
+        },
+        {
+          "article": "Điều 11. Đồng tiền cho vay, trả nợ",
+          "page": 5,
+          "clauses": [
+            "1. TCTD và khách hàng thỏa thuận cho vay bằng đồng Việt Nam (VND) hoặc bằng ngoại tệ phù hợp với Thông tư này và các quy định pháp luật liên quan.",
+            "2. Đồng tiền trả nợ là đồng tiền cho vay của khoản vay."
+          ]
+        },
+        {
+          "article": "Điều 12. Mức cho vay",
+          "page": 5,
+          "clauses": [
+            "TCTD căn cứ vào phương án sử dụng vốn, khả năng tài chính của khách hàng, các giới hạn cấp tín dụng đối với khách hàng và khả năng nguồn vốn của TCTD để thỏa thuận mức cho vay với khách hàng."
+          ]
+        },
+        {
+          "article": "Điều 13. Lãi suất cho vay",
+          "page": 6,
+          "clauses": [
+            "1. TCTD và khách hàng thỏa thuận lãi suất cho vay theo cung cầu vốn thị trường, nhu cầu vay vốn và mức độ tín nhiệm của khách hàng, trừ trường hợp NHNN quy định lãi suất cho vay tối đa tại khoản 2 Điều này.",
+            "2. Ngoại lệ lãi suất trần (cho vay ngắn hạn bằng VND): không vượt quá mức lãi suất tối đa do Thống đốc NHNN quyết định từng thời kỳ đối với 5 nhu cầu vốn: (a) Phát triển nông nghiệp, nông thôn; (b) Thực hiện phương án kinh doanh hàng xuất khẩu; (c) Phục vụ kinh doanh của doanh nghiệp nhỏ và vừa; (d) Phát triển ngành công nghiệp hỗ trợ; (đ) Phục vụ kinh doanh của doanh nghiệp ứng dụng công nghệ cao.",
+            "3. Thỏa thuận về lãi suất phải ghi rõ mức lãi suất và phương pháp tính lãi. Nếu mức lãi suất không quy đổi theo tỷ lệ %/năm và/hoặc không tính theo số dư nợ cho vay thực tế và thời gian duy trì số dư nợ gốc thực tế đó, thì trong thỏa thuận phải có nội dung về mức lãi suất quy đổi theo tỷ lệ %/năm (01 năm là 365 ngày) tính trên số dư nợ thực tế và thời gian duy trì số dư đó.",
+            "4. Lãi tiền vay khi đến hạn không trả hoặc trả không đầy đủ: (a) Lãi trên nợ gốc theo lãi suất đã thỏa thuận tương ứng thời hạn vay đến hạn chưa trả; (b) Nếu chậm trả lãi theo điểm a thì phải trả lãi chậm trả theo thỏa thuận nhưng không vượt quá 10%/năm tính trên số dư lãi chậm trả tương ứng thời gian chậm trả; (c) Nếu khoản nợ bị chuyển nợ quá hạn thì trả lãi trên dư nợ gốc bị quá hạn tương ứng thời gian chậm trả với lãi suất không vượt quá 150% lãi suất cho vay trong hạn tại thời điểm chuyển nợ quá hạn.",
+            "5. Trường hợp áp dụng lãi suất điều chỉnh, hai bên phải thỏa thuận nguyên tắc, các yếu tố và thời điểm điều chỉnh lãi suất; nếu căn cứ các yếu tố xác định lãi suất điều chỉnh dẫn đến có nhiều mức lãi suất khác nhau thì TCTD áp dụng mức lãi suất cho vay thấp nhất."
+          ]
+        },
+        {
+          "article": "Điều 14. Phí liên quan đến hoạt động cho vay",
+          "page": 7,
+          "clauses": [
+            "1. Phí trả nợ trước hạn trong trường hợp khách hàng trả nợ trước hạn.",
+            "2. Phí trả cho hạn mức tín dụng dự phòng.",
+            "3. Phí thu xếp cho vay hợp vốn.",
+            "4. Phí cam kết rút vốn kể từ thời điểm thỏa thuận cho vay có hiệu lực đến ngày giải ngân vốn vay lần đầu.",
+            "5. Các loại phí khác liên quan đến hoạt động cho vay được quy định cụ thể tại văn bản quy phạm pháp luật liên quan."
+          ]
+        },
+        {
+          "article": "Điều 15. Bảo đảm tiền vay",
+          "page": 7,
+          "clauses": [
+            "1. Việc áp dụng hay không áp dụng biện pháp bảo đảm tiền vay do TCTD và khách hàng thỏa thuận, phù hợp với pháp luật về biện pháp bảo đảm và pháp luật liên quan.",
+            "2. TCTD tự quyết định và chịu trách nhiệm về việc cho vay không áp dụng biện pháp bảo đảm tiền vay.",
+            "3. Khách hàng và bên bảo đảm phải phối hợp với TCTD để xử lý tài sản bảo đảm khi có căn cứ xử lý theo thỏa thuận cho vay, hợp đồng bảo đảm tiền vay và quy định pháp luật."
+          ]
+        },
+        {
+          "article": "Điều 16. Cung cấp thông tin",
+          "page": 7,
+          "clauses": [
+            "1. Trước khi xác lập thỏa thuận cho vay, TCTD có trách nhiệm cung cấp đầy đủ cho khách hàng: lãi suất cho vay; nguyên tắc, yếu tố và thời điểm xác định lãi suất điều chỉnh (nếu có); lãi suất áp dụng đối với dư nợ gốc quá hạn và lãi chậm trả; phương pháp tính lãi; loại phí và mức phí áp dụng; và các tiêu chí xác định khách hàng vay theo lãi suất quy định tại khoản 2 Điều 13.",
+            "2. Khách hàng có trách nhiệm cung cấp và chịu trách nhiệm trước pháp luật về tính chính xác, trung thực, đầy đủ của tài liệu gửi TCTD, gồm: (a) Các tài liệu đề nghị vay vốn theo Điều 9; (b) Báo cáo và tài liệu chứng minh vốn vay được sử dụng đúng mục đích đã thỏa thuận; (c) Các tài liệu chứng minh việc áp dụng biện pháp bảo đảm tiền vay."
+          ]
+        },
+        {
+          "article": "Điều 17. Thẩm định và quyết định cho vay",
+          "page": 8,
+          "clauses": [
+            "1. TCTD thẩm định khả năng đáp ứng các điều kiện vay vốn tại Điều 7 để xem xét quyết định cho vay; trong quá trình thẩm định được sử dụng hệ thống xếp hạng tín dụng nội bộ kết hợp thông tin tại Trung tâm Thông tin tín dụng quốc gia Việt Nam và các kênh thông tin khác.",
+            "2. TCTD phải tổ chức xét duyệt cho vay theo nguyên tắc phân định trách nhiệm giữa khâu thẩm định và khâu quyết định cho vay.",
+            "3. Trường hợp quyết định không cho vay, TCTD thông báo lý do cho khách hàng khi khách hàng có yêu cầu."
+          ]
+        },
+        {
+          "article": "Điều 18. Trả nợ gốc và lãi tiền vay",
+          "page": 8,
+          "clauses": [
+            "1. TCTD và khách hàng thỏa thuận kỳ hạn trả nợ theo 1 trong 2 phương thức: (a) Trả nợ gốc và lãi tiền vay theo kỳ hạn riêng; hoặc (b) Trả nợ gốc và lãi tiền vay trong cùng một kỳ hạn.",
+            "2. TCTD và khách hàng thỏa thuận về việc trả nợ trước hạn.",
+            "3. Khi khách hàng không có khả năng trả nợ đúng hạn một phần hoặc toàn bộ gốc và/hoặc lãi, TCTD xem xét chấp thuận cơ cấu lại thời hạn trả nợ (Điều 19) hoặc chuyển nợ quá hạn (Điều 20), đồng thời thỏa thuận việc tính lãi phù hợp khoản 4 Điều 13.",
+            "4. Hai bên thỏa thuận thứ tự thu nợ gốc và lãi; riêng đối với khoản nợ vay bị quá hạn trả nợ, TCTD bắt buộc thực hiện thu nợ gốc trước, thu nợ lãi tiền vay sau."
+          ]
+        },
+        {
+          "article": "Điều 19. Cơ cấu lại thời hạn trả nợ",
+          "page": 8,
+          "clauses": [
+            "1. Điều chỉnh kỳ hạn trả nợ: áp dụng khi khách hàng không trả được đúng kỳ hạn nợ gốc và/hoặc lãi nhưng được TCTD đánh giá có khả năng trả đầy đủ theo kỳ hạn điều chỉnh phù hợp nguồn trả nợ; thời hạn cho vay không thay đổi.",
+            "2. Gia hạn nợ: áp dụng khi khách hàng không trả hết được nợ gốc và/hoặc lãi đúng thời hạn cho vay đã thỏa thuận nhưng được TCTD đánh giá có khả năng trả đầy đủ trong một khoảng thời gian nhất định sau thời hạn cho vay, phù hợp với nguồn trả nợ.",
+            "3. Thời hạn thực hiện: việc cơ cấu lại thời hạn trả nợ được thực hiện trước hoặc trong thời hạn 10 (mười) ngày kể từ ngày đến kỳ hạn, thời hạn trả nợ đã thỏa thuận."
+          ]
+        },
+        {
+          "article": "Điều 20. Nợ quá hạn",
+          "page": 9,
+          "clauses": [
+            "TCTD chuyển nợ quá hạn đối với số dư nợ gốc mà khách hàng không trả được đúng hạn theo thỏa thuận và không được chấp thuận cơ cấu lại thời hạn trả nợ, đồng thời thông báo cho khách hàng tối thiểu các nội dung: số dư nợ gốc bị quá hạn, thời điểm chuyển nợ quá hạn và lãi suất áp dụng đối với dư nợ gốc bị quá hạn."
+          ]
+        },
+        {
+          "article": "Điều 21. Chấm dứt cho vay, xử lý nợ, miễn, giảm lãi tiền vay, phí",
+          "page": 9,
+          "clauses": [
+            "1. TCTD có quyền chấm dứt cho vay, thu hồi nợ trước hạn theo thỏa thuận khi phát hiện khách hàng cung cấp thông tin sai sự thật hoặc vi phạm thỏa thuận cho vay và/hoặc hợp đồng bảo đảm; đồng thời phải thông báo cho khách hàng tối thiểu: thời điểm chấm dứt/thu hồi trước hạn, số dư nợ gốc bị thu hồi trước hạn, thời hạn hoàn trả số dư nợ gốc này, thời điểm chuyển nợ quá hạn và lãi suất áp dụng đối với số dư nợ gốc bị thu hồi trước hạn.",
+            "2. Nếu khách hàng không trả được nợ đến hạn, TCTD có quyền áp dụng các biện pháp thu hồi nợ theo thỏa thuận và pháp luật; trường hợp đã xử lý nhưng vẫn chưa đủ hoàn thành nghĩa vụ trả nợ thì khách hàng tiếp tục có trách nhiệm trả đầy đủ nợ gốc và lãi tiền vay.",
+            "3. Trường hợp khách hàng hoặc bên bảo đảm bị tòa án quyết định mở thủ tục phá sản hoặc tuyên bố phá sản, việc thu hồi nợ của TCTD thực hiện theo pháp luật về phá sản.",
+            "4. TCTD có quyền quyết định miễn, giảm lãi tiền vay, phí cho khách hàng theo quy định nội bộ của TCTD."
+          ]
+        },
+        {
+          "article": "Điều 22. Quy định nội bộ",
+          "page": 9,
+          "clauses": [
+            "1. Căn cứ Luật Các TCTD, Thông tư này và pháp luật liên quan, TCTD ban hành quy định nội bộ về cho vay, quản lý tiền vay phù hợp với đặc điểm hoạt động kinh doanh của mình.",
+            "2. Quy định nội bộ được thực hiện trong toàn hệ thống và phải có tối thiểu các nội dung cụ thể, bắt đầu với: (a) Điều kiện cho vay, các nhu cầu vốn không được cho vay, phương thức cho vay, lãi suất cho vay và phương pháp tính lãi tiền vay, hồ sơ cho vay và các... (nội dung Điều 22 tiếp tục ở trang 10).",
+            "Tiếp nối điểm a khoản 2 (từ trang trước): quy định nội bộ về cho vay phải bao gồm tài liệu của khách hàng gửi tổ chức tín dụng phù hợp với đặc điểm khoản vay, loại cho vay và đối tượng khách hàng; thu nợ; điều kiện, quy trình và thủ tục cơ cấu lại thời hạn trả nợ; chuyển nợ quá hạn.",
+            "b) Quy trình thẩm định, phê duyệt và quyết định cho vay, trong đó quy định cụ thể thời hạn tối đa thẩm định và quyết định cho vay; phân cấp, ủy quyền và trách nhiệm của từng cá nhân, bộ phận trong thẩm định, phê duyệt, quyết định cho vay và các công việc khác thuộc quy trình cho vay.",
+            "c) Quy trình kiểm tra, giám sát quá trình vay vốn, sử dụng vốn vay và trả nợ của khách hàng; phân cấp, ủy quyền và trách nhiệm của từng cá nhân, bộ phận trong việc kiểm tra, giám sát này.",
+            "d) Việc áp dụng biện pháp bảo đảm tiền vay, thẩm định tài sản bảo đảm tiền vay, quản lý, giám sát và theo dõi tài sản bảo đảm phù hợp với biện pháp bảo đảm, đặc điểm tài sản bảo đảm và khách hàng.",
+            "đ) Chấm dứt cho vay, xử lý nợ; miễn, giảm lãi tiền vay và phí.",
+            "e) Nhận dạng các loại rủi ro có thể phát sinh trong quá trình cho vay; quy trình theo dõi, đánh giá và kiểm soát rủi ro; phương án xử lý rủi ro.",
+            "g) Kiểm soát việc cho vay để trả nợ khoản vay tại tổ chức tín dụng, trả nợ khoản vay nước ngoài nhằm phòng ngừa và ngăn chặn phản ánh sai lệch chất lượng tín dụng; kiểm soát cho vay theo phương thức cho vay tuần hoàn và phương thức cho vay quay vòng để quản lý dòng tiền của khách hàng, bảo đảm thu hồi đầy đủ nợ gốc và lãi tiền vay đúng hạn theo thỏa thuận, phản ánh đúng chất lượng tín dụng.",
+            "3. Trong thời hạn 10 (mười) ngày làm việc kể từ ngày ban hành mới hoặc sửa đổi, bổ sung quy định nội bộ về cho vay, tổ chức tài chính vi mô và quỹ tín dụng nhân dân gửi quy định nội bộ cho Ngân hàng Nhà nước chi nhánh tỉnh, thành phố; tổ chức tín dụng khác gửi cho Ngân hàng Nhà nước Việt Nam (Cơ quan Thanh tra, giám sát ngân hàng)."
+          ]
+        },
+        {
+          "article": "Điều 23. Thỏa thuận cho vay",
+          "page": 10,
+          "clauses": [
+            "1. Thỏa thuận cho vay phải được lập thành văn bản với tối thiểu các nội dung sau: - a) Tên, địa chỉ, mã số doanh nghiệp của tổ chức tín dụng cho vay; tên, địa chỉ, số chứng minh nhân dân hoặc thẻ căn cước hoặc hộ chiếu hoặc mã số doanh nghiệp của khách hàng; - b) Số tiền cho vay; hạn mức cho vay (trường hợp cho vay theo hạn mức); hạn mức cho vay dự phòng (trường hợp cho vay theo hạn mức cho vay dự phòng); hạn mức thấu chi (trường hợp cho vay theo hạn mức thấu chi trên tài khoản thanh toán); - c) Mục đích sử dụng vốn vay; - d) Đồng tiền cho vay và đồng tiền trả nợ; - đ) Phương thức cho vay; - e) Thời hạn cho vay; thời hạn duy trì hạn mức (cho vay theo hạn mức), thời hạn hiệu lực của hạn mức cho vay dự phòng (cho vay theo hạn mức cho vay dự phòng), hoặc thời hạn duy trì hạn mức thấu chi (cho vay theo hạn mức thấu chi trên tài khoản thanh toán); - g) Lãi suất cho vay theo thỏa thuận và mức lãi suất quy đổi theo tỷ lệ %/năm tính theo số dư nợ cho vay thực tế và thời gian duy trì số dư nợ thực tế đó theo khoản 3 Điều 13 Thông tư này; nguyên tắc và các yếu tố xác định lãi suất, thời điểm xác định lãi suất cho vay khi áp dụng lãi suất có điều chỉnh; lãi suất áp dụng với dư nợ gốc bị quá hạn; lãi suất áp dụng với lãi chậm trả; loại phí liên quan đến khoản vay và mức phí áp dụng; - h) Giải ngân vốn cho vay và việc sử dụng phương tiện thanh toán để giải ngân vốn; - i) Việc trả nợ gốc, lãi tiền vay và thứ tự thu hồi nợ gốc, lãi tiền vay; việc trả nợ trước hạn; - k) Cơ cấu lại thời hạn trả nợ; chuyển nợ quá hạn đối với số dư nợ gốc khách hàng không trả được đúng hạn theo thỏa thuận và không được tổ chức tín dụng chấp thuận cơ cấu lại thời hạn trả nợ; hình thức và nội dung thông báo chuyển nợ quá hạn theo Điều 20 Thông tư này; - l) Trách nhiệm của khách hàng trong phối hợp với tổ chức tín dụng và cung cấp tài liệu liên quan đến khoản vay để tổ chức tín dụng thẩm định, quyết định cho vay, kiểm tra, giám sát sử dụng vốn vay và trả nợ; - m) Các trường hợp chấm dứt cho vay, thu nợ trước hạn; chuyển nợ quá hạn đối với số dư nợ gốc khách hàng không trả được nợ trước hạn khi tổ chức tín dụng chấm dứt cho vay, thu hồi nợ trước hạn; hình thức và nội dung thông báo chấm dứt cho vay, thu hồi nợ trước hạn theo khoản 1 Điều 21 Thông tư này; - n) Xử lý nợ vay; phạt vi phạm và bồi thường thiệt hại; quyền và trách nhiệm của các bên; - o) Hiệu lực của thỏa thuận cho vay.",
+            "2. Ngoài các nội dung tại khoản 1 Điều này, các bên có thể thỏa thuận các nội dung khác phù hợp với Thông tư này và quy định pháp luật có liên quan.",
+            "3. Thỏa thuận cho vay quy định tại khoản 1 và khoản 2 Điều này được lập dưới hình thức thỏa thuận cho vay cụ thể hoặc thỏa thuận khung kết hợp với thỏa thuận cho vay cụ thể.",
+            "4. Khi sử dụng hợp đồng theo mẫu hoặc điều kiện giao dịch chung trong giao kết thỏa thuận cho vay, tổ chức tín dụng phải thực hiện: - a) Niêm yết công khai hợp đồng theo mẫu, điều kiện giao dịch chung về cho vay tại trụ sở và đăng tải trên trang thông tin điện tử của tổ chức tín dụng; - b) Cung cấp đầy đủ thông tin về hợp đồng theo mẫu, điều kiện giao dịch chung cho khách hàng biết trước khi ký kết thỏa thuận cho vay và có xác nhận của khách hàng về việc đã được cung cấp đầy đủ thông tin."
+          ]
+        },
+        {
+          "article": "Điều 24. Kiểm tra sử dụng tiền vay",
+          "page": 12,
+          "clauses": [
+            "1. Khách hàng có trách nhiệm sử dụng vốn vay và trả nợ đúng theo nội dung thỏa thuận; báo cáo và cung cấp tài liệu chứng minh việc sử dụng vốn vay theo yêu cầu của tổ chức tín dụng.",
+            "2. Tổ chức tín dụng có quyền kiểm tra, giám sát việc sử dụng vốn vay và trả nợ của khách hàng theo quy trình nội bộ quy định tại điểm c khoản 2 Điều 22 Thông tư này."
+          ]
+        },
+        {
+          "article": "Điều 25. Phạt vi phạm và bồi thường thiệt hại",
+          "page": 12,
+          "clauses": [
+            "1. Tổ chức tín dụng và khách hàng được thỏa thuận về phạt vi phạm và bồi thường thiệt hại theo quy định pháp luật nếu tổ chức tín dụng hoặc khách hàng không thực hiện đúng nội dung trong thỏa thuận cho vay, trừ trường hợp quy định tại khoản 4 Điều 13 Thông tư này.",
+            "2. Tổ chức tín dụng và khách hàng có thể thỏa thuận bên vi phạm nghĩa vụ chỉ chịu phạt vi phạm mà không phải bồi thường thiệt hại, hoặc vừa chịu phạt vi phạm vừa phải bồi thường thiệt hại. Nếu có thỏa thuận về phạt vi phạm nhưng không thỏa thuận việc vừa phạt vi phạm vừa bồi thường thiệt hại thì bên vi phạm nghĩa vụ chỉ phải chịu phạt vi phạm."
+          ]
+        },
+        {
+          "article": "Điều 26. Các quy định khác",
+          "page": 12,
+          "clauses": [
+            "Khi thực hiện cho vay, tổ chức tín dụng có trách nhiệm:",
+            "1. Tuân thủ các quy định về trường hợp không được cho vay, hạn chế cho vay và giới hạn cho vay tại Điều 126, Điều 127, Điều 128 Luật các tổ chức tín dụng cùng quy định của Ngân hàng Nhà nước Việt Nam về giới hạn, tỷ lệ bảo đảm an toàn trong hoạt động của tổ chức tín dụng.",
+            "2. Sử dụng các phương tiện thanh toán để giải ngân vốn cho vay theo quy định của Ngân hàng Nhà nước Việt Nam về việc sử dụng phương tiện thanh toán để giải ngân vốn cho vay đối với khách hàng.",
+            "3. Phân loại, trích lập dự phòng và sử dụng dự phòng xử lý rủi ro đối với hoạt động cho vay theo quy định của Ngân hàng Nhà nước Việt Nam về phân loại tài sản có, mức trích, phương pháp trích lập dự phòng rủi ro và sử dụng dự phòng xử lý rủi ro.",
+            "4. Thực hiện hạch toán kế toán và báo cáo thống kê đối với hoạt động cho vay theo quy định pháp luật hiện hành về chế độ hạch toán kế toán và báo cáo thống kê của tổ chức tín dụng."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tt39-ch2",
+      "title": "Chương II: QUY ĐỊNH CỤ THỂ (Điều 27 – Điều 32)",
+      "source_page": "13-15",
+      "articles": [
+        {
+          "article": "Điều 27. Phương thức cho vay",
+          "page": 13,
+          "clauses": [
+            "Tổ chức tín dụng thỏa thuận với khách hàng áp dụng các phương thức cho vay sau:",
+            "1. Cho vay từng lần: mỗi lần cho vay, tổ chức tín dụng và khách hàng thực hiện thủ tục cho vay và ký kết thỏa thuận cho vay.",
+            "2. Cho vay hợp vốn: từ hai tổ chức tín dụng trở lên cùng thực hiện cho vay đối với khách hàng để thực hiện một phương án, dự án vay vốn.",
+            "3. Cho vay lưu vụ: tổ chức tín dụng cho vay để nuôi trồng, chăm sóc cây trồng, vật nuôi có tính chất mùa vụ theo chu kỳ sản xuất liền kề trong năm hoặc các cây lưu gốc, cây công nghiệp có thu hoạch hàng năm; dư nợ gốc của chu kỳ trước được tiếp tục sử dụng cho chu kỳ sản xuất tiếp theo nhưng không vượt quá thời gian của 02 chu kỳ sản xuất liền tiếp.",
+            "4. Cho vay theo hạn mức: tổ chức tín dụng xác định và thỏa thuận với khách hàng một mức dư nợ cho vay tối đa được duy trì trong khoảng thời gian nhất định; trong hạn mức cho vay, thực hiện cho vay từng lần. Mỗi năm ít nhất một lần, tổ chức tín dụng xem xét xác định lại mức dư nợ cho vay tối đa và thời gian duy trì mức dư nợ này.",
+            "5. Cho vay theo hạn mức cho vay dự phòng: tổ chức tín dụng cam kết bảo đảm sẵn sàng cho khách hàng vay vốn trong phạm vi mức cho vay dự phòng đã thỏa thuận; thời hạn hiệu lực của hạn mức cho vay dự phòng do hai bên thỏa thuận nhưng không vượt quá 01 (một) năm.",
+            "6. Cho vay theo hạn mức thấu chi trên tài khoản thanh toán: tổ chức tín dụng chấp thuận cho khách hàng chi vượt số tiền có trên tài khoản thanh toán một mức thấu chi tối đa để thực hiện dịch vụ thanh toán trên tài khoản thanh toán; mức thấu chi tối đa được duy trì trong thời gian tối đa 01 (một) năm.",
+            "7. Cho vay quay vòng: áp dụng đối với nhu cầu vốn có chu kỳ hoạt động kinh doanh không quá 01 (một) tháng; khách hàng được sử dụng dư nợ gốc của chu kỳ hoạt động kinh doanh trước cho chu kỳ kinh doanh tiếp theo nhưng thời hạn cho vay không vượt quá 03 (ba) tháng.",
+            "8. Cho vay tuần hoàn (rollover): áp dụng cho vay ngắn hạn đối với khách hàng với điều kiện: - a) Đến thời hạn trả nợ, khách hàng có quyền trả nợ hoặc kéo dài thời hạn trả nợ thêm một khoảng thời gian nhất định đối với một phần hoặc toàn bộ số dư nợ gốc của khoản vay; - b) Tổng thời hạn vay vốn không vượt quá 12 tháng kể từ ngày giải ngân ban đầu và không vượt quá một chu kỳ hoạt động kinh doanh; - c) Tại thời điểm xem xét cho vay, khách hàng không có nợ xấu tại các tổ chức tín dụng; - d) Trong quá trình cho vay tuần hoàn, nếu khách hàng có nợ xấu tại các tổ chức tín dụng thì không được kéo dài thời hạn trả nợ theo thỏa thuận.",
+            "9. Các phương thức cho vay khác: kết hợp các phương thức cho vay quy định tại khoản 1, 2, 3, 4, 5, 6, 7 và khoản 8 Điều này, phù hợp với điều kiện hoạt động kinh doanh của tổ chức tín dụng và đặc điểm khoản vay."
+          ]
+        },
+        {
+          "article": "Điều 28. Thời hạn cho vay",
+          "page": 14,
+          "clauses": [
+            "1. Tổ chức tín dụng và khách hàng căn cứ vào chu kỳ hoạt động kinh doanh, thời hạn thu hồi vốn, khả năng trả nợ của khách hàng, nguồn vốn cho vay và thời hạn hoạt động còn lại của tổ chức tín dụng để thỏa thuận thời hạn cho vay.",
+            "2. Đối với khách hàng là pháp nhân thành lập và hoạt động tại Việt Nam, hoặc pháp nhân thành lập ở nước ngoài hoạt động hợp pháp tại Việt Nam, thời hạn cho vay không quá thời hạn hoạt động hợp pháp còn lại của khách hàng; đối với cá nhân có quốc tịch nước ngoài cư trú tại Việt Nam, thời hạn cho vay không vượt quá thời hạn được phép cư trú còn lại tại Việt Nam."
+          ]
+        },
+        {
+          "article": "Điều 29. Lưu giữ hồ sơ cho vay",
+          "page": 14,
+          "clauses": [
+            "1. Tổ chức tín dụng lập hồ sơ cho vay gồm: - a) Hồ sơ đề nghị vay vốn; - b) Thỏa thuận cho vay; - c) Báo cáo thực trạng tài chính do khách hàng gửi tổ chức tín dụng trong thời gian vay vốn; - d) Hồ sơ liên quan đến bảo đảm tiền vay; - đ) Quyết định cho vay có chữ ký của người có thẩm quyền; nếu quyết định tập thể phải có biên bản ghi rõ quyết định được thông qua; - e) Những tài liệu phát sinh trong quá trình sử dụng khoản vay liên quan đến thỏa thuận cho vay theo hướng dẫn của tổ chức tín dụng.",
+            "2. Tổ chức tín dụng phải lưu giữ hồ sơ cho vay; thời hạn lưu giữ thực hiện theo quy định pháp luật."
+          ]
+        },
+        {
+          "article": "Điều 30. Phương thức cho vay",
+          "page": 15,
+          "clauses": [
+            "Tổ chức tín dụng thỏa thuận với khách hàng áp dụng các phương thức cho vay sau:",
+            "1. Phương thức cho vay theo quy định tại khoản 1, 4 và 6 Điều 27 Thông tư này.",
+            "2. Các phương thức cho vay khác được kết hợp từ các phương thức cho vay quy định tại khoản 1 Điều này, phù hợp với điều kiện hoạt động kinh doanh của tổ chức tín dụng và đặc điểm khoản vay."
+          ]
+        },
+        {
+          "article": "Điều 31. Thời hạn cho vay",
+          "page": 15,
+          "clauses": [
+            "1. Tổ chức tín dụng và khách hàng thỏa thuận thời hạn cho vay trên cơ sở khả năng trả nợ của khách hàng, nguồn vốn cho vay và thời hạn hoạt động còn lại của tổ chức tín dụng.",
+            "2. Đối với cá nhân có quốc tịch nước ngoài cư trú tại Việt Nam, thời hạn cho vay không vượt quá thời hạn được phép cư trú còn lại tại Việt Nam."
+          ]
+        },
+        {
+          "article": "Điều 32. Lưu giữ hồ sơ cho vay",
+          "page": 15,
+          "clauses": [
+            "1. Tổ chức tín dụng lập hồ sơ cho vay gồm: - a) Hồ sơ đề nghị vay vốn; - b) Thỏa thuận cho vay; - c) Báo cáo tình hình thu nhập của khách hàng trong thời gian vay vốn theo hướng dẫn của tổ chức tín dụng; - d) Hồ sơ liên quan đến bảo đảm tiền vay; - đ) Quyết định cho vay có chữ ký của người có thẩm quyền; nếu quyết định tập thể phải có biên bản ghi rõ quyết định được thông qua; - e) Những tài liệu phát sinh trong quá trình sử dụng khoản vay liên quan đến thỏa thuận cho vay theo hướng dẫn của tổ chức tín dụng.",
+            "2. Tổ chức tín dụng phải lưu giữ hồ sơ cho vay; thời hạn lưu giữ thực hiện theo quy định pháp luật."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tt39-ch3",
+      "title": "Chương III: TỔ CHỨC THỰC HIỆN (Điều 33 – Điều 35)",
+      "source_page": "15-17",
+      "articles": [
+        {
+          "article": "Điều 33. Hiệu lực thi hành",
+          "page": 15,
+          "clauses": [
+            "1. Thông tư này có hiệu lực thi hành kể từ ngày 15 tháng 3 năm 2017.",
+            "2. Kể từ ngày Thông tư này có hiệu lực thi hành, các văn bản sau hết hiệu lực thi hành: - a) Quyết định số 1627/2001/QĐ-NHNN ngày 31 tháng 12 năm 2001 của Thống đốc Ngân hàng Nhà nước Việt Nam về ban hành Quy chế cho vay của tổ chức tín dụng đối với khách hàng; - b) Quyết định số 28/2002/QĐ-NHNN ngày 11 tháng 01 năm 2002 của Thống đốc Ngân hàng Nhà nước Việt Nam sửa đổi Điều 2 Quyết định số 1627/2001/QĐ-NHNN ngày 31 tháng 12 năm 2001; - c) Quyết định số 127/2005/QĐ-NHNN ngày 03 tháng 02 năm 2005 của Thống đốc Ngân hàng Nhà nước Việt Nam sửa đổi, bổ sung một số điều của Quy chế cho vay ban hành theo Quyết định số 1627/2001/QĐ-NHNN ngày 31 tháng 12 năm 2001; - d) Quyết định số 783/2005/QĐ-NHNN ngày 31 tháng 5 năm 2005 của Thống đốc Ngân hàng Nhà nước Việt Nam sửa đổi, bổ sung Khoản 6 Điều 1 Quyết định số 127/2005/QĐ-NHNN ngày 03 tháng 02 năm 2005; - đ) Thông tư số 12/2010/TT-NHNN ngày 14 tháng 4 năm 2010 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn tổ chức tín dụng cho vay bằng đồng Việt Nam đối với khách hàng theo lãi suất thỏa thuận; - e) Thông tư số 05/2011/TT-NHNN ngày 10 tháng 3 năm 2011 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về thu phí cho vay của tổ chức tín dụng, ngân hàng nước ngoài (trên bản gốc ghi \"ngân hàng hàng nước ngoài\") đối với khách hàng; - g) Thông tư số 33/2011/TT-NHNN ngày 08 tháng 10 năm 2011 của Thống đốc Ngân hàng Nhà nước Việt Nam sửa đổi, bổ sung một số điều của Thông tư số 13/2010/TT-NHNN ngày 20 tháng 5 năm 2010 về các tỷ lệ bảo đảm an toàn trong hoạt động của tổ chức tín dụng và Quy chế cho vay ban hành kèm Quyết định số 1627/2001/QĐ-NHNN ngày 31 tháng 12 năm 2001; - h) Thông tư số 08/2014/TT-NHNN ngày 17 tháng 3 năm 2014 của Ngân hàng Nhà nước Việt Nam quy định lãi suất cho vay ngắn hạn bằng đồng Việt Nam của tổ chức tín dụng đối với khách hàng vay để đáp ứng nhu cầu vốn phục vụ một số lĩnh vực, ngành kinh tế."
+          ]
+        },
+        {
+          "article": "Điều 34. Quy định chuyển tiếp",
+          "page": 17,
+          "clauses": [
+            "Đối với các hợp đồng tín dụng đã ký kết trước ngày Thông tư này có hiệu lực thi hành:",
+            "1. Tổ chức tín dụng và khách hàng tiếp tục thực hiện các nội dung trong hợp đồng tín dụng đã ký kết phù hợp với quy định pháp luật có hiệu lực tại thời điểm ký kết hợp đồng đó, hoặc thỏa thuận sửa đổi, bổ sung hợp đồng tín dụng phù hợp với Thông tư này.",
+            "2. Trường hợp áp dụng cho vay theo hạn mức tín dụng, hạn mức tín dụng dự phòng hoặc hạn mức thấu chi trên tài khoản thanh toán mà hợp đồng không thỏa thuận thời hạn duy trì hạn mức tín dụng, hạn mức thấu chi hoặc thời hạn hiệu lực của hạn mức tín dụng dự phòng, thì hai bên được tiếp tục thực hiện nội dung trong hợp đồng đã ký kết phù hợp pháp luật tại thời điểm ký kết nhưng thời hạn duy trì hạn mức tín dụng, hạn mức thấu chi hoặc thời hạn hiệu lực của hạn mức tín dụng dự phòng tối đa không vượt quá 01 (một) năm kể từ ngày Thông tư này có hiệu lực thi hành."
+          ]
+        },
+        {
+          "article": "Điều 35. Tổ chức thực hiện",
+          "page": 17,
+          "clauses": [
+            "1. Tổ chức tín dụng căn cứ Thông tư này để quy định nội bộ về hoạt động cho vay đối với khách hàng.",
+            "2. Chánh Văn phòng, Vụ trưởng Vụ Chính sách tiền tệ, Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước Việt Nam, Giám đốc Ngân hàng Nhà nước chi nhánh các tỉnh, thành phố trực thuộc Trung ương; Chủ tịch Hội đồng quản trị, Chủ tịch Hội đồng thành viên và Tổng giám đốc (Giám đốc) các tổ chức tín dụng có trách nhiệm tổ chức thực hiện Thông tư này (ký thay Thống đốc: Phó Thống đốc Nguyễn Thị Hồng)."
+          ]
+        }
+      ]
+    }
+  ]
+}

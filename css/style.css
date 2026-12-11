@@ -276,6 +276,12 @@ body {
   border-radius: var(--radius);
   padding: 1.15rem 1.25rem;
   box-shadow: var(--shadow);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.theory-layout > * {
+  min-width: 0;
 }
 
 .grid-2 {
@@ -604,6 +610,11 @@ mark {
   margin: 0;
   font-size: 1.12rem;
   color: var(--vcb-primary);
+  overflow-wrap: anywhere;
+}
+
+.lesson-head > div {
+  min-width: 0;
 }
 
 .bullet-list {
@@ -657,6 +668,41 @@ mark {
   border-top: 1px solid var(--border-color);
   background: var(--bg-card);
   font-size: 0.91rem;
+}
+
+.pill-sm {
+  padding: 0.3rem 0.68rem;
+  font-size: 0.8rem;
+}
+
+.doc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.55rem;
+}
+
+.toc-group {
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 0.35rem 0.5rem;
+  background: var(--bg-elevated);
+}
+
+.toc-group-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--vcb-primary);
+  list-style: none;
+}
+
+.toc-group-summary::-webkit-details-marker {
+  display: none;
 }
 
 /* Flashcards */
@@ -1005,6 +1051,9 @@ mark {
 }
 
 @media (max-width: 768px) {
+  table.data-table th {
+    white-space: normal;
+  }
   .menu-toggle {
     display: flex;
   }

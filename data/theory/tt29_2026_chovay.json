@@ -1,0 +1,132 @@
+{
+  "id": "theory-tt29-2026",
+  "doc_type": "legal_document",
+  "subject": "Nghiệp vụ",
+  "short_title": "TT 29/2026/TT-NHNN (Sửa TT 39)",
+  "title": "Thông tư 29/2026/TT-NHNN sửa đổi Thông tư 39/2016/TT-NHNN về Cho vay (11 Điều)",
+  "source_file": "29-nhnn.signed.pdf",
+  "quiz_exam_id": "exam-tt29-2026",
+  "quiz_button_label": "📝 Làm ngay 15 câu trắc nghiệm TT 29/2026/TT-NHNN",
+  "metadata": {
+    "document_no": "Thông tư số 29/2026/TT-NHNN",
+    "issuer": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM (KT. Thống đốc — Phó Thống đốc Phạm Thanh Hà ký)",
+    "date": "Hà Nội, ngày 30 tháng 06 năm 2026",
+    "total_pages": "3 trang, 11 Điều (29-nhnn.signed.pdf)",
+    "scope": "Sửa đổi, bổ sung một số điều của Thông tư 39/2016/TT-NHNN quy định về hoạt động cho vay của TCTD, chi nhánh ngân hàng nước ngoài đối với khách hàng."
+  },
+  "key_thresholds": [
+    {
+      "milestone": "Khoản cho vay có mức giá trị nhỏ (sửa khoản 13 Điều 2 TT 39)",
+      "rule": "Không vượt quá 200.000.000 đồng tại quỹ tín dụng nhân dân (QTDND) và không vượt quá 400.000.000 đồng tại các TCTD khác (nâng mạnh so với ngưỡng 100 triệu đồng trước đây theo Luật TCTD 2024).",
+      "ref": "Điều 2"
+    },
+    {
+      "milestone": "Cho vay hợp vốn, cho vay tái cơ cấu được kiểm soát đặc biệt",
+      "rule": "Bổ sung khoản 3 Điều 1: Hoạt động cho vay nêu tại phương án cơ cấu lại TCTD được kiểm soát đặc biệt đã được phê duyệt thực hiện theo phương án cơ cấu lại đó.",
+      "ref": "Điều 1"
+    },
+    {
+      "milestone": "Sửa quy định về cơ cấu lại thời hạn trả nợ",
+      "rule": "Sửa đổi điểm b khoản 6 Điều 8 (đã sửa bởi TT 06/2023) về điều kiện xác định khoản vay chưa được kéo dài thêm một khoảng thời gian trả nợ gốc/lãi của kỳ hạn trả nợ đã thỏa thuận.",
+      "ref": "Điều 3"
+    },
+    {
+      "milestone": "Bãi bỏ một số quy định cũ của TT 06/2023 và TT 12/2024",
+      "rule": "Bãi bỏ khoản 5 Điều 1 TT 06/2023/TT-NHNN và điểm b khoản 1 Điều 1 TT 12/2024/TT-NHNN để đồng bộ khung pháp lý mới.",
+      "ref": "Điều 9"
+    },
+    {
+      "milestone": "Điều khoản chuyển tiếp hợp đồng tín dụng cũ",
+      "rule": "Thỏa thuận cho vay/HĐTD ký trước ngày TT 29/2026 có hiệu lực được tiếp tục thực hiện theo hợp đồng đã ký; nếu sửa đổi, bổ sung thì nội dung sửa đổi phải phù hợp TT 29/2026.",
+      "ref": "Điều 10"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "tt29-ch1",
+      "title": "Chương I: SỬA ĐỔI, BỔ SUNG THÔNG TƯ 39/2016/TT-NHNN (Điều 1 – Điều 11)",
+      "source_page": "1-3",
+      "articles": [
+        {
+          "article": "Điều 1. Bổ sung khoản 3 vào sau khoản 2 Điều 1 Thông tư số 39/2016/TT-NHNN",
+          "page": 1,
+          "clauses": [
+            "3. Hoạt động cho vay được nêu tại phương án cơ cấu lại tổ chức tín dụng (TCTD) được kiểm soát đặc biệt đã được cấp có thẩm quyền phê duyệt thì thực hiện theo chính phương án cơ cấu lại được phê duyệt đó."
+          ]
+        },
+        {
+          "article": "Điều 2. Sửa đổi, bổ sung khoản 13 Điều 2 Thông tư số 39/2016/TT-NHNN đã được bổ sung bởi điểm b khoản 1 Điều 1 Thông tư số 12/2024/TT-NHNN",
+          "page": 1,
+          "clauses": [
+            "13. Khoản cho vay có mức giá trị nhỏ là khoản cho vay theo khoản 2 Điều 102 Luật Các TCTD với giới hạn không vượt quá 200.000.000 (hai trăm triệu) đồng Việt Nam tại các quỹ tín dụng nhân dân và không vượt quá 400.000.000 (bốn trăm triệu) đồng Việt Nam tại các TCTD khác."
+          ]
+        },
+        {
+          "article": "Điều 3. Sửa đổi, bổ sung điểm b khoản 6 Điều 8 Thông tư số 39/2016/TT-NHNN đã được sửa đổi, bổ sung bởi khoản 2 Điều 1 Thông tư số 06/2023/TT-NHNN",
+          "page": 1,
+          "clauses": [
+            "b) Phải là khoản vay chưa được kéo dài thêm một khoảng thời gian trả nợ một phần hoặc toàn bộ nợ gốc và/hoặc lãi tiền vay của kỳ hạn trả nợ đã thỏa thuận (kể cả trường hợp không thay đổi số kỳ hạn trả nợ đã thỏa thuận), thời hạn cho vay không thay đổi; đồng thời chưa được kéo dài thêm một khoảng thời gian trả nợ gốc và/hoặc lãi tiền vay vượt quá thời hạn cho vay đã thỏa thuận."
+          ]
+        },
+        {
+          "article": "Điều 4. Sửa đổi, bổ sung khoản 4 Điều 18 Thông tư số 39/2016/TT-NHNN",
+          "page": 2,
+          "clauses": [
+            "4. TCTD và khách hàng thỏa thuận về thứ tự thu nợ gốc, lãi tiền vay; riêng đối với khoản nợ vay bị quá hạn trả nợ, TCTD bắt buộc thực hiện theo thứ tự nợ gốc thu trước, nợ lãi tiền vay thu sau."
+          ]
+        },
+        {
+          "article": "Điều 5. Bổ sung điểm h vào sau điểm g khoản 2 Điều 22 Thông tư số 39/2016/TT-NHNN",
+          "page": 2,
+          "clauses": [
+            "h) Trường hợp cho vay bằng phương tiện điện tử, TCTD quy định cụ thể giới hạn dư nợ cho vay đối với một khách hàng, bảo đảm phù hợp với Luật Các TCTD, Thông tư này và các quy định của pháp luật có liên quan."
+          ]
+        },
+        {
+          "article": "Điều 6. Sửa đổi, bổ sung điểm a khoản 1 Điều 23 Thông tư số 39/2016/TT-NHNN",
+          "page": 2,
+          "clauses": [
+            "a) Quy định nội dung điểm a khoản 1 Điều 23 Thông tư số 39/2016/TT-NHNN là: thông tin về tổ chức tín dụng cho vay và khách hàng vay."
+          ]
+        },
+        {
+          "article": "Điều 7. Sửa đổi, bổ sung điểm a khoản 1 và khoản 2 Điều 32b Thông tư số 39/2016/TT-NHNN đã được bổ sung bởi khoản 11 Điều 1 Thông tư số 06/2023/TT-NHNN",
+          "page": 2,
+          "clauses": [
+            "1. Sửa đổi điểm a khoản 1 Điều 32b: TCTD thực hiện nhận biết và xác minh thông tin nhận biết khách hàng như việc nhận biết, xác minh thông tin nhận biết khách hàng theo quy định của Ngân hàng Nhà nước về mở và sử dụng tài khoản thanh toán tại tổ chức cung ứng dịch vụ thanh toán.",
+            "2. Sửa đổi khoản 2 Điều 32b: Quy định nhận biết, xác minh tại khoản 1 áp dụng đối với khách hàng lần đầu thiết lập mối quan hệ tại TCTD; với khách hàng đã thiết lập mối quan hệ và hoàn thành nhận biết, xác minh thông tin trước đó, TCTD được quyết định áp dụng các biện pháp, hình thức, công nghệ xác minh thông tin nhận biết khách hàng phục vụ cho vay bằng phương tiện điện tử bảo đảm phù hợp với thông tin đã biết về khách hàng."
+          ]
+        },
+        {
+          "article": "Điều 8. Bãi bỏ Điều 32c và Điều 32h Thông tư số 39/2016/TT-NHNN đã được bổ sung bởi khoản 11 Điều 1 Thông tư số 06/2023/TT-NHNN",
+          "page": 2,
+          "clauses": [
+            "Bãi bỏ toàn bộ Điều 32c và Điều 32h Thông tư số 39/2016/TT-NHNN (được bổ sung trước đó bởi khoản 11 Điều 1 Thông tư số 06/2023/TT-NHNN)."
+          ]
+        },
+        {
+          "article": "Điều 9. Điều khoản thi hành",
+          "page": 2,
+          "clauses": [
+            "1. Thông tư số 29/2026/TT-NHNN (ban hành ngày 30/6/2026) có hiệu lực thi hành từ ngày 15/8/2026.",
+            "2. Bãi bỏ hai quy định sửa đổi, bổ sung Thông tư số 39/2016/TT-NHNN ngày 30/12/2016 gồm: a) khoản 5 Điều 1 Thông tư số 06/2023/TT-NHNN và b) điểm b khoản 1 Điều 1 Thông tư số 12/2024/TT-NHNN."
+          ]
+        },
+        {
+          "article": "Điều 10. Điều khoản chuyển tiếp",
+          "page": 3,
+          "clauses": [
+            "1. Đối với thỏa thuận cho vay, hợp đồng tín dụng ký kết trước ngày 15/8/2026, TCTD và khách hàng tiếp tục thực hiện theo nội dung đã ký phù hợp với pháp luật tại thời điểm ký kết; trường hợp sửa đổi, bổ sung thì nội dung sửa đổi, bổ sung phải phù hợp với quy định tại Thông tư số 29/2026/TT-NHNN."
+          ]
+        },
+        {
+          "article": "Điều 11. Trách nhiệm tổ chức thực hiện",
+          "page": 3,
+          "clauses": [
+            "1. Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước Việt Nam, các tổ chức tín dụng và chi nhánh ngân hàng nước ngoài chịu trách nhiệm tổ chức thực hiện Thông tư này."
+          ]
+        }
+      ]
+    }
+  ]
+}

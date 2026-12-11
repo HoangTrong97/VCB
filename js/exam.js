@@ -29,7 +29,7 @@
       ? `<span class="badge badge-amber">⚠ Cần kiểm tra lại</span>`
       : "";
     const aiQBadge = q.is_ai_generated_question
-      ? `<span class="badge badge-gray">Câu hỏi ôn tập NĐ 68/2026</span>`
+      ? `<span class="badge badge-gray">Câu hỏi ôn tập văn bản pháp luật</span>`
       : "";
 
     const vocabHtml =

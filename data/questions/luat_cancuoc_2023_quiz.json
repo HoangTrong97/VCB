@@ -1,0 +1,627 @@
+[
+  {
+    "id": "lcc-c01",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Căn cước 26/2023/QH15",
+    "exam": "Luật Căn cước 26/2023/QH15 (25 câu)",
+    "question": "Theo khoản 4 Điều 3 Luật Căn cước 26/2023/QH15, đối tượng nào sau đây được xác định là 'người gốc Việt Nam chưa xác định được quốc tịch đang sinh sống tại Việt Nam'?",
+    "options": {
+      "A": "Người nước ngoài đang tạm trú hợp pháp tại Việt Nam và có đơn xin nhập quốc tịch Việt Nam theo quy định pháp luật.",
+      "B": "Người đang sinh sống tại Việt Nam, không có giấy tờ chứng minh quốc tịch Việt Nam và nước khác nhưng có cùng dòng máu trực hệ với người từng có quốc tịch Việt Nam.",
+      "C": "Công dân Việt Nam đang định cư ở nước ngoài bị mất hết giấy tờ tùy thân và chưa xác định được nơi thường trú trong nước.",
+      "D": "Người không quốc tịch đến từ quốc gia khác cư trú liên tục tại Việt Nam từ đủ 12 tháng trở lên theo xác nhận của địa phương."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 4 Điều 3 Luật Căn cước 26/2023/QH15, người gốc Việt Nam chưa xác định được quốc tịch đang sinh sống tại Việt Nam là người đang sinh sống tại Việt Nam, không có giấy tờ, tài liệu chứng minh có quốc tịch Việt Nam và nước khác nhưng có cùng dòng máu về trực hệ với người đã từng có quốc tịch Việt Nam được xác định theo nguyên tắc huyết thống. Các phương án A, C, D đều sai về điều kiện huyết thống trực hệ hoặc đối tượng quốc tịch.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "2.docx",
+      "page": "2.docx",
+      "original_no": 1
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "lcc-c02",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Căn cước 26/2023/QH15",
+    "exam": "Luật Căn cước 26/2023/QH15 (25 câu)",
+    "question": "Theo khoản 13 Điều 3 Luật Căn cước 26/2023/QH15, nhóm thông tin nào sau đây cấu thành 'danh tính điện tử của công dân Việt Nam' để tạo lập căn cước điện tử?",
+    "options": {
+      "A": "Số định danh cá nhân; họ, tên khai sinh; ngày sinh; quê quán; nơi thường trú; nhóm máu.",
+      "B": "Số định danh cá nhân; họ, tên khai sinh; ngày sinh; nơi đăng ký khai sinh; mống mắt; ADN.",
+      "C": "Số định danh cá nhân; họ, chữ đệm và tên khai sinh; ngày, tháng, năm sinh; giới tính; ảnh khuôn mặt; vân tay.",
+      "D": "Số định danh cá nhân; họ, tên khai sinh; giới tính; dân tộc; tôn giáo; số thuê bao di động."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 13 Điều 3 Luật Căn cước 26/2023/QH15, danh tính điện tử của công dân Việt Nam gồm 6 thông tin: (a) Số định danh cá nhân; (b) Họ, chữ đệm và tên khai sinh; (c) Ngày, tháng, năm sinh; (d) Giới tính; (đ) Ảnh khuôn mặt; (e) Vân tay. Phương án A, B, D đưa sai các thông tin như quê quán, nhóm máu, mống mắt, ADN, dân tộc hoặc số thuê bao di động.",
+    "formula_or_steps": "Danh tính điện tử (6 yếu tố) = Số định danh cá nhân + Họ tên + Ngày sinh + Giới tính + Ảnh khuôn mặt + Vân tay.",
+    "vocab": [],
+    "source": {
+      "file": "2.docx",
+      "page": "2.docx",
+      "original_no": 2
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "lcc-c03",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Căn cước 26/2023/QH15",
+    "exam": "Luật Căn cước 26/2023/QH15 (25 câu)",
+    "question": "Theo Điều 7 Luật Căn cước 26/2023/QH15, hành vi nào sau đây thuộc các hành vi bị nghiêm cấm?",
+    "options": {
+      "A": "Không thực hiện thủ tục cấp thẻ căn cước khi đã từ đủ 14 tuổi trở lên; cầm cố, nhận cầm cố, thuê, cho thuê thẻ căn cước.",
+      "B": "Người đại diện hợp pháp thực hiện thủ tục đề nghị cấp thẻ căn cước cho công dân Việt Nam dưới 14 tuổi theo nhu cầu.",
+      "C": "Công dân xuất trình căn cước điện tử thay cho thẻ căn cước bản cứng khi thực hiện giao dịch tài chính tại ngân hàng.",
+      "D": "Cơ quan quản lý căn cước yêu cầu người dân cung cấp thông tin hộ tịch chưa đầy đủ để cập nhật vào Cơ sở dữ liệu quốc gia về dân cư."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 5 và khoản 7 Điều 7 Luật Căn cước 26/2023/QH15, hành vi không thực hiện thủ tục cấp thẻ căn cước theo quy định tại khoản 2 Điều 19 (từ đủ 14 tuổi trở lên) và hành vi thuê, cho thuê, cầm cố, nhận cầm cố, hủy hoại thẻ căn cước đều bị nghiêm cấm. Các phương án B (khoản 3 Điều 19), C (khoản 1 Điều 33) và D (khoản 2 Điều 10) đều là các hoạt động hợp pháp theo Luật.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "2.docx",
+      "page": "2.docx",
+      "original_no": 3
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "lcc-c04",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Căn cước 26/2023/QH15",
+    "exam": "Luật Căn cước 26/2023/QH15 (25 câu)",
+    "question": "Theo khoản 4 Điều 15 Luật Căn cước 26/2023/QH15, thông tin về nghề nghiệp trong Cơ sở dữ liệu căn cước được thu thập và lưu trữ đối với công dân, TRỪ các lực lượng nào sau đây?",
+    "options": {
+      "A": "Cán bộ ngoại giao, viên chức ngành y tế và giáo dục công lập.",
+      "B": "Cán bộ, công chức làm việc tại các cơ quan thuộc hệ thống tòa án và kiểm sát.",
+      "C": "Người làm việc trong các tổ chức tín dụng và ngân hàng thương mại nhà nước.",
+      "D": "Lực lượng Quân đội nhân dân, Công an nhân dân và Cơ yếu."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Khoản 4 Điều 15 Luật Căn cước 26/2023/QH15 quy định thông tin trong Cơ sở dữ liệu căn cước gồm 'Nghề nghiệp, trừ lực lượng Quân đội nhân dân, Công an nhân dân, Cơ yếu' nhằm bảo đảm yêu cầu bảo mật đối với lực lượng vũ trang và cơ yếu. Các nhóm đối tượng ở A, B, C không thuộc diện loại trừ này.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "2.docx",
+      "page": "2.docx",
+      "original_no": 4
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "lcc-c05",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Căn cước 26/2023/QH15",
+    "exam": "Luật Căn cước 26/2023/QH15 (25 câu)",
+    "question": "Theo khoản 8 Điều 10 và điểm c khoản 3 Điều 16 Luật Căn cước 26/2023/QH15, tổ chức kinh doanh (như ngân hàng thương mại) hoặc cá nhân khác khi khai thác thông tin cá nhân của khách hàng trong Cơ sở dữ liệu quốc gia về dân cư, Cơ sở dữ liệu căn cước phải đáp ứng điều kiện nào?",
+    "options": {
+      "A": "Chỉ cần có văn bản đề nghị của tổ chức đó gửi Ủy ban nhân dân cấp tỉnh nơi cá nhân cư trú.",
+      "B": "Phải được sự đồng ý của cơ quan quản lý căn cước và cá nhân là chủ thể của thông tin được khai thác.",
+      "C": "Chỉ cần sự đồng ý bằng lời nói hoặc văn bản của cá nhân là chủ thể thông tin mà không cần cơ quan quản lý căn cước đồng ý.",
+      "D": "Được tự động kết nối và khai thác toàn bộ dữ liệu mà không cần xin phép nếu phục vụ mục đích kinh doanh hợp pháp."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 8 Điều 10 và điểm c khoản 3 Điều 16 Luật Căn cước 26/2023/QH15, tổ chức, cá nhân không thuộc nhóm cơ quan nhà nước/tổ chức chính trị/tổ chức chính trị - xã hội và không phải tự khai thác thông tin của chính mình thì khi khai thác thông tin cá nhân phải được sự đồng ý của cả cơ quan quản lý căn cước và cá nhân là chủ thể của thông tin đó. Phương án A, C, D thiếu điều kiện đồng ý kép này.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "2.docx",
+      "page": "2.docx",
+      "original_no": 5
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "lcc-c06",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Căn cước 26/2023/QH15",
+    "exam": "Luật Căn cước 26/2023/QH15 (25 câu)",
+    "question": "Theo Điều 12 Luật Căn cước 26/2023/QH15, số định danh cá nhân của công dân Việt Nam được quy định như thế nào?",
+    "options": {
+      "A": "Là dãy số tự nhiên gồm 12 chữ số do Cơ sở dữ liệu quốc gia về dân cư xác lập, do Bộ Công an thống nhất quản lý trên toàn quốc.",
+      "B": "Là dãy số tự nhiên gồm 09 chữ số do Ủy ban nhân dân cấp tỉnh xác lập ngay khi công dân thực hiện đăng ký khai sinh.",
+      "C": "Là dãy số gồm 12 chữ số do Bộ Tư pháp cấp và được thay đổi khi công dân chuyển nơi thường trú sang tỉnh khác.",
+      "D": "Là mã số gồm cả chữ cái và chữ số do cơ quan công an cấp huyện xác lập riêng cho từng địa phương."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 2 Điều 12 Luật Căn cước 26/2023/QH15, số định danh cá nhân của công dân Việt Nam là dãy số tự nhiên gồm 12 chữ số do Cơ sở dữ liệu quốc gia về dân cư xác lập, do Bộ Công an thống nhất quản lý trên toàn quốc và không lặp lại ở người khác. B sai số lượng chữ số (09 là số CMND cũ), C sai cơ quan quản lý (Bộ Tư pháp) và tính ổn định, D sai cấu trúc (chữ cái và số) và cấp quản lý.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "2.docx",
+      "page": "2.docx",
+      "original_no": 6
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "lcc-c07",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Căn cước 26/2023/QH15",
+    "exam": "Luật Căn cước 26/2023/QH15 (25 câu)",
+    "question": "Theo điểm d khoản 1 Điều 16 Luật Căn cước 26/2023/QH15, thông tin sinh trắc học về ADN và giọng nói được thu thập, cập nhật vào Cơ sở dữ liệu căn cước trong trường hợp nào?",
+    "options": {
+      "A": "Thu thập bắt buộc đối với tất cả công dân Việt Nam từ đủ 14 tuổi trở lên ngay tại thời điểm làm thủ tục cấp thẻ căn cước.",
+      "B": "Chỉ thu thập bắt buộc đối với người dưới 06 tuổi và người gốc Việt Nam chưa xác định được quốc tịch.",
+      "C": "Thu thập khi người dân tự nguyện cung cấp hoặc cơ quan tiến hành tố tụng hình sự, cơ quan quản lý xử lý hành chính chia sẻ từ quá trình giải quyết vụ việc.",
+      "D": "Do cơ sở y tế tự động trích xuất từ hồ sơ khám chữa bệnh bảo hiểm y tế để chuyển sang Cơ sở dữ liệu căn cước."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm d khoản 1 Điều 16 (và điểm c khoản 1 Điều 17) Luật Căn cước 26/2023/QH15, thông tin sinh trắc học về ADN và giọng nói chỉ được thu thập khi người dân tự nguyện cung cấp hoặc do cơ quan tiến hành tố tụng hình sự, cơ quan quản lý người bị áp dụng biện pháp xử lý hành chính trưng cầu giám định/thu thập được trong quá trình giải quyết vụ việc và chia sẻ cho cơ quan quản lý căn cước. Khác với ảnh khuôn mặt, vân tay, mống mắt, ADN và giọng nói KHÔNG thu thập bắt buộc đại trà khi làm thẻ.",
+    "formula_or_steps": "Sinh trắc học bắt buộc khi làm thẻ (≥ 6 tuổi): Ảnh khuôn mặt + Vân tay + Mống mắt | Tự nguyện / tố tụng: ADN + Giọng nói.",
+    "vocab": [],
+    "source": {
+      "file": "2.docx",
+      "page": "2.docx",
+      "original_no": 7
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "lcc-c08",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Căn cước 26/2023/QH15",
+    "exam": "Luật Căn cước 26/2023/QH15 (25 câu)",
+    "question": "Theo khoản 2 Điều 18 Luật Căn cước 26/2023/QH15, thông tin nào sau đây được quy định in trực tiếp trên bề mặt thẻ căn cước (thể hiện điểm mới so với mẫu thẻ Căn cước công dân trước đây)?",
+    "options": {
+      "A": "Quê quán; nơi thường trú; đặc điểm nhân dạng; vân tay hai ngón trỏ.",
+      "B": "Nơi sinh; quê quán; nhóm máu; nơi cấp là Cục trưởng Cục Cảnh sát QLHC về TTXH.",
+      "C": "Dân tộc; tôn giáo; trình độ học vấn; nơi cấp là Ủy ban nhân dân cấp tỉnh.",
+      "D": "Nơi đăng ký khai sinh; nơi cư trú; dòng chữ 'CĂN CƯỚC'; nơi cấp là Bộ Công an."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 18 Luật Căn cước 26/2023/QH15, thông tin in trên thẻ căn cước gồm dòng chữ 'CĂN CƯỚC' (điểm c), 'Nơi đăng ký khai sinh' (điểm i), 'Nơi cư trú' (điểm l) và 'Nơi cấp: Bộ Công an' (điểm n). Các thông tin như quê quán, vân tay, đặc điểm nhân dạng không còn in trên bề mặt thẻ (quê quán, vân tay, nhóm máu, dân tộc, tôn giáo được lưu trữ mã hóa/trong CSDL theo khoản 3 Điều 18).",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "2.docx",
+      "page": "2.docx",
+      "original_no": 8
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "lcc-c09",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Căn cước 26/2023/QH15",
+    "exam": "Luật Căn cước 26/2023/QH15 (25 câu)",
+    "question": "Theo Điều 19 Luật Căn cước 26/2023/QH15, độ tuổi công dân Việt Nam bắt buộc phải thực hiện thủ tục cấp thẻ căn cước và trường hợp được cấp theo nhu cầu là gì?",
+    "options": {
+      "A": "Từ đủ 15 tuổi trở lên phải làm thủ tục cấp thẻ; từ đủ 06 đến dưới 15 tuổi được cấp theo nhu cầu.",
+      "B": "Từ đủ 16 tuổi trở lên phải làm thủ tục cấp thẻ; người dưới 16 tuổi được cấp theo nhu cầu.",
+      "C": "Từ đủ 14 tuổi trở lên phải thực hiện thủ tục cấp thẻ căn cước; người dưới 14 tuổi được cấp theo nhu cầu.",
+      "D": "Mọi công dân Việt Nam ngay từ khi mới sinh đều bắt buộc phải thực hiện thủ tục cấp thẻ căn cước vật lý."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 và khoản 3 Điều 19 Luật Căn cước 26/2023/QH15, công dân Việt Nam từ đủ 14 tuổi trở lên phải thực hiện thủ tục cấp thẻ căn cước; công dân Việt Nam dưới 14 tuổi được cấp thẻ căn cước theo nhu cầu. Các mốc 15 tuổi (A), 16 tuổi (B) hay bắt buộc ngay từ khi sinh (D) đều không đúng quy định.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "2.docx",
+      "page": "2.docx",
+      "original_no": 9
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "lcc-c10",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Căn cước 26/2023/QH15",
+    "exam": "Luật Căn cước 26/2023/QH15 (25 câu)",
+    "question": "Một công dân Việt Nam thực hiện thủ tục cấp lại thẻ căn cước khi vừa tròn 23 tuổi 6 tháng. Theo Điều 21 Luật Căn cước 26/2023/QH15, thẻ căn cước này có giá trị sử dụng đến khi công dân đủ bao nhiêu tuổi?",
+    "options": {
+      "A": "Đủ 25 tuổi.",
+      "B": "Đủ 40 tuổi.",
+      "C": "Đủ 35 tuổi.",
+      "D": "Đủ 60 tuổi."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 21 Luật Căn cước 26/2023/QH15, công dân phải cấp đổi thẻ khi đủ 14, 25, 40 và 60 tuổi. Tuy nhiên, khoản 2 Điều 21 quy định thẻ căn cước đã được cấp, cấp đổi, cấp lại trong thời hạn 02 năm trước độ tuổi cấp đổi quy định tại khoản 1 có giá trị sử dụng đến tuổi cấp đổi thẻ căn cước tiếp theo. Vì 23 tuổi 6 tháng nằm trong khoảng 02 năm trước mốc 25 tuổi (từ đủ 23 đến dưới 25 tuổi) nên thẻ có giá trị đến tuổi cấp đổi tiếp theo là 40 tuổi.",
+    "formula_or_steps": "Mốc đổi thẻ: 14 – 25 – 40 – 60 tuổi. Cấp/đổi/cấp lại trong vòng 02 năm trước mốc nào → dùng đến mốc kế tiếp.",
+    "vocab": [],
+    "source": {
+      "file": "2.docx",
+      "page": "2.docx",
+      "original_no": 10
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "lcc-c11",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Căn cước 26/2023/QH15",
+    "exam": "Luật Căn cước 26/2023/QH15 (25 câu)",
+    "question": "Theo khoản 2 Điều 22 Luật Căn cước 26/2023/QH15, thông tin trên loại giấy tờ nào sau đây KHÔNG thuộc diện tích hợp vào bộ phận lưu trữ được mã hóa của thẻ căn cước?",
+    "options": {
+      "A": "Thông tin trên các loại giấy tờ do Bộ Quốc phòng cấp.",
+      "B": "Thông tin thẻ bảo hiểm y tế và sổ bảo hiểm xã hội.",
+      "C": "Thông tin giấy phép lái xe và giấy khai sinh.",
+      "D": "Thông tin giấy chứng nhận kết hôn và giấy tờ khác do Thủ tướng Chính phủ quyết định."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 22 Luật Căn cước 26/2023/QH15, thông tin được tích hợp vào thẻ căn cước gồm thông tin thẻ bảo hiểm y tế, sổ bảo hiểm xã hội, giấy phép lái xe, giấy khai sinh, giấy chứng nhận kết hôn hoặc giấy tờ khác do Thủ tướng Chính phủ quyết định, 'trừ thông tin trên giấy tờ do Bộ Quốc phòng cấp'. Vì vậy B, C, D đều được tích hợp khi người dân đề nghị, còn A bị loại trừ.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "2.docx",
+      "page": "2.docx",
+      "original_no": 11
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "lcc-c12",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Căn cước 26/2023/QH15",
+    "exam": "Luật Căn cước 26/2023/QH15 (25 câu)",
+    "question": "Theo điểm b khoản 1 Điều 23 Luật Căn cước 26/2023/QH15, khi làm thủ tục cấp thẻ căn cước cho công dân từ đủ 14 tuổi trở lên, cơ quan quản lý căn cước thực hiện thu nhận bắt buộc những thông tin sinh trắc học nào?",
+    "options": {
+      "A": "Ảnh khuôn mặt, vân tay và mẫu ADN.",
+      "B": "Vân tay, mống mắt và mẫu giọng nói.",
+      "C": "Ảnh khuôn mặt, vân tay, mống mắt, ADN và giọng nói.",
+      "D": "Ảnh khuôn mặt, vân tay và mống mắt."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm b khoản 1 Điều 23 Luật Căn cước 26/2023/QH15, khi cấp thẻ căn cước cho người từ đủ 14 tuổi trở lên (cũng như từ đủ 06 đến dưới 14 tuổi theo điểm b khoản 2 Điều 23), người tiếp nhận thu nhận thông tin nhân dạng và thông tin sinh trắc học gồm ảnh khuôn mặt, vân tay, mống mắt. ADN và giọng nói chỉ thu thập khi người dân tự nguyện hoặc cơ quan tố tụng/xử lý hành chính chia sẻ theo điểm d khoản 1 Điều 16 nên A, B, C sai.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "2.docx",
+      "page": "2.docx",
+      "original_no": 12
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "lcc-c13",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Căn cước 26/2023/QH15",
+    "exam": "Luật Căn cước 26/2023/QH15 (25 câu)",
+    "question": "Theo điểm a khoản 2 Điều 23 Luật Căn cước 26/2023/QH15, việc cấp thẻ căn cước cho công dân Việt Nam dưới 06 tuổi có điểm đặc thù nào sau đây?",
+    "options": {
+      "A": "Thực hiện trực tuyến qua cổng dịch vụ công hoặc ứng dụng định danh quốc gia (hoặc liên thông khai sinh) và không thu nhận nhân dạng, sinh trắc học.",
+      "B": "Người đại diện hợp pháp phải đưa trẻ đến trực tiếp cơ quan công an để chụp ảnh khuôn mặt, lấy dấu vân tay nhưng miễn thu nhận mống mắt.",
+      "C": "Chỉ thu nhận thông tin mống mắt và nhóm máu của trẻ, không cần thông qua người đại diện hợp pháp nếu trẻ đã có số định danh cá nhân.",
+      "D": "Trẻ dưới 06 tuổi chỉ được cấp căn cước điện tử trên ứng dụng VNeID, pháp luật không cho phép cấp thẻ căn cước vật lý trước khi đi học."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm a khoản 2 Điều 23 Luật Căn cước 26/2023/QH15, người đại diện hợp pháp thực hiện thủ tục cấp thẻ căn cước cho người dưới 06 tuổi thông qua cổng dịch vụ công hoặc ứng dụng định danh quốc gia (hoặc liên thông đăng ký khai sinh nếu chưa khai sinh), và cơ quan quản lý căn cước không thu nhận thông tin nhân dạng và thông tin sinh trắc học đối với người dưới 06 tuổi. B, C, D sai (việc thu nhận sinh trắc học chỉ áp dụng từ đủ 06 tuổi trở lên theo điểm b khoản 2 Điều 23).",
+    "formula_or_steps": "Dưới 06 tuổi: không thu nhận nhân dạng & sinh trắc học | Từ đủ 06 đến <14 tuổi: cùng người đại diện đến thu nhận nhân dạng & sinh trắc học.",
+    "vocab": [],
+    "source": {
+      "file": "2.docx",
+      "page": "2.docx",
+      "original_no": 13
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "lcc-c14",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Căn cước 26/2023/QH15",
+    "exam": "Luật Căn cước 26/2023/QH15 (25 câu)",
+    "question": "Theo Điều 26 Luật Căn cước 26/2023/QH15, thời hạn cơ quan quản lý căn cước phải cấp, cấp đổi, cấp lại thẻ căn cước kể từ ngày nhận đủ hồ sơ theo quy định là bao lâu?",
+    "options": {
+      "A": "Trong thời hạn 05 ngày làm việc.",
+      "B": "Trong thời hạn 07 ngày dương lịch (kể cả ngày nghỉ lễ).",
+      "C": "Trong thời hạn 07 ngày làm việc.",
+      "D": "Trong thời hạn 15 ngày làm việc."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Điều 26 Luật Căn cước 26/2023/QH15 quy định thống nhất: 'Trong thời hạn 07 ngày làm việc kể từ ngày nhận đủ hồ sơ theo quy định của Luật này, cơ quan quản lý căn cước phải cấp, cấp đổi, cấp lại thẻ căn cước.' B là bẫy phổ biến khi bỏ mất cụm từ 'làm việc'; A (05 ngày) và D (15 ngày) không đúng quy định tại Điều 26.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "2.docx",
+      "page": "2.docx",
+      "original_no": 14
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "lcc-c15",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Căn cước 26/2023/QH15",
+    "exam": "Luật Căn cước 26/2023/QH15 (25 câu)",
+    "question": "Theo Điều 29 Luật Căn cước 26/2023/QH15, trường hợp nào sau đây thẻ căn cước bị THU HỒI (không phải trường hợp tạm giữ thẻ)?",
+    "options": {
+      "A": "Người đang bị tạm giữ, tạm giam hoặc đang chấp hành án phạt tù.",
+      "B": "Công dân bị tước quốc tịch Việt Nam, được thôi quốc tịch Việt Nam hoặc thẻ căn cước đã tẩy xóa, sửa chữa.",
+      "C": "Người đang chấp hành biện pháp tư pháp giáo dục tại trường giáo dưỡng.",
+      "D": "Người đang chấp hành quyết định áp dụng biện pháp xử lý hành chính đưa vào cơ sở cai nghiện bắt buộc."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 29 Luật Căn cước 26/2023/QH15, thẻ căn cước bị thu hồi trong 3 trường hợp: (a) bị tước quốc tịch, được thôi quốc tịch, bị hủy bỏ quyết định cho nhập quốc tịch Việt Nam; (b) cấp sai quy định; (c) đã tẩy xóa, sửa chữa. Các phương án A, C, D là các trường hợp bị 'giữ' thẻ căn cước theo khoản 2 Điều 29 (được trả lại khi hết thời hạn hoặc chấp hành xong theo khoản 4 Điều 29).",
+    "formula_or_steps": "Thu hồi (Điều 29.1): Mất/tước quốc tịch; Cấp sai; Tẩy xóa/sửa chữa | Giữ (Điều 29.2): Tạm giữ/tạm giam/án tù; Trường giáo dưỡng; Cơ sở giáo dục/cai nghiện bắt buộc.",
+    "vocab": [],
+    "source": {
+      "file": "2.docx",
+      "page": "2.docx",
+      "original_no": 15
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "lcc-c16",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Căn cước 26/2023/QH15",
+    "exam": "Luật Căn cước 26/2023/QH15 (25 câu)",
+    "question": "Theo khoản 1 Điều 30 Luật Căn cước 26/2023/QH15, Giấy chứng nhận căn cước được cấp cho người gốc Việt Nam chưa xác định được quốc tịch đáp ứng điều kiện sinh sống liên tục tại đơn vị hành chính cấp xã (hoặc cấp huyện nơi không tổ chức cấp xã) trong thời gian tối thiểu bao lâu?",
+    "options": {
+      "A": "Từ 01 tháng trở lên.",
+      "B": "Từ 03 tháng trở lên.",
+      "C": "Từ 12 tháng trở lên.",
+      "D": "Từ 06 tháng trở lên."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Khoản 1 Điều 30 Luật Căn cước 26/2023/QH15 quy định Giấy chứng nhận căn cước được cấp cho người gốc Việt Nam chưa xác định được quốc tịch đang sinh sống liên tục từ 06 tháng trở lên tại đơn vị hành chính cấp xã hoặc đơn vị hành chính cấp huyện nơi không tổ chức đơn vị hành chính cấp xã. Các mốc 01, 03 và 12 tháng đều sai.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "2.docx",
+      "page": "2.docx",
+      "original_no": 16
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "lcc-c17",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Căn cước 26/2023/QH15",
+    "exam": "Luật Căn cước 26/2023/QH15 (25 câu)",
+    "question": "Theo khoản 2 Điều 33 Luật Căn cước 26/2023/QH15, trong quá trình thực hiện giao dịch (như giao dịch tại ngân hàng) hoặc giải quyết thủ tục hành chính, nếu phát hiện có sự khác nhau giữa thông tin in trên thẻ căn cước (hoặc lưu trữ mã hóa trên thẻ) với thông tin trong căn cước điện tử thì xử lý như thế nào?",
+    "options": {
+      "A": "Ưu tiên sử dụng thông tin được in trực tiếp trên bề mặt thẻ căn cước vật lý.",
+      "B": "Ưu tiên sử dụng thông tin lưu trữ trong bộ phận mã hóa của thẻ căn cước vật lý.",
+      "C": "Cơ quan, tổ chức, cá nhân sử dụng thông tin trong căn cước điện tử.",
+      "D": "Từ chối giải quyết giao dịch và yêu cầu công dân phải đi cấp đổi thẻ mới để đối chiếu."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Khoản 2 Điều 33 Luật Căn cước 26/2023/QH15 quy định rõ: nếu phát hiện có sự khác nhau giữa thông tin in trên thẻ căn cước hoặc thông tin lưu trữ trong bộ phận lưu trữ được mã hóa của thẻ căn cước với thông tin trong căn cước điện tử thì cơ quan, tổ chức, cá nhân sử dụng thông tin trong căn cước điện tử. Do đó A, B, D đều sai.",
+    "formula_or_steps": "Khi có sai lệch: Thông tin căn cước điện tử > Thông tin in/mã hóa trên thẻ cứng.",
+    "vocab": [],
+    "source": {
+      "file": "2.docx",
+      "page": "2.docx",
+      "original_no": 17
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "lcc-c18",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Căn cước 26/2023/QH15",
+    "exam": "Luật Căn cước 26/2023/QH15 (25 câu)",
+    "question": "Theo khoản 1 Điều 34 Luật Căn cước 26/2023/QH15, trường hợp nào sau đây KHÔNG phải là căn cứ dẫn đến việc căn cước điện tử bị khóa?",
+    "options": {
+      "A": "Công dân thay đổi nơi thường trú hoặc thực hiện thủ tục cấp đổi thẻ căn cước khi đến tuổi 25, 40, 60.",
+      "B": "Người được cấp căn cước điện tử vi phạm thỏa thuận sử dụng ứng dụng định danh quốc gia.",
+      "C": "Người được cấp căn cước điện tử bị thu hồi thẻ căn cước, bị giữ thẻ căn cước hoặc đã chết.",
+      "D": "Có yêu cầu của chính người được cấp căn cước điện tử hoặc yêu cầu của cơ quan tiến hành tố tụng."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Khoản 1 Điều 34 Luật Căn cước 26/2023/QH15 liệt kê 5 trường hợp khóa căn cước điện tử gồm: (a) người được cấp yêu cầu khóa; (b) vi phạm thỏa thuận sử dụng ứng dụng định danh quốc gia; (c) bị thu hồi, bị giữ thẻ căn cước; (d) người được cấp chết; (đ) có yêu cầu của cơ quan tiến hành tố tụng hoặc cơ quan khác có thẩm quyền. Việc thay đổi nơi thường trú hay cấp đổi thẻ định kỳ theo độ tuổi (A) không làm khóa căn cước điện tử.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "2.docx",
+      "page": "2.docx",
+      "original_no": 18
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "lcc-c19",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Căn cước 26/2023/QH15",
+    "exam": "Luật Căn cước 26/2023/QH15 (25 câu)",
+    "question": "Theo Điều 28, khoản 4 Điều 31 và khoản 4 Điều 34 Luật Căn cước 26/2023/QH15, chủ thể nào có thẩm quyền cấp, cấp đổi, cấp lại thẻ căn cước cũng như cấp, khóa, mở khóa căn cước điện tử?",
+    "options": {
+      "A": "Giám đốc Công an tỉnh, thành phố trực thuộc trung ương nơi công dân thường trú.",
+      "B": "Thủ trưởng cơ quan quản lý căn cước của Bộ Công an.",
+      "C": "Trưởng Công an huyện, quận, thị xã, thành phố thuộc tỉnh nơi tiếp nhận hồ sơ.",
+      "D": "Chủ tịch Ủy ban nhân dân cấp tỉnh nơi công dân đăng ký khai sinh."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo Điều 28, khoản 4 Điều 31 và khoản 4 Điều 34 Luật Căn cước 26/2023/QH15, Thủ trưởng cơ quan quản lý căn cước của Bộ Công an là người có thẩm quyền cấp, cấp đổi, cấp lại thẻ căn cước và cấp, khóa, mở khóa căn cước điện tử. Công an cấp tỉnh, cấp huyện (A, C) chỉ là nơi tổ chức làm thủ tục tiếp nhận hồ sơ theo Điều 27; UBND cấp tỉnh (D) không có thẩm quyền này.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "2.docx",
+      "page": "2.docx",
+      "original_no": 19
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "lcc-c20",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Căn cước 26/2023/QH15",
+    "exam": "Luật Căn cước 26/2023/QH15 (25 câu)",
+    "question": "Theo khoản 2 và khoản 3 Điều 38 Luật Căn cước 26/2023/QH15, trong các trường hợp sau đây, trường hợp nào công dân PHẢI nộp lệ phí khi làm thủ tục về thẻ căn cước?",
+    "options": {
+      "A": "Được cấp thẻ căn cước lần đầu (bao gồm cả công dân dưới 14 tuổi hoặc từ đủ 14 tuổi trở lên).",
+      "B": "Cấp đổi thẻ căn cước khi đến độ tuổi quy định (đủ 14, 25, 40, 60 tuổi) hoặc khi sắp xếp đơn vị hành chính.",
+      "C": "Cấp đổi thẻ căn cước do có sai sót về thông tin in trên thẻ bởi lỗi của cơ quan quản lý căn cước.",
+      "D": "Cấp lại thẻ căn cước do công dân làm mất thẻ hoặc làm thẻ bị hư hỏng không sử dụng được."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 và khoản 3 Điều 38 Luật Căn cước 26/2023/QH15, công dân được miễn lệ phí khi cấp thẻ lần đầu (khoản 2), khi cấp đổi theo độ tuổi quy định tại điểm a khoản 1 Điều 24 hoặc thay đổi do sắp xếp đơn vị hành chính tại điểm đ khoản 1 Điều 24 (điểm a khoản 3), và khi sai sót thông tin do lỗi của cơ quan quản lý căn cước (điểm b khoản 3). Trường hợp cấp lại do bị mất hoặc hư hỏng không sử dụng được phải nộp lệ phí theo quy định.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "2.docx",
+      "page": "2.docx",
+      "original_no": 20
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "lcc-c21",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Căn cước 26/2023/QH15",
+    "exam": "Luật Căn cước 26/2023/QH15 (25 câu)",
+    "question": "Theo khoản 4 Điều 38 Luật Căn cước 26/2023/QH15, quy định về lệ phí cấp, cấp đổi, cấp lại Giấy chứng nhận căn cước cho người gốc Việt Nam chưa xác định được quốc tịch là gì?",
+    "options": {
+      "A": "Chỉ miễn lệ phí khi cấp lần đầu; các lần cấp đổi và cấp lại đều phải nộp lệ phí như công dân Việt Nam.",
+      "B": "Miễn lệ phí đối với trường hợp cấp mới và cấp đổi; chỉ thu lệ phí khi người được cấp làm mất và xin cấp lại.",
+      "C": "Không thu lệ phí đối với tất cả các trường hợp cấp, cấp đổi, cấp lại giấy chứng nhận căn cước.",
+      "D": "Thu lệ phí ở mức bằng 50% mức lệ phí áp dụng đối với thẻ căn cước của công dân Việt Nam."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Khoản 4 Điều 38 Luật Căn cước 26/2023/QH15 quy định ngắn gọn, rõ ràng: 'Không thu lệ phí đối với trường hợp cấp, cấp đổi, cấp lại giấy chứng nhận căn cước cho người gốc Việt Nam chưa xác định được quốc tịch.' Do đó các phương án phân biệt lần đầu/cấp lại hay thu 50% (A, B, D) đều không đúng.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "2.docx",
+      "page": "2.docx",
+      "original_no": 21
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "lcc-c22",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Căn cước 26/2023/QH15",
+    "exam": "Luật Căn cước 26/2023/QH15 (25 câu)",
+    "question": "Theo Điều 40 Luật Căn cước 26/2023/QH15, cơ quan nào là cơ quan đầu mối giúp Chính phủ thực hiện quản lý nhà nước về căn cước, Cơ sở dữ liệu quốc gia về dân cư, Cơ sở dữ liệu căn cước, định danh và xác thực điện tử?",
+    "options": {
+      "A": "Bộ Công an.",
+      "B": "Bộ Tư pháp.",
+      "C": "Bộ Thông tin và Truyền thông.",
+      "D": "Văn phòng Chính phủ."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 2 Điều 40 Luật Căn cước 26/2023/QH15, Chính phủ thống nhất quản lý nhà nước, còn Bộ Công an là cơ quan đầu mối giúp Chính phủ thực hiện quản lý nhà nước về căn cước, Cơ sở dữ liệu quốc gia về dân cư, Cơ sở dữ liệu căn cước, định danh và xác thực điện tử. Bộ Tư pháp (B) chỉ phối hợp chia sẻ thông tin hộ tịch theo khoản 2 Điều 42.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "2.docx",
+      "page": "2.docx",
+      "original_no": 22
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "lcc-c23",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Căn cước 26/2023/QH15",
+    "exam": "Luật Căn cước 26/2023/QH15 (25 câu)",
+    "question": "Theo khoản 3 và khoản 4 Điều 42 Luật Căn cước 26/2023/QH15, cơ quan nào chủ trì, phối hợp với Bộ Công an trình cấp có thẩm quyền bố trí kinh phí thường xuyên (phân biệt với nguồn vốn đầu tư công) cho hoạt động của Cơ sở dữ liệu quốc gia về dân cư, Cơ sở dữ liệu căn cước, hệ thống định danh và xác thực điện tử?",
+    "options": {
+      "A": "Bộ Kế hoạch và Đầu tư chủ trì bố trí kinh phí thường xuyên.",
+      "B": "Bộ Tài chính chủ trì bố trí kinh phí thường xuyên.",
+      "C": "Bộ Tư pháp chủ trì bố trí kinh phí thường xuyên.",
+      "D": "Ủy ban nhân dân cấp tỉnh chủ trì bố trí toàn bộ kinh phí thường xuyên."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 3 Điều 42 Luật Căn cước 26/2023/QH15, Bộ Tài chính chủ trì, phối hợp với Bộ Công an trình cấp có thẩm quyền bố trí kinh phí thường xuyên. Trong khi đó, theo khoản 4 Điều 42, Bộ Kế hoạch và Đầu tư (A) chủ trì, phối hợp với Bộ Công an, Bộ Tài chính tổng hợp, trình cấp có thẩm quyền bố trí nguồn vốn đầu tư công để xây dựng cơ sở vật chất. Bộ Tư pháp (C) chia sẻ dữ liệu hộ tịch theo khoản 2 Điều 42; UBND cấp tỉnh (D) thực hiện quản lý tại địa phương theo Điều 43.",
+    "formula_or_steps": "Kinh phí thường xuyên → Bộ Tài chính chủ trì | Vốn đầu tư công → Bộ Kế hoạch và Đầu tư chủ trì | Hộ tịch → Bộ Tư pháp.",
+    "vocab": [],
+    "source": {
+      "file": "2.docx",
+      "page": "2.docx",
+      "original_no": 23
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "lcc-c24",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Căn cước 26/2023/QH15",
+    "exam": "Luật Căn cước 26/2023/QH15 (25 câu)",
+    "question": "Theo Điều 45 Luật Căn cước 26/2023/QH15, thời điểm có hiệu lực thi hành chung của Luật này và ngoại lệ có hiệu lực sớm đối với quy định chuyển tiếp tại khoản 3 Điều 46 được xác định là ngày nào?",
+    "options": {
+      "A": "Luật có hiệu lực chung từ ngày 01/01/2024; khoản 3 Điều 46 có hiệu lực từ ngày 01/07/2024.",
+      "B": "Luật có hiệu lực chung từ ngày 01/01/2025; khoản 3 Điều 46 có hiệu lực từ ngày 01/07/2024.",
+      "C": "Toàn bộ Luật Căn cước 26/2023/QH15 đồng loạt có hiệu lực từ ngày 01/07/2024, không có ngoại lệ.",
+      "D": "Luật có hiệu lực chung từ ngày 01/07/2024; riêng quy định tại khoản 3 Điều 46 có hiệu lực từ ngày 15/01/2024."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 2 Điều 45 Luật Căn cước 26/2023/QH15, Luật có hiệu lực thi hành từ ngày 01/07/2024, trừ quy định tại khoản 3 Điều 46 (kéo dài giá trị sử dụng đến hết 30/06/2024 đối với CCCD, CMND hết hạn từ 15/01/2024 đến trước 30/06/2024) có hiệu lực thi hành sớm từ ngày 15/01/2024. Vì vậy A, B, C đều sai mốc thời gian hoặc bỏ sót ngoại lệ.",
+    "formula_or_steps": "Hiệu lực chung: 01/07/2024 | Hiệu lực sớm (khoản 3 Điều 46): 15/01/2024.",
+    "vocab": [],
+    "source": {
+      "file": "2.docx",
+      "page": "2.docx",
+      "original_no": 24
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "lcc-c25",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Căn cước 26/2023/QH15",
+    "exam": "Luật Căn cước 26/2023/QH15 (25 câu)",
+    "question": "Theo Điều 46 Luật Căn cước 26/2023/QH15, quy định chuyển tiếp nào sau đây ĐÚNG về giá trị sử dụng của Chứng minh nhân dân (CMND) và thẻ Căn cước công dân (CCCD) đã cấp trước ngày 01/07/2024?",
+    "options": {
+      "A": "CMND còn hạn sau 31/12/2024 chỉ có giá trị đến hết 31/12/2024; thẻ CCCD cấp trước 01/07/2024 có giá trị đến hết thời hạn ghi trên thẻ.",
+      "B": "Cả CMND và thẻ CCCD cấp trước ngày 01/07/2024 đều đồng loạt hết giá trị sử dụng kể từ ngày 01/01/2025 để chuyển sang thẻ mới.",
+      "C": "CMND còn hạn sử dụng sau ngày 31/12/2024 vẫn tiếp tục có giá trị đến hết thời hạn in trên CMND; chỉ người mất mới phải đổi thẻ.",
+      "D": "Thẻ CCCD đã cấp trước ngày 01/07/2024 chỉ còn giá trị sử dụng đến hết ngày 31/12/2024, sau thời điểm đó bắt buộc phải đổi lại."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1, khoản 2 và khoản 3 Điều 46 Luật Căn cước 26/2023/QH15: (1) Thẻ CCCD cấp trước ngày 01/07/2024 có giá trị sử dụng đến hết thời hạn in trên thẻ (riêng thẻ CCCD, CMND hết hạn từ 15/01/2024 đến trước 30/06/2024 được kéo dài đến hết 30/06/2024); (2) CMND còn hạn sử dụng đến sau ngày 31/12/2024 thì chỉ có giá trị sử dụng đến hết ngày 31/12/2024. Do đó B, C, D đều sai.",
+    "formula_or_steps": "CMND cũ: hết hạn tối đa 31/12/2024 | CCCD cũ: dùng hết hạn in trên thẻ | Hết hạn 15/01–trước 30/06/2024: dùng hết 30/06/2024.",
+    "vocab": [],
+    "source": {
+      "file": "2.docx",
+      "page": "2.docx",
+      "original_no": 25
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  }
+]

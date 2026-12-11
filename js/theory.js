@@ -2,7 +2,48 @@
   const { escHtml } = window.VCBData;
 
   let activeSubject = "all";
+  let activeDocFilter = "all";
   let searchQuery = "";
+  const expandedChapters = new Set();
+
+  const LEGAL_DOC_KEYS = [
+    "luat_tctd_2024",
+    "tt39_2016_chovay",
+    "tt29_2026_chovay",
+    "nd52_2024_ttkd",
+    "tt17_2024_tktt",
+    "qd2345_sinhtrachoc",
+    "luat_dn_2020",
+    "luat_76_2025_dn",
+    "nd168_2025_dkdn",
+    "nd296_2026_dkdn",
+    "luat_cancuoc_2023",
+    "nd59_2022_dinhdanh",
+    "nd68_2026"
+  ];
+
+  function getLegalDocs(theory) {
+    const list = [];
+    const seen = new Set();
+    LEGAL_DOC_KEYS.forEach((key) => {
+      const doc = theory[key];
+      if (doc && doc.doc_type === "legal_document") {
+        list.push({ key, doc });
+        seen.add(key);
+      }
+    });
+    Object.keys(theory || {}).forEach((key) => {
+      if (!seen.has(key) && theory[key] && theory[key].doc_type === "legal_document") {
+        list.push({ key, doc: theory[key] });
+      }
+    });
+    return list;
+  }
+
+  function getSummaryLessonId(key, doc) {
+    if (key === "nd68_2026") return "nd68-summary";
+    return `${doc.id}-summary`;
+  }
 
   function highlightText(rawText, query) {
     const safe = escHtml(rawText);
@@ -22,33 +63,48 @@
     const lessons = [];
     // Tiếng Anh chuyên ngành
     theory.eng_vocab.synonym_groups.forEach((g) => {
-      lessons.push({ id: g.id, subject: "Tiếng Anh chuyên ngành", title: g.title });
+      lessons.push({ id: g.id, subject: "Tiếng Anh chuyên ngành", title: g.title, groupKey: "eng" });
     });
-    lessons.push({ id: "eng-antonyms", subject: "Tiếng Anh chuyên ngành", title: "Phần 2. Bảng Từ trái nghĩa hay bẫy (20 cặp)" });
-    lessons.push({ id: "eng-core-20", subject: "Tiếng Anh chuyên ngành", title: "Danh sách 20 Từ vựng trọng tâm (Tài liệu VCB)" });
+    lessons.push({ id: "eng-antonyms", subject: "Tiếng Anh chuyên ngành", title: "Phần 2. Bảng Từ trái nghĩa hay bẫy (20 cặp)", groupKey: "eng" });
+    lessons.push({ id: "eng-core-20", subject: "Tiếng Anh chuyên ngành", title: "Danh sách 20 Từ vựng trọng tâm (Tài liệu VCB)", groupKey: "eng" });
 
     // Excel
-    lessons.push({ id: theory.excel_handbook.rules.id, subject: "Excel", title: theory.excel_handbook.rules.title });
+    lessons.push({ id: theory.excel_handbook.rules.id, subject: "Excel", title: theory.excel_handbook.rules.title, groupKey: "excel" });
     theory.excel_handbook.function_groups.forEach((g) => {
-      lessons.push({ id: g.id, subject: "Excel", title: g.title });
+      lessons.push({ id: g.id, subject: "Excel", title: g.title, groupKey: "excel" });
     });
-    lessons.push({ id: theory.excel_handbook.errors_section.id, subject: "Excel", title: theory.excel_handbook.errors_section.title });
+    lessons.push({ id: theory.excel_handbook.errors_section.id, subject: "Excel", title: theory.excel_handbook.errors_section.title, groupKey: "excel" });
 
     // VCB General (Kiến thức chung & Nghiệp vụ)
     theory.vcb_general.sections.forEach((sec) => {
-      lessons.push({ id: sec.id, subject: sec.subject, title: sec.title });
+      lessons.push({ id: sec.id, subject: sec.subject, title: sec.title, groupKey: "vcb-general" });
     });
 
-    // Nghị định 68/2026/NĐ-CP
-    lessons.push({ id: "nd68-summary", subject: "Kiến thức chung", title: "Nghị định 68/2026/NĐ-CP: Bảng tóm tắt mốc số liệu" });
-    theory.nd68_2026.chapters.forEach((ch) => {
-      lessons.push({ id: ch.id, subject: "Kiến thức chung", title: "NĐ 68/2026 — " + ch.title });
+    // Legal & Regulatory Documents (all 13 documents)
+    getLegalDocs(theory).forEach(({ key, doc }) => {
+      const shortName = doc.short_title || doc.title;
+      lessons.push({
+        id: getSummaryLessonId(key, doc),
+        subject: doc.subject,
+        title: `${shortName}: Tóm tắt mốc trọng tâm`,
+        docId: doc.id,
+        groupKey: doc.id
+      });
+      (doc.chapters || []).forEach((ch) => {
+        lessons.push({
+          id: ch.id,
+          subject: doc.subject,
+          title: ch.title,
+          docId: doc.id,
+          groupKey: doc.id
+        });
+      });
     });
 
     return lessons;
   }
 
-  function lessonHeader(id, title, subject, sourceInfo) {
+  function lessonHeader(id, title, subject, sourceInfo, extraActionsHtml = "") {
     const learned = window.VCBStorage.isLessonLearned(id);
     return `
       <div class="lesson-head">
@@ -57,9 +113,12 @@
           <h3>${highlightText(title, searchQuery)}</h3>
           ${sourceInfo ? `<div style="font-size:0.78rem;color:var(--text-muted);margin-top:2px;">Nguồn: ${escHtml(sourceInfo)}</div>` : ""}
         </div>
-        <button class="btn btn-sm ${learned ? "btn-primary" : "btn-secondary"}" data-toggle-lesson="${escHtml(id)}">
-          ${learned ? "✓ Đã học" : "Đánh dấu đã học"}
-        </button>
+        <div style="display:flex;gap:0.45rem;flex-wrap:wrap;align-items:center;">
+          ${extraActionsHtml}
+          <button class="btn btn-sm ${learned ? "btn-primary" : "btn-secondary"}" data-toggle-lesson="${escHtml(id)}">
+            ${learned ? "✓ Đã học" : "Đánh dấu đã học"}
+          </button>
+        </div>
       </div>
     `;
   }
@@ -280,61 +339,163 @@
     });
   }
 
-  function renderNd68(theory, blocks) {
-    const nd = theory.nd68_2026;
-    if (matchesSearch(nd.key_thresholds, searchQuery) || matchesSearch(nd.metadata, searchQuery)) {
-      blocks.push(`
-        <section class="card lesson-card" id="lesson-nd68-summary">
-          ${lessonHeader("nd68-summary", "Nghị định 68/2026/NĐ-CP: Tóm tắt các mốc số liệu & thời hạn trọng tâm", "Kiến thức chung", `${nd.source_file} • 19 trang scan`)}
-          <div class="callout-tip">
-            <strong>${escHtml(nd.metadata.document_no)}</strong> (${escHtml(nd.metadata.date)}) — ${escHtml(nd.metadata.issuer)}.
-            <div style="margin-top:0.5rem;">
-              <button class="btn btn-sm btn-primary" id="btnStartNd68Quiz">📝 Làm ngay 25 câu trắc nghiệm NĐ 68/2026/NĐ-CP</button>
+  function renderLegalDocuments(theory, blocks, targetSubject) {
+    const hasSearch = searchQuery.trim().length >= 2;
+    const legalDocs = getLegalDocs(theory).filter(({ doc }) => {
+      if (targetSubject !== "all" && doc.subject !== targetSubject) return false;
+      if (activeDocFilter !== "all" && activeDocFilter !== doc.id) return false;
+      return true;
+    });
+
+    legalDocs.forEach(({ key, doc }) => {
+      const summaryId = getSummaryLessonId(key, doc);
+      const shortTitle = doc.short_title || doc.title;
+      const chapters = doc.chapters || [];
+      const isSingleDocView = activeDocFilter === doc.id;
+
+      const summaryMatches =
+        matchesSearch(doc.key_thresholds, searchQuery) ||
+        matchesSearch(doc.metadata, searchQuery) ||
+        matchesSearch(doc.title, searchQuery);
+
+      if (summaryMatches) {
+        blocks.push(`
+          <section class="card lesson-card legal-summary-card" id="lesson-${escHtml(summaryId)}">
+            ${lessonHeader(
+              summaryId,
+              `${shortTitle}: Tóm tắt mốc số liệu & quy định trọng tâm`,
+              doc.subject,
+              `${doc.source_file} • ${doc.metadata.total_pages || ""}`
+            )}
+            <div class="callout-tip">
+              <div><strong>${escHtml(doc.metadata.document_no || doc.title)}</strong> (${escHtml(doc.metadata.date || "")}) — ${escHtml(doc.metadata.issuer || "")}.</div>
+              ${doc.metadata.scope ? `<div style="margin-top:0.35rem;font-size:0.86rem;color:var(--text-muted);">${highlightText(doc.metadata.scope, searchQuery)}</div>` : ""}
+              <div class="doc-actions">
+                ${doc.quiz_exam_id ? `
+                  <button class="btn btn-sm btn-primary" data-start-legal-quiz="${escHtml(doc.quiz_exam_id)}">
+                    ${escHtml(doc.quiz_button_label || "📝 Làm ngay bộ câu hỏi văn bản này")}
+                  </button>
+                ` : ""}
+                <button class="btn btn-sm btn-secondary" data-expand-doc="${escHtml(doc.id)}">
+                  📂 Mở toàn bộ ${chapters.length} chương
+                </button>
+                <button class="btn btn-sm btn-secondary" data-collapse-doc="${escHtml(doc.id)}">
+                  📁 Thu gọn chương
+                </button>
+              </div>
             </div>
-          </div>
-          <div class="table-wrap">
-            <table class="data-table">
-              <thead><tr><th>Mốc / Ngưỡng trọng tâm</th><th>Nội dung quy định cốt lõi</th><th>Căn cứ</th></tr></thead>
-              <tbody>
-                ${nd.key_thresholds.map((t) => `
-                  <tr>
-                    <td><strong>${highlightText(t.milestone, searchQuery)}</strong></td>
-                    <td>${highlightText(t.rule, searchQuery)}</td>
-                    <td><span class="badge badge-gray">${escHtml(t.ref)}</span></td>
-                  </tr>
-                `).join("")}
-              </tbody>
-            </table>
-          </div>
-        </section>
-      `);
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Mốc / Quy định trọng tâm</th><th>Nội dung cốt lõi cần nhớ</th><th>Căn cứ</th></tr></thead>
+                <tbody>
+                  ${(doc.key_thresholds || []).map((t) => `
+                    <tr>
+                      <td><strong>${highlightText(t.milestone, searchQuery)}</strong></td>
+                      <td>${highlightText(t.rule, searchQuery)}</td>
+                      <td><span class="badge badge-gray">${escHtml(t.ref)}</span></td>
+                    </tr>
+                  `).join("")}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        `);
+      }
+
+      chapters.forEach((ch, cIdx) => {
+        if (!matchesSearch(ch, searchQuery)) return;
+        const matchingArticles = (ch.articles || []).filter((art) => !hasSearch || matchesSearch(art, searchQuery));
+        const collapseByDefault = chapters.length > 4 && !hasSearch && !expandedChapters.has(ch.id) && !(isSingleDocView && cIdx === 0);
+        const isExpanded = !collapseByDefault;
+
+        blocks.push(`
+          <section class="card lesson-card" id="lesson-${escHtml(ch.id)}">
+            ${lessonHeader(
+              ch.id,
+              `${shortTitle} — ${ch.title}`,
+              doc.subject,
+              `${doc.source_file} • ${ch.source_page ? `Trang ${ch.source_page}` : ""} (${(ch.articles || []).length} điều)`,
+              `<button class="btn btn-sm btn-secondary chapter-toggle" data-toggle-chap="${escHtml(ch.id)}">
+                ${isExpanded ? "▾ Thu gọn" : `▸ Xem ${(ch.articles || []).length} điều`}
+              </button>`
+            )}
+            <div class="${isExpanded ? "" : "hidden"}" id="chap-body-${escHtml(ch.id)}">
+              ${matchingArticles.map((art, aIdx) => {
+                const accId = `${ch.id}-a${aIdx}`;
+                const openByDefault = hasSearch || matchingArticles.length <= 2;
+                return `
+                  <div class="accordion-item">
+                    <button class="accordion-trigger" data-acc-btn="${escHtml(accId)}">
+                      <span>${highlightText(art.article, searchQuery)}</span>
+                      <span class="badge badge-gray">Trang ${escHtml(art.page)}</span>
+                    </button>
+                    <div class="accordion-body ${openByDefault ? "" : "hidden"}" id="acc-${escHtml(accId)}">
+                      <ul class="bullet-list" style="margin:0;">
+                        ${(art.clauses || []).map((cl) => `<li>${highlightText(cl, searchQuery)}</li>`).join("")}
+                      </ul>
+                    </div>
+                  </div>
+                `;
+              }).join("")}
+            </div>
+          </section>
+        `);
+      });
+    });
+  }
+
+  function renderTocSidebar(theory, visibleToc) {
+    const nonLegal = visibleToc.filter((l) => !l.docId);
+    const legalByDoc = new Map();
+    visibleToc
+      .filter((l) => l.docId)
+      .forEach((l) => {
+        if (!legalByDoc.has(l.docId)) legalByDoc.set(l.docId, []);
+        legalByDoc.get(l.docId).push(l);
+      });
+
+    const docShortMap = {};
+    getLegalDocs(theory).forEach(({ doc }) => {
+      docShortMap[doc.id] = doc.short_title || doc.title;
+    });
+
+    const renderTocItem = (l) => {
+      const ok = window.VCBStorage.isLessonLearned(l.id);
+      return `
+        <li>
+          <button class="toc-item ${ok ? "learned" : ""}" data-scroll-to="lesson-${escHtml(l.id)}" data-toc-chap="${escHtml(l.id)}">
+            <span>${escHtml(l.title)}</span>
+            <span>${ok ? "✅" : ""}</span>
+          </button>
+        </li>
+      `;
+    };
+
+    let html = "";
+    if (nonLegal.length) {
+      html += `<ul class="toc-list">${nonLegal.map(renderTocItem).join("")}</ul>`;
     }
 
-    nd.chapters.forEach((ch) => {
-      if (!matchesSearch(ch, searchQuery)) return;
-      blocks.push(`
-        <section class="card lesson-card" id="lesson-${escHtml(ch.id)}">
-          ${lessonHeader(ch.id, "NĐ 68/2026 — " + ch.title, "Kiến thức chung", `${nd.source_file} • Trang ${ch.source_page}`)}
-          ${ch.articles.map((art, aIdx) => {
-            const accId = `${ch.id}-a${aIdx}`;
-            const openByDefault = Boolean(searchQuery.trim().length >= 2);
-            return `
-              <div class="accordion-item">
-                <button class="accordion-trigger" data-acc-btn="${escHtml(accId)}">
-                  <span>${highlightText(art.article, searchQuery)}</span>
-                  <span class="badge badge-gray">Trang ${escHtml(art.page)}</span>
-                </button>
-                <div class="accordion-body ${openByDefault ? "" : "hidden"}" id="acc-${escHtml(accId)}">
-                  <ul class="bullet-list" style="margin:0;">
-                    ${art.clauses.map((cl) => `<li>${highlightText(cl, searchQuery)}</li>`).join("")}
-                  </ul>
-                </div>
-              </div>
-            `;
-          }).join("")}
-        </section>
-      `);
-    });
+    if (legalByDoc.size) {
+      html += `<div style="margin-top:0.75rem;display:flex;flex-direction:column;gap:0.4rem;">`;
+      legalByDoc.forEach((items, docId) => {
+        const doneCount = items.filter((l) => window.VCBStorage.isLessonLearned(l.id)).length;
+        const shouldOpen = activeDocFilter === docId || legalByDoc.size <= 2 || Boolean(searchQuery.trim().length >= 2);
+        html += `
+          <details class="toc-group" ${shouldOpen ? "open" : ""}>
+            <summary class="toc-group-summary">
+              <span>${escHtml(docShortMap[docId] || docId)}</span>
+              <span class="badge badge-gray">${doneCount}/${items.length}</span>
+            </summary>
+            <ul class="toc-list" style="margin-top:0.35rem;">
+              ${items.map(renderTocItem).join("")}
+            </ul>
+          </details>
+        `;
+      });
+      html += `</div>`;
+    }
+    return html;
   }
 
   function render(container, data) {
@@ -344,33 +505,49 @@
     const learnedLessons = allLessons.filter((l) => window.VCBStorage.isLessonLearned(l.id)).length;
     const pct = totalLessons ? Math.round((learnedLessons / totalLessons) * 100) : 0;
 
+    const allLegalDocs = getLegalDocs(theory);
+    const subjectFilteredDocs = allLegalDocs.filter(({ doc }) => activeSubject === "all" || doc.subject === activeSubject);
+    if (activeDocFilter !== "all" && !subjectFilteredDocs.some(({ doc }) => doc.id === activeDocFilter)) {
+      activeDocFilter = "all";
+    }
+
     const subjects = ["all", "Tiếng Anh chuyên ngành", "Excel", "Nghiệp vụ", "Kiến thức chung"];
-    const visibleToc = allLessons.filter((l) => activeSubject === "all" || l.subject === activeSubject);
+    const visibleToc = allLessons.filter((l) => {
+      if (activeSubject !== "all" && l.subject !== activeSubject) return false;
+      if (activeDocFilter !== "all") {
+        return l.docId === activeDocFilter;
+      }
+      return true;
+    });
 
     const blocks = [];
-    if (activeSubject === "all" || activeSubject === "Tiếng Anh chuyên ngành") {
-      renderEnglishLessons(theory, blocks);
-    }
-    if (activeSubject === "all" || activeSubject === "Excel") {
-      renderExcelLessons(theory, blocks);
+    if (activeDocFilter === "all") {
+      if (activeSubject === "all" || activeSubject === "Tiếng Anh chuyên ngành") {
+        renderEnglishLessons(theory, blocks);
+      }
+      if (activeSubject === "all" || activeSubject === "Excel") {
+        renderExcelLessons(theory, blocks);
+      }
+      if (activeSubject === "all" || activeSubject === "Nghiệp vụ" || activeSubject === "Kiến thức chung") {
+        renderVcbGeneral(theory, blocks, activeSubject);
+      }
     }
     if (activeSubject === "all" || activeSubject === "Nghiệp vụ" || activeSubject === "Kiến thức chung") {
-      renderVcbGeneral(theory, blocks, activeSubject);
+      renderLegalDocuments(theory, blocks, activeSubject);
     }
-    if (activeSubject === "all" || activeSubject === "Kiến thức chung") {
-      renderNd68(theory, blocks);
-    }
+
+    const showDocBar = subjectFilteredDocs.length > 0 && (activeSubject === "all" || activeSubject === "Nghiệp vụ" || activeSubject === "Kiến thức chung");
 
     container.innerHTML = `
       <div class="page-header">
         <div>
-          <h1 class="page-title">Học Lý Thuyết &amp; Tài Liệu Trọng Tâm</h1>
-          <p class="page-subtitle">Bao phủ 100% nội dung lý thuyết từ 4 tài liệu gốc (gồm toàn bộ 5 Chương / 19 Điều Nghị định 68/2026/NĐ-CP)</p>
+          <h1 class="page-title">Học Lý Thuyết &amp; Kho Văn Bản Pháp Luật</h1>
+          <p class="page-subtitle">Bao phủ 100% nội dung lý thuyết từ ${Object.keys(theory).length} bộ tài liệu (gồm Tiếng Anh, Excel, Cẩm nang VCB và ${allLegalDocs.length} văn bản pháp luật &amp; quy định NHNN)</p>
         </div>
         <div style="min-width:220px;">
           <div style="display:flex;justify-content:space-between;font-size:0.85rem;font-weight:700;margin-bottom:4px;">
             <span>Tiến độ lý thuyết</span>
-            <span>${learnedLessons}/${totalLessons} bài (${pct}%)</span>
+            <span>${learnedLessons}/${totalLessons} mục (${pct}%)</span>
           </div>
           <div class="progress-bar"><div class="progress-fill" style="width:${pct}%"></div></div>
         </div>
@@ -384,25 +561,31 @@
             </button>
           `).join("")}
         </div>
-        <input type="search" class="input search-input" id="theorySearchInput" placeholder="🔍 Tìm kiếm công thức, luật, từ vựng, điều khoản..." value="${escHtml(searchQuery)}" />
+        <input type="search" class="input search-input" id="theorySearchInput" placeholder="🔍 Tìm công thức, điều luật, hạn mức, sinh trắc học..." value="${escHtml(searchQuery)}" />
       </div>
+
+      ${showDocBar ? `
+        <div class="doc-filter-bar card" style="padding:0.75rem 1rem;margin-bottom:1rem;">
+          <div style="font-size:0.8rem;font-weight:700;color:var(--text-muted);margin-bottom:0.45rem;">
+            📜 Lọc nhanh theo văn bản quy phạm pháp luật (${subjectFilteredDocs.length} văn bản):
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:0.4rem;">
+            <button class="pill pill-sm ${activeDocFilter === "all" ? "active" : ""}" data-doc-filter="all">
+              Tất cả (${subjectFilteredDocs.length})
+            </button>
+            ${subjectFilteredDocs.map(({ doc }) => `
+              <button class="pill pill-sm ${activeDocFilter === doc.id ? "active" : ""}" data-doc-filter="${escHtml(doc.id)}">
+                ${escHtml(doc.short_title || doc.title)}
+              </button>
+            `).join("")}
+          </div>
+        </div>
+      ` : ""}
 
       <div class="theory-layout">
         <aside class="card toc-sidebar">
           <div style="font-weight:800;font-size:0.95rem;color:var(--vcb-primary);">Mục lục bài học (${visibleToc.length})</div>
-          <ul class="toc-list">
-            ${visibleToc.map((l) => {
-              const ok = window.VCBStorage.isLessonLearned(l.id);
-              return `
-                <li>
-                  <button class="toc-item ${ok ? "learned" : ""}" data-scroll-to="lesson-${escHtml(l.id)}">
-                    <span>${escHtml(l.title)}</span>
-                    <span>${ok ? "✅" : ""}</span>
-                  </button>
-                </li>
-              `;
-            }).join("")}
-          </ul>
+          ${renderTocSidebar(theory, visibleToc)}
         </aside>
 
         <div>
@@ -419,6 +602,14 @@
     container.querySelectorAll("[data-theory-subj]").forEach((btn) => {
       btn.addEventListener("click", () => {
         activeSubject = btn.getAttribute("data-theory-subj");
+        activeDocFilter = "all";
+        render(container, data);
+      });
+    });
+
+    container.querySelectorAll("[data-doc-filter]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeDocFilter = btn.getAttribute("data-doc-filter");
         render(container, data);
       });
     });
@@ -447,8 +638,47 @@
 
     container.querySelectorAll("[data-scroll-to]").forEach((btn) => {
       btn.addEventListener("click", () => {
+        const chapId = btn.getAttribute("data-toc-chap");
+        if (chapId) expandedChapters.add(chapId);
+        const bodyEl = document.getElementById("chap-body-" + chapId);
+        if (bodyEl && bodyEl.classList.contains("hidden")) {
+          bodyEl.classList.remove("hidden");
+          const togBtn = container.querySelector(`[data-toggle-chap="${chapId}"]`);
+          if (togBtn) togBtn.textContent = "▾ Thu gọn";
+        }
         const target = document.getElementById(btn.getAttribute("data-scroll-to"));
         if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+
+    container.querySelectorAll("[data-toggle-chap]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const chapId = btn.getAttribute("data-toggle-chap");
+        if (expandedChapters.has(chapId)) expandedChapters.delete(chapId);
+        else expandedChapters.add(chapId);
+        render(container, data);
+      });
+    });
+
+    container.querySelectorAll("[data-expand-doc]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const docId = btn.getAttribute("data-expand-doc");
+        const entry = allLegalDocs.find(({ doc }) => doc.id === docId);
+        if (entry) {
+          (entry.doc.chapters || []).forEach((ch) => expandedChapters.add(ch.id));
+          render(container, data);
+        }
+      });
+    });
+
+    container.querySelectorAll("[data-collapse-doc]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const docId = btn.getAttribute("data-collapse-doc");
+        const entry = allLegalDocs.find(({ doc }) => doc.id === docId);
+        if (entry) {
+          (entry.doc.chapters || []).forEach((ch) => expandedChapters.delete(ch.id));
+          render(container, data);
+        }
       });
     });
 
@@ -468,12 +698,11 @@
       });
     });
 
-    const nd68QuizBtn = document.getElementById("btnStartNd68Quiz");
-    if (nd68QuizBtn) {
-      nd68QuizBtn.addEventListener("click", () => {
-        window.VCBExam.startExamById("exam-nd68-2026");
+    container.querySelectorAll("[data-start-legal-quiz]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        window.VCBExam.startExamById(btn.getAttribute("data-start-legal-quiz"));
       });
-    }
+    });
   }
 
   window.VCBTheory = {

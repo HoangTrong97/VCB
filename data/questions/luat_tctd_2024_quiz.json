@@ -1,0 +1,1252 @@
+[
+  {
+    "id": "ltctd-c01",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Luật Các tổ chức tín dụng số 32/2024/QH15, 'Cổ đông lớn' của một tổ chức tín dụng là công ty cổ phần được xác định là cổ đông đáp ứng điều kiện nào sau đây?",
+    "options": {
+      "A": "Sở hữu từ 05% số cổ phần có quyền biểu quyết trở lên của tổ chức tín dụng đó, bao gồm cả số cổ phần sở hữu gián tiếp.",
+      "B": "Sở hữu từ 05% vốn điều lệ trở lên của tổ chức tín dụng đó, không tính số cổ phần sở hữu gián tiếp qua ủy thác đầu tư.",
+      "C": "Sở hữu trên 10% số cổ phần phổ thông và cổ phần ưu đãi cổ tức của tổ chức tín dụng đó tính trên vốn điều lệ.",
+      "D": "Sở hữu từ 01% vốn điều lệ trở lên của tổ chức tín dụng đó và có quyền đề cử nhân sự tham gia Hội đồng quản trị."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 8 Điều 4 Luật TCTD 32/2024/QH15, cổ đông lớn là cổ đông của TCTD là công ty cổ phần sở hữu từ 05% số cổ phần có quyền biểu quyết trở lên của TCTD đó, bao gồm cả số cổ phần cổ đông đó sở hữu gián tiếp. B sai vì có tính sở hữu gián tiếp; C (10%) là trần sở hữu của một tổ chức theo khoản 2 Điều 63; D (1%) là ngưỡng phải cung cấp và công bố thông tin theo khoản 2 Điều 49.",
+    "formula_or_steps": "Cổ đông lớn ≥ 5% cổ phần có quyền biểu quyết (gồm cả sở hữu gián tiếp theo Điều 4.8 & Điều 4.33).",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 1
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c02",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo khoản 33 Điều 4 Luật Các tổ chức tín dụng số 32/2024/QH15, sở hữu gián tiếp vốn điều lệ của tổ chức tín dụng được xác định thông qua trường hợp nào?",
+    "options": {
+      "A": "Mua cổ phần thông qua công ty chứng khoán môi giới trên sàn giao dịch tập trung hoặc qua thỏa thuận nội bộ.",
+      "B": "Thông qua hợp đồng vay vốn có tài sản bảo đảm là cổ phiếu của tổ chức tín dụng khác trên thị trường.",
+      "C": "Thông qua doanh nghiệp mà tổ chức, cá nhân đó nắm giữ từ 11% đến dưới 50% số cổ phần có quyền biểu quyết.",
+      "D": "Thông qua ủy thác đầu tư hoặc thông qua doanh nghiệp mà tổ chức, cá nhân đó sở hữu trên 50% vốn điều lệ."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 33 Điều 4 Luật TCTD 32/2024/QH15, sở hữu gián tiếp là việc tổ chức, cá nhân sở hữu vốn điều lệ của TCTD thông qua ủy thác đầu tư hoặc thông qua doanh nghiệp mà tổ chức, cá nhân đó sở hữu trên 50% vốn điều lệ. C sai vì ngưỡng kiểm soát doanh nghiệp để tính sở hữu gián tiếp là trên 50% vốn điều lệ (ngưỡng trên 11% tại Điều 4.11 là tiêu chí xác định công ty liên kết của TCTD); A và B không phải định nghĩa sở hữu gián tiếp.",
+    "formula_or_steps": "Sở hữu gián tiếp = Ủy thác đầu tư HOẶC qua doanh nghiệp mà mình sở hữu > 50% vốn điều lệ.",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 2
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c03",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Điều 6 Luật Các tổ chức tín dụng số 32/2024/QH15, nhận định nào sau đây ĐÚNG về hình thức pháp lý của các loại hình tổ chức tín dụng tại Việt Nam?",
+    "options": {
+      "A": "Ngân hàng thương mại trong nước chỉ được thành lập dưới hình thức công ty cổ phần hoặc công ty trách nhiệm hữu hạn hai thành viên trở lên.",
+      "B": "Tổ chức tín dụng liên doanh, tổ chức tín dụng 100% vốn nước ngoài và tổ chức tài chính vi mô đều thành lập dưới hình thức công ty trách nhiệm hữu hạn.",
+      "C": "Tổ chức tín dụng phi ngân hàng trong nước bắt buộc phải thành lập dưới hình thức công ty cổ phần, không được chọn công ty trách nhiệm hữu hạn.",
+      "D": "Ngân hàng hợp tác xã thành lập dưới hình thức công ty trách nhiệm hữu hạn một thành viên, còn quỹ tín dụng nhân dân là hợp tác xã."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 4 và khoản 6 Điều 6 Luật TCTD 32/2024/QH15, tổ chức tín dụng liên doanh, tổ chức tín dụng 100% vốn nước ngoài (khoản 4) và tổ chức tài chính vi mô (khoản 6) đều được thành lập, tổ chức dưới hình thức công ty trách nhiệm hữu hạn. A sai vì NHTM trong nước là công ty cổ phần (trừ NHTM nhà nước là TNHH MTV 100% vốn nhà nước và trường hợp chuyển giao bắt buộc); C sai vì TCTD phi ngân hàng trong nước là công ty cổ phần hoặc TNHH (khoản 3); D sai vì cả ngân hàng hợp tác xã và QTDND đều là hợp tác xã (khoản 5).",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 3
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c04",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Điều 10 và Điều 15 Luật Các tổ chức tín dụng số 32/2024/QH15, quy định nào sau đây là CHÍNH XÁC về bảo vệ quyền lợi khách hàng và hành vi bị nghiêm cấm?",
+    "options": {
+      "A": "Tổ chức tín dụng được phép gắn việc bán bảo hiểm nhân thọ không bắt buộc với điều kiện phê duyệt khoản vay nếu khách hàng ký xác nhận tự nguyện.",
+      "B": "Khi ngừng giao dịch bằng phương tiện điện tử trong thời gian giao dịch chính thức, tổ chức tín dụng phải niêm yết thông tin chậm nhất 12 giờ trước thời điểm ngừng.",
+      "C": "Nghiêm cấm tổ chức tín dụng, chi nhánh ngân hàng nước ngoài, người quản lý, người điều hành, nhân viên gắn việc bán sản phẩm bảo hiểm không bắt buộc với việc cung ứng sản phẩm, dịch vụ ngân hàng dưới mọi hình thức.",
+      "D": "Trường hợp ngừng giao dịch do sự kiện bất khả kháng, tổ chức tín dụng chỉ cần thông báo bằng văn bản cho Ngân hàng Nhà nước trong vòng 48 giờ sau sự kiện."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Khoản 5 Điều 15 Luật TCTD 32/2024/QH15 nghiêm cấm TCTD, chi nhánh NHNNg, người quản lý, người điều hành, nhân viên gắn việc bán sản phẩm bảo hiểm không bắt buộc với việc cung ứng sản phẩm, dịch vụ ngân hàng dưới mọi hình thức (A sai vì cấm dưới mọi hình thức). B và D sai theo khoản 5 Điều 10: ngừng giao dịch theo kế hoạch phải niêm yết chậm nhất 24 giờ trước thời điểm ngừng; ngừng do bất khả kháng phải niêm yết chậm nhất 24 giờ sau thời điểm ngừng.",
+    "formula_or_steps": "Ngừng giao dịch có kế hoạch: niêm yết ≥ 24h trước; Bất khả kháng: niêm yết ≤ 24h sau (Điều 10.5).",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 4
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c05",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Chương II Luật Các tổ chức tín dụng số 32/2024/QH15, chủ thể nào có thẩm quyền thành lập ngân hàng chính sách và bổ nhiệm Chủ tịch Hội đồng quản trị, Tổng giám đốc ngân hàng chính sách?",
+    "options": {
+      "A": "Thống đốc Ngân hàng Nhà nước Việt Nam.",
+      "B": "Quốc hội quyết định thành lập và Chính phủ bổ nhiệm.",
+      "C": "Bộ trưởng Bộ Tài chính theo ủy quyền của Chính phủ.",
+      "D": "Thủ tướng Chính phủ."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 16, khoản 3 Điều 20 và khoản 3 Điều 22 Luật TCTD 32/2024/QH15, ngân hàng chính sách do Thủ tướng Chính phủ thành lập, hoạt động không vì mục tiêu lợi nhuận; Chủ tịch Hội đồng quản trị và Tổng giám đốc của ngân hàng chính sách đều do Thủ tướng Chính phủ bổ nhiệm, miễn nhiệm (nhiệm kỳ không quá 05 năm). A, B, C sai thẩm quyền theo Luật.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 5
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c06",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Điều 23 Luật Các tổ chức tín dụng số 32/2024/QH15, quy định nào sau đây ĐÚNG về cơ chế bảo đảm hoạt động của ngân hàng chính sách?",
+    "options": {
+      "A": "Phải thực hiện dự trữ bắt buộc ở mức ưu đãi bằng 50% ngân hàng thương mại nhưng được miễn tham gia bảo hiểm tiền gửi.",
+      "B": "Được Nhà nước bảo đảm khả năng thanh toán, không phải thực hiện dự trữ bắt buộc và không phải tham gia bảo hiểm tiền gửi.",
+      "C": "Phải tham gia bảo hiểm tiền gửi như ngân hàng thương mại để bảo vệ tiền gửi của hộ nghèo và đối tượng chính sách.",
+      "D": "Không phải thực hiện kiểm soát nội bộ, kiểm toán nội bộ nhưng phải nộp thuế thu nhập doanh nghiệp theo mức ưu đãi."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo Điều 23 Luật TCTD 32/2024/QH15, ngân hàng chính sách được Nhà nước bảo đảm khả năng thanh toán, được cấp bù chênh lệch lãi suất và phí quản lý, được miễn nộp thuế và các khoản nộp NSNN khác (khoản 1); đồng thời không phải thực hiện dự trữ bắt buộc và không phải tham gia bảo hiểm tiền gửi (khoản 2). A và C sai về dự trữ bắt buộc/BHTG; D sai vì Điều 24 bắt buộc ngân hàng chính sách phải thực hiện kiểm soát nội bộ, kiểm toán nội bộ.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 6
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c07",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo khoản 3 Điều 29 Luật Các tổ chức tín dụng số 32/2024/QH15, khi ngân hàng nước ngoài đề nghị thành lập chi nhánh ngân hàng nước ngoài thứ hai trở lên tại Việt Nam, chi nhánh đang hoạt động phải đáp ứng điều kiện kinh doanh như thế nào?",
+    "options": {
+      "A": "Trong 02 năm liền kề trước năm đề nghị phải có lãi và không bị xử phạt vi phạm hành chính về tiền tệ, ngân hàng.",
+      "B": "Trong 05 năm liền kề trước năm đề nghị phải có tổng tài sản tăng trưởng liên tục và tỷ lệ nợ xấu dưới 02%.",
+      "C": "Trong 03 năm liền kề trước năm đề nghị không vi phạm quy định của pháp luật, các tỷ lệ bảo đảm an toàn và có kết quả kinh doanh có lãi.",
+      "D": "Chỉ cần có văn bản bảo đảm chịu trách nhiệm của ngân hàng mẹ và vốn được cấp tối thiểu bằng 02 lần vốn pháp định."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Điểm d khoản 3 Điều 29 Luật TCTD 32/2024/QH15 quy định trường hợp đề nghị thành lập chi nhánh NHNNg thứ hai trở lên tại Việt Nam, ngân hàng nước ngoài phải bảo đảm chi nhánh NHNNg đang hoạt động tại Việt Nam trong 03 năm liền kề trước năm đề nghị không vi phạm quy định của pháp luật, các tỷ lệ bảo đảm an toàn và có kết quả kinh doanh có lãi. A (02 năm) và B (05 năm) sai mốc thời gian; D thiếu điều kiện hoạt động 03 năm liền kề của chi nhánh hiện hữu.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 7
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c08",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Điều 31 và Điều 34 Luật Các tổ chức tín dụng số 32/2024/QH15, thời hạn Ngân hàng Nhà nước cấp hoặc từ chối cấp Giấy phép cho tổ chức tín dụng và thời hạn tối đa tổ chức tín dụng phải khai trương hoạt động kể từ ngày được cấp Giấy phép lần lượt là bao lâu?",
+    "options": {
+      "A": "180 ngày kể từ ngày nhận đủ hồ sơ hợp lệ; khai trương trong thời hạn 12 tháng kể từ ngày được cấp Giấy phép (trừ sự kiện bất khả kháng).",
+      "B": "90 ngày kể từ ngày nhận đủ hồ sơ hợp lệ; khai trương trong thời hạn 06 tháng kể từ ngày được cấp Giấy phép.",
+      "C": "120 ngày kể từ ngày nhận đủ hồ sơ hợp lệ; khai trương trong thời hạn 12 tháng kể từ ngày được cấp Giấy phép.",
+      "D": "180 ngày kể từ ngày nhận đủ hồ sơ hợp lệ; khai trương trong thời hạn 24 tháng kể từ ngày được cấp Giấy phép."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 31 Luật TCTD 32/2024/QH15, thời hạn NHNN cấp hoặc từ chối cấp Giấy phép thành lập và hoạt động TCTD, chi nhánh NHNNg là 180 ngày kể từ ngày nhận đủ hồ sơ hợp lệ (riêng văn phòng đại diện nước ngoài là 60 ngày theo khoản 2 Điều 31). Theo khoản 3 Điều 34, TCTD, chi nhánh NHNNg, VPĐD nước ngoài phải khai trương hoạt động trong thời hạn 12 tháng kể từ ngày được cấp Giấy phép (trừ trường hợp bất khả kháng); quá thời hạn này Giấy phép hết hiệu lực. B, C, D sai mốc 180 ngày hoặc 12 tháng.",
+    "formula_or_steps": "Cấp phép TCTD/CN NHNNg: 180 ngày (VPĐD: 60 ngày) → Khai trương: ≤ 12 tháng (gửi vốn vào NHNN ≥ 30 ngày trước; thông báo NHNN ≥ 15 ngày trước).",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 8
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c09",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo khoản 1 và khoản 4 Điều 37 Luật Các tổ chức tín dụng số 32/2024/QH15, tổ chức tín dụng, chi nhánh ngân hàng nước ngoài phải được Ngân hàng Nhà nước chấp thuận bằng văn bản trước khi tạm ngừng giao dịch từ bao nhiêu ngày làm việc trở lên (trừ trường hợp bất khả kháng)?",
+    "options": {
+      "A": "Từ 03 ngày làm việc trở lên.",
+      "B": "Từ 07 ngày làm việc trở lên.",
+      "C": "Từ 10 ngày làm việc trở lên.",
+      "D": "Từ 05 ngày làm việc trở lên."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Điểm e khoản 1 Điều 37 Luật TCTD 32/2024/QH15 quy định TCTD, chi nhánh NHNNg phải được NHNN chấp thuận bằng văn bản trước khi tạm ngừng giao dịch từ 05 ngày làm việc trở lên, trừ trường hợp tạm ngừng giao dịch do sự kiện bất khả kháng. Các mốc 03, 07, 10 ngày làm việc là bẫy (lưu ý mốc 07 ngày làm việc tại điểm b khoản 4 Điều 37 là thời hạn công bố thay đổi tên, trụ sở, vốn điều lệ, nội dung hoạt động sau khi được NHNN chấp thuận).",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 9
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c10",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo khoản 2 Điều 41 Luật Các tổ chức tín dụng số 32/2024/QH15, điều kiện nào sau đây là ĐÚNG đối với thành viên độc lập Hội đồng quản trị của tổ chức tín dụng?",
+    "options": {
+      "A": "Không cùng với người có liên quan sở hữu trực tiếp, gián tiếp từ 01% vốn điều lệ hoặc vốn cổ phần có quyền biểu quyết trở lên của tổ chức tín dụng đó.",
+      "B": "Không phải là người quản lý, thành viên Ban kiểm soát của tổ chức tín dụng đó tại bất kỳ thời điểm nào trong 03 năm liền kề trước đó.",
+      "C": "Không phải là người đang làm việc hoặc đã làm việc cho tổ chức tín dụng đó hoặc công ty con trong 05 năm liền kề trước đó.",
+      "D": "Không cùng với người có liên quan sở hữu trực tiếp, gián tiếp từ 05% vốn điều lệ trở lên của tổ chức tín dụng đó."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm d khoản 2 Điều 41 Luật TCTD 32/2024/QH15, thành viên độc lập HĐQT không được đại diện sở hữu cổ phần của TCTD đó và không được cùng với người có liên quan sở hữu trực tiếp, gián tiếp từ 01% vốn điều lệ hoặc vốn cổ phần có quyền biểu quyết trở lên của TCTD đó (nên D sai vì ghi 05%). B và C bị tráo đổi mốc thời gian theo điểm a và điểm đ khoản 2 Điều 41: không làm việc cho TCTD/công ty con trong 03 năm liền kề trước đó (điểm a), và không phải là người quản lý/TV BKS của TCTD đó trong 05 năm liền kề trước đó (điểm đ).",
+    "formula_or_steps": "TV độc lập HĐQT: không làm việc cho TCTD/công ty con trong 3 năm; không làm người quản lý/BKS trong 5 năm; cùng NCLQ sở hữu < 1%.",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 10
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c11",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo khoản 3 Điều 42 và Điều 43 Luật Các tổ chức tín dụng số 32/2024/QH15, trường hợp nào sau đây bị CẤM đảm nhiệm hoặc không được đồng thời đảm nhiệm chức vụ tại tổ chức tín dụng?",
+    "options": {
+      "A": "Thành viên Hội đồng quản trị (không phải thành viên độc lập) đồng thời là Tổng giám đốc của chính tổ chức tín dụng đó.",
+      "B": "Phó Tổng giám đốc ngân hàng thương mại đồng thời là người quản lý công ty con của chính ngân hàng thương mại đó.",
+      "C": "Em dâu của Tổng giám đốc tổ chức tín dụng giữ chức danh Kế toán trưởng hoặc người phụ trách tài chính của chính tổ chức tín dụng đó.",
+      "D": "Thành viên độc lập Hội đồng quản trị của ngân hàng thương mại đồng thời là người quản lý của 01 doanh nghiệp khác không phải tổ chức tín dụng."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 3 Điều 42 Luật TCTD 32/2024/QH15, vợ, chồng, cha, mẹ, con, anh, chị, em của thành viên HĐQT, HĐTV, Tổng giám đốc (Giám đốc) TCTD và vợ, chồng của những người này (bao gồm em dâu của TGĐ) không được là Kế toán trưởng hoặc người phụ trách tài chính của TCTD đó. A được phép theo điểm a khoản 2 Điều 43; B được phép theo khoản 5 Điều 43; D được phép theo điểm b khoản 3 Điều 43 (thành viên độc lập HĐQT chỉ bị cấm là người quản lý trên 02 doanh nghiệp khác).",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 11
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c12",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo khoản 2 Điều 45 Luật Các tổ chức tín dụng số 32/2024/QH15, khi phát sinh trường hợp nhân sự đương nhiên mất tư cách thành viên Hội đồng quản trị, Hội đồng thành viên, Ban kiểm soát hoặc Tổng giám đốc, Hội đồng quản trị/Hội đồng thành viên phải gửi báo cáo kèm tài liệu chứng minh cho Ngân hàng Nhà nước trong thời hạn bao lâu?",
+    "options": {
+      "A": "03 ngày làm việc kể từ ngày nhân sự đương nhiên mất tư cách.",
+      "B": "05 ngày làm việc kể từ ngày nhân sự đương nhiên mất tư cách.",
+      "C": "07 ngày làm việc kể từ ngày nhân sự đương nhiên mất tư cách.",
+      "D": "10 ngày làm việc kể từ ngày nhân sự đương nhiên mất tư cách."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 45 Luật TCTD 32/2024/QH15, HĐQT, HĐTV của TCTD phải có văn bản báo cáo kèm tài liệu chứng minh gửi NHNN trong thời hạn 05 ngày làm việc kể từ ngày nhân sự đương nhiên mất tư cách (các điểm a, b, c, d, e, g, h khoản 1 Điều 45). Lưu ý phân biệt với thời hạn 07 ngày làm việc báo cáo thông tin cổ đông ≥ 1% tại Điều 49 và 10 ngày gửi phương án khắc phục dự kiến tại Điều 143.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 12
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c13",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Điều 49 Luật Các tổ chức tín dụng số 32/2024/QH15 về cung cấp, công bố công khai thông tin, cổ đông sở hữu từ bao nhiêu phần trăm vốn điều lệ trở lên của tổ chức tín dụng phải cung cấp thông tin về bản thân, người có liên quan và tỷ lệ sở hữu cổ phần cho tổ chức tín dụng để công bố công khai?",
+    "options": {
+      "A": "Từ 01% vốn điều lệ trở lên, và gửi thông tin trong thời hạn 07 ngày làm việc kể từ ngày phát sinh hoặc thay đổi.",
+      "B": "Từ 03% vốn điều lệ trở lên, và gửi thông tin trong thời hạn 05 ngày làm việc kể từ ngày phát sinh hoặc thay đổi.",
+      "C": "Từ 05% vốn điều lệ trở lên, và chỉ công bố trong báo cáo thường niên gửi Đại hội đồng cổ đông.",
+      "D": "Từ 01% vốn điều lệ trở lên, và chỉ phải cung cấp lại khi tỷ lệ sở hữu tăng hoặc giảm từ 05% trở lên."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2, khoản 3 và khoản 5 Điều 49 Luật TCTD 32/2024/QH15, cổ đông sở hữu từ 01% vốn điều lệ trở lên của TCTD phải cung cấp thông tin cho TCTD bằng văn bản trong thời hạn 07 ngày làm việc kể từ ngày phát sinh hoặc có thay đổi; TCTD phải công bố công khai trên trang thông tin điện tử và báo cáo NHNN trong thời hạn 07 ngày làm việc kể từ ngày nhận được thông tin. D sai vì theo khoản 3 Điều 49, cổ đông chỉ phải cung cấp lại thông tin tỷ lệ sở hữu khi có mức thay đổi từ 01% vốn điều lệ trở lên (không phải 05%).",
+    "formula_or_steps": "Ngưỡng công bố thông tin: ≥ 1% VĐL; Thay đổi phải báo: ± ≥ 1% VĐL; Thời hạn gửi/công bố/báo cáo NHNN: 07 ngày làm việc.",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 13
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c14",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Điều 50 và Điều 51 Luật Các tổ chức tín dụng số 32/2024/QH15, quy định nào sau đây ĐÚNG về Ban kiểm soát và các ủy ban giúp việc của Hội đồng quản trị, Hội đồng thành viên?",
+    "options": {
+      "A": "Ban kiểm soát của ngân hàng thương mại có tối thiểu 03 thành viên; khi thiếu số lượng tối thiểu phải bầu bổ sung trong 60 ngày.",
+      "B": "Hội đồng quản trị bắt buộc phải thành lập tối thiểu 03 ủy ban gồm Ủy ban Quản lý rủi ro, Ủy ban Nhân sự và Ủy ban Kiểm toán.",
+      "C": "Nhiệm kỳ của Ban kiểm soát là 03 năm và Trưởng ban kiểm soát có thể cư trú ở nước ngoài nếu ngân hàng mẹ ở nước ngoài.",
+      "D": "Ban kiểm soát của ngân hàng thương mại có tối thiểu 05 thành viên; khi thiếu số lượng tối thiểu phải bầu bổ sung trong 90 ngày."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 và khoản 6 Điều 51 Luật TCTD 32/2024/QH15, Ban kiểm soát của ngân hàng thương mại có tối thiểu 05 thành viên (tăng so với mức 03 trước đây ở A; các TCTD khác tối thiểu 03 thành viên), và khi thiếu số lượng tối thiểu phải bầu bổ sung trong thời hạn 90 ngày (trừ trường hợp kiểm soát đặc biệt). B sai vì khoản 5 Điều 50 bắt buộc có 02 ủy ban là Ủy ban Quản lý rủi ro và Ủy ban Nhân sự; C sai vì nhiệm kỳ BKS không quá 05 năm (Điều 51.4) và Trưởng BKS phải cư trú tại Việt Nam trong thời gian đương nhiệm (Điều 41.3.đ).",
+    "formula_or_steps": "BKS của NHTM ≥ 5 thành viên (TCTD khác ≥ 3); thiếu thành viên HĐQT/HĐTV/BKS bầu bổ sung trong 90 ngày.",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 14
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c15",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Điều 63 Luật Các tổ chức tín dụng số 32/2024/QH15 về tỷ lệ sở hữu cổ phần tối đa tại một tổ chức tín dụng là công ty cổ phần (trừ các trường hợp ngoại lệ luật định), các giới hạn đối với một cổ đông cá nhân, một cổ đông tổ chức và một cổ đông cùng người có liên quan lần lượt là bao nhiêu?",
+    "options": {
+      "A": "Cá nhân ≤ 05% VĐL; Tổ chức ≤ 15% VĐL; Cổ đông và người có liên quan ≤ 20% VĐL.",
+      "B": "Cá nhân ≤ 05% VĐL; Tổ chức ≤ 10% VĐL; Cổ đông và người có liên quan ≤ 15% VĐL.",
+      "C": "Cá nhân ≤ 03% VĐL; Tổ chức ≤ 10% VĐL; Cổ đông và người có liên quan ≤ 15% VĐL.",
+      "D": "Cá nhân ≤ 05% VĐL; Tổ chức ≤ 10% VĐL; Cổ đông và người có liên quan ≤ 20% VĐL."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo các khoản 1, 2 và 3 Điều 63 Luật TCTD 32/2024/QH15: một cổ đông cá nhân không được vượt quá 05% vốn điều lệ; một cổ đông tổ chức không được vượt quá 10% vốn điều lệ (giảm từ 15% của Luật 2010); cổ đông và người có liên quan không được vượt quá 15% vốn điều lệ (giảm từ 20% của Luật 2010). Ngoài ra, cổ đông lớn của một TCTD và người có liên quan không được sở hữu từ 05% vốn điều lệ trở lên của một TCTD khác. A là mức cũ của Luật 2010; C và D sai tỷ lệ.",
+    "formula_or_steps": "Trần sở hữu cổ phần (Điều 63): Cá nhân ≤ 5% | Tổ chức ≤ 10% | Cổ đông & NCLQ ≤ 15% | Cổ đông lớn & NCLQ tại TCTD khác < 5%.",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 15
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c16",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Điều 67 Luật Các tổ chức tín dụng số 32/2024/QH15, quyết định nào sau đây của Đại hội đồng cổ đông tổ chức tín dụng bắt buộc phải được số cổ đông đại diện trên 65% tổng số phiếu biểu quyết chấp thuận?",
+    "options": {
+      "A": "Thông qua báo cáo tài chính hằng năm và phương án phân phối lợi nhuận của tổ chức tín dụng.",
+      "B": "Thông qua định hướng phát triển và lựa chọn tổ chức kiểm toán độc lập cho tổ chức tín dụng.",
+      "C": "Thông qua phương án thay đổi mức vốn điều lệ; quyết định đầu tư, mua, bán tài sản cố định từ 20% vốn điều lệ trở lên; chia, tách, hợp nhất, sáp nhập, giải thể.",
+      "D": "Thông qua phương án khắc phục dự kiến trong trường hợp được can thiệp sớm theo Điều 143."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo các điểm c và d khoản 4 Điều 67 Luật TCTD 32/2024/QH15, các nội dung quy định tại điểm h (thay đổi mức VĐL, chào bán cổ phần), điểm q (đầu tư, mua, bán TSCĐ từ 20% VĐL trở lên) và điểm s (chia, tách, hợp nhất, sáp nhập, chuyển đổi hình thức pháp lý, giải thể hoặc yêu cầu mở thủ tục phá sản) khoản 3 Điều 67 phải được trên 65% tổng số phiếu biểu quyết chấp thuận (riêng điểm s phải biểu quyết tại cuộc họp). A, B, D chỉ cần trên 50% tổng số phiếu biểu quyết chấp thuận theo điểm b khoản 4 Điều 67.",
+    "formula_or_steps": "ĐHĐCĐ: Thông thường > 50%; Đặc biệt (> 65%): thay đổi VĐL/chào bán CP (điểm h), mua/bán TSCĐ ≥ 20% VĐL (điểm q), tổ chức lại/giải thể/phá sản (điểm s).",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 16
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c17",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Điều 69 và Điều 73 Luật Các tổ chức tín dụng số 32/2024/QH15, quy định nào sau đây ĐÚNG về số lượng và cơ cấu thành viên Hội đồng quản trị (TCTD cổ phần) và Hội đồng thành viên (TCTD là công ty TNHH một thành viên)?",
+    "options": {
+      "A": "Hội đồng quản trị có tối thiểu 05 và không quá 11 thành viên, trong đó phải có tối thiểu 02 thành viên độc lập và 2/3 tổng số thành viên là thành viên độc lập và thành viên không điều hành.",
+      "B": "Hội đồng quản trị có tối thiểu 03 và không quá 11 thành viên, trong đó tối thiểu 01 thành viên độc lập và 1/2 tổng số thành viên không phải người điều hành.",
+      "C": "Hội đồng thành viên của TCTD là công ty TNHH một thành viên có tối thiểu 03 thành viên và không quá 07 thành viên với nhiệm kỳ không quá 05 năm.",
+      "D": "Cá nhân và người có liên quan của cá nhân đó được tham gia tối đa 03 thành viên trong Hội đồng quản trị của một TCTD là công ty cổ phần."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Khoản 1 Điều 69 Luật TCTD 32/2024/QH15 quy định HĐQT của TCTD là công ty cổ phần có từ 05 đến 11 thành viên, phải có tối thiểu 02 thành viên độc lập và 2/3 tổng số thành viên là thành viên độc lập và thành viên không phải người điều hành (nên B sai). C sai vì theo điểm a khoản 1 Điều 73, HĐTV của TCTD là công ty TNHH MTV có từ 05 đến 09 thành viên. D sai vì theo khoản 3 Điều 69, cá nhân và người có liên quan hoặc đại diện phần vốn góp của một cổ đông tổ chức không được vượt quá 02 thành viên HĐQT (trừ đại diện vốn Nhà nước, bên nhận chuyển giao bắt buộc).",
+    "formula_or_steps": "HĐQT (CTCP): 5–11 TV (≥ 2 TV độc lập; ≥ 2/3 độc lập & không điều hành; ≤ 2 TV cùng nhóm NCLQ) | HĐTV (TNHH MTV): 5–9 TV.",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 17
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c18",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Điều 100 Luật Các tổ chức tín dụng số 32/2024/QH15, trong điều kiện hoạt động ngân hàng bình thường và khi có diễn biến bất thường, việc xác định lãi suất và phí cấp tín dụng được quy định như thế nào?",
+    "options": {
+      "A": "Mọi mức lãi suất huy động và cho vay đều do Thống đốc Ngân hàng Nhà nước ấn định thống nhất theo từng quý.",
+      "B": "Tổ chức tín dụng được tự do thỏa thuận lãi suất huy động ngầm với khách hàng VIP mà không cần niêm yết công khai tại quầy.",
+      "C": "Chính phủ trực tiếp ban hành trần lãi suất cho vay ngắn hạn đối với tất cả các ngành nghề kinh doanh.",
+      "D": "Tổ chức tín dụng và khách hàng thỏa thuận lãi suất, phí cấp tín dụng; khi hoạt động ngân hàng có diễn biến bất thường, Thống đốc NHNN quy định cơ chế xác định lãi suất, phí."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo Điều 100 Luật TCTD 32/2024/QH15: TCTD có quyền ấn định và phải niêm yết công khai lãi suất huy động vốn, phí dịch vụ (khoản 1; nên B sai); TCTD và khách hàng có quyền thỏa thuận về lãi suất, phí cấp tín dụng (khoản 2); trường hợp hoạt động ngân hàng có diễn biến bất thường, để bảo đảm an toàn hệ thống, Thống đốc NHNN quy định cơ chế xác định lãi suất, phí (khoản 3; nên A và C sai).",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 18
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c19",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Điều 102 Luật Các tổ chức tín dụng số 32/2024/QH15, điểm mới quan trọng đối với khoản cấp tín dụng có mức giá trị nhỏ (cho vay phục vụ nhu cầu đời sống, thẻ tín dụng của NHTM, cho vay tiêu dùng của công ty tài chính...) và nguyên tắc xét duyệt cấp tín dụng là gì?",
+    "options": {
+      "A": "Khách hàng vay khoản giá trị nhỏ không phải cung cấp thông tin về khả năng tài chính và tổ chức tín dụng được gộp khâu thẩm định với khâu phê duyệt.",
+      "B": "Tổ chức tín dụng không bắt buộc khách hàng cung cấp phương án sử dụng vốn khả thi nhưng phải có tối thiểu thông tin về mục đích sử dụng vốn hợp pháp và khả năng tài chính; đồng thời phải phân định trách nhiệm giữa khâu thẩm định và quyết định cấp tín dụng.",
+      "C": "Khoản vay tiêu dùng giá trị nhỏ được miễn toàn bộ nghĩa vụ kiểm tra mục đích sử dụng vốn và khách hàng không cần khai báo thông tin người có liên quan.",
+      "D": "Nguyên tắc phân định trách nhiệm giữa khâu thẩm định và quyết định cấp tín dụng chỉ áp dụng với khoản vay doanh nghiệp trên 01 tỷ đồng."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1, khoản 2 và khoản 4 Điều 102 Luật TCTD 32/2024/QH15, thông thường khách hàng phải cung cấp tài liệu chứng minh khả năng tài chính, phương án sử dụng vốn khả thi và mục đích hợp pháp (khoản 1). Riêng khoản cấp tín dụng có mức giá trị nhỏ quy định tại khoản 2, TCTD chỉ phải có tối thiểu thông tin về mục đích sử dụng vốn hợp pháp và khả năng tài chính của khách hàng (không bắt buộc phương án sử dụng vốn khả thi). Mọi hoạt động xét duyệt cấp tín dụng phải phân định trách nhiệm giữa khâu thẩm định và quyết định cấp tín dụng (khoản 4). A, C, D sai với khoản 2, 3, 4 Điều 102.",
+    "formula_or_steps": "Khoản vay nhỏ (Điều 102.2): cần tối thiểu (1) mục đích hợp pháp + (2) khả năng tài chính (bỏ yêu cầu phương án khả thi); luôn tách Thẩm định ≠ Quyết định (Điều 102.4).",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 19
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c20",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Điều 106 Luật Các tổ chức tín dụng số 32/2024/QH15, cơ quan nào quy định chi tiết về cơ chế thử nghiệm có kiểm soát (Sandbox) trong lĩnh vực ngân hàng?",
+    "options": {
+      "A": "Thống đốc Ngân hàng Nhà nước ban hành thông tư hướng dẫn chi tiết.",
+      "B": "Bộ Thông tin và Truyền thông phối hợp với Bộ Tài chính quy định chi tiết.",
+      "C": "Chính phủ quy định chi tiết về cơ chế thử nghiệm có kiểm soát trong lĩnh vực ngân hàng.",
+      "D": "Ủy ban Thường vụ Quốc hội ban hành nghị quyết quy định chi tiết."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Khoản 2 Điều 106 Luật TCTD 32/2024/QH15 quy định rõ: 'Chính phủ quy định chi tiết Điều này' về cơ chế thử nghiệm có kiểm soát trong lĩnh vực ngân hàng (môi trường thử nghiệm ứng dụng công nghệ và triển khai sản phẩm, dịch vụ, mô hình kinh doanh mới có giới hạn về phạm vi, không gian, thời gian thực hiện). Đây là câu bẫy kinh điển ở các kỳ thi ngân hàng vì thí sinh dễ chọn nhầm Thống đốc NHNN (A).",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 20
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c21",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo khoản 2 Điều 111 Luật Các tổ chức tín dụng số 32/2024/QH15, ngân hàng thương mại BẮT BUỘC phải thành lập hoặc mua lại công ty con, công ty liên kết khi thực hiện nhóm hoạt động kinh doanh nào sau đây?",
+    "options": {
+      "A": "Bảo lãnh phát hành/môi giới/quản lý quỹ/danh mục/mua bán cổ phiếu chứng khoán; cho thuê tài chính; và bảo hiểm.",
+      "B": "Kinh doanh vàng, dịch vụ kiều hối và cung ứng dịch vụ trung gian thanh toán.",
+      "C": "Quản lý nợ và khai thác tài sản, bao thanh toán trong nước và phát hành thẻ tín dụng.",
+      "D": "Đại lý bảo hiểm, đại lý quản lý tài sản bảo đảm và dịch vụ lưu ký chứng khoán."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Khoản 2 Điều 111 Luật TCTD 32/2024/QH15 quy định NHTM phải thành lập, mua lại công ty con, công ty liên kết khi thực hiện 03 nhóm hoạt động: (a) bảo lãnh phát hành, môi giới, quản lý/phân phối chứng chỉ quỹ, quản lý danh mục đầu tư chứng khoán và mua bán cổ phiếu; (b) cho thuê tài chính; (c) bảo hiểm. B và C là các lĩnh vực NHTM ĐƯỢC thành lập/mua lại công ty con/liên kết (khoản 3 Điều 111) hoặc thực hiện trực tiếp một số nghiệp vụ theo Điều 107, 114; D là hoạt động đại lý/kinh doanh khác NHTM được trực tiếp thực hiện theo Điều 113, 114.",
+    "formula_or_steps": "Phải lập/mua công ty con, liên kết (Điều 111.2): Chứng khoán (môi giới, bảo lãnh, tự doanh CP, QL quỹ) + Cho thuê tài chính + Bảo hiểm.",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 21
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c22",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Điều 115 và khoản 4 Điều 120 Luật Các tổ chức tín dụng số 32/2024/QH15, phát biểu nào sau đây ĐÚNG về hoạt động của công ty tài chính tổng hợp và hoạt động cho thuê tài chính?",
+    "options": {
+      "A": "Công ty tài chính tổng hợp được nhận tiền gửi không kỳ hạn và tiền gửi tiết kiệm của cá nhân nhưng không được mở tài khoản thanh toán.",
+      "B": "Công ty tài chính tổng hợp chỉ được nhận tiền gửi không kỳ hạn, có kỳ hạn và phát hành chứng chỉ tiền gửi để huy động vốn của tổ chức; hợp đồng cho thuê tài chính phải đáp ứng một trong các điều kiện luật định như thời hạn thuê ít nhất bằng 60% thời gian khấu hao tài sản.",
+      "C": "Công ty cho thuê tài chính được phép thực hiện nghiệp vụ phát hành thẻ tín dụng và bao thanh toán bên cạnh hoạt động cho thuê tài chính.",
+      "D": "Thời hạn cho thuê một tài sản trong hợp đồng cho thuê tài chính bắt buộc phải bằng 100% thời gian cần thiết để khấu hao tài sản đó."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1, 2 Điều 115 và khoản 41 Điều 4, công ty tài chính tổng hợp (là TCTD phi ngân hàng) không được nhận tiền gửi của cá nhân mà chỉ nhận tiền gửi, phát hành chứng chỉ tiền gửi huy động vốn của tổ chức (A sai). Theo điểm c khoản 4 Điều 120, một trong 04 điều kiện của cho thuê tài chính là thời hạn cho thuê một tài sản phải ít nhất bằng 60% thời gian cần thiết để khấu hao tài sản đó (D sai vì ghi 100%). C sai vì theo khoản 3 Điều 120, công ty cho thuê tài chính không thực hiện phát hành thẻ tín dụng và bao thanh toán.",
+    "formula_or_steps": "TCTD phi NH: KHÔNG nhận tiền gửi cá nhân & KHÔNG mở TK thanh toán cho KH. Cho thuê TC: ≥ 60% thời gian khấu hao (hoặc 1 trong 3 điều kiện khác tại Điều 120.4).",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 22
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c23",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Điều 126 Luật Các tổ chức tín dụng số 32/2024/QH15, hoạt động nào sau đây quỹ tín dụng nhân dân KHÔNG được phép thực hiện?",
+    "options": {
+      "A": "Nhận tiền gửi và cho vay bằng đồng Việt Nam.",
+      "B": "Cung ứng dịch vụ chuyển tiền, thu hộ, chi hộ cho thành viên, khách hàng của quỹ tín dụng nhân dân đó.",
+      "C": "Mở tài khoản thanh toán cho khách hàng hoặc cho vay, gửi tiền lẫn nhau giữa các quỹ tín dụng nhân dân.",
+      "D": "Thực hiện hoạt động đại lý bảo hiểm phù hợp phạm vi theo quy định của Thống đốc Ngân hàng Nhà nước."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 3 và điểm c khoản 4 Điều 126 Luật TCTD 32/2024/QH15, QTDND được cung ứng dịch vụ chuyển tiền, thu hộ, chi hộ cho thành viên/khách hàng 'trừ việc mở tài khoản thanh toán cho khách hàng' (khoản 3), và 'Các quỹ tín dụng nhân dân không được cho vay, gửi tiền lẫn nhau' (điểm c khoản 4). Các đáp án A (khoản 1, 2), B (khoản 3), D (điểm g khoản 4) đều là hoạt động QTDND được phép thực hiện.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 23
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c24",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Điều 131 Luật Các tổ chức tín dụng số 32/2024/QH15, chi nhánh ngân hàng nước ngoài tại Việt Nam KHÔNG được thực hiện hoạt động nào sau đây?",
+    "options": {
+      "A": "Nhận tiền gửi, cấp tín dụng, mở tài khoản thanh toán và cung ứng dịch vụ thanh toán trong nước cho khách hàng.",
+      "B": "Cung ứng một số dịch vụ ngoại hối trên thị trường quốc tế cho khách hàng tại Việt Nam theo quy định pháp luật ngoại hối.",
+      "C": "Thực hiện dịch vụ thanh toán quốc tế sau khi được Ngân hàng Nhà nước chấp thuận bằng văn bản.",
+      "D": "Góp vốn, mua cổ phần của doanh nghiệp hoặc thành lập công ty con, công ty liên kết theo quy định tại Điều 111."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 131 Luật TCTD 32/2024/QH15, chi nhánh NHNNg được thực hiện các hoạt động tại Mục 1 và Mục 2 Chương V (như A, C) và cung ứng một số dịch vụ ngoại hối trên thị trường quốc tế (khoản 2, nên B được phép), TRỪ hai nhóm hoạt động: (a) hoạt động góp vốn, mua cổ phần quy định tại Điều 111; và (b) hoạt động mà ngân hàng mẹ không được phép thực hiện tại nước đặt trụ sở chính.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 24
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c25",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Điều 132 Luật Các tổ chức tín dụng số 32/2024/QH15, một tổ chức tín dụng nước ngoài hoặc tổ chức nước ngoài khác có hoạt động ngân hàng được phép thành lập tối đa bao nhiêu văn phòng đại diện tại mỗi tỉnh, thành phố trực thuộc trung ương trên lãnh thổ Việt Nam?",
+    "options": {
+      "A": "Chỉ được thành lập duy nhất 01 văn phòng đại diện trên toàn lãnh thổ Việt Nam.",
+      "B": "Tối đa 02 văn phòng đại diện tại Hà Nội hoặc Thành phố Hồ Chí Minh và 01 tại các tỉnh khác.",
+      "C": "Không giới hạn số lượng văn phòng đại diện nếu đáp ứng đủ điều kiện vốn của ngân hàng mẹ.",
+      "D": "Tối đa 01 văn phòng đại diện tại mỗi tỉnh, thành phố trực thuộc trung ương."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Điều 132 Luật TCTD 32/2024/QH15 quy định rõ: 'Tại mỗi tỉnh, thành phố trực thuộc trung ương, tổ chức tín dụng nước ngoài, tổ chức nước ngoài khác có hoạt động ngân hàng chỉ được phép thành lập một văn phòng đại diện.' A, B, C sai với nguyên tắc giới hạn theo từng đơn vị hành chính cấp tỉnh/thành phố trực thuộc trung ương.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 25
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c26",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Điều 133 Luật Các tổ chức tín dụng số 32/2024/QH15, hoạt động nào sau đây nằm trong phạm vi được phép của văn phòng đại diện nước ngoài tại Việt Nam?",
+    "options": {
+      "A": "Nhận tiền gửi của công dân nước ngoài cư trú tại Việt Nam và chuyển tiền ra nước ngoài.",
+      "B": "Cấp bảo lãnh ngân hàng và cho vay hợp vốn cho các dự án đầu tư tại Việt Nam.",
+      "C": "Làm chức năng văn phòng liên lạc, nghiên cứu thị trường, xúc tiến dự án đầu tư, thúc đẩy và theo dõi việc thực hiện hợp đồng do tổ chức nước ngoài đó tài trợ tại Việt Nam.",
+      "D": "Mở tài khoản thanh toán cho doanh nghiệp có vốn đầu tư nước ngoài để phục vụ xúc tiến thương mại."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo các khoản 1, 2, 3, 4 Điều 133 Luật TCTD 32/2024/QH15, văn phòng đại diện nước ngoài không có chức năng hoạt động kinh doanh ngân hàng sinh lợi (như nhận tiền gửi, cấp bảo lãnh, cho vay hay mở tài khoản thanh toán tại A, B, D), mà chỉ làm chức năng văn phòng liên lạc, nghiên cứu thị trường, xúc tiến dự án đầu tư, thúc đẩy và theo dõi việc thực hiện hợp đồng, thỏa thuận của tổ chức nước ngoài đó tại Việt Nam.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 26
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c27",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Điều 134 Luật Các tổ chức tín dụng số 32/2024/QH15 về những trường hợp CẤM (không được) cấp tín dụng, trường hợp nào sau đây thuộc ngoại lệ được phép hoặc KHÔNG thuộc nhóm bị cấm hoàn toàn theo Điều 134?",
+    "options": {
+      "A": "Cấp tín dụng dưới hình thức phát hành thẻ tín dụng cho cá nhân là thành viên Hội đồng quản trị hoặc vợ, chồng của Tổng giám đốc tổ chức tín dụng đó.",
+      "B": "Cho vay có tài sản bảo đảm là bất động sản đối với em ruột của thành viên Ban kiểm soát tại chính ngân hàng thương mại đó.",
+      "C": "Cấp tín dụng cho công ty chứng khoán là công ty con của chính ngân hàng thương mại đó khi có tài sản bảo đảm bằng trái phiếu Chính phủ.",
+      "D": "Mua, nắm giữ, đầu tư vào trái phiếu doanh nghiệp do doanh nghiệp phát hành khi khách hàng dùng cổ phiếu của chính ngân hàng đó làm tài sản bảo đảm."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 134 Luật TCTD 32/2024/QH15, quy định cấm cấp tín dụng tại khoản 1 Điều 134 (đối với thành viên HĐQT/HĐTV/BKS/TGĐ/PTGĐ và vợ, chồng, cha, mẹ, con, anh, chị, em của họ) KHÔNG áp dụng đối với quỹ tín dụng nhân dân và trường hợp cấp tín dụng dưới hình thức phát hành thẻ tín dụng cho cá nhân (theo hạn mức do Thống đốc NHNN quy định). B bị cấm tại điểm b khoản 1 Điều 134; C bị cấm tại khoản 4 Điều 134; D bị cấm tại khoản 5 và khoản 7 Điều 134.",
+    "formula_or_steps": "Cấm cấp tín dụng (Điều 134): TV HĐQT/HĐTV/BKS/TGĐ/PTGĐ + người thân (vợ/chồng/cha/mẹ/con/anh/chị/em); Cty CK là cty con/liên kết; nhận bảo đảm bằng CP của chính TCTD/cty con/liên kết; vay để góp vốn/mua CP TCTD. Ngoại lệ K1: QTDND & thẻ tín dụng cá nhân.",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 27
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c28",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Điều 135 Luật Các tổ chức tín dụng số 32/2024/QH15 về HẠN CHẾ cấp tín dụng (không được cấp tín dụng không có bảo đảm, không được cấp với điều kiện ưu đãi), tổng mức dư nợ cấp tín dụng đối với nhóm đối tượng gồm kiểm toán viên đang kiểm toán, Kế toán trưởng, cổ đông lớn, cổ đông sáng lập, người thẩm định xét duyệt cấp tín dụng và doanh nghiệp có đối tượng tại khoản 1 Điều 134 sở hữu trên 10% vốn điều lệ không được vượt quá tỷ lệ nào?",
+    "options": {
+      "A": "Không vượt quá 05% vốn điều lệ của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài.",
+      "B": "Không vượt quá 10% vốn tự có cho mỗi đối tượng và 15% vốn tự có cho tất cả các đối tượng này.",
+      "C": "Không vượt quá 14% vốn tự có của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài.",
+      "D": "Không vượt quá 05% vốn tự có của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 2 Điều 135 Luật TCTD 32/2024/QH15, tổng mức dư nợ cấp tín dụng đối với các đối tượng tại các điểm a, b, c, d và đ khoản 1 Điều 135 không được vượt quá 05% vốn tự có của TCTD, chi nhánh NHNNg. A sai vì lấy mẫu số là 'vốn điều lệ' thay vì 'vốn tự có' (bẫy rất phổ biến); B (10% một đối tượng và 15% tất cả) là giới hạn áp dụng riêng cho điểm e khoản 1 Điều 135 (công ty con, công ty liên kết của TCTD theo khoản 4 Điều 135); C (14%) là giới hạn cấp tín dụng cho 01 khách hàng thông thường giai đoạn đầu tại Điều 136.",
+    "formula_or_steps": "Điều 135: Đối tượng (a–đ) ≤ 5% vốn tự có | Công ty con/liên kết (điểm e): ≤ 10% (1 đối tượng) & ≤ 15% (tất cả) vốn tự có.",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 28
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c29",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo khoản 1 Điều 136 Luật Các tổ chức tín dụng số 32/2024/QH15, lộ trình giảm dần giới hạn tổng mức dư nợ cấp tín dụng của ngân hàng thương mại, chi nhánh ngân hàng nước ngoài đối với MỘT khách hàng và đối với MỘT khách hàng và người có liên quan từ ngày 01/07/2024 đến từ ngày 01/01/2029 được quy định như thế nào?",
+    "options": {
+      "A": "Một khách hàng giảm từ 15% xuống 10% vốn tự có; một khách hàng và người có liên quan giảm từ 25% xuống 15% vốn tự có.",
+      "B": "Một khách hàng giảm từ 14% (đến trước 01/01/2026) mỗi năm giảm 1% còn 10% (từ 01/01/2029); một khách hàng và người có liên quan giảm từ 23% mỗi năm giảm 2% còn 15% (từ 01/01/2029).",
+      "C": "Một khách hàng giảm từ 14% xuống 11% vốn tự có; một khách hàng và người có liên quan giảm từ 23% xuống 17% vốn tự có.",
+      "D": "Một khách hàng giảm từ 14% xuống 10% vốn điều lệ; một khách hàng và người có liên quan giảm từ 23% xuống 15% vốn điều lệ."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 136 Luật TCTD 32/2024/QH15, lộ trình đối với NHTM, NHHTX, chi nhánh NHNNg, QTDND, TCVM là: (1 KH | 1 KH & NCLQ) so với VỐN TỰ CÓ: 14% | 23% (từ hiệu lực đến trước 01/01/2026) → 13% | 21% (2026) → 12% | 19% (2027) → 11% | 17% (2028) → 10% | 15% (từ 01/01/2029). A (15%/25%) là mức cũ của Luật 2010 (nay chỉ giữ cho TCTD phi ngân hàng tại khoản 2); C là mốc năm 2028 chưa đến đích; D sai mẫu số ('vốn điều lệ' thay vì 'vốn tự có').",
+    "formula_or_steps": "Lộ trình Điều 136.1 (% Vốn tự có): 14/23 (đến hết 2025) → 13/21 (2026) → 12/19 (2027) → 11/17 (2028) → 10/15 (từ 01/01/2029).",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 29
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c30",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo các khoản 2, 3, 4, 7 và 8 Điều 136 Luật Các tổ chức tín dụng số 32/2024/QH15, quy định nào sau đây ĐÚNG về giới hạn cấp tín dụng và trường hợp đặc biệt vượt giới hạn?",
+    "options": {
+      "A": "Tổng mức dư nợ cấp tín dụng của tổ chức tín dụng phi ngân hàng tối đa 15% vốn tự có đối với 01 khách hàng và 25% vốn tự có đối với 01 khách hàng và người có liên quan.",
+      "B": "Thống đốc Ngân hàng Nhà nước quyết định mức cấp tín dụng tối đa vượt giới hạn trong trường hợp đặc biệt, nhưng tổng các khoản cấp tín dụng vượt giới hạn không quá 04 lần vốn tự có.",
+      "C": "Giới hạn cấp tín dụng bao gồm cả khoản cho vay từ nguồn vốn ủy thác mà tổ chức tín dụng không chịu rủi ro và khoản vay của tổ chức tín dụng khác.",
+      "D": "Giới hạn cấp tín dụng chỉ tính dư nợ cho vay và bảo lãnh, không tính tổng mức mua, nắm giữ, đầu tư trái phiếu doanh nghiệp do khách hàng phát hành."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 136 Luật TCTD 32/2024/QH15, TCTD phi ngân hàng giữ nguyên trần 15% vốn tự có đối với 01 khách hàng và 25% vốn tự có đối với 01 khách hàng và người có liên quan (không áp dụng lộ trình giảm xuống 10%/15%). B sai thẩm quyền vì theo khoản 7 Điều 136, Thủ tướng Chính phủ (không phải Thống đốc NHNN) quyết định mức cấp tín dụng tối đa vượt giới hạn (và tổng các khoản vượt không quá 04 lần vốn tự có theo khoản 8); C sai vì khoản 3 loại trừ vốn ủy thác không chịu rủi ro và khách hàng vay là TCTD/CN NHNNg khác; D sai vì khoản 4 tính cả trái phiếu do khách hàng/NCLQ phát hành.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 30
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c31",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Điều 137 (cùng quy định liên quan tại khoản 3 Điều 63 và khoản 8 Điều 111) Luật Các tổ chức tín dụng số 32/2024/QH15 về giới hạn góp vốn, mua cổ phần của ngân hàng thương mại, tỷ lệ nào sau đây là CHÍNH XÁC?",
+    "options": {
+      "A": "Mức góp vốn vào 01 doanh nghiệp tối đa 10% vốn điều lệ của doanh nghiệp nhận vốn góp; tổng mức góp vốn của NHTM tối đa 40% vốn tự có của NHTM.",
+      "B": "Mức góp vốn của NHTM vào 01 doanh nghiệp tối đa 15% vốn điều lệ doanh nghiệp đó; tổng mức góp vốn tối đa 50% vốn điều lệ và các quỹ dự trữ của NHTM.",
+      "C": "Mức góp vốn của NHTM và công ty con, công ty liên kết vào 01 doanh nghiệp (khoản 4 Điều 111) tối đa 11% vốn điều lệ doanh nghiệp đó; tổng mức góp vốn, mua cổ phần của 01 NHTM tối đa 40% vốn điều lệ và các quỹ dự trữ của NHTM; đồng thời NHTM và công ty con không được nắm giữ quá 05% vốn cổ phần có quyền biểu quyết của một TCTD khác (trừ trường hợp luật định).",
+      "D": "Ngân hàng thương mại và công ty con được phép mua cổ phần của doanh nghiệp là cổ đông lớn của chính ngân hàng thương mại đó nếu tỷ lệ nắm giữ dưới 05%."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 2 Điều 137 Luật TCTD 32/2024/QH15, mức góp vốn của 01 NHTM và công ty con, liên kết vào 01 doanh nghiệp (theo khoản 4 Điều 111) không quá 11% vốn điều lệ doanh nghiệp nhận góp; tổng mức góp vốn, mua cổ phần của 01 NHTM vào các doanh nghiệp, TCTD (kể cả công ty con, liên kết) không quá 40% vốn điều lệ và các quỹ dự trữ của NHTM (A và B sai tỷ lệ/mẫu số); đồng thời NHTM và công ty con không được nắm giữ quá 5% vốn cổ phần có quyền biểu quyết của một TCTD khác (trừ trường hợp khoản 2, 3 Điều 137 và theo khoản 8 Điều 111, cũng như cổ đông lớn và người có liên quan tại khoản 3 Điều 63 không được sở hữu từ 5% vốn điều lệ trở lên của TCTD khác). D sai vì khoản 5 Điều 137 cấm góp vốn ngược vào cổ đông/thành viên góp vốn hoặc người có liên quan của cổ đông lớn.",
+    "formula_or_steps": "Góp vốn NHTM (Điều 137): 1 DN ≤ 11% VĐL DN nhận góp | Tổng mức ≤ 40% (VĐL + Quỹ dự trữ) của NHTM | Tại TCTD khác ≤ 5% | Cấm góp vốn chéo vào cổ đông.",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 31
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c32",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Điều 138 Luật Các tổ chức tín dụng số 32/2024/QH15, tỷ lệ an toàn vốn tối thiểu (CAR) mà tổ chức tín dụng, chi nhánh ngân hàng nước ngoài phải duy trì là bao nhiêu và khoản đầu tư nào bị loại trừ khỏi vốn tự có khi tính tỷ lệ bảo đảm an toàn?",
+    "options": {
+      "A": "Tỷ lệ an toàn vốn tối thiểu 08% (hoặc tỷ lệ cao hơn theo quy định của Thống đốc NHNN); tổng vốn đầu tư góp vốn, mua cổ phần vào TCTD khác, công ty con và doanh nghiệp ngân hàng, bảo hiểm, chứng khoán không được tính vào vốn tự có.",
+      "B": "Tỷ lệ an toàn vốn tối thiểu 09% cố định trong mọi thời kỳ; các khoản đầu tư vào công ty con vẫn được cộng vào vốn tự có hợp nhất.",
+      "C": "Tỷ lệ an toàn vốn tối thiểu 08% đối với NHTM và 04% đối với tổ chức tín dụng phi ngân hàng.",
+      "D": "Tỷ lệ an toàn vốn tối thiểu 10%; chỉ loại trừ khoản góp vốn vào công ty chứng khoán khỏi vốn tự có."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Điểm b khoản 1 Điều 138 Luật TCTD 32/2024/QH15 quy định tỷ lệ an toàn vốn tối thiểu là 08% hoặc tỷ lệ cao hơn theo quy định của Thống đốc NHNN trong từng thời kỳ; đồng thời khoản 4 Điều 138 quy định tổng số vốn của một TCTD đầu tư vào TCTD khác, công ty con và khoản đầu tư góp vốn, mua cổ phần của doanh nghiệp hoạt động trong lĩnh vực ngân hàng, bảo hiểm, chứng khoán không được tính vào vốn tự có khi tính tỷ lệ bảo đảm an toàn. Lưu ý mức 04% tại C là ngưỡng CAR trong 06 tháng liên tục để đặt vào kiểm soát đặc biệt (Điều 162), không phải tỷ lệ an toàn vốn tối thiểu.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 32
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c33",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Điều 139 và Điều 143 Luật Các tổ chức tín dụng số 32/2024/QH15, trong thời hạn tối đa bao lâu kể từ ngày quyết định xử lý tài sản bảo đảm là bất động sản do xử lý nợ, tổ chức tín dụng phải bán, chuyển nhượng hoặc mua lại bất động sản đó; và ngân hàng thương mại phải hoàn thành việc xây dựng, thông qua phương án khắc phục dự kiến trước mốc thời gian nào?",
+    "options": {
+      "A": "Tối đa 03 năm để xử lý bất động sản nhận gán nợ; xây dựng phương án khắc phục dự kiến trước ngày 01/01/2025.",
+      "B": "Tối đa 05 năm để xử lý bất động sản nhận gán nợ; xây dựng phương án khắc phục dự kiến trước ngày 01/07/2024 và cập nhật mỗi 01 năm.",
+      "C": "Tối đa 07 năm để xử lý bất động sản nhận gán nợ; xây dựng phương án khắc phục dự kiến trước ngày 01/01/2026.",
+      "D": "Tối đa 05 năm để xử lý bất động sản nhận gán nợ; xây dựng phương án khắc phục dự kiến trước ngày 01/07/2025 (hoặc trong 01 năm kể từ ngày cấp phép)."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 3 Điều 139 Luật TCTD 32/2024/QH15, khi nắm giữ bất động sản do việc xử lý nợ, trong thời hạn 05 năm kể từ ngày quyết định xử lý TSBĐ là bất động sản, TCTD phải bán, chuyển nhượng hoặc mua lại (tăng từ 03 năm trước đây nên A sai). Theo khoản 5 và khoản 7 Điều 143, NHTM và chi nhánh NHNNg phải xây dựng, thông qua phương án khắc phục dự kiến trước ngày 01/07/2025 (hoặc trong thời hạn 01 năm kể từ ngày cấp Giấy phép) và định kỳ ít nhất 02 năm cập nhật một lần, gửi NHNN trong 10 ngày kể từ ngày thông qua (B, C sai thời hạn).",
+    "formula_or_steps": "Nắm giữ BĐS xử lý nợ: ≤ 05 năm (Điều 139.3) | Phương án khắc phục dự kiến: xong trước 01/07/2025, cập nhật ≥ 2 năm/lần, gửi NHNN ≤ 10 ngày (Điều 143).",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 33
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c34",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo khoản 3 Điều 144 và khoản 2 Điều 148 Luật Các tổ chức tín dụng số 32/2024/QH15, quy định nào sau đây ĐÚNG về tỷ lệ mua, đầu tư tài sản cố định và việc trích lập Quỹ dự trữ bổ sung vốn điều lệ hằng năm của ngân hàng thương mại?",
+    "options": {
+      "A": "Giá trị còn lại của tài sản cố định tối đa 50% vốn điều lệ và quỹ dự trữ bổ sung vốn điều lệ; trích lập Quỹ dự trữ bổ sung vốn điều lệ hằng năm 05% lợi nhuận sau thuế, mức tối đa bằng vốn điều lệ.",
+      "B": "Giá trị còn lại của tài sản cố định tối đa 50% vốn điều lệ và quỹ dự trữ bổ sung vốn điều lệ; trích lập Quỹ dự trữ bổ sung vốn điều lệ hằng năm 10% lợi nhuận sau thuế, mức tối đa không vượt quá vốn điều lệ.",
+      "C": "Giá trị còn lại của tài sản cố định tối đa 100% vốn điều lệ đối với NHTM; trích lập Quỹ dự trữ bổ sung vốn điều lệ 10% lợi nhuận trước thuế.",
+      "D": "Giá trị còn lại của tài sản cố định tối đa 50% vốn tự có; trích lập Quỹ dự trữ bổ sung vốn điều lệ hằng năm 15% lợi nhuận sau thuế."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm a khoản 3 Điều 144 Luật TCTD 32/2024/QH15, tỷ lệ giá trị còn lại của tài sản cố định của NHTM không vượt quá 50% vốn điều lệ và quỹ dự trữ bổ sung vốn điều lệ ghi trên sổ sách kế toán (riêng QTDND tối đa 100% theo điểm b). Theo điểm a khoản 2 Điều 148, Quỹ dự trữ bổ sung vốn điều lệ phải trích lập hằng năm theo tỷ lệ 10% lợi nhuận sau thuế (tăng gấp đôi so với mức 5% của Luật 2010 tại A), và mức tối đa của quỹ này không được vượt quá mức vốn điều lệ (hoặc vốn được cấp). C và D sai mức tỷ lệ và căn cứ tính.",
+    "formula_or_steps": "TSCĐ (NHTM): ≤ 50% (VĐL + Quỹ dự trữ BSVĐL) | Quỹ dự trữ BSVĐL: trích 10% LNST/năm, tối đa ≤ 100% VĐL.",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 34
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c35",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Điều 149 và Điều 154 Luật Các tổ chức tín dụng số 32/2024/QH15, trong thời hạn bao nhiêu ngày kể từ ngày kết thúc năm tài chính (31/12), tổ chức tín dụng, chi nhánh ngân hàng nước ngoài phải công khai các báo cáo tài chính (trừ trường hợp đang được kiểm soát đặc biệt)?",
+    "options": {
+      "A": "Trong thời hạn 90 ngày kể từ ngày kết thúc năm tài chính.",
+      "B": "Trong thời hạn 150 ngày kể từ ngày kết thúc năm tài chính.",
+      "C": "Trong thời hạn 120 ngày kể từ ngày kết thúc năm tài chính.",
+      "D": "Trong thời hạn 60 ngày kể từ ngày kết thúc năm tài chính."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Điều 149 quy định năm tài chính kết thúc vào ngày 31/12 cùng năm dương lịch, và Điều 154 Luật TCTD 32/2024/QH15 quy định: 'Trong thời hạn 120 ngày kể từ ngày kết thúc năm tài chính, tổ chức tín dụng, chi nhánh ngân hàng nước ngoài phải công khai các báo cáo tài chính theo quy định của pháp luật, trừ trường hợp tổ chức tín dụng đang được kiểm soát đặc biệt.' A (90 ngày) là bẫy phổ biến nhầm với thời hạn nộp BCTC của doanh nghiệp thông thường hoặc thời hạn bầu bổ sung HĐQT/BKS.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 35
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c36",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo khoản 1 Điều 156 Luật Các tổ chức tín dụng số 32/2024/QH15, trường hợp nào sau đây thuộc căn cứ để Ngân hàng Nhà nước xem xét, quyết định thực hiện CAN THIỆP SỚM đối với tổ chức tín dụng, chi nhánh ngân hàng nước ngoài?",
+    "options": {
+      "A": "Số lỗ lũy kế lớn hơn 15% giá trị của vốn điều lệ, vốn được cấp và các quỹ dự trữ và vi phạm tỷ lệ an toàn vốn tối thiểu; hoặc vi phạm tỷ lệ khả năng chi trả trong 30 ngày liên tục; hoặc vi phạm tỷ lệ an toàn vốn tối thiểu trong 06 tháng liên tục.",
+      "B": "Số lỗ lũy kế lớn hơn 50% giá trị của vốn điều lệ và các quỹ dự trữ; hoặc tỷ lệ an toàn vốn dưới 04% trong thời gian 06 tháng liên tục.",
+      "C": "Vi phạm tỷ lệ khả năng chi trả trong thời gian 15 ngày liên tục hoặc bị rút tiền hàng loạt dù chưa có báo cáo gửi Ngân hàng Nhà nước.",
+      "D": "Số lỗ lũy kế lớn hơn 10% vốn điều lệ và không đạt mức tăng trưởng tín dụng kế hoạch năm."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Khoản 1 Điều 156 Luật TCTD 32/2024/QH15 liệt kê 05 trường hợp can thiệp sớm: (a) lỗ lũy kế > 15% vốn điều lệ/vốn được cấp + quỹ dự trữ VÀ vi phạm CAR; (b) xếp hạng dưới mức trung bình; (c) vi phạm tỷ lệ khả năng chi trả trong 30 ngày liên tục; (d) vi phạm CAR tối thiểu trong 06 tháng liên tục; (đ) bị rút tiền hàng loạt và có báo cáo gửi NHNN. B sai vì CAR < 4% trong 06 tháng liên tục là căn cứ KIỂM SOÁT ĐẶC BIỆT (Điều 162.1.đ), còn lỗ > 50% là điều kiện hưởng biện pháp hỗ trợ thêm khi can thiệp sớm (Điều 159.2). C sai mốc 15 ngày và thiếu điều kiện có báo cáo; D sai căn cứ.",
+    "formula_or_steps": "Can thiệp sớm (Điều 156): Lỗ > 15% (VĐL+quỹ) + vi phạm CAR | Xếp hạng < TB | Vi phạm thanh khoản 30 ngày | Vi phạm CAR 6 tháng | Rút tiền hàng loạt + có báo cáo.",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 36
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c37",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Điều 157 và Điều 158 Luật Các tổ chức tín dụng số 32/2024/QH15, khi được Ngân hàng Nhà nước có văn bản thực hiện can thiệp sớm, tổ chức tín dụng phải cập nhật hoặc xây dựng, thông qua phương án khắc phục và gửi Ngân hàng Nhà nước trong thời hạn bao lâu kể từ ngày phương án được thông qua?",
+    "options": {
+      "A": "Trong thời hạn 05 ngày làm việc kể từ ngày được thông qua.",
+      "B": "Trong thời hạn 10 ngày kể từ ngày được thông qua; đồng thời trong thời gian can thiệp sớm có thể bị áp dụng biện pháp không chia cổ tức, hạn chế tăng trưởng tín dụng.",
+      "C": "Trong thời hạn 30 ngày kể từ ngày được thông qua, và vẫn được chia cổ tức bằng tiền mặt nếu có lãi trong kỳ.",
+      "D": "Trong thời hạn 15 ngày kể từ ngày được thông qua, không cần lấy ý kiến của ngân hàng hợp tác xã nếu là quỹ tín dụng nhân dân."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 2 Điều 158 Luật TCTD 32/2024/QH15, TCTD/CN NHNNg phải trình HĐQT/HĐTV/ngân hàng mẹ thông qua phương án khắc phục và gửi NHNN trong thời hạn 10 ngày kể từ ngày được thông qua (riêng QTDND phải gửi và có ý kiến của ngân hàng hợp tác xã trước khi thông qua, nên D sai). Điểm a, b khoản 2 Điều 157 cho phép NHNN áp dụng biện pháp hạn chế không chia cổ tức, lợi tức, hạn chế tăng trưởng tín dụng (nên C sai). A sai mốc thời gian.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 37
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c38",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo khoản 2 Điều 159 và Điều 161 Luật Các tổ chức tín dụng số 32/2024/QH15, tổ chức tín dụng được can thiệp sớm có lỗ lũy kế lớn hơn 50% giá trị của vốn điều lệ và các quỹ dự trữ được áp dụng thêm biện pháp hỗ trợ phân bổ lãi phải thu phải thoái tối đa bao nhiêu năm (trong trường hợp thông thường và trường hợp cần thiết do Chính phủ quy định)?",
+    "options": {
+      "A": "Tối đa 03 năm, trường hợp cần thiết Chính phủ quy định không quá 05 năm.",
+      "B": "Tối đa 10 năm ngay từ đầu theo quyết định của Thống đốc Ngân hàng Nhà nước.",
+      "C": "Không được phân bổ lãi phải thu phải thoái trong giai đoạn can thiệp sớm mà chỉ áp dụng khi kiểm soát đặc biệt.",
+      "D": "Tối đa 05 năm kể từ ngày được NHNN chấp thuận; trường hợp cần thiết Chính phủ quy định lớn hơn 05 năm nhưng không quá 10 năm."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm b khoản 2 Điều 159 Luật TCTD 32/2024/QH15, TCTD được can thiệp sớm có lỗ lũy kế > 50% giá trị vốn điều lệ và các quỹ dự trữ được phân bổ lãi phải thu phải thoái tối đa 05 năm kể từ ngày được NHNN chấp thuận (chỉ cho khoản phải thu phát sinh đến thời điểm văn bản can thiệp sớm); trường hợp cần thiết Chính phủ quy định thời gian lớn hơn 05 năm nhưng không quá 10 năm. (Lưu ý ở giai đoạn kiểm soát đặc biệt theo điểm g khoản 1 Điều 171 thì thời gian tối đa là 10 năm). A, B, C sai chi tiết luật.",
+    "formula_or_steps": "Phân bổ lãi phải thu phải thoái: Can thiệp sớm (lỗ > 50%): ≤ 5 năm (Chính phủ ≤ 10 năm) | Kiểm soát đặc biệt (phục hồi): ≤ 10 năm.",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 38
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c39",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Điều 162 Luật Các tổ chức tín dụng số 32/2024/QH15, trường hợp nào sau đây dẫn đến việc Ngân hàng Nhà nước xem xét, quyết định đặt tổ chức tín dụng vào KIỂM SOÁT ĐẶC BIỆT, và quyền đối với cổ phần, phần vốn góp của cổ đông bị hạn chế như thế nào kể từ ngày bị đặt vào kiểm soát đặc biệt?",
+    "options": {
+      "A": "Tỷ lệ an toàn vốn thấp hơn 04% trong 06 tháng liên tục (hoặc rút tiền hàng loạt có nguy cơ gây mất an toàn hệ thống); cổ đông không được chuyển nhượng và không được dùng cổ phần làm tài sản bảo đảm (trừ yêu cầu của cơ quan nhà nước có thẩm quyền).",
+      "B": "Tỷ lệ an toàn vốn thấp hơn 08% trong 03 tháng liên tục; cổ đông vẫn được chuyển nhượng cổ phần tự do nhưng phải báo cáo Ban kiểm soát đặc biệt.",
+      "C": "Tỷ lệ an toàn vốn thấp hơn 06% trong 06 tháng liên tục; cổ đông chỉ bị hạn chế chuyển nhượng cổ phần phổ thông, không hạn chế thế chấp cổ phần.",
+      "D": "Xếp hạng dưới mức trung bình trong 02 năm liên tiếp; cổ đông lớn bị đình chỉ quyền biểu quyết nhưng vẫn được nhận cổ tức tiền mặt."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 2 Điều 162 Luật TCTD 32/2024/QH15, các trường hợp đặt vào kiểm soát đặc biệt bao gồm: không có/không điều chỉnh/không thực hiện được hoặc hết hạn không khắc phục được phương án can thiệp sớm; bị rút tiền hàng loạt và có nguy cơ gây mất an toàn hệ thống; tỷ lệ an toàn vốn thấp hơn 04% trong 06 tháng liên tục; giải thể không thanh toán đủ nợ. Kể từ ngày đặt vào kiểm soát đặc biệt, chủ sở hữu, thành viên góp vốn, cổ đông phải báo cáo việc sử dụng cổ phần/phần vốn góp, không được chuyển nhượng và không được dùng làm TSBĐ (trừ yêu cầu cơ quan có thẩm quyền). B, C, D sai ngưỡng và sai hệ quả pháp lý.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 39
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c40",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Điều 167 Luật Các tổ chức tín dụng số 32/2024/QH15 về đánh giá thực trạng tổ chức tín dụng được kiểm soát đặc biệt, thời hạn để tổ chức tín dụng thuê tổ chức kiểm toán độc lập (trừ quỹ tín dụng nhân dân), thời hạn tự đánh giá thực trạng của tổ chức tín dụng, và thời hạn Ban kiểm soát đặc biệt hoàn thành đánh giá thực trạng lần lượt là bao nhiêu ngày?",
+    "options": {
+      "A": "30 ngày kể từ ngày có quyết định thành lập Ban KSĐB — 30 ngày kể từ ngày có báo cáo kiểm toán — 45 ngày kể từ ngày có báo cáo kiểm toán.",
+      "B": "45 ngày kể từ ngày có quyết định thành lập Ban KSĐB — 45 ngày kể từ ngày có báo cáo kiểm toán — 90 ngày kể từ ngày có báo cáo kiểm toán.",
+      "C": "60 ngày kể từ ngày có quyết định thành lập Ban KSĐB — 30 ngày kể từ ngày có báo cáo kiểm toán — 60 ngày kể từ ngày có báo cáo kiểm toán.",
+      "D": "90 ngày kể từ ngày có quyết định thành lập Ban KSĐB — 60 ngày kể từ ngày có báo cáo kiểm toán — 90 ngày kể từ ngày có báo cáo kiểm toán."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo các khoản 1, 2 và 3 Điều 167 Luật TCTD 32/2024/QH15: hoàn thành thuê tổ chức kiểm toán độc lập trong 60 ngày kể từ ngày có quyết định thành lập Ban KSĐB (khoản 1); TCTD hoàn thành tự đánh giá trong 30 ngày kể từ ngày có báo cáo kết quả kiểm toán (khoản 2); Ban KSĐB hoàn thành đánh giá thực trạng trong 60 ngày kể từ ngày có báo cáo kết quả kiểm toán (khoản 3). Thời hạn có thể được NHNN gia hạn nhưng không quá hai lần thời hạn đó (khoản 9). A, B, D sai các mốc 60-30-60.",
+    "formula_or_steps": "Đánh giá thực trạng KSĐB (Điều 167): Thuê kiểm toán ≤ 60 ngày → TCTD tự đánh giá ≤ 30 ngày → Ban KSĐB đánh giá ≤ 60 ngày.",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 40
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c41",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Điều 169 và Điều 173 Luật Các tổ chức tín dụng số 32/2024/QH15, tổ chức tín dụng tham gia làm 'tổ chức tín dụng hỗ trợ' trong phương án phục hồi tổ chức tín dụng được kiểm soát đặc biệt phải có hoạt động kinh doanh có lãi ít nhất bao nhiêu năm liền kề trước thời điểm tham gia hỗ trợ, và cơ quan nào quyết định cho vay đặc biệt lãi suất 0%/năm, không có tài sản bảo đảm trong phương án phục hồi?",
+    "options": {
+      "A": "Có lãi ít nhất 02 năm liền kề theo báo cáo tài chính đã được kiểm toán độc lập; Thủ tướng Chính phủ xem xét, quyết định cho vay đặc biệt 0%/năm, không có tài sản bảo đảm.",
+      "B": "Có lãi ít nhất 03 năm liền kề theo báo cáo tài chính đã được kiểm toán độc lập; Ngân hàng Nhà nước tự quyết định cho vay đặc biệt 0%/năm, không có tài sản bảo đảm.",
+      "C": "Có lãi ít nhất 01 năm liền kề; Bộ Tài chính trình Quốc hội quyết định cho vay đặc biệt 0%/năm, không có tài sản bảo đảm.",
+      "D": "Có lãi ít nhất 05 năm liền kề; Chính phủ ủy quyền Thống đốc Ngân hàng Nhà nước quyết định cho vay đặc biệt 0%/năm."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 173 Luật TCTD 32/2024/QH15, tổ chức tín dụng hỗ trợ phải hoạt động kinh doanh có lãi trong ít nhất 02 năm liền kề trước thời điểm tham gia hỗ trợ theo BCTC đã được kiểm toán độc lập (cùng với đáp ứng tỷ lệ bảo đảm an toàn tại Điều 138, cơ cấu HĐQT/HĐTV/BKS và KSNB/KTNB). Theo khoản 4 Điều 169, trường hợp phương án phục hồi đề xuất cho vay đặc biệt của NHNN với lãi suất 0%/năm, không có TSBĐ, NHNN trình Thủ tướng Chính phủ xem xét, quyết định trước khi phê duyệt phương án. B, C, D sai số năm có lãi và sai thẩm quyền.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 41
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c42",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo các điều 179, 182 và 186 Luật Các tổ chức tín dụng số 32/2024/QH15 về chuyển giao bắt buộc ngân hàng thương mại được kiểm soát đặc biệt, quy định nào sau đây ĐÚNG?",
+    "options": {
+      "A": "Điều kiện chuyển giao bắt buộc là ngân hàng thương mại có lỗ lũy kế lớn hơn 50% vốn điều lệ; các khoản cho vay của bên nhận chuyển giao bắt buộc áp dụng hệ số rủi ro 20%.",
+      "B": "Ngân hàng thương mại có lỗ lũy kế lớn hơn 100% giá trị vốn điều lệ và các quỹ dự trữ; các khoản cho vay, bảo lãnh, tiền gửi của bên nhận chuyển giao bắt buộc và TCTD khác đối với NHTM được chuyển giao bắt buộc áp dụng hệ số rủi ro 0% khi tính CAR và phân loại vào nhóm nợ đủ tiêu chuẩn.",
+      "C": "Sau khi chuyển giao bắt buộc, bên nhận chuyển giao bắt buộc được duy trì tỷ lệ sở hữu 100% cổ phần vô thời hạn tại NHTM được chuyển giao bắt buộc mà không cần phương án giảm tỷ lệ.",
+      "D": "Việc xử lý cổ phần, phần vốn góp vượt giới hạn của bên nhận chuyển giao bắt buộc không bao giờ được thực hiện trước thời hạn ghi trong phương án chuyển giao bắt buộc."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm a khoản 1 Điều 179 Luật TCTD 32/2024/QH15, NHTM được chuyển giao bắt buộc phải có lỗ lũy kế lớn hơn 100% giá trị của vốn điều lệ và các quỹ dự trữ (A sai vì ghi 50%). Theo khoản 2 Điều 182, các khoản cho vay, bảo lãnh, tiền gửi của bên nhận chuyển giao bắt buộc và các TCTD khác đối với NHTM được chuyển giao bắt buộc được áp dụng hệ số rủi ro 0% khi tính CAR và phân loại nhóm nợ đủ tiêu chuẩn trong thời gian thực hiện phương án. C sai vì khoản 1 Điều 186 buộc giảm tỷ lệ sở hữu theo thời hạn của phương án (hoặc sáp nhập/hợp nhất/giải thể theo khoản 2); D sai vì khoản 3 Điều 186 cho phép xử lý trước hạn nếu hoàn thành tăng VĐL và sau 01 năm kể từ ngày quyết định chuyển giao có hiệu lực.",
+    "formula_or_steps": "Chuyển giao bắt buộc: Lỗ lũy kế > 100% (VĐL + quỹ dự trữ) | Khoản cấp cho NHTM CGBB: hệ số rủi ro 0% & nợ nhóm 1 (đủ tiêu chuẩn).",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 42
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c43",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Điều 191 Luật Các tổ chức tín dụng số 32/2024/QH15, khi tổ chức tín dụng bị rút tiền hàng loạt, tổ chức tín dụng đó phải thực hiện ngay biện pháp nào và được áp dụng biện pháp hỗ trợ nào từ Ngân hàng Nhà nước?",
+    "options": {
+      "A": "Được phép tiếp tục chia cổ tức bằng tiền mặt để ổn định tâm lý cổ đông và được NHNN mua lại toàn bộ nợ xấu theo giá trị ghi sổ.",
+      "B": "Tự động đóng cửa tất cả chi nhánh trong 07 ngày làm việc mà không cần báo cáo Ngân hàng Nhà nước trước.",
+      "C": "Chỉ được vay vốn từ các ngân hàng thương mại nước ngoài với lãi suất thỏa thuận, không được vay đặc biệt từ Bảo hiểm tiền gửi.",
+      "D": "Báo cáo Ngân hàng Nhà nước, không chia cổ tức bằng tiền mặt, tạm dừng/hạn chế cấp tín dụng; được bán giấy tờ có giá cho NHNN trên nghiệp vụ thị trường mở với lãi suất 0%."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 3 Điều 191 Luật TCTD 32/2024/QH15, khi bị rút tiền hàng loạt, TCTD phải báo cáo NHNN và thực hiện ngay việc không chia cổ tức bằng tiền mặt, tạm dừng/hạn chế hoạt động cấp tín dụng và thực hiện phương án khắc phục (khoản 1); đồng thời được hỗ trợ bán giấy tờ có giá cho NHNN trên nghiệp vụ thị trường mở với lãi suất 0%, giao dịch ngoại tệ bảo đảm thanh khoản, và vay đặc biệt từ NHNN, BHTG hoặc TCTD khác (khoản 3). A, B, C trái với khoản 1 và khoản 3 Điều 191.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 43
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c44",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo các điều 192, 193 và 194 Luật Các tổ chức tín dụng số 32/2024/QH15 về vay đặc biệt, phát biểu nào sau đây ĐÚNG về thẩm quyền quyết định và thứ tự hoàn trả khoản vay đặc biệt?",
+    "options": {
+      "A": "Ngân hàng Nhà nước tự quyết định cho vay đặc biệt 0%/năm không có tài sản bảo đảm; khoản vay đặc biệt được thanh toán ngang hàng với các khoản nợ có tài sản bảo đảm khác.",
+      "B": "Thủ tướng Chính phủ quyết định cho vay đặc biệt của NHNN đối với khoản vay lãi suất 0%/năm, khoản vay không có tài sản bảo đảm; khoản vay đặc biệt được ưu tiên hoàn trả trước tất cả các khoản nợ, nghĩa vụ tài chính khác, kể cả khoản nợ có tài sản bảo đảm.",
+      "C": "Tổ chức bảo hiểm tiền gửi chỉ cho vay đặc biệt đối với công ty tài chính tiêu dùng, không cho vay ngân hàng thương mại.",
+      "D": "Ngân hàng hợp tác xã được cho vay đặc biệt đối với cả ngân hàng thương mại và quỹ tín dụng nhân dân."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 4 Điều 193 Luật TCTD 32/2024/QH15, NHNN quyết định cho vay đặc biệt có lãi suất và có TSBĐ, còn Thủ tướng Chính phủ quyết định việc cho vay đặc biệt của NHNN đối với khoản vay lãi suất 0%/năm, khoản vay không có TSBĐ (nên A sai). Theo khoản 1 Điều 194, khoản vay đặc biệt được ưu tiên hoàn trả trước tất cả các khoản nợ, nghĩa vụ tài chính khác, kể cả các khoản nợ, nghĩa vụ tài chính có TSBĐ của bên vay đặc biệt. C sai vì BHTG cho NHTM, NHHTX, QTDND, TCVM vay đặc biệt (Điều 192.2); D sai vì NHHTX chỉ cho QTDND vay đặc biệt (Điều 192.3).",
+    "formula_or_steps": "Vay đặc biệt: NHNN quyết định (có lãi + có TSBĐ) | Thủ tướng quyết định (0%/năm hoặc không TSBĐ) | Thứ tự trả: ƯU TIÊN TRƯỚC CẢ NỢ CÓ TSBĐ (Điều 194.1).",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 44
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c45",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo các điều 195, 196 và 197 Luật Các tổ chức tín dụng số 32/2024/QH15 về xử lý nợ xấu, quy định nào sau đây ĐÚNG?",
+    "options": {
+      "A": "Giá bán khoản nợ xấu, tài sản bảo đảm của khoản nợ xấu không được phép thấp hơn dư nợ gốc của khoản nợ xấu đó.",
+      "B": "Nợ xấu được áp dụng quy định tại Chương XII chỉ bao gồm nợ xấu đang hạch toán trong bảng cân đối kế toán, không bao gồm nợ xấu đã xuất ngoại bảng.",
+      "C": "Giá bán khoản nợ xấu, tài sản bảo đảm có thể cao hơn hoặc thấp hơn dư nợ gốc; riêng đối với tổ chức tín dụng liên doanh, tổ chức tín dụng 100% vốn nước ngoài, chi nhánh ngân hàng nước ngoài thì tổ chức mua bán, xử lý nợ chỉ được mua nợ xấu theo giá trị thị trường.",
+      "D": "Tổ chức mua bán, xử lý nợ chỉ được bán lại nợ xấu cho tổ chức tín dụng khác, không được bán cho cá nhân."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo Điều 196 Luật TCTD 32/2024/QH15, giá bán khoản nợ xấu, TSBĐ của khoản nợ xấu có thể cao hơn hoặc thấp hơn dư nợ gốc (A sai). Theo khoản 1 Điều 197, tổ chức mua bán, xử lý nợ chỉ được mua khoản nợ xấu của TCTD liên doanh, TCTD 100% vốn nước ngoài, chi nhánh NHNNg theo giá trị thị trường (không mua bằng trái phiếu đặc biệt). B sai vì khoản 1 Điều 195 bao gồm cả nợ xấu đang theo dõi ngoài bảng cân đối kế toán; D sai vì khoản 2 Điều 197 cho phép bán nợ xấu cho pháp nhân, cá nhân.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 45
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c46",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo khoản 1 Điều 199 và khoản 3 Điều 200 Luật Các tổ chức tín dụng số 32/2024/QH15, thứ tự ưu tiên thanh toán số tiền thu được từ xử lý tài sản bảo đảm của khoản nợ xấu được sắp xếp đúng theo trình tự nào sau đây?",
+    "options": {
+      "A": "Thuế, lệ phí chuyển nhượng → Chi phí bảo quản, thu giữ, xử lý TSBĐ → Án phí → Nghĩa vụ nợ được bảo đảm cho TCTD.",
+      "B": "Nghĩa vụ nợ được bảo đảm cho TCTD → Chi phí bảo quản, thu giữ, xử lý TSBĐ → Án phí → Thuế, lệ phí chuyển nhượng.",
+      "C": "Án phí của Tòa án → Thuế thu nhập cá nhân, lệ phí trước bạ → Chi phí bảo quản, thu giữ, xử lý TSBĐ → Nghĩa vụ nợ được bảo đảm.",
+      "D": "Chi phí bảo quản TSBĐ → Chi phí thu giữ và chi phí xử lý TSBĐ → Án phí liên quan → Thuế, lệ phí trực tiếp liên quan đến chuyển nhượng TSBĐ (thuế TNCN, lệ phí trước bạ) → Nghĩa vụ nợ được bảo đảm cho TCTD, chi nhánh NHNNg, tổ chức mua bán xử lý nợ."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Khoản 1 Điều 199 Luật TCTD 32/2024/QH15 quy định thứ tự ưu tiên thanh toán khi xử lý TSBĐ của khoản nợ xấu như sau: (a) Chi phí bảo quản TSBĐ; (b) Chi phí thu giữ và chi phí xử lý TSBĐ; (c) Án phí của bản án, quyết định của Tòa án liên quan đến việc xử lý TSBĐ; (d) Khoản thuế, lệ phí trực tiếp liên quan đến việc chuyển nhượng TSBĐ gồm thuế TNCN, lệ phí trước bạ; (đ) Nghĩa vụ nợ được bảo đảm cho TCTD, chi nhánh NHNNg, tổ chức mua bán, xử lý nợ; (e) Nghĩa vụ khác không có bảo đảm. A, B, C đảo lộn thứ tự quy định tại Điều 199.1.",
+    "formula_or_steps": "Thứ tự Điều 199.1: (1) Bảo quản → (2) Thu giữ & Xử lý → (3) Án phí → (4) Thuế TNCN & Lệ phí trước bạ trực tiếp → (5) Nợ có bảo đảm → (6) Nợ không bảo đảm.",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 46
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c47",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Chương XIII (Điều 201 – Điều 205) Luật Các tổ chức tín dụng số 32/2024/QH15 về tổ chức lại, giải thể, phá sản, phát biểu nào sau đây ĐÚNG?",
+    "options": {
+      "A": "Trong quá trình giám sát thanh lý tài sản của tổ chức tín dụng bị giải thể, nếu phát hiện tổ chức tín dụng không có khả năng thanh toán đầy đủ các khoản nợ, Ngân hàng Nhà nước chấm dứt thanh lý tài sản và thực hiện phương án phá sản.",
+      "B": "Tổ chức tín dụng được tự nguyện giải thể ngay khi Đại hội đồng cổ đông thông qua mà không cần chứng minh khả năng thanh toán hết nợ hay xin chấp thuận của Ngân hàng Nhà nước.",
+      "C": "Ngân hàng Nhà nước thu hồi Giấy phép của tổ chức tín dụng phá sản trước khi Tòa án thụ lý đơn yêu cầu mở thủ tục phá sản.",
+      "D": "Ngân hàng Nhà nước không có thẩm quyền phong tỏa vốn, tài sản của chi nhánh ngân hàng nước ngoài tại Việt Nam trong bất kỳ trường hợp nào."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 204 Luật TCTD 32/2024/QH15, trong quá trình giám sát thanh lý tài sản của TCTD bị giải thể, nếu phát hiện TCTD không có khả năng thanh toán đầy đủ các khoản nợ, NHNN quyết định chấm dứt thanh lý tài sản và thực hiện phương án phá sản theo Mục 5 Chương X và Điều 203. B sai vì khoản 3 Điều 202 yêu cầu phải có khả năng thanh toán hết nợ và được NHNN chấp thuận bằng văn bản; C sai vì theo khoản 3 Điều 203, NHNN thu hồi Giấy phép SAU khi Thẩm phán chỉ định Quản tài viên hoặc doanh nghiệp quản lý, thanh lý tài sản; D sai vì Điều 205 cho phép NHNN phong tỏa một phần hoặc toàn bộ vốn, tài sản của chi nhánh NHNNg khi cần thiết nhằm bảo vệ quyền lợi người gửi tiền.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 47
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c48",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Điều 206 và Điều 207 Luật Các tổ chức tín dụng số 32/2024/QH15 về quản lý nhà nước và thanh tra, giám sát, cơ quan nào có trách nhiệm kiểm tra, thanh tra, giám sát hoạt động về chứng khoán và giám sát hoạt động đại lý bảo hiểm của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài?",
+    "options": {
+      "A": "Ngân hàng Nhà nước thực hiện độc lập toàn bộ việc thanh tra hoạt động chứng khoán và đại lý bảo hiểm mà không có sự tham gia của Bộ Tài chính.",
+      "B": "Bộ Tài chính có trách nhiệm kiểm tra, thanh tra, giám sát hoạt động về chứng khoán; kiểm tra, giám sát hoạt động đại lý bảo hiểm của TCTD, chi nhánh NHNNg, công ty con/liên kết và chủ trì, phối hợp, chia sẻ thông tin với Ngân hàng Nhà nước.",
+      "C": "Thanh tra Chính phủ trực tiếp quản lý nhà nước hằng ngày đối với hoạt động đại lý bảo hiểm của ngân hàng thương mại.",
+      "D": "Bộ Công Thương quản lý và thanh tra hoạt động đại lý bảo hiểm tại các ngân hàng thương mại nhằm bảo vệ người tiêu dùng."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 3 Điều 206 và khoản 3 Điều 207 Luật TCTD 32/2024/QH15, Bộ Tài chính có trách nhiệm quản lý nhà nước, kiểm tra, thanh tra, giám sát hoạt động về chứng khoán và thị trường chứng khoán; kiểm tra, giám sát hoạt động đại lý bảo hiểm đối với TCTD, chi nhánh NHNNg, công ty con, công ty liên kết của TCTD và chủ trì, phối hợp, chia sẻ thông tin với NHNN (A, C, D sai phân công thẩm quyền).",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 48
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c49",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo Điều 209 Luật Các tổ chức tín dụng số 32/2024/QH15, ngày có hiệu lực thi hành chung của Luật này và ngày có hiệu lực thi hành riêng của khoản 3 Điều 200 (chuyển nhượng dự án bất động sản làm tài sản bảo đảm) và khoản 15 Điều 210 lần lượt là ngày nào?",
+    "options": {
+      "A": "Hiệu lực chung từ ngày 01/01/2024; riêng khoản 3 Điều 200 và khoản 15 Điều 210 có hiệu lực từ ngày 01/07/2024.",
+      "B": "Hiệu lực chung từ ngày 01/07/2024; riêng khoản 3 Điều 200 và khoản 15 Điều 210 có hiệu lực từ ngày 01/07/2025.",
+      "C": "Hiệu lực chung từ ngày 01/07/2024; riêng khoản 3 Điều 200 và khoản 15 Điều 210 có hiệu lực từ ngày 01/01/2025.",
+      "D": "Hiệu lực chung từ ngày 01/01/2025; riêng quy định về lộ trình giảm giới hạn cấp tín dụng có hiệu lực từ ngày 01/07/2024."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Khoản 1 và khoản 2 Điều 209 Luật TCTD 32/2024/QH15 quy định rõ: Luật có hiệu lực thi hành từ ngày 01 tháng 7 năm 2024, trừ khoản 3 Điều 200 (chuyển nhượng toàn bộ hoặc một phần dự án bất động sản là tài sản bảo đảm để thu hồi nợ) và khoản 15 Điều 210 (quy định chuyển tiếp đối với dự án bất động sản đã nhận làm TSBĐ trước ngày Luật có hiệu lực) có hiệu lực thi hành từ ngày 01 tháng 01 năm 2025. A, B, D sai mốc hiệu lực.",
+    "formula_or_steps": "Hiệu lực Luật 32/2024/QH15: 01/07/2024 (chung) | 01/01/2025 (Điều 200.3 & Điều 210.15 về chuyển nhượng dự án BĐS làm TSBĐ).",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 49
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ltctd-c50",
+    "subject": "Nghiệp vụ",
+    "topic": "Luật TCTD 32/2024/QH15",
+    "exam": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+    "question": "Theo khoản 2 và khoản 11 Điều 210 Luật Các tổ chức tín dụng số 32/2024/QH15 (quy định chuyển tiếp), cổ đông và người có liên quan đang sở hữu cổ phần vượt tỷ lệ quy định tại Điều 63 kể từ ngày 01/07/2024 được xử lý như thế nào?",
+    "options": {
+      "A": "Bắt buộc phải bán thoái vốn phần cổ phần vượt giới hạn ngay trong thời hạn 06 tháng kể từ ngày 01/07/2024.",
+      "B": "Được tiếp tục duy trì cổ phần nhưng không được tăng thêm cổ phần cho đến khi tuân thủ quy định về tỷ lệ sở hữu tại Điều 63, trừ trường hợp nhận cổ tức bằng cổ phiếu.",
+      "C": "Được phép mua thêm cổ phần để giữ nguyên tỷ lệ phần trăm biểu quyết khi ngân hàng tăng vốn điều lệ qua phát hành cho cổ đông hiện hữu.",
+      "D": "Không bị giới hạn đối với các hợp đồng cấp tín dụng không xác định thời hạn ký trước ngày 01/07/2024 đến hết năm 2029."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 11 Điều 210 Luật TCTD 32/2024/QH15, kể từ ngày Luật có hiệu lực thi hành, cổ đông, cổ đông và người có liên quan sở hữu cổ phần vượt tỷ lệ sở hữu quy định tại Điều 63 được tiếp tục duy trì cổ phần nhưng KHÔNG được tăng thêm cổ phần cho đến khi tuân thủ quy định tại Điều 63, trừ trường hợp nhận cổ tức bằng cổ phiếu (A và C sai). D sai theo khoản 2 Điều 210: hợp đồng, thỏa thuận không xác định thời hạn không phù hợp với Luật chỉ được tiếp tục thực hiện đến hết ngày 30/06/2025.",
+    "formula_or_steps": "Chuyển tiếp cổ phần vượt trần (Điều 210.11): Được giữ nguyên, KHÔNG mua thêm, trừ nhận cổ tức bằng cổ phiếu.",
+    "vocab": [],
+    "source": {
+      "file": "1.docx",
+      "page": "1.docx",
+      "original_no": 50
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  }
+]

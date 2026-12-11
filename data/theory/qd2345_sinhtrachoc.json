@@ -1,0 +1,156 @@
+{
+  "id": "theory-qd2345-sinhtrachoc",
+  "doc_type": "legal_document",
+  "subject": "Nghiệp vụ",
+  "short_title": "QĐ 2345/QĐ-NHNN (Sinh trắc học)",
+  "title": "Hướng dẫn Sinh trắc học Ngân hàng theo Quyết định 2345/QĐ-NHNN",
+  "source_file": "4.docx",
+  "quiz_exam_id": "exam-qd2345-sinhtrachoc",
+  "quiz_button_label": "📝 Làm ngay 15 câu trắc nghiệm Sinh trắc học QĐ 2345",
+  "metadata": {
+    "document_no": "Quyết định 2345/QĐ-NHNN & Tài liệu hướng dẫn 22/07/2024",
+    "issuer": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM & Chinhphu.vn",
+    "date": "Áp dụng bắt buộc từ ngày 01/07/2024",
+    "total_pages": "3 Phần trọng tâm (nguồn 4.docx + infographic BIDV, VPBank)",
+    "scope": "Quy định ngưỡng giao dịch bắt buộc xác thực sinh trắc học theo QĐ 2345/QĐ-NHNN, quy trình cài đặt NFC/VNeID, 5 lỗi NFC thường gặp và hướng dẫn chi tiết tại 5 ngân hàng (Vietcombank, VietinBank, Sacombank, BIDV, VPBank)."
+  },
+  "key_thresholds": [
+    {
+      "milestone": "Giao dịch chuyển tiền / nạp ví điện tử > 10 triệu đồng/lần",
+      "rule": "Bắt buộc xác thực sinh trắc học (khuôn mặt/vân tay) khớp với dữ liệu sinh trắc học trong chip CCCD, VNeID hoặc CSDL đã kiểm tra tại ngân hàng.",
+      "ref": "Phần 1 (QĐ 2345)"
+    },
+    {
+      "milestone": "Tổng giá trị giao dịch thanh toán trong ngày > 20 triệu đồng",
+      "rule": "Khi tổng giá trị chuyển tiền/nạp ví điện tử cộng dồn trong 01 ngày vượt 20 triệu đồng, các giao dịch tiếp theo trong ngày phải xác thực sinh trắc học.",
+      "ref": "Phần 1 (QĐ 2345)"
+    },
+    {
+      "milestone": "Thanh toán hàng hóa, dịch vụ ≥ 100 triệu đồng/lần",
+      "rule": "Giao dịch thanh toán hóa đơn/hàng hóa dịch vụ qua tổ chức cung ứng dịch vụ thanh toán, trung gian thanh toán từ 100 triệu đồng/giao dịch phải xác thực sinh trắc học (nêu tại mục VPBank NEO).",
+      "ref": "Phần 3 (VPBank)"
+    },
+    {
+      "milestone": "Các giao dịch bắt buộc bất kể giá trị",
+      "rule": "Chuyển tiền quốc tế (bất kỳ giá trị nào), chuyển tiền theo lô, và giao dịch lần đầu qua ứng dụng Mobile Banking hoặc khi thay đổi thiết bị đăng nhập (loại C/D theo QĐ 2345).",
+      "ref": "Phần 3 (VPBank)"
+    },
+    {
+      "milestone": "Thời gian giữ CCCD áp mặt lưng điện thoại đọc NFC",
+      "rule": "Giữ cố định mặt sau CCCD gắn chip vào khu vực đầu đọc NFC trên lưng điện thoại trong khoảng 5 đến 10 giây (tháo ốp lưng, đặt trên mặt phẳng).",
+      "ref": "Phần 2 (Quy trình & Lỗi NFC)"
+    },
+    {
+      "milestone": "3 kênh cập nhật sinh trắc học tại Vietcombank",
+      "rule": "(1) App-to-App trực tiếp qua VNeID mức độ 2 (VCB là ngân hàng đầu tiên triển khai từ 01/07/2024); (2) Quét NFC CCCD gắn chip qua VCB Digibank; (3) Trực tiếp tại điểm giao dịch VCB.",
+      "ref": "Phần 3 (Vietcombank)"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "qd2345-ch1",
+      "title": "Phần 1: Quy định của Quyết định 2345/QĐ-NHNN & Cảnh báo an toàn",
+      "source_page": "4.docx",
+      "articles": [
+        {
+          "article": "Ngưỡng giao dịch bắt buộc xác thực sinh trắc học từ 01/07/2024",
+          "page": "4.docx",
+          "clauses": [
+            "1. Theo Quyết định 2345/QĐ-NHNN của Ngân hàng Nhà nước về triển khai các giải pháp an toàn, bảo mật trong thanh toán trực tuyến và thanh toán thẻ ngân hàng, từ ngày 01/07/2024: chuyển tiền qua tài khoản trực tuyến hoặc nạp tiền vào ví điện tử TRÊN 10 triệu đồng/giao dịch phải được xác thực sinh trắc học qua khuôn mặt/vân tay.",
+            "2. Tổng giá trị giao dịch thanh toán trong ngày VƯỢT QUÁ 20 triệu đồng phải được xác thực bằng sinh trắc học (dùng dữ liệu khớp với CCCD gắn chip, tài khoản VNeID hoặc dữ liệu sinh trắc học lưu trong CSDL của ngân hàng).",
+            "3. Giao dịch thanh toán hàng hóa, dịch vụ qua tổ chức cung ứng DVTT/TGTT có giá trị từ 100 triệu đồng/giao dịch trở lên; chuyển tiền quốc tế (bất kỳ giá trị nào); chuyển tiền theo lô; giao dịch lần đầu trên ứng dụng hoặc khi thay đổi thiết bị đăng nhập cũng thuộc diện áp dụng xác thực sinh trắc học.",
+            "4. Mục tiêu của quy định nhằm tăng cường bảo mật tài khoản ngân hàng, xác định chính chủ giao dịch và ngăn chặn hiệu quả hành vi lừa đảo, chiếm đoạt tài sản tài chính."
+          ]
+        },
+        {
+          "article": "Cảnh báo phòng chống lừa đảo giả mạo hỗ trợ cài đặt sinh trắc học",
+          "page": "4.docx",
+          "clauses": [
+            "1. Khách hàng chỉ cập nhật dữ liệu sinh trắc học thông qua ứng dụng chính thức của ngân hàng (VCB Digibank, VietinBank iPay, Sacombank Pay, BIDV SmartBanking, VPBank NEO...) hoặc trực tiếp tại Chi nhánh/Phòng giao dịch.",
+            "2. Tuyệt đối KHÔNG truy cập đường link lạ, KHÔNG cài đặt file/ứng dụng ngoài kho ứng dụng chính thức, và KHÔNG cung cấp OTP, mật khẩu, mã PIN, số thẻ cho bất kỳ ai tự xưng nhân viên ngân hàng gọi điện 'hỗ trợ' cập nhật sinh trắc học."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qd2345-ch2",
+      "title": "Phần 2: Quy trình cài đặt chung & 5 lỗi NFC thường gặp",
+      "source_page": "4.docx",
+      "articles": [
+        {
+          "article": "4 Bước cài đặt sinh trắc học chung trên ứng dụng ngân hàng",
+          "page": "4.docx",
+          "clauses": [
+            "Chuẩn bị: Thẻ CCCD gắn chip còn hiệu lực, điện thoại có hỗ trợ NFC (đã bật trong Cài đặt > Kết nối > NFC và thanh toán không tiếp xúc), và cập nhật app ngân hàng lên phiên bản mới nhất.",
+            "Bước 1: Mở ứng dụng ngân hàng, đăng nhập tài khoản và chọn tính năng 'Cập nhật / Cài đặt sinh trắc học'.",
+            "Bước 2: Chụp 2 mặt (mặt trước và mặt sau) thẻ CCCD gắn chip để xác minh thông tin.",
+            "Bước 3: Đọc dữ liệu chip CCCD qua NFC bằng cách áp sát mặt sau của thẻ CCCD vào mặt lưng điện thoại và giữ yên từ 5 đến 10 giây.",
+            "Bước 4: Chụp ảnh / quét khuôn mặt theo hướng dẫn trên màn hình để đối chiếu khớp dữ liệu và hoàn tất cài đặt."
+          ]
+        },
+        {
+          "article": "5 Lỗi thường gặp khi quét NFC & Cách khắc phục",
+          "page": "4.docx",
+          "clauses": [
+            "1. Điện thoại không tích hợp NFC (thường ở dòng máy cũ): Mượn điện thoại có NFC của người thân để đăng nhập app và cài đặt, hoặc mang CCCD ra quầy giao dịch ngân hàng để nhân viên hỗ trợ.",
+            "2. Đặt thẻ CCCD gắn chip không đúng vị trí đầu đọc NFC: Phần lớn máy đặt NFC ở mặt lưng gần cụm camera hoặc logo hãng; nếu máy báo không nhận, cần di chuyển chậm mặt sau thẻ sang vị trí khác trên lưng máy.",
+            "3. Thẻ CCCD gắn chip không nằm cố định khi quét: Nên đặt điện thoại và thẻ CCCD lên một mặt phẳng cố định thay vì cầm lơ lửng trên tay để tránh rung, mất kết nối.",
+            "4. Chưa tháo ốp lưng điện thoại: Ốp lưng dày hoặc có kim loại làm giảm khả năng nhận diện chip; cần tháo ốp lưng trước khi quét NFC.",
+            "5. Đặt thẻ CCCD gắn chip không đúng chiều: Phải đặt MẶT SAU của thẻ CCCD (nơi chứa con chip đồng) áp sát hướng về mặt lưng điện thoại."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qd2345-ch3",
+      "title": "Phần 3: Hướng dẫn chi tiết theo từng ngân hàng (VCB, VietinBank, Sacombank, BIDV, VPBank)",
+      "source_page": "4.docx",
+      "articles": [
+        {
+          "article": "Vietcombank (VCB Digibank) — 3 cách cập nhật sinh trắc học",
+          "page": "4.docx",
+          "clauses": [
+            "Cách 1 — Kết nối App-to-App giữa VCB Digibank và VNeID: Đăng nhập VCB Digibank >> Tiện ích >> Cập nhật sinh trắc học >> Chọn 'Tài khoản định danh điện tử (VNeID)'. Yêu cầu có tài khoản VNeID mức độ 2 và VCB Digibank bản mới nhất. Vietcombank là ngân hàng ĐẦU TIÊN triển khai kết nối App-to-App này (ra mắt từ 01/07/2024).",
+            "Cách 2 — Kết nối NFC với CCCD gắn chip: Đăng nhập VCB Digibank >> Tiện ích >> Cập nhật sinh trắc học >> Chọn 'Căn cước công dân gắn chip' và chạm thẻ CCCD vào mặt lưng điện thoại theo hướng dẫn.",
+            "Cách 3 — Tại điểm giao dịch Vietcombank: Dành cho khách hàng chưa có VNeID mức 2, điện thoại không có NFC, chưa có CCCD gắn chip hoặc không thực hiện được online."
+          ]
+        },
+        {
+          "article": "VietinBank (VietinBank iPay — FacePay)",
+          "page": "4.docx",
+          "clauses": [
+            "Bước 1: Tại trang chủ VietinBank iPay, chọn Ảnh đại diện (avatar) >> chọn Cài đặt FacePay.",
+            "Bước 2: Chụp 2 mặt CCCD gắn chip.",
+            "Bước 3: Quét khuôn mặt, sau đó đặt CCCD sát mặt lưng điện thoại, di chuyển từ trên xuống dưới tìm vị trí đọc chip; khi điện thoại rung lên thì giữ nguyên cho đến khi đọc xong.",
+            "Bước 4: Chọn đăng ký sinh trắc học, cập nhật hồ sơ và điền mã PIN xác nhận. Sau khi hoàn tất, khách hàng có thể chủ động điều chỉnh hạn mức tối thiểu xác thực khuôn mặt thay vì mức mặc định 10 triệu đồng."
+          ]
+        },
+        {
+          "article": "Sacombank (Sacombank Pay)",
+          "page": "4.docx",
+          "clauses": [
+            "Cài đặt: (B1) Đăng nhập Sacombank Pay, chọn Thông tin cá nhân; (B2) Chụp mặt trước CCCD, quét chip, chụp mặt sau CCCD và đăng ký khuôn mặt; (B3) Bấm Xác nhận hoàn tất.",
+            "Xác thực khi giao dịch: (B1) Chọn Chuyển tiền, nhập thông tin & bấm 'Xác nhận'; (B2) Xác thực lần 1 bằng sinh trắc học; (B3) Xác thực lần 2 bằng Smart OTP / mSign / SMS OTP. Tổng đài hỗ trợ 24/7: 1800 5858 88."
+          ]
+        },
+        {
+          "article": "BIDV (BIDV SmartBanking)",
+          "page": "4.docx (infographic)",
+          "clauses": [
+            "Cài đặt (5 bước): B1: Chọn tính năng 'Cài đặt sinh trắc học'; B2: Tích chọn các chức năng bảo mật (đăng nhập/giao dịch tài chính) & nhập hạn mức tối thiểu cần xác thực sinh trắc học; B3: Chụp 2 mặt CCCD gắn chip; B4: Đọc thông tin Chip CCCD qua NFC; B5: Chụp ảnh khuôn mặt hoàn tất.",
+            "Xác thực khi giao dịch (3 bước): B1: Nhập thông tin giao dịch; B2: Nếu vượt hạn mức, hệ thống bật camera xác thực khuôn mặt; B3: Nhập mã PIN Smart/SMS OTP để hoàn tất. Tổng đài CSKH 24/7: 1900 9247."
+          ]
+        },
+        {
+          "article": "VPBank (VPBank NEO)",
+          "page": "4.docx + infographic",
+          "clauses": [
+            "Điều kiện: CCCD gắn chip, điện thoại có NFC (iOS ≥ 14 hoặc Android ≥ 7), app VPBank NEO bản mới nhất và nên đăng ký phương thức xác thực Smart OTP.",
+            "Cài đặt (5 bước, chưa tới 30 giây): B1: Chọn 'Xác minh sinh trắc học' tại trang chủ hoặc mục 'Mở rộng' >> chọn 'Cập nhật giấy tờ tùy thân'; B2: Xác thực giấy tờ tùy thân; B3: Xác thực khuôn mặt; B4: NFC đọc CCCD (đặt sát mặt lưng giữ yên 5–10 giây); B5: Kiểm tra & nhập Smart OTP xác nhận.",
+            "Xác thực giao dịch (4 bước): B1: Nhập thông tin chuyển tiền >> B2: Xác thực khuôn mặt >> B3: Nhập mã PIN/Smart OTP >> B4: Xác nhận giao dịch thành công. Tổng đài CSKH: 1900 545415 (tiêu chuẩn) / 1800 545415 (ưu tiên)."
+          ]
+        }
+      ]
+    }
+  ]
+}

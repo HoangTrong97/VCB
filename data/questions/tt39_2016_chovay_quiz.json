@@ -1,0 +1,752 @@
+[
+  {
+    "id": "tt39-c01",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 39/2016/TT-NHNN (Cho vay)",
+    "exam": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+    "question": "Theo Thông tư 39/2016/TT-NHNN, hoạt động cho vay nào sau đây KHÔNG thuộc phạm vi điều chỉnh của Thông tư này?",
+    "options": {
+      "A": "Cho vay của chi nhánh ngân hàng nước ngoài đối với khách hàng là cá nhân nước ngoài.",
+      "B": "Cho vay giữa các tổ chức tín dụng với nhau trên thị trường liên ngân hàng.",
+      "C": "Cho vay của tổ chức tín dụng phi ngân hàng đối với khách hàng là pháp nhân.",
+      "D": "Cho vay của quỹ tín dụng nhân dân đối với khách hàng là cá nhân trong nước."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 1 Thông tư 39/2016/TT-NHNN (trang 1), Thông tư này không điều chỉnh hoạt động cho vay giữa các tổ chức tín dụng với nhau. Các phương án A, C, D đều thuộc phạm vi điều chỉnh vì theo khoản 2 và khoản 3 Điều 2, chi nhánh ngân hàng nước ngoài, TCTD phi ngân hàng, quỹ tín dụng nhân dân đều là TCTD cho vay và cá nhân/pháp nhân trong nước hay nước ngoài hợp pháp đều là khách hàng vay vốn.",
+    "formula_or_steps": "Phạm vi điều chỉnh (Điều 1): TCTD/chi nhánh NHNNg cho khách hàng (pháp nhân, cá nhân) vay; LOẠI TRỪ cho vay giữa các TCTD với nhau.",
+    "vocab": [],
+    "source": {
+      "file": "39-nhnn.signed.pdf",
+      "page": 1,
+      "original_no": 1
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt39-c02",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 39/2016/TT-NHNN (Cho vay)",
+    "exam": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+    "question": "Theo khoản 8 Điều 2 Thông tư 39/2016/TT-NHNN, thời hạn cho vay được tính từ thời điểm nào và xử lý ra sao nếu ngày cuối cùng của thời hạn cho vay rơi vào ngày lễ hoặc ngày nghỉ hằng tuần?",
+    "options": {
+      "A": "Tính từ ngày ký thỏa thuận cho vay; nếu ngày cuối là ngày lễ hoặc ngày nghỉ hằng tuần thì lùi về ngày làm việc liền trước.",
+      "B": "Tính từ ngày TCTD giải ngân vốn vay; nếu ngày cuối là ngày lễ hoặc ngày nghỉ hằng tuần thì giữ nguyên không thay đổi.",
+      "C": "Tính từ ngày tiếp theo ngày TCTD giải ngân vốn vay; nếu ngày cuối là ngày lễ hoặc ngày nghỉ hằng tuần thì chuyển sang ngày làm việc tiếp theo.",
+      "D": "Tính từ ngày tiếp theo ngày ký thỏa thuận cho vay; nếu ngày cuối là ngày lễ hoặc ngày nghỉ hằng tuần thì chuyển sang ngày làm việc tiếp theo."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 8 Điều 2 Thông tư 39/2016/TT-NHNN (trang 1), thời hạn cho vay được tính từ ngày tiếp theo ngày TCTD giải ngân vốn vay đến thời điểm khách hàng phải trả hết nợ gốc và lãi theo thỏa thuận; nếu ngày cuối cùng là ngày lễ hoặc ngày nghỉ hằng tuần thì chuyển sang ngày làm việc tiếp theo. Phương án A, D sai mốc bắt đầu (tính từ ngày ký thỏa thuận); B sai cả mốc bắt đầu và quy tắc chuyển ngày.",
+    "formula_or_steps": "Mốc tính thời hạn cho vay = Ngày tiếp theo ngày giải ngân → Ngày trả hết gốc & lãi (trùng lễ/nghỉ tuần → chuyển ngày làm việc tiếp theo).",
+    "vocab": [],
+    "source": {
+      "file": "39-nhnn.signed.pdf",
+      "page": 1,
+      "original_no": 2
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt39-c03",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 39/2016/TT-NHNN (Cho vay)",
+    "exam": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+    "question": "Theo Điều 4 Thông tư 39/2016/TT-NHNN, hai nguyên tắc cốt lõi mà khách hàng vay vốn tại tổ chức tín dụng phải bảo đảm thực hiện là gì?",
+    "options": {
+      "A": "Sử dụng vốn vay đúng mục đích đã thỏa thuận và hoàn trả nợ gốc, lãi tiền vay đúng thời hạn đã thỏa thuận.",
+      "B": "Sử dụng vốn vay đúng mục đích đã thỏa thuận và có tài sản bảo đảm đủ giá trị cho toàn bộ dư nợ gốc và lãi.",
+      "C": "Hoàn trả nợ gốc, lãi tiền vay đúng thời hạn đã thỏa thuận và mở tài khoản thanh toán duy nhất tại TCTD cho vay.",
+      "D": "Sử dụng vốn vay vào mục đích kinh doanh sinh lời và hoàn trả toàn bộ nợ gốc trước hạn ngay khi có nguồn thu."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 4 Thông tư 39/2016/TT-NHNN (trang 3), khách hàng vay vốn phải bảo đảm 2 nguyên tắc: (1) sử dụng vốn vay đúng mục đích đã thỏa thuận và (2) hoàn trả nợ gốc, lãi tiền vay đúng thời hạn đã thỏa thuận. Phương án B sai vì theo Điều 15, TCTD có thể cho vay không có bảo đảm tiền vay; C và D là các yêu cầu không có trong Điều 4.",
+    "formula_or_steps": "2 nguyên tắc vay vốn (Điều 4): (1) Dùng vốn đúng mục đích + (2) Trả gốc, lãi đúng thời hạn (kèm tuân thủ PL bảo vệ môi trường).",
+    "vocab": [],
+    "source": {
+      "file": "39-nhnn.signed.pdf",
+      "page": 3,
+      "original_no": 3
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt39-c04",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 39/2016/TT-NHNN (Cho vay)",
+    "exam": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+    "question": "Theo Điều 6 Thông tư 39/2016/TT-NHNN về sử dụng ngôn ngữ, quy định nào sau đây là ĐÚNG đối với thỏa thuận cho vay và các tài liệu khác bằng tiếng nước ngoài?",
+    "options": {
+      "A": "Thỏa thuận cho vay chỉ được lập bằng tiếng Việt; mọi tài liệu tiếng nước ngoài đều bắt buộc công chứng tại cơ quan tư pháp.",
+      "B": "Thỏa thuận cho vay có thể lập riêng bằng tiếng nước ngoài nếu khách hàng là pháp nhân nước ngoài và hai bên thống nhất.",
+      "C": "Thỏa thuận cho vay lập song ngữ; các tài liệu tiếng nước ngoài chỉ cần khách hàng tự dịch sang tiếng Việt và đóng dấu treo.",
+      "D": "Thỏa thuận cho vay lập bằng tiếng Việt hoặc song ngữ; bản dịch tài liệu khác phải có xác nhận của TCTD hoặc công chứng, chứng thực."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 2 Điều 6 Thông tư 39/2016/TT-NHNN (trang 4), thỏa thuận cho vay được lập bằng tiếng Việt hoặc lập đồng thời bằng tiếng Việt và tiếng nước ngoài; với các tài liệu khác bằng tiếng nước ngoài, khi cơ quan có thẩm quyền yêu cầu dịch sang tiếng Việt thì bản dịch phải có xác nhận của người có thẩm quyền của TCTD hoặc phải được công chứng, chứng thực. Phương án A, B sai về ngôn ngữ lập thỏa thuận; C sai về giá trị pháp lý của bản dịch.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "39-nhnn.signed.pdf",
+      "page": 4,
+      "original_no": 4
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt39-c05",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 39/2016/TT-NHNN (Cho vay)",
+    "exam": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+    "question": "Theo khoản 1 Điều 7 Thông tư 39/2016/TT-NHNN về điều kiện năng lực chủ thể của khách hàng là cá nhân, trường hợp nào sau đây ĐÁP ỨNG điều kiện vay vốn?",
+    "options": {
+      "A": "Mọi cá nhân từ đủ 16 tuổi trở lên có thu nhập ổn định hàng tháng, không cần xét đến năng lực hành vi dân sự.",
+      "B": "Cá nhân từ đủ 18 tuổi trở lên có năng lực hành vi dân sự đầy đủ, hoặc từ đủ 15 đến chưa đủ 18 tuổi không bị mất hoặc hạn chế năng lực hành vi dân sự.",
+      "C": "Chỉ cá nhân từ đủ 18 tuổi trở lên có năng lực hành vi dân sự đầy đủ; người chưa đủ 18 tuổi tuyệt đối không được vay vốn.",
+      "D": "Cá nhân từ đủ 15 tuổi trở lên, bao gồm cả người bị hạn chế năng lực hành vi dân sự nếu có người thân đứng ra bảo lãnh."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 7 Thông tư 39/2016/TT-NHNN (trang 4), khách hàng cá nhân phải từ đủ 18 tuổi trở lên có năng lực hành vi dân sự đầy đủ theo quy định của pháp luật, hoặc từ đủ 15 tuổi đến chưa đủ 18 tuổi không bị mất hoặc hạn chế năng lực hành vi dân sự. Phương án C là bẫy phổ biến (bỏ sót nhóm từ đủ 15 đến chưa đủ 18 tuổi); A và D sai về ngưỡng tuổi/tình trạng năng lực hành vi dân sự.",
+    "formula_or_steps": "Cá nhân vay vốn: ≥ 18 tuổi (NLHVDS đầy đủ) HOẶC đủ 15 đến < 18 tuổi (không mất/hạn chế NLHVDS).",
+    "vocab": [],
+    "source": {
+      "file": "39-nhnn.signed.pdf",
+      "page": 4,
+      "original_no": 5
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt39-c06",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 39/2016/TT-NHNN (Cho vay)",
+    "exam": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+    "question": "Ngoài 4 điều kiện vay vốn thông thường tại Điều 7, khách hàng vay ngắn hạn bằng VND thuộc lĩnh vực ưu tiên theo lãi suất tối đa tại khoản 2 Điều 13 phải đáp ứng thêm điều kiện bổ sung nào theo khoản 5 Điều 7 Thông tư 39/2016/TT-NHNN?",
+    "options": {
+      "A": "Có tài sản bảo đảm là bất động sản với tỷ lệ cấp tín dụng tối đa 70% giá trị tài sản.",
+      "B": "Đã có quan hệ tín dụng tối thiểu 12 tháng tại chính TCTD cho vay và chưa từng phát sinh nợ quá hạn.",
+      "C": "Được TCTD đánh giá là có tình hình tài chính minh bạch, lành mạnh.",
+      "D": "Có báo cáo tài chính 02 năm tài chính liền kề được kiểm toán độc lập với ý kiến chấp nhận toàn phần."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 5 Điều 7 Thông tư 39/2016/TT-NHNN (trang 4), điều kiện bổ sung đối với khách hàng vay vốn bằng đồng Việt Nam theo mức lãi suất cho vay quy định tại khoản 2 Điều 13 là khách hàng phải được TCTD đánh giá có tình hình tài chính minh bạch, lành mạnh. Các phương án A, B, D là điều kiện tự đặt ra, không phải yêu cầu bắt buộc tại khoản 5 Điều 7.",
+    "formula_or_steps": "5 điều kiện vay (Điều 7): (1) Tư cách chủ thể; (2) Mục đích hợp pháp; (3) Phương án khả thi; (4) Khả năng tài chính; (5) Tài chính minh bạch, lành mạnh (nếu vay ưu đãi khoản 2 Điều 13).",
+    "vocab": [],
+    "source": {
+      "file": "39-nhnn.signed.pdf",
+      "page": 4,
+      "original_no": 6
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt39-c07",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 39/2016/TT-NHNN (Cho vay)",
+    "exam": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+    "question": "Theo Điều 8 Thông tư 39/2016/TT-NHNN, nhu cầu vốn nào sau đây thuộc trường hợp TCTD KHÔNG được cho vay và KHÔNG có ngoại lệ?",
+    "options": {
+      "A": "Vay vốn để mua vàng miếng.",
+      "B": "Vay vốn để trả nợ khoản vay nước ngoài phục vụ hoạt động kinh doanh.",
+      "C": "Vay vốn để thanh toán lãi tiền vay phát sinh trong quá trình thi công xây dựng công trình.",
+      "D": "Vay vốn để trả nợ trước hạn khoản vay phục vụ hoạt động kinh doanh tại TCTD khác."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 4 Điều 8 Thông tư 39/2016/TT-NHNN (trang 4), TCTD không được cho vay đối với nhu cầu vốn để mua vàng miếng (không có ngoại lệ). Trong khi đó, các phương án B, C, D vẫn có thể được cho vay nếu đáp ứng đúng điều kiện ngoại lệ tại khoản 5 Điều 8 (trả lãi thi công xây dựng nằm trong dự toán được duyệt) hoặc khoản 6 Điều 8 (trả nợ trước hạn khoản vay kinh doanh tại TCTD khác/nước ngoài đủ 3 điều kiện).",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "39-nhnn.signed.pdf",
+      "page": 4,
+      "original_no": 7
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt39-c08",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 39/2016/TT-NHNN (Cho vay)",
+    "exam": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+    "question": "Theo khoản 5 Điều 8 Thông tư 39/2016/TT-NHNN, TCTD không được cho vay để trả nợ khoản nợ vay tại chính TCTD cho vay, TRỪ trường hợp ngoại lệ nào sau đây?",
+    "options": {
+      "A": "Cho vay để trả nợ gốc đến hạn của khoản vay ngắn hạn nhằm duy trì hoạt động sản xuất liên tục cho khách hàng.",
+      "B": "Cho vay để cơ cấu nợ đối với doanh nghiệp xuất khẩu gặp khó khăn thanh khoản tạm thời do biến động tỷ giá.",
+      "C": "Cho vay để thanh toán lãi tiền vay phát sinh trong giai đoạn vận hành thương mại sau khi công trình đã nghiệm thu.",
+      "D": "Cho vay để thanh toán lãi tiền vay phát sinh trong quá trình thi công xây dựng công trình có chi phí lãi được tính trong dự toán đã phê duyệt."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 5 Điều 8 Thông tư 39/2016/TT-NHNN (trang 4), ngoại lệ duy nhất được cho vay để trả nợ tại chính TCTD cho vay là cho vay để thanh toán lãi tiền vay phát sinh trong quá trình thi công xây dựng công trình mà chi phí lãi tiền vay được tính trong dự toán xây dựng công trình đã được cấp có thẩm quyền phê duyệt theo quy định của pháp luật. Phương án C sai giai đoạn (vận hành thương mại); A và B là hành vi đảo nợ bị cấm.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "39-nhnn.signed.pdf",
+      "page": 4,
+      "original_no": 8
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt39-c09",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 39/2016/TT-NHNN (Cho vay)",
+    "exam": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+    "question": "Theo khoản 6 Điều 8 Thông tư 39/2016/TT-NHNN, TCTD chỉ được cho vay để trả nợ trước hạn khoản vay tại TCTD khác hoặc khoản vay nước ngoài khi đáp ứng ĐỦ cả 03 điều kiện nào?",
+    "options": {
+      "A": "Là khoản vay tiêu dùng hoặc kinh doanh; thời hạn vay mới tối đa 05 năm; khoản vay cũ chưa quá hạn trên 90 ngày.",
+      "B": "Là khoản vay phục vụ hoạt động kinh doanh; thời hạn cho vay không vượt quá thời hạn cho vay còn lại của khoản vay cũ; khoản vay cũ chưa thực hiện cơ cấu lại thời hạn trả nợ.",
+      "C": "Là khoản vay phục vụ hoạt động kinh doanh; lãi suất cho vay mới thấp hơn khoản vay cũ; khoản vay cũ có đầy đủ tài sản bảo đảm.",
+      "D": "Là khoản vay trung hoặc dài hạn; thời hạn cho vay mới không vượt quá thời hạn ban đầu của khoản vay cũ; khách hàng không có nợ xấu trên CIC."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo các điểm a, b, c khoản 6 Điều 8 Thông tư 39/2016/TT-NHNN (trang 4), ngoại lệ cho vay trả nợ trước hạn khoản vay tại TCTD khác/nước ngoài phải đáp ứng đủ 3 điều kiện: (a) là khoản vay phục vụ hoạt động kinh doanh; (b) thời hạn cho vay không vượt quá thời hạn cho vay còn lại của khoản vay cũ; (c) là khoản vay chưa thực hiện cơ cấu lại thời hạn trả nợ. Phương án A sai mục đích và điều kiện quá hạn; C tự đặt thêm tiêu chí lãi suất/TSBĐ; D sai ở chỗ lấy \"thời hạn ban đầu\" thay vì \"thời hạn còn lại\".",
+    "formula_or_steps": "3 điều kiện tái tài trợ (Khoản 6 Điều 8): (1) Vay kinh doanh + (2) Thời hạn mới ≤ thời hạn còn lại cũ + (3) Chưa cơ cấu lại thời hạn trả nợ.",
+    "vocab": [],
+    "source": {
+      "file": "39-nhnn.signed.pdf",
+      "page": 4,
+      "original_no": 9
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt39-c10",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 39/2016/TT-NHNN (Cho vay)",
+    "exam": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+    "question": "Theo Thông tư 39/2016/TT-NHNN (Điều 9, điểm c khoản 6 Điều 2 và ngưỡng gốc trước khi điều chỉnh theo Luật Các TCTD 2024 & TT 29/2026), khoản cho vay phục vụ nhu cầu đời sống mức nhỏ ở ngưỡng gốc nào trở xuống được miễn lập phương án sử dụng vốn khả thi?",
+    "options": {
+      "A": "Từ 50 triệu đồng trở xuống.",
+      "B": "Từ 75 triệu đồng trở xuống.",
+      "C": "Từ 100 triệu đồng trở xuống.",
+      "D": "Từ 200 triệu đồng trở xuống."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo quy định tại điểm c khoản 6 Điều 2 (phương án, dự án thực hiện hoạt động kinh doanh trừ nhu cầu vốn phục vụ đời sống) và tóm tắt ngưỡng trọng yếu Điều 9 Thông tư 39/2016/TT-NHNN (trang 5), khoản cho vay phục vụ nhu cầu đời sống mức nhỏ theo ngưỡng gốc của Thông tư 39 là từ 100 triệu đồng trở xuống (trước khi được nâng ngưỡng theo Luật Các TCTD 2024 và Thông tư 29/2026) không phải lập phương án sử dụng vốn khả thi. Các mức A, B, D là các mốc nhiễu.",
+    "formula_or_steps": "Miễn phương án sử dụng vốn khả thi (ngưỡng gốc TT 39, Điều 9): Vay phục vụ nhu cầu đời sống ≤ 100 triệu đồng.",
+    "vocab": [],
+    "source": {
+      "file": "39-nhnn.signed.pdf",
+      "page": 5,
+      "original_no": 10
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt39-c11",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 39/2016/TT-NHNN (Cho vay)",
+    "exam": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+    "question": "Theo Điều 10 Thông tư 39/2016/TT-NHNN về loại cho vay, một khoản vay có thời hạn cho vay đúng bằng 60 tháng (05 năm) được phân loại là gì?",
+    "options": {
+      "A": "Cho vay trung hạn.",
+      "B": "Cho vay dài hạn.",
+      "C": "Cho vay ngắn hạn nếu trả nợ gốc hàng tháng.",
+      "D": "Cho vay trung hạn hoặc dài hạn tùy quy định nội bộ từng TCTD."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 10 Thông tư 39/2016/TT-NHNN (trang 5), cho vay trung hạn là các khoản vay có thời hạn cho vay trên 01 năm và tối đa 05 năm. Khoản 3 Điều 10 quy định cho vay dài hạn là các khoản vay có thời hạn trên 05 năm. Do đó, khoản vay đúng 05 năm (60 tháng) thuộc cho vay trung hạn. Phương án B là bẫy nhầm lẫn ranh giới \"tối đa 5 năm\" và \"trên 5 năm\".",
+    "formula_or_steps": "Ngắn hạn: ≤ 1 năm | Trung hạn: > 1 năm đến ≤ 5 năm | Dài hạn: > 5 năm (Điều 10).",
+    "vocab": [],
+    "source": {
+      "file": "39-nhnn.signed.pdf",
+      "page": 5,
+      "original_no": 11
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt39-c12",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 39/2016/TT-NHNN (Cho vay)",
+    "exam": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+    "question": "Theo Điều 11 Thông tư 39/2016/TT-NHNN về đồng tiền cho vay và đồng tiền trả nợ, khẳng định nào sau đây là ĐÚNG?",
+    "options": {
+      "A": "Khách hàng vay bằng ngoại tệ có thể tự lựa chọn trả nợ bằng VND theo tỷ giá ngày đến hạn mà không cần thỏa thuận.",
+      "B": "TCTD chỉ được phép cho khách hàng vay bằng đồng Việt Nam (VND), không được thỏa thuận cho vay bằng ngoại tệ.",
+      "C": "Khách hàng vay bằng VND được quyền trả nợ bằng ngoại tệ tự do chuyển đổi nếu có nguồn thu từ hoạt động xuất khẩu.",
+      "D": "Đồng tiền trả nợ là đồng tiền cho vay của khoản vay; việc cho vay bằng VND hay ngoại tệ thực hiện theo thỏa thuận phù hợp pháp luật."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 2 Điều 11 Thông tư 39/2016/TT-NHNN (trang 5), TCTD và khách hàng thỏa thuận cho vay bằng đồng Việt Nam hoặc bằng ngoại tệ phù hợp với Thông tư này và quy định pháp luật liên quan; đồng thời đồng tiền trả nợ là đồng tiền cho vay của khoản vay. Các phương án A, B, C đều trái với nguyên tắc \"vay đồng tiền nào, trả đồng tiền đó\" tại khoản 2 Điều 11.",
+    "formula_or_steps": "Quy tắc Điều 11: Đồng tiền trả nợ = Đồng tiền cho vay (VND hoặc ngoại tệ theo thỏa thuận hợp pháp).",
+    "vocab": [],
+    "source": {
+      "file": "39-nhnn.signed.pdf",
+      "page": 5,
+      "original_no": 12
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt39-c13",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 39/2016/TT-NHNN (Cho vay)",
+    "exam": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+    "question": "Theo khoản 2 Điều 13 Thông tư 39/2016/TT-NHNN, lãi suất cho vay ngắn hạn bằng VND không vượt quá mức tối đa do Thống đốc NHNN quyết định từng thời kỳ được áp dụng cho 05 nhu cầu vốn ưu tiên. Nhóm nhu cầu nào sau đây KHÔNG thuộc 05 lĩnh vực ưu tiên đó?",
+    "options": {
+      "A": "Phát triển nông nghiệp, nông thôn và thực hiện phương án kinh doanh hàng xuất khẩu.",
+      "B": "Đầu tư kinh doanh bất động sản thương mại và cho vay tiêu dùng mua xe ô tô cá nhân.",
+      "C": "Phục vụ kinh doanh của doanh nghiệp nhỏ và vừa.",
+      "D": "Phát triển ngành công nghiệp hỗ trợ và phục vụ kinh doanh của doanh nghiệp ứng dụng công nghệ cao."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 13 Thông tư 39/2016/TT-NHNN (trang 6), 5 lĩnh vực ưu tiên hưởng trần lãi suất ngắn hạn bằng VND gồm: (a) phát triển nông nghiệp, nông thôn; (b) thực hiện phương án kinh doanh hàng xuất khẩu; (c) phục vụ kinh doanh của doanh nghiệp nhỏ và vừa; (d) phát triển ngành công nghiệp hỗ trợ; (đ) phục vụ kinh doanh của doanh nghiệp ứng dụng công nghệ cao. Kinh doanh bất động sản thương mại và vay mua ô tô tiêu dùng (B) không nằm trong 5 lĩnh vực này.",
+    "formula_or_steps": "5 lĩnh vực ưu tiên trần lãi suất ngắn hạn VND (Khoản 2 Điều 13): Nông nghiệp nông thôn – Xuất khẩu – DNNVV – Công nghiệp hỗ trợ – Công nghệ cao.",
+    "vocab": [],
+    "source": {
+      "file": "39-nhnn.signed.pdf",
+      "page": 6,
+      "original_no": 13
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt39-c14",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 39/2016/TT-NHNN (Cho vay)",
+    "exam": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+    "question": "Theo khoản 4 Điều 13 Thông tư 39/2016/TT-NHNN, khi khoản nợ bị quá hạn, mức trần lãi suất áp dụng đối với dư nợ gốc bị quá hạn và đối với số dư lãi chậm trả lần lượt là bao nhiêu?",
+    "options": {
+      "A": "Tối đa 150% lãi suất cho vay trong hạn tại thời điểm chuyển nợ quá hạn; và tối đa 10%/năm tính trên số dư lãi chậm trả.",
+      "B": "Tối đa 150% lãi suất cơ bản do NHNN công bố; và tối đa 15%/năm tính trên số dư lãi chậm trả.",
+      "C": "Tối đa 130% lãi suất cho vay trong hạn tại thời điểm chuyển nợ quá hạn; và tối đa 10%/năm tính trên số dư lãi chậm trả.",
+      "D": "Tối đa 150% lãi suất cho vay trong hạn tại thời điểm giải ngân ban đầu; và tối đa 12%/năm tính trên số dư lãi chậm trả."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm b và điểm c khoản 4 Điều 13 Thông tư 39/2016/TT-NHNN (trang 6), nếu chậm trả lãi thì khách hàng phải trả lãi chậm trả theo thỏa thuận nhưng không vượt quá 10%/năm tính trên số dư lãi chậm trả tương ứng với thời gian chậm trả; nếu khoản nợ bị chuyển nợ quá hạn thì phải trả lãi trên dư nợ gốc bị quá hạn với lãi suất không vượt quá 150% lãi suất cho vay trong hạn tại thời điểm chuyển nợ quá hạn. Phương án D gài bẫy mốc \"tại thời điểm giải ngân ban đầu\" và mức 12%/năm; B và C sai tỷ lệ trần.",
+    "formula_or_steps": "Trần lãi suất quá hạn gốc ≤ 150% × LS trong hạn tại thời điểm chuyển nợ quá hạn | Trần lãi chậm trả lãi ≤ 10%/năm trên số dư lãi chậm trả.",
+    "vocab": [],
+    "source": {
+      "file": "39-nhnn.signed.pdf",
+      "page": 6,
+      "original_no": 14
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt39-c15",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 39/2016/TT-NHNN (Cho vay)",
+    "exam": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+    "question": "Theo khoản 3 và khoản 5 Điều 13 Thông tư 39/2016/TT-NHNN, khi quy đổi lãi suất theo tỷ lệ %/năm thì 01 năm tính là bao nhiêu ngày, và nếu các yếu tố xác định lãi suất điều chỉnh dẫn đến nhiều mức lãi suất khác nhau thì TCTD áp dụng mức nào?",
+    "options": {
+      "A": "01 năm là 360 ngày; TCTD áp dụng mức lãi suất bình quân cộng của các mức lãi suất khác nhau đó.",
+      "B": "01 năm là 365 ngày; TCTD được quyền chọn áp dụng mức lãi suất cao nhất để bù đắp rủi ro lãi suất.",
+      "C": "01 năm là 365 ngày; TCTD phải áp dụng mức lãi suất cho vay thấp nhất trong các mức lãi suất đó.",
+      "D": "01 năm là 360 ngày (hoặc 366 ngày nếu năm nhuận); TCTD áp dụng mức lãi suất do hai bên thương lượng lại."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 3 Điều 13 Thông tư 39/2016/TT-NHNN (trang 6), mức lãi suất quy đổi theo tỷ lệ %/năm tính trên cơ sở 01 năm là 365 ngày theo số dư nợ thực tế và thời gian duy trì số dư đó. Theo khoản 5 Điều 13, trường hợp áp dụng lãi suất điều chỉnh mà căn cứ các yếu tố xác định dẫn đến có nhiều mức lãi suất khác nhau thì TCTD áp dụng mức lãi suất cho vay thấp nhất. Các phương án A, B, D sai số ngày quy chuẩn (360 ngày) hoặc sai nguyên tắc bảo vệ khách hàng (áp dụng mức thấp nhất).",
+    "formula_or_steps": "Quy đổi LS %/năm: 1 năm = 365 ngày (Khoản 3 Điều 13) | Nhiều mức LS điều chỉnh → chọn mức THẤP NHẤT (Khoản 5 Điều 13).",
+    "vocab": [],
+    "source": {
+      "file": "39-nhnn.signed.pdf",
+      "page": 6,
+      "original_no": 15
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt39-c16",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 39/2016/TT-NHNN (Cho vay)",
+    "exam": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+    "question": "Theo Điều 14 Thông tư 39/2016/TT-NHNN về phí liên quan đến hoạt động cho vay, loại phí nào sau đây KHÔNG thuộc danh mục phí được quy định tại Điều này?",
+    "options": {
+      "A": "Phí trả nợ trước hạn trong trường hợp khách hàng thực hiện trả nợ trước hạn.",
+      "B": "Phí trả cho hạn mức tín dụng dự phòng và phí thu xếp cho vay hợp vốn.",
+      "C": "Phí cam kết rút vốn từ khi thỏa thuận có hiệu lực đến ngày giải ngân vốn vay lần đầu.",
+      "D": "Phí thẩm định hồ sơ vay vốn và phí quản lý tài khoản vay định kỳ hằng tháng do TCTD tự đặt ra."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo Điều 14 Thông tư 39/2016/TT-NHNN (trang 7), TCTD chỉ được thu các loại phí gồm: (1) phí trả nợ trước hạn; (2) phí trả cho hạn mức tín dụng dự phòng; (3) phí thu xếp cho vay hợp vốn; (4) phí cam kết rút vốn kể từ thời điểm thỏa thuận cho vay có hiệu lực đến ngày giải ngân lần đầu; và (5) các loại phí khác được quy định cụ thể tại văn bản quy phạm pháp luật liên quan. Do đó, TCTD không được tự ý đặt ra phí thẩm định hồ sơ hay phí quản lý khoản vay (D).",
+    "formula_or_steps": "4 loại phí cụ thể tại Điều 14: (1) Trả nợ trước hạn; (2) Hạn mức dự phòng; (3) Thu xếp hợp vốn; (4) Cam kết rút vốn (+ phí khác theo VBQPPL).",
+    "vocab": [],
+    "source": {
+      "file": "39-nhnn.signed.pdf",
+      "page": 7,
+      "original_no": 16
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt39-c17",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 39/2016/TT-NHNN (Cho vay)",
+    "exam": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+    "question": "Theo Điều 17 Thông tư 39/2016/TT-NHNN về thẩm định và quyết định cho vay, quy định nào sau đây là ĐÚNG về phân định trách nhiệm xét duyệt và thông báo lý do từ chối cho vay?",
+    "options": {
+      "A": "Bộ phận thẩm định đồng thời quyết định cho vay để tối ưu thời gian; không cần thông báo lý do nếu từ chối cho vay.",
+      "B": "TCTD phải phân định trách nhiệm giữa khâu thẩm định và khâu quyết định cho vay; thông báo lý do không cho vay khi khách hàng có yêu cầu.",
+      "C": "TCTD phải phân định trách nhiệm giữa hai khâu và bắt buộc gửi văn bản giải trình lý do từ chối ngay cả khi khách hàng không yêu cầu.",
+      "D": "Việc phân định khâu thẩm định và quyết định cho vay chỉ bắt buộc áp dụng đối với khoản vay trung hạn, dài hạn của doanh nghiệp."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 và khoản 3 Điều 17 Thông tư 39/2016/TT-NHNN (trang 8), TCTD phải tổ chức xét duyệt cho vay theo nguyên tắc phân định trách nhiệm giữa khâu thẩm định và khâu quyết định cho vay; trường hợp quyết định không cho vay, TCTD thông báo lý do cho khách hàng khi khách hàng có yêu cầu. Phương án A, D sai nguyên tắc phân định độc lập; C sai điều kiện thông báo (chỉ khi khách hàng có yêu cầu).",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "39-nhnn.signed.pdf",
+      "page": 8,
+      "original_no": 17
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt39-c18",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 39/2016/TT-NHNN (Cho vay)",
+    "exam": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+    "question": "Theo khoản 4 Điều 18 Thông tư 39/2016/TT-NHNN, thứ tự thu nợ gốc và lãi tiền vay đối với khoản nợ trong hạn và khoản nợ bị quá hạn trả nợ được quy định như thế nào?",
+    "options": {
+      "A": "Khi còn trong hạn, hai bên tự thỏa thuận thứ tự thu; đối với khoản nợ bị quá hạn trả nợ, TCTD bắt buộc thu nợ gốc trước, thu nợ lãi tiền vay sau.",
+      "B": "Khi còn trong hạn, bắt buộc thu nợ gốc trước, lãi sau; đối với khoản nợ bị quá hạn trả nợ, TCTD bắt buộc thu nợ lãi trước, thu nợ gốc sau.",
+      "C": "Trong mọi trường hợp cả trong hạn và quá hạn, TCTD đều bắt buộc thu nợ lãi tiền vay trước rồi mới thu nợ gốc.",
+      "D": "Trong mọi trường hợp cả trong hạn và quá hạn, thứ tự thu nợ gốc và lãi hoàn toàn do hai bên thỏa thuận trong hợp đồng tín dụng."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 4 Điều 18 Thông tư 39/2016/TT-NHNN (trang 8), hai bên thỏa thuận thứ tự thu nợ gốc và lãi; riêng đối với khoản nợ vay bị quá hạn trả nợ, TCTD bắt buộc thực hiện thu nợ gốc trước, thu nợ lãi tiền vay sau. Đây là câu hỏi kinh điển của đề thi Vietcombank nhằm phân biệt cơ chế thu nợ trong hạn (thỏa thuận) và quá hạn (bắt buộc gốc trước, lãi sau).",
+    "formula_or_steps": "Thứ tự thu nợ (Khoản 4 Điều 18): Trong hạn → Theo thỏa thuận | Quá hạn → BẮT BUỘC Nợ GỐC trước, Lãi sau.",
+    "vocab": [],
+    "source": {
+      "file": "39-nhnn.signed.pdf",
+      "page": 8,
+      "original_no": 18
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt39-c19",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 39/2016/TT-NHNN (Cho vay)",
+    "exam": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+    "question": "Theo Điều 19 và khoản 10 Điều 2 Thông tư 39/2016/TT-NHNN, thời hạn thực hiện việc cơ cấu lại thời hạn trả nợ và điểm phân biệt giữa điều chỉnh kỳ hạn trả nợ với gia hạn nợ là gì?",
+    "options": {
+      "A": "Thực hiện trong 15 ngày kể từ ngày đến hạn; điều chỉnh kỳ hạn làm kéo dài thời hạn cho vay còn gia hạn nợ giữ nguyên thời hạn cho vay.",
+      "B": "Thực hiện trước ngày đến hạn ít nhất 05 ngày làm việc; cả điều chỉnh kỳ hạn và gia hạn nợ đều làm tăng tổng thời hạn cho vay.",
+      "C": "Thực hiện trước hoặc trong thời hạn 10 ngày kể từ ngày đến kỳ hạn, thời hạn trả nợ; điều chỉnh kỳ hạn giữ nguyên thời hạn cho vay còn gia hạn nợ vượt quá thời hạn cho vay.",
+      "D": "Thực hiện trước hoặc trong thời hạn 10 ngày làm việc kể từ ngày chuyển nợ quá hạn; điều chỉnh kỳ hạn chỉ áp dụng cho nợ gốc còn gia hạn áp dụng cho nợ lãi."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 10 Điều 2 (trang 1) và khoản 1, 2, 3 Điều 19 Thông tư 39/2016/TT-NHNN (trang 8), điều chỉnh kỳ hạn trả nợ là kéo dài thời gian trả kỳ hạn mà thời hạn cho vay không đổi, còn gia hạn nợ là kéo dài vượt quá thời hạn cho vay đã thỏa thuận; việc cơ cấu lại thời hạn trả nợ được thực hiện trước hoặc trong thời hạn 10 ngày (không phải 10 ngày làm việc hay 15 ngày) kể từ ngày đến kỳ hạn, thời hạn trả nợ đã thỏa thuận.",
+    "formula_or_steps": "Cơ cấu lại (Điều 19): Thực hiện trước hoặc trong 10 ngày kể từ ngày đến kỳ hạn/thời hạn | Điều chỉnh kỳ hạn (tổng thời hạn không đổi) vs Gia hạn nợ (vượt quá thời hạn).",
+    "vocab": [],
+    "source": {
+      "file": "39-nhnn.signed.pdf",
+      "page": 8,
+      "original_no": 19
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt39-c20",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 39/2016/TT-NHNN (Cho vay)",
+    "exam": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+    "question": "Theo Điều 20 Thông tư 39/2016/TT-NHNN, khi chuyển nợ quá hạn đối với số dư nợ gốc mà khách hàng không trả được đúng hạn và không được chấp thuận cơ cấu lại, TCTD phải thông báo cho khách hàng tối thiểu những nội dung nào?",
+    "options": {
+      "A": "Tổng dư nợ gốc còn lại của hợp đồng, mức lãi suất quá hạn và thời điểm dự kiến xử lý tài sản bảo đảm.",
+      "B": "Số dư nợ gốc bị quá hạn, thời điểm chuyển nợ quá hạn và lãi suất áp dụng đối với dư nợ gốc bị quá hạn.",
+      "C": "Số dư nợ gốc bị quá hạn, số dư lãi chậm trả, mức phạt vi phạm và thời hạn tất toán toàn bộ hợp đồng.",
+      "D": "Nguyên nhân chuyển nợ quá hạn, kết quả phân loại nhóm nợ trên CIC và lãi suất chậm trả lãi tối đa 10%/năm."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo Điều 20 Thông tư 39/2016/TT-NHNN (trang 9), khi chuyển nợ quá hạn đối với số dư nợ gốc khách hàng không trả được đúng hạn và không được cơ cấu lại thời hạn trả nợ, TCTD phải thông báo cho khách hàng tối thiểu 3 nội dung: (1) số dư nợ gốc bị quá hạn, (2) thời điểm chuyển nợ quá hạn và (3) lãi suất áp dụng đối với dư nợ gốc bị quá hạn. Các phương án A, C, D đưa thêm các nội dung không bắt buộc tại Điều 20.",
+    "formula_or_steps": "Thông báo chuyển nợ quá hạn tối thiểu (Điều 20): (1) Dư nợ gốc quá hạn + (2) Thời điểm chuyển + (3) Lãi suất áp dụng.",
+    "vocab": [],
+    "source": {
+      "file": "39-nhnn.signed.pdf",
+      "page": 9,
+      "original_no": 20
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt39-c21",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 39/2016/TT-NHNN (Cho vay)",
+    "exam": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+    "question": "Theo khoản 3 Điều 22 Thông tư 39/2016/TT-NHNN, trong thời hạn bao nhiêu ngày làm việc kể từ ngày ban hành mới hoặc sửa đổi, bổ sung quy định nội bộ về cho vay, ngân hàng thương mại phải gửi quy định nội bộ đó cho cơ quan nào?",
+    "options": {
+      "A": "Trong thời hạn 15 ngày làm việc gửi cho Ngân hàng Nhà nước chi nhánh tỉnh, thành phố nơi đặt trụ sở chính.",
+      "B": "Trong thời hạn 10 ngày theo lịch gửi cho Bộ Tài chính và Ngân hàng Nhà nước chi nhánh tỉnh, thành phố.",
+      "C": "Trong thời hạn 30 ngày làm việc gửi cho Vụ Chính sách tiền tệ thuộc Ngân hàng Nhà nước Việt Nam.",
+      "D": "Trong thời hạn 10 ngày làm việc gửi cho Ngân hàng Nhà nước Việt Nam (Cơ quan Thanh tra, giám sát ngân hàng)."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 3 Điều 22 Thông tư 39/2016/TT-NHNN (trang 9–10), trong thời hạn 10 ngày làm việc kể từ ngày ban hành mới hoặc sửa đổi, bổ sung quy định nội bộ về cho vay, tổ chức tài chính vi mô và quỹ tín dụng nhân dân gửi cho NHNN chi nhánh tỉnh, thành phố; còn các TCTD khác (bao gồm ngân hàng thương mại) gửi cho Ngân hàng Nhà nước Việt Nam (Cơ quan Thanh tra, giám sát ngân hàng). Phương án A là bẫy nhầm nơi nhận của QTDND/TCTCVM; B và C sai thời hạn và cơ quan nhận.",
+    "formula_or_steps": "Gửi quy định nội bộ trong 10 ngày làm việc (Khoản 3 Điều 22): QTDND/TCTCVM → NHNN chi nhánh tỉnh/TP | TCTD khác (NHTM...) → NHNN (Cơ quan Thanh tra, giám sát NH).",
+    "vocab": [],
+    "source": {
+      "file": "39-nhnn.signed.pdf",
+      "page": 9,
+      "original_no": 21
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt39-c22",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 39/2016/TT-NHNN (Cho vay)",
+    "exam": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+    "question": "Theo Điều 24 và Điều 25 Thông tư 39/2016/TT-NHNN về kiểm tra sử dụng tiền vay và phạt vi phạm, bồi thường thiệt hại, nhận định nào sau đây là ĐÚNG?",
+    "options": {
+      "A": "TCTD có quyền kiểm tra, giám sát sử dụng vốn vay theo quy trình nội bộ; nếu thỏa thuận có phạt vi phạm nhưng không thỏa thuận vừa phạt vừa bồi thường thì bên vi phạm chỉ chịu phạt vi phạm.",
+      "B": "TCTD chỉ được kiểm tra sử dụng vốn vay sau khi khoản nợ bị chuyển quá hạn; nếu có thỏa thuận phạt vi phạm thì mặc nhiên bên vi phạm phải chịu cả phạt và bồi thường thiệt hại.",
+      "C": "Khách hàng không có trách nhiệm cung cấp tài liệu chứng minh sử dụng vốn sau giải ngân; phạt vi phạm được áp dụng đồng thời với lãi suất quá hạn tại khoản 4 Điều 13.",
+      "D": "Thỏa thuận về phạt vi phạm và bồi thường thiệt hại tại Điều 25 được áp dụng thay thế cho mức trần lãi suất quá hạn 150% và lãi chậm trả 10%/năm khi khách hàng chậm trả nợ."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo Điều 24 (trang 12), TCTD có quyền kiểm tra, giám sát việc sử dụng vốn vay và trả nợ của khách hàng theo quy trình nội bộ, và khách hàng có trách nhiệm báo cáo, cung cấp tài liệu chứng minh theo yêu cầu của TCTD. Theo khoản 1 và khoản 2 Điều 25 (trang 12), phạt vi phạm và bồi thường thiệt hại không áp dụng đối với trường hợp chậm trả quy định tại khoản 4 Điều 13; nếu có thỏa thuận về phạt vi phạm nhưng không thỏa thuận việc vừa phạt vi phạm vừa bồi thường thiệt hại thì bên vi phạm chỉ phải chịu phạt vi phạm. Vì vậy B, C, D đều sai.",
+    "formula_or_steps": "Phạt vi phạm (Điều 25): Không áp dụng cho trường hợp lãi quá hạn/chậm trả (khoản 4 Điều 13); thỏa thuận chỉ ghi phạt → chỉ chịu phạt.",
+    "vocab": [],
+    "source": {
+      "file": "39-nhnn.signed.pdf",
+      "page": 12,
+      "original_no": 22
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt39-c23",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 39/2016/TT-NHNN (Cho vay)",
+    "exam": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+    "question": "Theo khoản 3 và khoản 4 Điều 27 Thông tư 39/2016/TT-NHNN, quy định nào sau đây là ĐÚNG về phương thức cho vay lưu vụ và cho vay theo hạn mức?",
+    "options": {
+      "A": "Cho vay lưu vụ cho phép dùng tiếp dư nợ gốc tối đa 03 chu kỳ sản xuất liên tiếp; cho vay theo hạn mức được xem xét xác định lại tối thiểu 02 năm một lần.",
+      "B": "Cho vay lưu vụ chỉ áp dụng cho doanh nghiệp chế biến thủy sản; cho vay theo hạn mức không cần xác định lại mức dư nợ tối đa trong thời gian duy trì.",
+      "C": "Cho vay lưu vụ cho phép dùng tiếp dư nợ gốc chu kỳ trước không vượt quá 02 chu kỳ sản xuất liền tiếp; cho vay theo hạn mức được xem xét xác định lại ít nhất mỗi năm một lần.",
+      "D": "Cho vay lưu vụ có tổng thời hạn vay tối đa 03 tháng; cho vay theo hạn mức chỉ áp dụng cho nhu cầu vốn phục vụ đời sống cá nhân."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 3 Điều 27 Thông tư 39/2016/TT-NHNN (trang 13), trong cho vay lưu vụ (nuôi trồng, chăm sóc cây trồng, vật nuôi mùa vụ hoặc cây lưu gốc, cây công nghiệp thu hoạch hằng năm), dư nợ gốc của chu kỳ trước được tiếp tục sử dụng cho chu kỳ sản xuất tiếp theo nhưng không vượt quá thời gian của 02 chu kỳ sản xuất liền tiếp. Theo khoản 4 Điều 27, trong cho vay theo hạn mức, mỗi năm ít nhất một lần TCTD xem xét xác định lại mức dư nợ cho vay tối đa và thời gian duy trì mức dư nợ này. Các phương án A, B, D sai số chu kỳ và tần suất rà soát.",
+    "formula_or_steps": "Lưu vụ (K3 Đ27): ≤ 02 chu kỳ sản xuất liền tiếp | Hạn mức (K4 Đ27): xác định lại ≥ 1 lần/năm.",
+    "vocab": [],
+    "source": {
+      "file": "39-nhnn.signed.pdf",
+      "page": 13,
+      "original_no": 23
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt39-c24",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 39/2016/TT-NHNN (Cho vay)",
+    "exam": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+    "question": "Theo khoản 5 và khoản 6 Điều 27 Thông tư 39/2016/TT-NHNN, thời hạn hiệu lực tối đa của hạn mức cho vay dự phòng và thời gian duy trì tối đa của mức thấu chi tối đa trên tài khoản thanh toán đều là bao lâu?",
+    "options": {
+      "A": "Không vượt quá 06 tháng.",
+      "B": "Không vượt quá 01 năm.",
+      "C": "Không vượt quá 02 năm.",
+      "D": "Không vượt quá 03 tháng."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 5 Điều 27 Thông tư 39/2016/TT-NHNN (trang 13), thời hạn hiệu lực của hạn mức cho vay dự phòng do hai bên thỏa thuận nhưng không vượt quá 01 (một) năm. Theo khoản 6 Điều 27, đối với cho vay theo hạn mức thấu chi trên tài khoản thanh toán, mức thấu chi tối đa được duy trì trong thời gian tối đa 01 (một) năm. Các phương án A, C, D đều sai mốc thời hạn quy định.",
+    "formula_or_steps": "Hạn mức dự phòng (K5 Đ27) ≤ 1 năm | Hạn mức thấu chi TKTT (K6 Đ27) ≤ 1 năm.",
+    "vocab": [],
+    "source": {
+      "file": "39-nhnn.signed.pdf",
+      "page": 13,
+      "original_no": 24
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt39-c25",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 39/2016/TT-NHNN (Cho vay)",
+    "exam": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+    "question": "Theo khoản 7 Điều 27 Thông tư 39/2016/TT-NHNN, phương thức cho vay quay vòng được áp dụng đối với nhu cầu vốn có chu kỳ hoạt động kinh doanh tối đa bao lâu và thời hạn cho vay không vượt quá bao nhiêu tháng?",
+    "options": {
+      "A": "Chu kỳ hoạt động kinh doanh không quá 03 tháng; thời hạn cho vay không vượt quá 06 tháng.",
+      "B": "Chu kỳ hoạt động kinh doanh không quá 01 tháng; thời hạn cho vay không vượt quá 12 tháng.",
+      "C": "Chu kỳ hoạt động kinh doanh không quá 02 tháng; thời hạn cho vay không vượt quá 06 tháng.",
+      "D": "Chu kỳ hoạt động kinh doanh không quá 01 tháng; thời hạn cho vay không vượt quá 03 tháng."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 7 Điều 27 Thông tư 39/2016/TT-NHNN (trang 13), cho vay quay vòng áp dụng đối với nhu cầu vốn có chu kỳ hoạt động kinh doanh không quá 01 (một) tháng; khách hàng được sử dụng dư nợ gốc của chu kỳ hoạt động kinh doanh trước cho chu kỳ kinh doanh tiếp theo nhưng thời hạn cho vay không vượt quá 03 (ba) tháng. Phương án B là bẫy nhầm với ngưỡng 12 tháng của cho vay tuần hoàn (rollover) tại khoản 8 Điều 27.",
+    "formula_or_steps": "Cho vay quay vòng (K7 Đ27): Chu kỳ KD ≤ 1 tháng & Thời hạn cho vay ≤ 3 tháng.",
+    "vocab": [],
+    "source": {
+      "file": "39-nhnn.signed.pdf",
+      "page": 13,
+      "original_no": 25
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt39-c26",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 39/2016/TT-NHNN (Cho vay)",
+    "exam": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+    "question": "Theo khoản 8 Điều 27 Thông tư 39/2016/TT-NHNN, điều kiện nào sau đây là ĐÚNG đối với phương thức cho vay tuần hoàn (rollover)?",
+    "options": {
+      "A": "Áp dụng cho vay ngắn hạn; tổng thời hạn vay không vượt quá 12 tháng từ ngày giải ngân ban đầu và không quá một chu kỳ kinh doanh; khách hàng không có nợ xấu tại các TCTD.",
+      "B": "Áp dụng cho vay trung hạn; tổng thời hạn vay tối đa 24 tháng; nếu phát sinh nợ xấu tại TCTD khác vẫn được kéo dài thời hạn trả nợ thêm một kỳ.",
+      "C": "Áp dụng cho vay ngắn hạn; tổng thời hạn vay không vượt quá 03 tháng; khách hàng có quyền tự động kéo dài thời hạn trả nợ ngay cả khi phát sinh nợ xấu.",
+      "D": "Chỉ áp dụng cho vay phục vụ nhu cầu đời sống cá nhân; tổng thời hạn vay không quá 12 tháng kể từ ngày ký kết thỏa thuận khung."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 8 Điều 27 Thông tư 39/2016/TT-NHNN (trang 13–14), cho vay tuần hoàn (rollover) áp dụng cho vay ngắn hạn với điều kiện: tổng thời hạn vay vốn không vượt quá 12 tháng kể từ ngày giải ngân ban đầu và không vượt quá một chu kỳ hoạt động kinh doanh; tại thời điểm xem xét cho vay, khách hàng không có nợ xấu tại các TCTD; và trong quá trình cho vay tuần hoàn nếu có nợ xấu tại các TCTD thì không được kéo dài thời hạn trả nợ. Vì vậy B, C, D đều sai.",
+    "formula_or_steps": "Cho vay tuần hoàn (K8 Đ27): Ngắn hạn + Tổng thời hạn ≤ 12 tháng (từ ngày giải ngân đầu) & ≤ 1 chu kỳ KD + Không có nợ xấu tại các TCTD.",
+    "vocab": [],
+    "source": {
+      "file": "39-nhnn.signed.pdf",
+      "page": 13,
+      "original_no": 26
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt39-c27",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 39/2016/TT-NHNN (Cho vay)",
+    "exam": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+    "question": "Theo khoản 2 Điều 28 Thông tư 39/2016/TT-NHNN (cho vay phục vụ hoạt động kinh doanh), giới hạn thời hạn cho vay đối với khách hàng là pháp nhân hoặc cá nhân có quốc tịch nước ngoài cư trú tại Việt Nam được quy định như thế nào?",
+    "options": {
+      "A": "Tối đa bằng 50% thời hạn hoạt động hợp pháp hoặc thời hạn được phép cư trú còn lại tại Việt Nam.",
+      "B": "Không bị giới hạn bởi thời hạn hoạt động của pháp nhân nếu khoản vay có tài sản bảo đảm tại Việt Nam.",
+      "C": "Không quá thời hạn hoạt động hợp pháp còn lại của pháp nhân; và không vượt quá thời hạn được phép cư trú còn lại tại Việt Nam của cá nhân nước ngoài.",
+      "D": "Tối đa không quá 05 năm đối với pháp nhân thành lập ở nước ngoài và tối đa không quá 01 năm đối với cá nhân nước ngoài."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 28 Thông tư 39/2016/TT-NHNN (trang 14), đối với khách hàng là pháp nhân thành lập và hoạt động tại Việt Nam hoặc pháp nhân nước ngoài hoạt động hợp pháp tại Việt Nam, thời hạn cho vay không quá thời hạn hoạt động hợp pháp còn lại của khách hàng; đối với cá nhân có quốc tịch nước ngoài cư trú tại Việt Nam, thời hạn cho vay không vượt quá thời hạn được phép cư trú còn lại tại Việt Nam. Các phương án A, B, D tự đặt ra tỷ lệ hoặc mốc năm không có trong Điều 28.",
+    "formula_or_steps": "Thời hạn vay tối đa (K2 Đ28): Pháp nhân ≤ thời hạn hoạt động hợp pháp còn lại | Cá nhân nước ngoài ≤ thời hạn cư trú còn lại tại VN.",
+    "vocab": [],
+    "source": {
+      "file": "39-nhnn.signed.pdf",
+      "page": 14,
+      "original_no": 27
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt39-c28",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 39/2016/TT-NHNN (Cho vay)",
+    "exam": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+    "question": "Theo Điều 30 Thông tư 39/2016/TT-NHNN, đối với cho vay phục vụ nhu cầu đời sống, TCTD được thỏa thuận với khách hàng áp dụng những phương thức cho vay cơ bản nào (và phương thức kết hợp từ các phương thức này)?",
+    "options": {
+      "A": "Cho vay từng lần, cho vay hợp vốn và cho vay tuần hoàn (rollover).",
+      "B": "Cho vay từng lần, cho vay theo hạn mức và cho vay theo hạn mức thấu chi trên tài khoản thanh toán.",
+      "C": "Cho vay từng lần, cho vay quay vòng và cho vay theo hạn mức cho vay dự phòng.",
+      "D": "Đầy đủ cả 8 phương thức cho vay cụ thể được liệt kê tại Điều 27 Thông tư 39/2016/TT-NHNN."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 2 Điều 30 Thông tư 39/2016/TT-NHNN (trang 15), đối với cho vay phục vụ nhu cầu đời sống, TCTD chỉ thỏa thuận áp dụng các phương thức quy định tại khoản 1 (cho vay từng lần), khoản 4 (cho vay theo hạn mức) và khoản 6 (cho vay theo hạn mức thấu chi trên tài khoản thanh toán) Điều 27 cùng các phương thức khác kết hợp từ 03 phương thức này. Các phương thức như hợp vốn, lưu vụ, quay vòng, tuần hoàn, hạn mức dự phòng không áp dụng cho vay đời sống (loại trừ A, C, D).",
+    "formula_or_steps": "Cho vay đời sống (Điều 30) chỉ dùng 3 phương thức Điều 27: Khoản 1 (Từng lần) + Khoản 4 (Hạn mức) + Khoản 6 (Thấu chi TKTT) và kết hợp của chúng.",
+    "vocab": [],
+    "source": {
+      "file": "39-nhnn.signed.pdf",
+      "page": 15,
+      "original_no": 28
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt39-c29",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 39/2016/TT-NHNN (Cho vay)",
+    "exam": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+    "question": "Theo Điều 33 Thông tư 39/2016/TT-NHNN về hiệu lực thi hành, Thông tư này có hiệu lực từ ngày nào và thay thế văn bản nền tảng nào trước đây về Quy chế cho vay của TCTD đối với khách hàng?",
+    "options": {
+      "A": "Có hiệu lực từ ngày 01/01/2017; thay thế Thông tư số 13/2010/TT-NHNN.",
+      "B": "Có hiệu lực từ ngày 30/12/2016; thay thế Quyết định số 493/2005/QĐ-NHNN.",
+      "C": "Có hiệu lực từ ngày 01/07/2017; thay thế Thông tư số 02/2013/TT-NHNN.",
+      "D": "Có hiệu lực từ ngày 15/03/2017; thay thế Quyết định số 1627/2001/QĐ-NHNN (cùng các văn bản sửa đổi, bổ sung liên quan)."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 2 Điều 33 Thông tư 39/2016/TT-NHNN (trang 15–16), Thông tư có hiệu lực thi hành kể từ ngày 15 tháng 3 năm 2017 và làm hết hiệu lực Quy chế cho vay ban hành kèm Quyết định số 1627/2001/QĐ-NHNN ngày 31/12/2001 cùng các quyết định sửa đổi (28/2002, 127/2005, 783/2005) và các thông tư 12/2010, 05/2011, 33/2011, 08/2014. Phương án B nhầm ngày ban hành (30/12/2016) với ngày hiệu lực (15/03/2017).",
+    "formula_or_steps": "TT 39/2016/TT-NHNN: Ban hành 30/12/2016 → Hiệu lực 15/03/2017 (thay thế QĐ 1627/2001/QĐ-NHNN).",
+    "vocab": [],
+    "source": {
+      "file": "39-nhnn.signed.pdf",
+      "page": 15,
+      "original_no": 29
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt39-c30",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 39/2016/TT-NHNN (Cho vay)",
+    "exam": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+    "question": "Theo khoản 2 Điều 34 Thông tư 39/2016/TT-NHNN về quy định chuyển tiếp, đối với hợp đồng cho vay theo hạn mức tín dụng, hạn mức dự phòng hoặc hạn mức thấu chi ký trước ngày Thông tư có hiệu lực mà không thỏa thuận thời hạn duy trì hoặc hiệu lực, hai bên được tiếp tục thực hiện tối đa bao lâu kể từ ngày Thông tư có hiệu lực?",
+    "options": {
+      "A": "Tối đa không vượt quá 01 năm kể từ ngày Thông tư này có hiệu lực thi hành.",
+      "B": "Tối đa không vượt quá 06 tháng kể từ ngày Thông tư này có hiệu lực thi hành.",
+      "C": "Tối đa không vượt quá 02 năm kể từ ngày ký kết hợp đồng tín dụng ban đầu.",
+      "D": "Phải chấm dứt ngay tại ngày 15/03/2017 để ký lại toàn bộ thỏa thuận cho vay mới."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 34 Thông tư 39/2016/TT-NHNN (trang 17), đối với hợp đồng cho vay theo hạn mức tín dụng, hạn mức tín dụng dự phòng hoặc hạn mức thấu chi trên tài khoản thanh toán đã ký trước ngày Thông tư có hiệu lực mà không thỏa thuận thời hạn duy trì hoặc thời hạn hiệu lực, hai bên được tiếp tục thực hiện theo hợp đồng đã ký phù hợp pháp luật tại thời điểm ký kết nhưng tối đa không vượt quá 01 (một) năm kể từ ngày Thông tư này có hiệu lực thi hành. Các phương án B, C, D sai mốc thời hạn chuyển tiếp.",
+    "formula_or_steps": "Chuyển tiếp hạn mức không ghi thời hạn (K2 Đ34): Tiếp tục tối đa ≤ 01 năm kể từ ngày hiệu lực (15/03/2017).",
+    "vocab": [],
+    "source": {
+      "file": "39-nhnn.signed.pdf",
+      "page": 17,
+      "original_no": 30
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  }
+]

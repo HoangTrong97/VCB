@@ -1,0 +1,502 @@
+[
+  {
+    "id": "l76-c01",
+    "subject": "Kiến thức chung",
+    "topic": "Luật 76/2025/QH15 (Sửa Luật DN)",
+    "exam": "Luật 76/2025/QH15 Sửa Luật DN (20 câu)",
+    "question": "Theo Luật số 76/2025/QH15 sửa đổi, bổ sung Luật Doanh nghiệp, đối tượng nào sau đây được xác định là Chủ sở hữu hưởng lợi (CSHHL) của doanh nghiệp có tư cách pháp nhân?",
+    "options": {
+      "A": "Cá nhân hoặc tổ chức nắm giữ trực tiếp từ 10% vốn điều lệ trở lên của doanh nghiệp, bao gồm cả người đại diện phần vốn nhà nước.",
+      "B": "Cá nhân có quyền sở hữu trên thực tế vốn điều lệ hoặc có quyền chi phối doanh nghiệp, trừ người đại diện phần vốn nhà nước theo quy định.",
+      "C": "Người đại diện chủ sở hữu trực tiếp tại doanh nghiệp 100% vốn nhà nước và các thành viên Hội đồng quản trị độc lập tại công ty cổ phần.",
+      "D": "Mọi cá nhân giữ chức danh người đại diện theo pháp luật hoặc Giám đốc/Tổng giám đốc điều hành tại doanh nghiệp có tư cách pháp nhân."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm d khoản 1 Điều 1 Luật số 76/2025/QH15 (bổ sung khoản 35 Điều 4 Luật Doanh nghiệp), CSHHL của doanh nghiệp có tư cách pháp nhân là cá nhân có quyền sở hữu trên thực tế vốn điều lệ hoặc có quyền chi phối doanh nghiệp đó, trừ người đại diện chủ sở hữu trực tiếp tại doanh nghiệp 100% vốn nhà nước và người đại diện phần vốn nhà nước tại CTCP, công ty TNHH 2 thành viên trở lên theo pháp luật về quản lý và đầu tư vốn nhà nước tại doanh nghiệp. A sai vì CSHHL phải là cá nhân (không phải tổ chức) và không loại trừ đại diện vốn nhà nước; C sai vì người đại diện phần vốn nhà nước thuộc trường hợp loại trừ; D sai vì người đại diện theo pháp luật/Giám đốc thuê không mặc nhiên là CSHHL nếu không sở hữu thực tế vốn điều lệ hoặc không có quyền chi phối.",
+    "formula_or_steps": "CSHHL = Cá nhân sở hữu thực tế vốn điều lệ hoặc có quyền chi phối DN có tư cách pháp nhân (TRỪ người đại diện CSH trực tiếp tại DN 100% vốn NN & đại diện phần vốn NN tại CTCP/TNHH 2TV+).",
+    "vocab": [],
+    "source": {
+      "file": "76qh.signed.pdf",
+      "page": 1,
+      "original_no": 1
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "l76-c02",
+    "subject": "Kiến thức chung",
+    "topic": "Luật 76/2025/QH15 (Sửa Luật DN)",
+    "exam": "Luật 76/2025/QH15 Sửa Luật DN (20 câu)",
+    "question": "Theo điểm a khoản 1 Điều 1 Luật số 76/2025/QH15 (sửa đổi khoản 5 Điều 4 Luật Doanh nghiệp), khái niệm 'Cổ tức' được quy định chính xác là gì?",
+    "options": {
+      "A": "Khoản lợi nhuận trước thuế được phân chia cho mỗi cổ phần bằng tiền mặt hoặc cổ phiếu thưởng định kỳ hằng năm.",
+      "B": "Khoản lợi nhuận sau thuế được trả cho mỗi phần vốn góp hoặc cổ phần bằng tiền mặt theo nghị quyết Hội đồng quản trị.",
+      "C": "Khoản lợi nhuận giữ lại chưa phân phối của doanh nghiệp dùng để tái đầu tư hoặc chi trả bằng tiền mặt cho cổ đông sáng lập.",
+      "D": "Khoản lợi nhuận sau thuế được trả cho mỗi cổ phần bằng tiền hoặc bằng tài sản khác."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm a khoản 1 Điều 1 Luật số 76/2025/QH15 (sửa đổi, bổ sung khoản 5 Điều 4 Luật Doanh nghiệp), cổ tức là khoản lợi nhuận sau thuế được trả cho mỗi cổ phần bằng tiền hoặc bằng tài sản khác. A sai vì tính trên lợi nhuận trước thuế; B sai vì nhầm lẫn sang phần vốn góp và giới hạn chỉ bằng tiền mặt; C sai vì lợi nhuận giữ lại chưa phân phối không phải cổ tức.",
+    "formula_or_steps": "Cổ tức = Lợi nhuận sau thuế / mỗi cổ phần (trả bằng tiền hoặc tài sản khác).",
+    "vocab": [],
+    "source": {
+      "file": "76qh.signed.pdf",
+      "page": 1,
+      "original_no": 2
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "l76-c03",
+    "subject": "Kiến thức chung",
+    "topic": "Luật 76/2025/QH15 (Sửa Luật DN)",
+    "exam": "Luật 76/2025/QH15 Sửa Luật DN (20 câu)",
+    "question": "Đối với cổ phiếu đã niêm yết hoặc đăng ký giao dịch trên hệ thống giao dịch chứng khoán, theo Luật số 76/2025/QH15, giá thị trường được xác định dựa trên giá giao dịch bình quân trong vòng bao nhiêu ngày liền kề trước ngày xác định giá (nếu không áp dụng giá thỏa thuận hoặc giá thẩm định)?",
+    "options": {
+      "A": "Trong vòng 30 ngày liền kề trước ngày xác định giá.",
+      "B": "Trong vòng 15 ngày liền kề trước ngày xác định giá.",
+      "C": "Trong vòng 60 ngày liền kề trước ngày xác định giá.",
+      "D": "Tại phiên giao dịch đóng cửa liền kề trước ngày xác định giá."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm b khoản 1 Điều 1 Luật số 76/2025/QH15 (sửa đổi khoản 14 Điều 4 Luật Doanh nghiệp), giá thị trường của cổ phiếu niêm yết/đăng ký giao dịch trên hệ thống giao dịch chứng khoán là giá giao dịch bình quân trong vòng 30 ngày liền kề trước ngày xác định giá, giá thỏa thuận hoặc giá do tổ chức thẩm định giá xác định. B (15 ngày) và C (60 ngày) là các mốc nhiễu; D là cách hiểu nhầm với giá thị trường của phần vốn góp/cổ phần khác (xác định theo giá giao dịch tại thời điểm liền kề trước đó).",
+    "formula_or_steps": "CP niêm yết/ĐKGD: bình quân 30 ngày liền kề | Phần vốn góp/CP khác: giá giao dịch tại thời điểm liền kề trước đó (hoặc giá thỏa thuận / thẩm định giá).",
+    "vocab": [],
+    "source": {
+      "file": "76qh.signed.pdf",
+      "page": 1,
+      "original_no": 3
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "l76-c04",
+    "subject": "Kiến thức chung",
+    "topic": "Luật 76/2025/QH15 (Sửa Luật DN)",
+    "exam": "Luật 76/2025/QH15 Sửa Luật DN (20 câu)",
+    "question": "Theo điểm c khoản 1 Điều 1 Luật số 76/2025/QH15 (sửa đổi khoản 16 Điều 4 Luật Doanh nghiệp để đồng bộ với Luật Căn cước 2023), nhóm nào sau đây phản ánh đúng 'Giấy tờ pháp lý của cá nhân'?",
+    "options": {
+      "A": "Thẻ Căn cước công dân, Chứng minh nhân dân, Hộ chiếu hoặc Sổ hộ khẩu thường trú.",
+      "B": "Thẻ Căn cước, Chứng minh nhân dân còn thời hạn, Hộ chiếu hoặc Giấy phép lái xe.",
+      "C": "Thẻ Căn cước, thẻ Căn cước công dân, Hộ chiếu hoặc giấy tờ chứng thực cá nhân hợp pháp khác.",
+      "D": "Thẻ Căn cước điện tử, Chứng minh nhân dân, Giấy khai sinh hoặc Hộ chiếu công vụ."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm c khoản 1 Điều 1 Luật số 76/2025/QH15 (sửa đổi khoản 16 Điều 4 Luật Doanh nghiệp), giấy tờ pháp lý của cá nhân gồm thẻ Căn cước, thẻ Căn cước công dân, Hộ chiếu, hoặc giấy tờ chứng thực cá nhân hợp pháp khác. A, B và D sai vì đều đưa Chứng minh nhân dân (hoặc Sổ hộ khẩu, Giấy phép lái xe, Giấy khai sinh) vào danh mục chuẩn trong định nghĩa mới đã đồng bộ với Luật Căn cước 2023.",
+    "formula_or_steps": "Giấy tờ pháp lý cá nhân: Thẻ Căn cước | Thẻ CCCD | Hộ chiếu | Giấy tờ chứng thực cá nhân hợp pháp khác.",
+    "vocab": [],
+    "source": {
+      "file": "76qh.signed.pdf",
+      "page": 1,
+      "original_no": 4
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "l76-c05",
+    "subject": "Kiến thức chung",
+    "topic": "Luật 76/2025/QH15 (Sửa Luật DN)",
+    "exam": "Luật 76/2025/QH15 Sửa Luật DN (20 câu)",
+    "question": "Theo các quy định mới bổ sung tại khoản 2 và khoản 3 Điều 1 Luật số 76/2025/QH15 (bổ sung khoản 5a Điều 8 và điểm h khoản 1 Điều 11 Luật Doanh nghiệp), doanh nghiệp có trách nhiệm gì đối với thông tin Chủ sở hữu hưởng lợi (CSHHL)?",
+    "options": {
+      "A": "Chỉ cần kê khai một lần khi đăng ký thành lập doanh nghiệp và công bố công khai trên trang thông tin điện tử của doanh nghiệp.",
+      "B": "Thu thập, cập nhật, lưu giữ thông tin và Danh sách CSHHL (nếu có); cung cấp thông tin cho cơ quan nhà nước có thẩm quyền khi được yêu cầu.",
+      "C": "Ủy quyền toàn bộ việc lưu giữ Danh sách CSHHL cho tổ chức tín dụng nơi doanh nghiệp mở tài khoản thanh toán chính.",
+      "D": "Chỉ thực hiện thu thập và lưu giữ thông tin CSHHL nếu doanh nghiệp thuộc đối tượng công ty đại chúng hoặc doanh nghiệp có vốn đầu tư nước ngoài."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 1 (bổ sung khoản 5a Điều 8) và khoản 3 Điều 1 (bổ sung điểm h khoản 1 Điều 11 Luật Doanh nghiệp), doanh nghiệp có nghĩa vụ thu thập, cập nhật, lưu giữ thông tin về CSHHL, lưu giữ Danh sách CSHHL của doanh nghiệp (nếu có) và cung cấp thông tin cho cơ quan nhà nước có thẩm quyền để xác định CSHHL khi được yêu cầu. A sai vì phải cập nhật, lưu giữ liên tục và cung cấp cho cơ quan nhà nước có thẩm quyền chứ không công bố công khai đại trà; C sai vì đây là nghĩa vụ của chính doanh nghiệp; D sai vì nghĩa vụ áp dụng chung cho doanh nghiệp có CSHHL (nếu có), không giới hạn ở công ty đại chúng hay FDI.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "76qh.signed.pdf",
+      "page": 1,
+      "original_no": 5
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "l76-c06",
+    "subject": "Kiến thức chung",
+    "topic": "Luật 76/2025/QH15 (Sửa Luật DN)",
+    "exam": "Luật 76/2025/QH15 Sửa Luật DN (20 câu)",
+    "question": "Theo khoản 6 Điều 1 Luật số 76/2025/QH15 (sửa đổi Điều 17 Luật Doanh nghiệp), cán bộ, công chức, viên chức bị cấm thành lập, quản lý hoặc góp vốn vào doanh nghiệp, TRỪ trường hợp ngoại lệ nào sau đây?",
+    "options": {
+      "A": "Được thực hiện theo pháp luật về khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số quốc gia.",
+      "B": "Góp vốn dưới 5% vốn điều lệ vào doanh nghiệp khởi nghiệp hoạt động trong lĩnh vực nông nghiệp sạch.",
+      "C": "Tham gia thành lập công ty trách nhiệm hữu hạn một thành viên hoạt động trong lĩnh vực giáo dục, đào tạo.",
+      "D": "Được thủ trưởng cơ quan, đơn vị quản lý trực tiếp đồng ý bằng văn bản để làm thành viên hợp danh."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm a khoản 6 Điều 1 Luật số 76/2025/QH15 (sửa đổi điểm b khoản 2 và điểm b khoản 3 Điều 17 Luật Doanh nghiệp), cán bộ, công chức, viên chức và các đối tượng theo Luật Cán bộ, công chức, Luật Viên chức, Luật Phòng, chống tham nhũng không được thành lập, quản lý hoặc góp vốn vào doanh nghiệp, trừ trường hợp được thực hiện theo pháp luật về khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số quốc gia. B, C và D đều là các ngoại lệ không có trong quy định của Luật.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "76qh.signed.pdf",
+      "page": 1,
+      "original_no": 6
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "l76-c07",
+    "subject": "Kiến thức chung",
+    "topic": "Luật 76/2025/QH15 (Sửa Luật DN)",
+    "exam": "Luật 76/2025/QH15 Sửa Luật DN (20 câu)",
+    "question": "Theo khoản 11 Điều 1 Luật số 76/2025/QH15 (bổ sung khoản 5 Điều 25 Luật Doanh nghiệp), nội dung nào sau đây KHÔNG thuộc nhóm thông tin chủ yếu bắt buộc phải có trong Danh sách chủ sở hữu hưởng lợi của doanh nghiệp?",
+    "options": {
+      "A": "Họ, tên; ngày, tháng, năm sinh; quốc tịch; dân tộc; giới tính.",
+      "B": "Địa chỉ liên lạc của cá nhân chủ sở hữu hưởng lợi.",
+      "C": "Tỷ lệ sở hữu hoặc quyền chi phối và thông tin về giấy tờ pháp lý của cá nhân.",
+      "D": "Số tài khoản ngân hàng, mức thu nhập chịu thuế và trình độ chuyên môn."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 11 Điều 1 Luật số 76/2025/QH15 (bổ sung khoản 5 Điều 25 Luật Doanh nghiệp), Danh sách CSHHL gồm các thông tin chủ yếu: họ, tên; ngày, tháng, năm sinh; quốc tịch; dân tộc; giới tính; địa chỉ liên lạc; tỷ lệ sở hữu hoặc quyền chi phối; thông tin về giấy tờ pháp lý của cá nhân CSHHL. Do đó A, B, C đều là thông tin bắt buộc; D là nội dung không được quy định trong khoản 5 Điều 25.",
+    "formula_or_steps": "8 nhóm thông tin Danh sách CSHHL: Họ tên; Ngày sinh; Quốc tịch; Dân tộc; Giới tính; Địa chỉ liên lạc; Tỷ lệ sở hữu/quyền chi phối; Giấy tờ pháp lý cá nhân.",
+    "vocab": [],
+    "source": {
+      "file": "76qh.signed.pdf",
+      "page": 1,
+      "original_no": 7
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "l76-c08",
+    "subject": "Kiến thức chung",
+    "topic": "Luật 76/2025/QH15 (Sửa Luật DN)",
+    "exam": "Luật 76/2025/QH15 Sửa Luật DN (20 câu)",
+    "question": "Theo khoản 13 Điều 1 Luật số 76/2025/QH15 (sửa đổi khoản 1 Điều 31 Luật Doanh nghiệp), khi thay đổi thông tin về Chủ sở hữu hưởng lợi của doanh nghiệp, loại hình doanh nghiệp nào sau đây được MIỄN nghĩa vụ thông báo cho Cơ quan đăng ký kinh doanh?",
+    "options": {
+      "A": "Công ty trách nhiệm hữu hạn một thành viên do tổ chức trong nước làm chủ sở hữu.",
+      "B": "Công ty hợp danh và công ty cổ phần chưa đại chúng hóa.",
+      "C": "Công ty niêm yết và công ty đăng ký giao dịch chứng khoán.",
+      "D": "Doanh nghiệp có quy mô vừa và nhỏ đã hoạt động dưới 02 năm."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 13 Điều 1 Luật số 76/2025/QH15 (sửa đổi, bổ sung khoản 1 Điều 31 Luật Doanh nghiệp), doanh nghiệp phải thông báo cho Cơ quan ĐKKD khi thay đổi thông tin về CSHHL của doanh nghiệp, trừ công ty niêm yết và công ty đăng ký giao dịch chứng khoán. A, B và D không thuộc trường hợp được miễn trừ này.",
+    "formula_or_steps": "Miễn thông báo thay đổi CSHHL & cổ đông sáng lập/nước ngoài cho ĐKKD: Công ty niêm yết & Công ty đăng ký giao dịch chứng khoán.",
+    "vocab": [],
+    "source": {
+      "file": "76qh.signed.pdf",
+      "page": 1,
+      "original_no": 8
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "l76-c09",
+    "subject": "Kiến thức chung",
+    "topic": "Luật 76/2025/QH15 (Sửa Luật DN)",
+    "exam": "Luật 76/2025/QH15 Sửa Luật DN (20 câu)",
+    "question": "Theo khoản 14 Điều 1 Luật số 76/2025/QH15 (bổ sung khoản 1a Điều 33 Luật Doanh nghiệp), cơ quan nhà nước có thẩm quyền được đề nghị Cơ quan quản lý nhà nước về đăng ký kinh doanh cung cấp thông tin về CSHHL lưu giữ trên Hệ thống thông tin quốc gia về ĐKKD nhằm phục vụ mục đích gì và chế độ phí ra sao?",
+    "options": {
+      "A": "Phục vụ công tác phòng, chống rửa tiền và không phải trả phí.",
+      "B": "Phục vụ công tác phòng, chống rửa tiền nhưng phải trả phí khai thác thông tin theo quy định.",
+      "C": "Phục vụ công tác thống kê thương mại định kỳ và được miễn phí 50% lệ phí tra cứu.",
+      "D": "Phục vụ tranh chấp dân sự giữa các cổ đông và phải nộp phí xác minh hồ sơ."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 14 Điều 1 Luật số 76/2025/QH15 (bổ sung khoản 1a Điều 33 Luật Doanh nghiệp), cơ quan nhà nước có thẩm quyền được quyền đề nghị Cơ quan quản lý nhà nước về ĐKKD cung cấp thông tin về CSHHL lưu giữ trên Hệ thống thông tin quốc gia về ĐKKD để phục vụ công tác phòng, chống rửa tiền và không phải trả phí. B sai vì không phải trả phí; C và D sai cả về mục đích lẫn quy định miễn phí.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "76qh.signed.pdf",
+      "page": 1,
+      "original_no": 9
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "l76-c10",
+    "subject": "Kiến thức chung",
+    "topic": "Luật 76/2025/QH15 (Sửa Luật DN)",
+    "exam": "Luật 76/2025/QH15 Sửa Luật DN (20 câu)",
+    "question": "Theo khoản 15 Điều 1 Luật số 76/2025/QH15 (sửa đổi điểm a khoản 1 Điều 52 Luật Doanh nghiệp), thành viên công ty TNHH hai thành viên trở lên muốn chuyển nhượng một phần hoặc toàn bộ phần vốn góp của mình phải ưu tiên chào bán cho các thành viên còn lại như thế nào?",
+    "options": {
+      "A": "Chào bán chia đều số lượng phần vốn góp cho từng thành viên còn lại theo đầu người.",
+      "B": "Ưu tiên chào bán toàn bộ cho thành viên có tỷ lệ góp vốn cao nhất trước.",
+      "C": "Chào bán tự do cho thành viên nào trả giá cao hơn mức giá dự kiến chuyển nhượng ra ngoài.",
+      "D": "Chào bán theo tỷ lệ tương ứng với phần vốn góp của thành viên còn lại trong công ty với cùng điều kiện chào bán."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 15 Điều 1 Luật số 76/2025/QH15 (sửa đổi, bổ sung điểm a khoản 1 Điều 52 Luật Doanh nghiệp), thành viên công ty TNHH 2 thành viên trở lên phải chào bán phần vốn góp đó cho thành viên còn lại theo tỷ lệ tương ứng với phần vốn góp của thành viên còn lại trong công ty với cùng điều kiện chào bán. A (chia đều theo đầu người), B (chỉ bán cho người góp vốn cao nhất) và C (đấu giá tự do) đều trái với nguyên tắc bảo toàn tỷ lệ sở hữu và bình đẳng điều kiện chào bán.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "76qh.signed.pdf",
+      "page": 1,
+      "original_no": 10
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "l76-c11",
+    "subject": "Kiến thức chung",
+    "topic": "Luật 76/2025/QH15 (Sửa Luật DN)",
+    "exam": "Luật 76/2025/QH15 Sửa Luật DN (20 câu)",
+    "question": "Theo điểm a khoản 5 Điều 112 Luật Doanh nghiệp (sửa đổi tại khoản 17 Điều 1 Luật số 76/2025/QH15), công ty cổ phần được hoàn trả một phần vốn góp cho cổ đông theo tỷ lệ sở hữu theo quyết định của Đại hội đồng cổ đông khi đáp ứng điều kiện thời gian hoạt động kinh doanh tối thiểu bao lâu?",
+    "options": {
+      "A": "Từ 01 năm trở lên kể từ ngày đăng ký thành lập, bao gồm cả thời gian tạm ngừng kinh doanh.",
+      "B": "Từ 02 năm trở lên kể từ ngày đăng ký thành lập (không kể thời gian đăng ký tạm ngừng kinh doanh).",
+      "C": "Từ 03 năm trở lên kể từ ngày đăng ký thành lập (không kể thời gian đăng ký tạm ngừng kinh doanh).",
+      "D": "Từ 05 năm trở lên kể từ ngày phát hành cổ phiếu lần đầu và đã niêm yết trên sàn chứng khoán."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 17 Điều 1 Luật số 76/2025/QH15 (sửa đổi điểm a khoản 5 Điều 112 Luật Doanh nghiệp), theo quyết định của ĐHĐCĐ, công ty cổ phần hoàn trả một phần vốn góp cho cổ đông theo tỷ lệ sở hữu nếu đã hoạt động kinh doanh từ 02 năm trở lên kể từ ngày đăng ký thành lập (không kể thời gian đăng ký tạm ngừng kinh doanh) và bảo đảm thanh toán đủ các khoản nợ, nghĩa vụ tài sản khác sau khi hoàn trả. A sai cả mốc thời gian (01 năm) lẫn việc tính gộp thời gian tạm ngừng; C (03 năm) và D (05 năm) đều sai quy định.",
+    "formula_or_steps": "Điều kiện hoàn trả vốn góp tại CTCP: Hoạt động >= 02 năm (trừ thời gian tạm ngừng KD) + ĐHĐCĐ quyết định + Bảo đảm trả đủ nợ & nghĩa vụ tài sản khác.",
+    "vocab": [],
+    "source": {
+      "file": "76qh.signed.pdf",
+      "page": 1,
+      "original_no": 11
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "l76-c12",
+    "subject": "Kiến thức chung",
+    "topic": "Luật 76/2025/QH15 (Sửa Luật DN)",
+    "exam": "Luật 76/2025/QH15 Sửa Luật DN (20 câu)",
+    "question": "Theo điểm b khoản 19 Điều 1 Luật số 76/2025/QH15 (bổ sung điểm c1 khoản 3 Điều 128 Luật Doanh nghiệp), công ty không phải công ty đại chúng khi chào bán trái phiếu riêng lẻ phải đáp ứng điều kiện nào về hệ số nợ?",
+    "options": {
+      "A": "Nợ phải trả không vượt quá 03 lần vốn chủ sở hữu theo báo cáo tài chính quý gần nhất chưa kiểm toán.",
+      "B": "Tổng dư nợ trái phiếu phát hành riêng lẻ không vượt quá 05 lần vốn điều lệ thực góp tại ngày phát hành.",
+      "C": "Nợ phải trả (bao gồm giá trị trái phiếu dự kiến phát hành) không vượt quá 05 lần vốn chủ sở hữu theo BCTC năm liền kề trước năm phát hành được kiểm toán.",
+      "D": "Tổng nợ vay ngân hàng và dư nợ trái phiếu không vượt quá 10 lần vốn chủ sở hữu theo BCTC bán niên được soát xét."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm b khoản 19 Điều 1 Luật số 76/2025/QH15 (bổ sung điểm c1 khoản 3 Điều 128 Luật Doanh nghiệp), điều kiện phát hành trái phiếu riêng lẻ là có nợ phải trả (bao gồm giá trị trái phiếu dự kiến phát hành) không vượt quá 05 lần vốn chủ sở hữu của tổ chức phát hành theo báo cáo tài chính năm liền kề trước năm phát hành được kiểm toán (trừ các tổ chức thuộc diện loại trừ). A sai ở ngưỡng 03 lần và BCTC quý chưa kiểm toán; B sai vì so với vốn điều lệ và chỉ tính dư nợ trái phiếu thay vì toàn bộ nợ phải trả; D sai ở ngưỡng 10 lần và BCTC bán niên.",
+    "formula_or_steps": "(Nợ phải trả hiện hữu + Trái phiếu dự kiến phát hành) <= 05 x Vốn chủ sở hữu (theo BCTC năm liền kề được kiểm toán).",
+    "vocab": [],
+    "source": {
+      "file": "76qh.signed.pdf",
+      "page": 1,
+      "original_no": 12
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "l76-c13",
+    "subject": "Kiến thức chung",
+    "topic": "Luật 76/2025/QH15 (Sửa Luật DN)",
+    "exam": "Luật 76/2025/QH15 Sửa Luật DN (20 câu)",
+    "question": "Theo điểm c1 khoản 3 Điều 128 Luật Doanh nghiệp (bổ sung tại khoản 19 Điều 1 Luật số 76/2025/QH15), tổ chức phát hành nào sau đây VẪN phải tuân thủ giới hạn nợ phải trả không vượt quá 05 lần vốn chủ sở hữu khi chào bán trái phiếu riêng lẻ?",
+    "options": {
+      "A": "Công ty cổ phần sản xuất vật liệu xây dựng hoặc thương mại tư nhân không phải công ty đại chúng.",
+      "B": "Tổ chức tín dụng, công ty chứng khoán và doanh nghiệp bảo hiểm.",
+      "C": "Doanh nghiệp nhà nước và công ty quản lý quỹ đầu tư chứng khoán.",
+      "D": "Doanh nghiệp phát hành trái phiếu để thực hiện dự án bất động sản."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm b khoản 19 Điều 1 Luật số 76/2025/QH15 (bổ sung điểm c1 khoản 3 Điều 128 Luật Doanh nghiệp), giới hạn nợ phải trả không vượt quá 05 lần vốn chủ sở hữu được loại trừ đối với: doanh nghiệp nhà nước, doanh nghiệp phát hành trái phiếu để thực hiện dự án bất động sản, tổ chức tín dụng, doanh nghiệp bảo hiểm/tái bảo hiểm/môi giới bảo hiểm, công ty chứng khoán, công ty quản lý quỹ đầu tư chứng khoán (thực hiện theo pháp luật có liên quan). Do đó B, C, D thuộc diện được loại trừ; công ty cổ phần sản xuất/thương mại tư nhân không phải công ty đại chúng (A) vẫn phải tuân thủ giới hạn 05 lần.",
+    "formula_or_steps": "Miễn ngưỡng 5x VCSH (theo PL chuyên ngành): DNNN, Dự án BĐS, TCTD, Bảo hiểm, CTCK, Cty quản lý quỹ.",
+    "vocab": [],
+    "source": {
+      "file": "76qh.signed.pdf",
+      "page": 1,
+      "original_no": 13
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "l76-c14",
+    "subject": "Kiến thức chung",
+    "topic": "Luật 76/2025/QH15 (Sửa Luật DN)",
+    "exam": "Luật 76/2025/QH15 Sửa Luật DN (20 câu)",
+    "question": "Theo khoản 21 Điều 1 Luật số 76/2025/QH15 (sửa đổi khoản 1 Điều 141 Luật Doanh nghiệp), trường hợp Điều lệ công ty không quy định thời hạn ngắn hơn, danh sách cổ đông có quyền dự họp Đại hội đồng cổ đông phải được lập không quá bao nhiêu ngày trước ngày gửi giấy mời họp?",
+    "options": {
+      "A": "Không quá 05 ngày trước ngày gửi giấy mời họp.",
+      "B": "Không quá 07 ngày làm việc trước ngày gửi giấy mời họp.",
+      "C": "Không quá 15 ngày trước ngày gửi giấy mời họp.",
+      "D": "Không quá 10 ngày trước ngày gửi giấy mời họp."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 21 Điều 1 Luật số 76/2025/QH15 (sửa đổi, bổ sung khoản 1 Điều 141 Luật Doanh nghiệp), danh sách cổ đông có quyền dự họp ĐHĐCĐ được lập dựa trên sổ đăng ký cổ đông, sổ đăng ký người sở hữu chứng khoán của công ty; thời điểm lập không quá 10 ngày trước ngày gửi giấy mời họp ĐHĐCĐ nếu Điều lệ công ty không quy định thời hạn ngắn hơn. Các mốc 05 ngày (A), 07 ngày làm việc (B) và 15 ngày (C) đều không chính xác.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "76qh.signed.pdf",
+      "page": 1,
+      "original_no": 14
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "l76-c15",
+    "subject": "Kiến thức chung",
+    "topic": "Luật 76/2025/QH15 (Sửa Luật DN)",
+    "exam": "Luật 76/2025/QH15 Sửa Luật DN (20 câu)",
+    "question": "Theo khoản 22 Điều 1 Luật số 76/2025/QH15 (sửa đổi khoản 3 Điều 176 Luật Doanh nghiệp), công ty cổ phần (trừ công ty niêm yết và công ty đăng ký giao dịch chứng khoán) phải thông báo cho Cơ quan đăng ký kinh doanh khi có thông tin hoặc thay đổi thông tin về cổ đông nước ngoài trong thời hạn chậm nhất là bao lâu?",
+    "options": {
+      "A": "Chậm nhất là 03 ngày kể từ ngày phát sinh thay đổi.",
+      "B": "Chậm nhất là 03 ngày làm việc sau khi có thông tin hoặc thay đổi thông tin.",
+      "C": "Chậm nhất là 05 ngày làm việc sau khi hoàn tất chuyển nhượng cổ phần.",
+      "D": "Chậm nhất là 10 ngày kể từ ngày cập nhật sổ đăng ký cổ đông."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 22 Điều 1 Luật số 76/2025/QH15 (sửa đổi, bổ sung khoản 3 Điều 176 Luật Doanh nghiệp), công ty cổ phần (trừ công ty niêm yết và công ty đăng ký giao dịch chứng khoán) phải thông báo cho Cơ quan ĐKKD chậm nhất là 03 ngày làm việc sau khi có thông tin hoặc thay đổi thông tin về cổ đông cá nhân nước ngoài hoặc cổ đông tổ chức nước ngoài. A là bẫy thiếu chữ 'làm việc'; C (05 ngày làm việc) và D (10 ngày) sai thời hạn luật định.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "76qh.signed.pdf",
+      "page": 1,
+      "original_no": 15
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "l76-c16",
+    "subject": "Kiến thức chung",
+    "topic": "Luật 76/2025/QH15 (Sửa Luật DN)",
+    "exam": "Luật 76/2025/QH15 Sửa Luật DN (20 câu)",
+    "question": "Theo khoản 23 Điều 1 Luật số 76/2025/QH15 (sửa đổi điểm c khoản 1 Điều 207 Luật Doanh nghiệp), doanh nghiệp bị giải thể khi không còn đủ số lượng thành viên, cổ đông tối thiểu theo quy định trong thời hạn bao lâu mà không làm thủ tục chuyển đổi loại hình doanh nghiệp?",
+    "options": {
+      "A": "Trong thời hạn 03 tháng liên tục.",
+      "B": "Trong thời hạn 90 ngày làm việc liên tục.",
+      "C": "Trong thời hạn 06 tháng liên tục.",
+      "D": "Trong thời hạn 12 tháng liên tục."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 23 Điều 1 Luật số 76/2025/QH15 (sửa đổi, bổ sung điểm c khoản 1 Điều 207 Luật Doanh nghiệp), doanh nghiệp bị giải thể khi công ty không còn đủ số lượng thành viên, cổ đông tối thiểu theo quy định của Luật Doanh nghiệp trong thời hạn 06 tháng liên tục mà không làm thủ tục chuyển đổi loại hình doanh nghiệp. Các mốc 03 tháng (A), 90 ngày làm việc (B) và 12 tháng (D) đều là phương án nhiễu.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "76qh.signed.pdf",
+      "page": 1,
+      "original_no": 16
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "l76-c17",
+    "subject": "Kiến thức chung",
+    "topic": "Luật 76/2025/QH15 (Sửa Luật DN)",
+    "exam": "Luật 76/2025/QH15 Sửa Luật DN (20 câu)",
+    "question": "Theo khoản 26 Điều 1 Luật số 76/2025/QH15 (bổ sung điểm h khoản 1 Điều 216 Luật Doanh nghiệp), Cơ quan đăng ký kinh doanh có nhiệm vụ lưu giữ thông tin về Chủ sở hữu hưởng lợi của doanh nghiệp tối thiểu trong thời hạn bao lâu kể từ ngày doanh nghiệp giải thể hoặc phá sản?",
+    "options": {
+      "A": "Ít nhất 05 năm kể từ ngày doanh nghiệp giải thể, phá sản.",
+      "B": "Ít nhất 03 năm kể từ ngày doanh nghiệp giải thể, phá sản.",
+      "C": "Ít nhất 10 năm kể từ ngày cấp Giấy chứng nhận đăng ký doanh nghiệp.",
+      "D": "Vĩnh viễn trên Hệ thống thông tin quốc gia về đăng ký doanh nghiệp."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 26 Điều 1 Luật số 76/2025/QH15 (bổ sung điểm h khoản 1 Điều 216 Luật Doanh nghiệp), Cơ quan ĐKKD có nhiệm vụ lưu giữ thông tin về CSHHL của doanh nghiệp ít nhất 05 năm kể từ ngày doanh nghiệp giải thể, phá sản theo quy định pháp luật. B (03 năm) ngắn hơn quy định; C (10 năm tính từ ngày cấp GCN ĐKDN) sai cả mốc thời hạn và thời điểm bắt đầu tính; D (vĩnh viễn) không đúng quy định tối thiểu 05 năm.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "76qh.signed.pdf",
+      "page": 1,
+      "original_no": 17
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "l76-c18",
+    "subject": "Kiến thức chung",
+    "topic": "Luật 76/2025/QH15 (Sửa Luật DN)",
+    "exam": "Luật 76/2025/QH15 Sửa Luật DN (20 câu)",
+    "question": "Theo Điều 2 Luật số 76/2025/QH15 (được Quốc hội khóa XV thông qua tại Kỳ họp thứ 9 ngày 17/06/2025), Luật này chính thức có hiệu lực thi hành từ ngày nào?",
+    "options": {
+      "A": "Từ ngày 01 tháng 01 năm 2026.",
+      "B": "Từ ngày 17 tháng 06 năm 2025.",
+      "C": "Từ ngày 01 tháng 07 năm 2025.",
+      "D": "Từ ngày 01 tháng 10 năm 2025."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo Điều 2 Luật số 76/2025/QH15 (trang 7), Luật số 76/2025/QH15 có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025. B (17/06/2025) là ngày Quốc hội thông qua Luật chứ không phải ngày có hiệu lực; A (01/01/2026) và D (01/10/2025) là các mốc ngày hiệu lực thường gặp dùng làm phương án nhiễu.",
+    "formula_or_steps": "Thông qua: 17/06/2025 -> Hiệu lực thi hành: 01/07/2025 (chỉ sau 14 ngày).",
+    "vocab": [],
+    "source": {
+      "file": "76qh.signed.pdf",
+      "page": 7,
+      "original_no": 18
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "l76-c19",
+    "subject": "Kiến thức chung",
+    "topic": "Luật 76/2025/QH15 (Sửa Luật DN)",
+    "exam": "Luật 76/2025/QH15 Sửa Luật DN (20 câu)",
+    "question": "Theo khoản 1 Điều 3 Luật số 76/2025/QH15 về điều khoản chuyển tiếp, doanh nghiệp đã đăng ký thành lập trước ngày 01/07/2025 phải thực hiện bổ sung thông tin về Chủ sở hữu hưởng lợi (nếu có) vào thời điểm nào?",
+    "options": {
+      "A": "Bắt buộc hoàn thành nộp hồ sơ bổ sung riêng trong vòng 30 ngày kể từ ngày 01/07/2025.",
+      "B": "Đồng thời tại thời điểm thực hiện thủ tục đăng ký thay đổi hoặc thông báo thay đổi nội dung ĐKDN gần nhất, trừ trường hợp doanh nghiệp yêu cầu bổ sung sớm hơn.",
+      "C": "Chậm nhất vào ngày 31/12/2025 cùng với kỳ nộp báo cáo tài chính năm cho cơ quan thuế.",
+      "D": "Được miễn hoàn toàn nghĩa vụ bổ sung thông tin CSHHL nếu doanh nghiệp không thay đổi người đại diện theo pháp luật."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 3 Luật số 76/2025/QH15 (trang 7), doanh nghiệp đã đăng ký thành lập trước ngày 01/07/2025 thực hiện bổ sung thông tin về CSHHL (nếu có) và thông tin để xác định CSHHL (nếu có) đồng thời tại thời điểm thực hiện thủ tục đăng ký thay đổi nội dung ĐKDN hoặc thông báo thay đổi nội dung ĐKDN gần nhất, trừ trường hợp doanh nghiệp yêu cầu bổ sung sớm hơn. A và C là mốc thời hạn cố định không có trong Luật; D sai vì doanh nghiệp thành lập trước 01/07/2025 không được miễn mà chỉ được lùi thời điểm kê khai sang lần thay đổi ĐKDN gần nhất.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "76qh.signed.pdf",
+      "page": 7,
+      "original_no": 19
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "l76-c20",
+    "subject": "Kiến thức chung",
+    "topic": "Luật 76/2025/QH15 (Sửa Luật DN)",
+    "exam": "Luật 76/2025/QH15 Sửa Luật DN (20 câu)",
+    "question": "Theo khoản 2 Điều 3 Luật số 76/2025/QH15, các đợt chào bán trái phiếu doanh nghiệp riêng lẻ đã gửi nội dung công bố thông tin trước đợt chào bán cho Sở giao dịch chứng khoán trước ngày 01/07/2025 sẽ được xử lý chuyển tiếp như thế nào?",
+    "options": {
+      "A": "Phải dừng đợt chào bán để lập lại hồ sơ và tính lại giới hạn nợ phải trả theo quy định mới của Luật 76/2025/QH15.",
+      "B": "Chỉ được tiếp tục thực hiện nếu tổ chức phát hành là công ty đại chúng hoặc doanh nghiệp nhà nước.",
+      "C": "Phải xin chấp thuận bổ sung của Ủy ban Chứng khoán Nhà nước trong thời hạn 15 ngày làm việc kể từ 01/07/2025.",
+      "D": "Tiếp tục thực hiện theo Luật Doanh nghiệp số 59/2020/QH14 đã được sửa đổi, bổ sung theo Luật số 03/2022/QH15."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 3 Luật số 76/2025/QH15 (trang 7), các đợt chào bán trái phiếu doanh nghiệp riêng lẻ đã gửi nội dung công bố thông tin trước đợt chào bán cho Sở giao dịch chứng khoán trước ngày 01/07/2025 thì tiếp tục thực hiện theo Luật Doanh nghiệp số 59/2020/QH14 đã được sửa đổi, bổ sung theo Luật số 03/2022/QH15. A, B và C đều trái với quy định chuyển tiếp nhằm bảo đảm tính liên tục cho các đợt chào bán đã công bố thông tin trước thời điểm Luật có hiệu lực.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "76qh.signed.pdf",
+      "page": 7,
+      "original_no": 20
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  }
+]

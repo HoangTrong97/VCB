@@ -1,0 +1,356 @@
+{
+  "id": "theory-tt17-2024",
+  "doc_type": "legal_document",
+  "subject": "Nghiệp vụ",
+  "short_title": "TT 17/2024/TT-NHNN (Mở TKTT)",
+  "title": "Thông tư 17/2024/TT-NHNN về Mở và Sử dụng Tài khoản thanh toán (4 Chương / 25 Điều + Phụ lục)",
+  "source_file": "17-nhnn.pdf",
+  "quiz_exam_id": "exam-tt17-2024",
+  "quiz_button_label": "📝 Làm ngay 30 câu trắc nghiệm TT 17/2024/TT-NHNN",
+  "metadata": {
+    "document_no": "Thông tư số 17/2024/TT-NHNN",
+    "issuer": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "date": "Hà Nội, ngày 28 tháng 06 năm 2024 (Áp dụng phần lớn từ 01/07/2024; điều khoản sinh trắc học tổ chức/cá nhân theo lộ trình 01/01/2025 & 01/07/2025)",
+    "total_pages": "28 trang, 26 Điều + Phụ lục (17-nhnn.pdf)",
+    "scope": "Quy định việc mở và sử dụng tài khoản thanh toán của cá nhân, tổ chức tại ngân hàng, chi nhánh ngân hàng nước ngoài; xác minh sinh trắc học khi giao dịch điện tử và báo cáo tài khoản nghi ngờ gian lận."
+  },
+  "key_thresholds": [
+    {
+      "milestone": "Độ tuổi & Năng lực hành vi mở TKTT cá nhân (Điều 11)",
+      "rule": "Từ đủ 18 tuổi trở lên có NLHVDS đầy đủ; từ đủ 15 đến dưới 18 tuổi không bị mất/hạn chế NLHVDS được tự mở TKTT. Dưới 15 tuổi hoặc người mất/hạn chế NLHVDS mở thông qua người đại diện theo pháp luật.",
+      "ref": "Điều 11"
+    },
+    {
+      "milestone": "Đối chiếu sinh trắc học trước khi giao dịch điện tử (Điều 17)",
+      "rule": "Chỉ được thực hiện rút tiền, giao dịch thanh toán bằng phương tiện điện tử trên TKTT khi đã hoàn thành đối chiếu khớp đúng giấy tờ tùy thân và thông tin sinh trắc học của chủ TKTT (hoặc người đại diện hợp pháp của tổ chức).",
+      "ref": "Điều 17"
+    },
+    {
+      "milestone": "Lộ trình áp dụng sinh trắc học (Điều 25)",
+      "rule": "Quy định xác thực sinh trắc học đối với cá nhân khi giao dịch điện tử từ 01/01/2025 (hiệu lực đầy đủ việc kiểm tra GTTT hết hạn & sinh trắc học); đối với tổ chức lộ trình từ 01/07/2025.",
+      "ref": "Điều 17, Điều 25"
+    },
+    {
+      "milestone": "Các trường hợp TẠM KHÓA / PHONG TỎA / ĐÓNG TKTT",
+      "rule": "Phong tỏa khi có quyết định của cơ quan có thẩm quyền, có sai sót chuyển tiền nhầm, hoặc có tranh chấp giữa các đồng chủ tài khoản. Đóng TK khi chủ TK yêu cầu, chết, mất tích, không duy trì số dư/hoạt động theo thỏa thuận, hoặc phát hiện giấy tờ giả mạo.",
+      "ref": "Điều 18, Điều 19"
+    },
+    {
+      "milestone": "8 dấu hiệu nhận biết tài khoản nghi ngờ gian lận, lừa đảo (Phụ lục Cột 12)",
+      "rule": "(1) Thông tin hồ sơ không khớp CSDL QG dân cư; (2) Nằm trong danh sách mua bán/trao đổi TK trên mạng; (3) Nhận tiền từ nhiều TK và chuyển/rút ngay trong thời gian rất ngắn; (4) > 03 giao dịch nhận từ TK danh sách nghi ngờ; (5) Thuộc danh sách cảnh báo NHNN/Công an; (6) Giao dịch bất thường không phù hợp độ tuổi/nghề; (7) 1 địa chỉ MAC giao dịch > 01 TKTT; (8) Dấu hiệu khác.",
+      "ref": "Phụ lục 01–02"
+    },
+    {
+      "milestone": "Mở TKTT bằng phương tiện điện tử (eKYC)",
+      "rule": "NH phải nhận biết, xác minh thông tin khách hàng, kiểm tra giấy tờ tùy thân và sinh trắc học qua CSDL quốc gia về dân cư/VNeID hoặc qua tổ chức cung cấp DV Xác thực điện tử.",
+      "ref": "Điều 16"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "tt17-ch1",
+      "title": "Chương I: QUY ĐỊNH CHUNG (Điều 1 – Điều 6)",
+      "source_page": "1-3",
+      "articles": [
+        {
+          "article": "Điều 1. Phạm vi điều chỉnh",
+          "page": 1,
+          "clauses": [
+            "1. Thông tư này quy định việc mở và sử dụng tài khoản thanh toán của tổ chức, cá nhân tại tổ chức cung ứng dịch vụ thanh toán.",
+            "2. Việc mở và sử dụng tài khoản thanh toán bằng ngoại tệ của người cư trú và người không cư trú, tài khoản thanh toán bằng đồng Việt Nam của người không cư trú và người cư trú là cá nhân người nước ngoài thực hiện theo quy định của pháp luật về quản lý ngoại hối và quy định tại Thông tư này."
+          ]
+        },
+        {
+          "article": "Điều 2. Đối tượng áp dụng",
+          "page": 1,
+          "clauses": [
+            "1. Tổ chức cung ứng dịch vụ thanh toán được mở tài khoản thanh toán gồm: a) Ngân hàng Nhà nước Việt Nam (gọi tắt là Ngân hàng Nhà nước); b) Ngân hàng thương mại, ngân hàng chính sách, ngân hàng hợp tác xã (gọi tắt là ngân hàng); c) Chi nhánh ngân hàng nước ngoài.",
+            "2. Tổ chức, cá nhân mở tài khoản thanh toán tại tổ chức cung ứng dịch vụ thanh toán (gọi tắt là khách hàng).",
+            "3. Các tổ chức, cá nhân khác có liên quan đến việc mở và sử dụng tài khoản thanh toán tại tổ chức cung ứng dịch vụ thanh toán."
+          ]
+        },
+        {
+          "article": "Điều 3. Các hình thức của tài khoản thanh toán",
+          "page": 2,
+          "clauses": [
+            "1. Các hình thức của tài khoản thanh toán bao gồm: tài khoản thanh toán của cá nhân, tài khoản thanh toán của tổ chức và tài khoản thanh toán chung.",
+            "2. Tài khoản thanh toán của cá nhân là tài khoản thanh toán do khách hàng là cá nhân mở tại tổ chức cung ứng dịch vụ thanh toán.",
+            "3. Tài khoản thanh toán của tổ chức là tài khoản thanh toán do khách hàng là tổ chức mở tại tổ chức cung ứng dịch vụ thanh toán; chủ tài khoản thanh toán của tổ chức là tổ chức mở tài khoản thanh toán.",
+            "4. Tài khoản thanh toán chung là tài khoản thanh toán có ít nhất hai chủ thể trở lên cùng đứng tên mở tài khoản; chủ tài khoản thanh toán chung là tổ chức, cá nhân."
+          ]
+        },
+        {
+          "article": "Điều 4. Trả lãi đối với số dư trên tài khoản thanh toán",
+          "page": 2,
+          "clauses": [
+            "1. Số dư trên tài khoản thanh toán của khách hàng mở tại ngân hàng, chi nhánh ngân hàng nước ngoài được tính lãi theo mức lãi suất tiền gửi không kỳ hạn do ngân hàng, chi nhánh ngân hàng nước ngoài ấn định và niêm yết công khai phù hợp với quyết định của Thống đốc Ngân hàng Nhà nước trong từng thời kỳ.",
+            "2. Việc trả lãi đối với số dư trên tài khoản thanh toán của khách hàng mở tại Ngân hàng Nhà nước do Thống đốc Ngân hàng Nhà nước quyết định trong từng thời kỳ."
+          ]
+        },
+        {
+          "article": "Điều 5. Ủy quyền trong sử dụng tài khoản thanh toán",
+          "page": 2,
+          "clauses": [
+            "1. Chủ tài khoản thanh toán được ủy quyền sử dụng tài khoản thanh toán bằng văn bản, phù hợp quy định pháp luật về ủy quyền và quy định: a) Đối với tài khoản của cá nhân: chủ tài khoản gửi tổ chức cung ứng dịch vụ thanh toán nơi mở tài khoản văn bản ủy quyền kèm tài liệu, thông tin, dữ liệu để xác minh thông tin nhận biết đối với cá nhân, pháp nhân được ủy quyền theo khoản 2, khoản 3 Điều 12 Thông tư này; b) Đối với tài khoản của tổ chức: chủ tài khoản gửi tổ chức cung ứng dịch vụ thanh toán nơi mở tài khoản văn bản ủy quyền của người đại diện theo pháp luật hoặc người đại diện theo ủy quyền của tổ chức (gọi chung là người đại diện hợp pháp), kế toán trưởng (hoặc người phụ trách kế toán) kèm tài liệu, thông tin, dữ liệu để xác minh thông tin nhận biết đối với cá nhân được ủy quyền theo khoản 2 Điều 12 Thông tư này.",
+            "2. Tổ chức cung ứng dịch vụ thanh toán phải áp dụng biện pháp xác minh thông tin nhận biết đối với người được ủy quyền theo quy định tại khoản 2 Điều 15 Thông tư này."
+          ]
+        },
+        {
+          "article": "Điều 6. Phong tỏa tài khoản thanh toán",
+          "page": 3,
+          "clauses": [
+            "1. Tài khoản thanh toán bị phong tỏa một phần hoặc toàn bộ số dư theo khoản 1 Điều 11 Nghị định số 52/2024/NĐ-CP ngày 15/5/2024 của Chính phủ về thanh toán không dùng tiền mặt và quy định pháp luật về phòng, chống khủng bố; phòng chống phổ biến vũ khí hủy diệt hàng loạt.",
+            "2. Việc chấm dứt phong tỏa tài khoản thanh toán thực hiện theo khoản 2 Điều 11 Nghị định số 52/2024/NĐ-CP và quy định pháp luật về phòng, chống khủng bố; phòng chống phổ biến vũ khí hủy diệt hàng loạt.",
+            "3. Sau khi phong tỏa tài khoản thanh toán, tổ chức cung ứng dịch vụ thanh toán phải thông báo cho chủ tài khoản hoặc người đại diện theo pháp luật, người giám hộ của cá nhân mở tài khoản quy định tại điểm b, c khoản 1 Điều 11 Thông tư này (gọi chung là người đại diện) về lý do và phạm vi phong tỏa, trừ trường hợp cơ quan có thẩm quyền có văn bản yêu cầu không thông báo cho khách hàng; hình thức thông báo theo thỏa thuận mở, sử dụng tài khoản tại Điều 13 Thông tư này.",
+            "4. Số tiền bị phong tỏa trên tài khoản thanh toán phải được bảo toàn và kiểm soát chặt chẽ theo nội dung phong tỏa; trường hợp phong tỏa một phần số tiền thì phần không bị phong tỏa vẫn được sử dụng bình thường."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tt17-ch2",
+      "title": "Chương II: MỞ VÀ SỬ DỤNG TÀI KHOẢN THANH TOÁN TẠI NGÂN HÀNG NHÀ NƯỚC (Điều 7 – Điều 10)",
+      "source_page": "3-6",
+      "articles": [
+        {
+          "article": "Điều 7. Đối tượng mở tài khoản thanh toán tại Ngân hàng Nhà nước",
+          "page": 3,
+          "clauses": [
+            "1. Sở Giao dịch Ngân hàng Nhà nước mở tài khoản thanh toán cho các tổ chức: a) Tổ chức tín dụng (trụ sở chính); b) Chi nhánh ngân hàng nước ngoài tại Việt Nam; c) Kho bạc Nhà nước Trung ương; d) Các tổ chức khác theo khoản 2 Điều 13 Nghị định số 52/2024/NĐ-CP.",
+            "2. Ngân hàng Nhà nước chi nhánh tỉnh, thành phố trực thuộc Trung ương (gọi tắt là Ngân hàng Nhà nước chi nhánh) mở tài khoản thanh toán cho Kho bạc Nhà nước cấp tỉnh, huyện, các tổ chức tín dụng và chi nhánh ngân hàng nước ngoài trên địa bàn."
+          ]
+        },
+        {
+          "article": "Điều 8. Việc mở tài khoản thanh toán tại Ngân hàng Nhà nước",
+          "page": 4,
+          "clauses": [
+            "1. Hồ sơ, trình tự, thủ tục mở tài khoản thanh toán cho Kho bạc Nhà nước, tổ chức tín dụng, chi nhánh ngân hàng nước ngoài thực hiện theo Điều 14 Nghị định số 52/2024/NĐ-CP.",
+            "2. Việc mở tài khoản thanh toán cho các tổ chức khác theo khoản 2 Điều 13 Nghị định số 52/2024/NĐ-CP thực hiện theo quyết định của Thủ tướng Chính phủ hoặc các điều ước, thỏa thuận quốc tế mà Việt Nam tham gia."
+          ]
+        },
+        {
+          "article": "Điều 9. Sử dụng tài khoản thanh toán mở tại Ngân hàng Nhà nước",
+          "page": 4,
+          "clauses": [
+            "1. Tài khoản thanh toán mở tại Ngân hàng Nhà nước được sử dụng để nộp, rút tiền mặt, phát hành séc, hạch toán, theo dõi và thực hiện các lệnh thanh toán qua hệ thống thanh toán do Ngân hàng Nhà nước tổ chức, vận hành, thanh toán từng lần qua tài khoản thanh toán và các dịch vụ thanh toán khác do Ngân hàng Nhà nước cung ứng.",
+            "2. Tài khoản thanh toán của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài mở tại Sở Giao dịch Ngân hàng Nhà nước được sử dụng để thực hiện giao dịch thanh toán khi tham gia nghiệp vụ thị trường mở, mua bán công cụ chuyển nhượng, trái phiếu Chính phủ, tín phiếu Kho bạc, tín phiếu Ngân hàng Nhà nước và các hoạt động khác theo quy định pháp luật.",
+            "3. Sở Giao dịch Ngân hàng Nhà nước, Ngân hàng Nhà nước chi nhánh có quyền, trách nhiệm: a) Chủ động trích (ghi Nợ) tài khoản thanh toán của khách hàng trong các trường hợp: (i) thu các khoản nợ đến hạn, quá hạn, tiền lãi và phí phát sinh trong quá trình quản lý tài khoản và cung ứng dịch vụ thanh toán theo quy định của Ngân hàng Nhà nước; (ii) điều chỉnh khoản mục hạch toán sai, không đúng bản chất hoặc không phù hợp nội dung tài khoản thanh toán theo quy định pháp luật; (iii) khi phát hiện đã ghi Có nhầm vào tài khoản khách hàng hoặc theo yêu cầu hủy/hoàn trả lệnh chuyển Có của tổ chức cung ứng dịch vụ thanh toán phục vụ bên chuyển tiền do phát hiện sai sót so với lệnh thanh toán của người chuyển; (iv) theo yêu cầu bằng văn bản của cơ quan có thẩm quyền trong cưỡng chế thi hành quyết định xử phạt vi phạm hành chính, quyết định thi hành án, quyết định thu thuế hoặc nghĩa vụ thanh toán khác theo quy định pháp luật; b) Từ chối thực hiện lệnh thanh toán của chủ tài khoản trong các trường hợp: (i) lệnh thanh toán không hợp pháp, hợp lệ; (ii) chủ tài khoản không thực hiện đầy đủ yêu cầu về thủ tục thanh toán, lệnh thanh toán không khớp đúng với các yếu tố đã đăng ký trong hồ sơ mở tài khoản tại Ngân hàng Nhà nước; (iii) tài khoản thanh toán không đủ số dư; (iv) khi có yêu cầu bằng văn bản của cơ quan có thẩm quyền theo quy định pháp luật; c) Lưu giữ và cập nhật đầy đủ, kịp thời tài liệu, thông tin, dữ liệu trong hồ sơ mở tài khoản gồm mẫu chữ ký, mẫu dấu (nếu có) của tổ chức mở tài khoản để kiểm tra, đối chiếu trong quá trình sử dụng tài khoản; d) Cung cấp thông tin về giao dịch thanh toán, số dư trên tài khoản cho các tổ chức mở tài khoản tại Ngân hàng Nhà nước để kiểm tra, đối chiếu.",
+            "4. Kho bạc Nhà nước, các tổ chức tín dụng, chi nhánh ngân hàng nước ngoài mở tài khoản thanh toán tại Ngân hàng Nhà nước có quyền, trách nhiệm: a) Sử dụng số dư trên tài khoản thanh toán của mình để thực hiện các lệnh thanh toán hợp pháp, hợp lệ; b) Lựa chọn sử dụng các phương tiện thanh toán, dịch vụ và tiện ích thanh toán do Ngân hàng Nhà nước cung ứng; c) Yêu cầu Sở Giao dịch Ngân hàng Nhà nước, Ngân hàng Nhà nước chi nhánh nơi mở tài khoản thực hiện các lệnh thanh toán hợp pháp, hợp lệ và được cung cấp thông tin về giao dịch thanh toán, số dư trên tài khoản thanh toán của mình; d) Cung cấp đầy đủ, chính xác, kịp thời tài liệu, thông tin, dữ liệu trong hồ sơ mở tài khoản thanh toán và thông tin khác theo yêu cầu của Sở Giao dịch Ngân hàng Nhà nước, Ngân hàng Nhà nước chi nhánh nơi mở tài khoản; đ) Gửi Sở Giao dịch Ngân hàng Nhà nước, Ngân hàng Nhà nước chi nhánh nơi mở tài khoản thông báo thay đổi thông tin về tài khoản thanh toán theo mẫu Phụ lục số 01 ban hành kèm theo Thông tư này; e) Chịu trách nhiệm về những rủi ro phát sinh trong trường hợp cung cấp, cập nhật thông tin không đầy đủ, chính xác, kịp thời và những thiệt hại do sai sót của mình gây ra."
+          ]
+        },
+        {
+          "article": "Điều 10. Đóng tài khoản thanh toán mở tại Ngân hàng Nhà nước",
+          "page": 6,
+          "clauses": [
+            "1. Hồ sơ, trình tự, thủ tục đóng tài khoản thanh toán và việc xử lý số dư còn lại trên tài khoản của Kho bạc Nhà nước, tổ chức tín dụng, chi nhánh ngân hàng nước ngoài tại Ngân hàng Nhà nước thực hiện theo khoản 4 Điều 14 Nghị định số 52/2024/NĐ-CP.",
+            "2. Việc đóng tài khoản thanh toán của ngân hàng trung ương các nước, ngân hàng nước ngoài, tổ chức tiền tệ quốc tế, ngân hàng quốc tế thực hiện theo các điều ước và thỏa thuận quốc tế mà Việt Nam là thành viên tham gia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tt17-ch3",
+      "title": "Chương III: MỞ VÀ SỬ DỤNG TÀI KHOẢN THANH TOÁN TẠI NGÂN HÀNG, CHI NHÁNH NGÂN HÀNG NƯỚC NGOÀI (Điều 11 – Điều 22)",
+      "source_page": "6-23",
+      "articles": [
+        {
+          "article": "Điều 11. Đối tượng mở tài khoản thanh toán",
+          "page": 6,
+          "clauses": [
+            "1. Cá nhân mở tài khoản thanh toán tại ngân hàng, chi nhánh ngân hàng nước ngoài bao gồm: a) Người từ đủ 15 tuổi trở lên không bị hạn chế hoặc mất năng lực hành vi dân sự theo quy định pháp luật Việt Nam; b) Người chưa đủ 15 tuổi, người bị hạn chế hoặc mất năng lực hành vi dân sự theo quy định pháp luật Việt Nam mở tài khoản thanh toán thông qua người đại diện theo pháp luật; c) Người có khó khăn trong nhận thức, làm chủ hành vi theo quy định pháp luật Việt Nam mở tài khoản thanh toán thông qua người giám hộ.",
+            "2. Tổ chức được thành lập, hoạt động hợp pháp theo quy định pháp luật Việt Nam gồm: tổ chức là pháp nhân (pháp nhân Việt Nam, pháp nhân nước ngoài), doanh nghiệp tư nhân, hộ kinh doanh và các tổ chức khác được mở tài khoản thanh toán tại ngân hàng, chi nhánh ngân hàng nước ngoài theo quy định pháp luật."
+          ]
+        },
+        {
+          "article": "Điều 12. Hồ sơ mở tài khoản thanh toán",
+          "page": 6,
+          "clauses": [
+            "1. Hồ sơ mở tài khoản thanh toán bao gồm các tài liệu, thông tin, dữ liệu: a) Thỏa thuận mở và sử dụng tài khoản thanh toán theo Điều 13 Thông tư này; b) Các tài liệu, thông tin, dữ liệu để xác minh thông tin nhận biết khách hàng theo khoản 2, khoản 3 Điều này; c) Thỏa thuận việc quản lý và sử dụng tài khoản thanh toán chung giữa các chủ thể đứng tên mở tài khoản (nếu có) đối với trường hợp mở tài khoản thanh toán chung.",
+            "2. Tài liệu, thông tin, dữ liệu về giấy tờ tùy thân của khách hàng cá nhân: a) Công dân Việt Nam: Thẻ căn cước công dân, Thẻ căn cước hoặc Căn cước điện tử (qua việc truy cập vào tài khoản định danh điện tử mức độ 02) hoặc Chứng minh nhân dân hoặc Giấy khai sinh đối với người dưới 14 tuổi; b) Người gốc Việt Nam chưa xác định được quốc tịch: Giấy chứng nhận căn cước; c) Người nước ngoài: (i) Hộ chiếu, đối với người nước ngoài cư trú tại Việt Nam phải có thêm thị thực nhập cảnh hoặc giấy tờ có giá trị thay thị thực hoặc giấy tờ chứng minh được miễn thị thực nhập cảnh; hoặc (ii) Danh tính điện tử (qua việc truy cập vào tài khoản định danh điện tử mức độ 02).",
+            "3. Tài liệu, thông tin, dữ liệu của khách hàng tổ chức: các tài liệu, thông tin, dữ liệu để xác minh thông tin nhận biết khách hàng theo điểm b khoản 1 Điều 12 Luật Phòng, chống rửa tiền, bao gồm cả tài liệu, thông tin, dữ liệu của người đại diện hợp pháp theo khoản 2 Điều này.",
+            "4. Trường hợp cá nhân mở tài khoản thông qua người đại diện theo điểm b, c khoản 1 Điều 11 Thông tư này thì ngoài tài liệu tại khoản 1 Điều này, hồ sơ phải có thêm: a) Trường hợp người đại diện là cá nhân: các tài liệu, thông tin, dữ liệu phục vụ nhận biết, xác minh thông tin nhận biết của người đại diện theo khoản 2 Điều này và giấy tờ chứng minh tư cách người đại diện hợp pháp đối với cá nhân mở tài khoản; b) Trường hợp người đại diện là pháp nhân: tài liệu, thông tin, dữ liệu phục vụ nhận biết, xác minh thông tin nhận biết của pháp nhân theo khoản 3 Điều này và giấy tờ chứng minh tư cách người đại diện hợp pháp của pháp nhân đó đối với cá nhân mở tài khoản.",
+            "5. Ngân hàng, chi nhánh ngân hàng nước ngoài được quy định thêm các tài liệu, thông tin, dữ liệu khác ngoài quy định tại khoản 1, 2, 3, 4 Điều này nhưng phải thông báo và hướng dẫn cụ thể cho khách hàng biết.",
+            "6. Việc thu thập, lưu giữ hồ sơ mở tài khoản thanh toán phải đáp ứng: a) Tài liệu văn bản giấy phải là bản chính hoặc bản sao được chứng thực hoặc bản sao cấp từ sổ gốc hoặc bản sao kèm bản chính để đối chiếu phù hợp pháp luật về cấp bản sao từ sổ gốc, chứng thực bản sao từ bản chính, chứng thực chữ ký và chứng thực hợp đồng, giao dịch; khi xuất trình bản chính đối chiếu, ngân hàng, chi nhánh ngân hàng nước ngoài phải xác nhận vào bản sao và chịu trách nhiệm về tính chính xác so với bản chính; tài liệu do cơ quan có thẩm quyền nước ngoài cấp phải hợp pháp hóa lãnh sự theo pháp luật về hợp pháp hóa lãnh sự; b) Tài liệu, thông tin, dữ liệu là dữ liệu điện tử phải được ngân hàng, chi nhánh ngân hàng nước ngoài kiểm tra, đối chiếu, xác thực bảo đảm nội dung đầy đủ, chính xác và lưu trữ đúng quy định pháp luật về giao dịch điện tử; c) Tài liệu, thông tin, dữ liệu nêu tại điểm a, b khoản này bằng tiếng nước ngoài được thỏa thuận với khách hàng về việc dịch hoặc không dịch ra tiếng Việt nhưng phải bảo đảm: (i) ngân hàng, chi nhánh ngân hàng nước ngoài kiểm tra, kiểm soát và chịu trách nhiệm xác nhận nội dung đáp ứng đủ thông tin yêu cầu tại Thông tư này; (ii) phải được dịch khi cơ quan có thẩm quyền yêu cầu, bản dịch có xác nhận của người có thẩm quyền của ngân hàng, chi nhánh ngân hàng nước ngoài hoặc được công chứng, chứng thực; d) Các tài liệu, thông tin, dữ liệu tại khoản 1, 2, 3, 4 Điều này phải còn hiệu lực và thời hạn sử dụng trong quá trình mở, sử dụng tài khoản thanh toán."
+          ]
+        },
+        {
+          "article": "Điều 13. Thỏa thuận mở và sử dụng tài khoản thanh toán",
+          "page": 8,
+          "clauses": [
+            "1. Thỏa thuận mở và sử dụng tài khoản thanh toán giữa ngân hàng, chi nhánh ngân hàng nước ngoài và khách hàng phải bao gồm tối thiểu các nội dung: a) Số văn bản (nếu có), thời điểm (ngày, tháng, năm) lập thỏa thuận; b) Tên ngân hàng, chi nhánh ngân hàng nước ngoài; c) Thông tin về khách hàng mở tài khoản thanh toán theo Điều 14 Thông tư này; d) Quyền, nghĩa vụ cụ thể của các bên phù hợp với Điều 20, 21 Thông tư này; đ) Nội dung về duy trì số dư tối thiểu trên tài khoản thanh toán và các loại phí, mức phí, cách thức thu phí, điều chỉnh phí trong mở và sử dụng tài khoản thanh toán; e) Việc sử dụng tài khoản thanh toán gồm: (i) phù hợp quy định tại Điều 17 Thông tư này; (ii) phạm vi, hạn mức giao dịch khi thực hiện thanh toán; (iii) các trường hợp trích Nợ tài khoản thanh toán theo quy định pháp luật và các trường hợp trích Nợ khác liên quan gian lận, lừa đảo khi có kết luận của cơ quan có thẩm quyền; (iv) việc quản lý và sử dụng tài khoản thanh toán chung (đối với tài khoản thanh toán chung); g) Các trường hợp phong tỏa, chấm dứt phong tỏa tài khoản thanh toán gồm: (i) phát hiện có sai lệch hoặc dấu hiệu bất thường trong quá trình mở, sử dụng tài khoản; (ii) có cơ sở nghi ngờ tài khoản thanh toán của khách hàng gian lận, vi phạm pháp luật; (iii) các trường hợp khác phù hợp quy định pháp luật; h) Các trường hợp đóng tài khoản thanh toán và xử lý số dư còn lại khi đóng gồm: (i) phát hiện khách hàng sử dụng giấy tờ giả, mạo danh để mở hoặc sử dụng tài khoản cho mục đích lừa đảo, gian lận hoặc hoạt động bất hợp pháp khác; (ii) tài khoản không duy trì đủ số dư và không phát sinh giao dịch trong khoảng thời gian nhất định theo quy định của ngân hàng, chi nhánh ngân hàng nước ngoài; (iii) các trường hợp khác phù hợp quy định pháp luật; i) Việc cung cấp thông tin và hình thức thông báo cho chủ tài khoản biết về: số dư, giao dịch phát sinh; việc tài khoản bị phong tỏa, đóng; thời điểm hết hạn hiệu lực, hạn sử dụng của giấy tờ tùy thân trong hồ sơ mở tài khoản và các thông tin cần thiết khác trong quá trình sử dụng tài khoản; k) Phương thức tiếp nhận đề nghị tra soát, khiếu nại; thời hạn xử lý đề nghị tra soát, khiếu nại và việc xử lý kết quả tra soát, khiếu nại phù hợp quy định về dịch vụ thanh toán không dùng tiền mặt; l) Việc thực hiện biện pháp quản lý rủi ro, bảo đảm an toàn, bảo mật trong sử dụng tài khoản thanh toán, trong đó gồm: các trường hợp xác minh lại thông tin nhận biết khách hàng và việc từ chối thực hiện giao dịch hoặc tạm dừng các giao dịch thanh toán, rút tiền trên tài khoản phù hợp với Điều 19 Thông tư này; m) Việc xử lý dữ liệu cá nhân của khách hàng hoặc dữ liệu cá nhân do khách hàng cung cấp, việc cung cấp thông tin cho bên thứ ba nhằm phục vụ cung ứng dịch vụ thanh toán cho khách hàng, xử lý các trường hợp nghi ngờ gian lận, giả mạo, vi phạm quy định pháp luật (tiếp tục ở trang sau).",
+            "1 (tiếp - điểm n Điều 13). Các trường hợp cung cấp thông tin gồm: (i) theo yêu cầu của cơ quan có thẩm quyền theo luật định hoặc được khách hàng chấp thuận; (ii) cung cấp thông tin số dư TKTT cho người đại diện, người thừa kế (hoặc người đại diện của người thừa kế) khi chủ TKTT cá nhân chết hoặc bị tuyên bố đã chết.",
+            "2 (Điều 13). Nếu thỏa thuận mở và sử dụng TKTT theo mẫu, điều kiện giao dịch chung, ngân hàng/CNNHNN phải niêm yết công khai tại điểm giao dịch và đăng tải trên trang thông tin điện tử, ứng dụng giao dịch qua internet/điện thoại di động (nếu có); đồng thời cung cấp đầy đủ thông tin và có biện pháp xác nhận khách hàng đã đọc, đồng ý là đã được cung cấp đầy đủ thông tin.",
+            "3 (Điều 13). Ngoài các nội dung bắt buộc tại khoản 1 Điều 13, ngân hàng/CNNHNN được thỏa thuận với khách hàng các nội dung khác không trái quy định pháp luật."
+          ]
+        },
+        {
+          "article": "Điều 14. Thông tin về khách hàng mở tài khoản thanh toán",
+          "page": 10,
+          "clauses": [
+            "1. Thông tin TKTT của cá nhân: (a) Công dân Việt Nam, người gốc Việt Nam chưa xác định được quốc tịch: họ tên, ngày tháng năm sinh, quốc tịch, nghề nghiệp/chức vụ, số điện thoại, số định danh cá nhân hoặc số CMND, ngày/nơi cấp và ngày hết hạn giấy tờ tùy thân, mã số thuế (nếu có), địa chỉ thường trú và nơi ở hiện tại khác (nếu có), tình trạng cư trú/không cư trú. (b) Người nước ngoài: thêm số hộ chiếu/định danh nước ngoài (ngày/nơi cấp, hết hạn), số định danh người nước ngoài (nếu có), số thị thực hoặc giấy tờ thay thị thực (nếu cư trú tại Việt Nam, trừ trường hợp miễn thị thực), địa chỉ cư trú ở nước ngoài và tại Việt Nam (nếu cư trú tại Việt Nam). (c) Người có từ 2 quốc tịch trở lên: thông tin theo điểm a, b cùng hộ chiếu, quốc tịch, địa chỉ cư trú ở quốc gia mang quốc tịch còn lại. (d) Đối tượng tại điểm b, c khoản 1 Điều 11: bổ sung thông tin người đại diện (cá nhân theo điểm a, b, c khoản 1; pháp nhân theo khoản 2 Điều 14).",
+            "2. Thông tin TKTT của tổ chức: (a) Chủ tài khoản gồm tên giao dịch đầy đủ/viết tắt, địa chỉ trụ sở chính và giao dịch, số giấy phép thành lập/giấy tờ chứng minh thành lập hợp pháp, mã số doanh nghiệp hoặc mã số thuế (nếu có), mẫu dấu (nếu có), số định danh tổ chức (nếu có), điện thoại, fax/website (nếu có), lĩnh vực hoạt động kinh doanh; (b) Thông tin người đại diện hợp pháp và người được ủy quyền (nếu có) theo điểm a, b, c khoản 1; (c) Thông tin kế toán trưởng hoặc người phụ trách kế toán (nếu có) theo điểm a, b, c khoản 1.",
+            "3. Thông tin TKTT chung: Nếu chủ thể đứng tên mở là cá nhân thì thu thập thông tin theo khoản 1 Điều 14; nếu là tổ chức thì thu thập thông tin theo khoản 2 Điều 14."
+          ]
+        },
+        {
+          "article": "Điều 15. Trình tự, thủ tục mở tài khoản thanh toán",
+          "page": 11,
+          "clauses": [
+            "1. Khi có nhu cầu mở TKTT, khách hàng cung cấp cho ngân hàng/CNNHNN nơi đề nghị mở tài khoản các tài liệu, thông tin, dữ liệu để xác minh thông tin nhận biết khách hàng theo Điều 12 Thông tư này.",
+            "2. Ngân hàng/CNNHNN kiểm tra tính hợp pháp, hợp lệ, đối chiếu đảm bảo sự khớp đúng, chính xác của hồ sơ và xác minh thông tin nhận biết khách hàng theo quy định pháp luật về phòng, chống rửa tiền.",
+            "3. Kết quả kiểm tra, đối chiếu, xác minh: (a) Đầy đủ, chính xác, hợp pháp: cung cấp nội dung thỏa thuận mở và sử dụng TKTT theo Điều 13; (b) Chưa đầy đủ, chưa chính xác hoặc không khớp đúng: thông báo để khách hàng kiểm tra, hoàn thiện hoặc từ chối mở và nêu rõ lý do; (c) Phát hiện tài liệu/dữ liệu giả mạo, không hợp pháp hoặc khách hàng thuộc Danh sách đen theo luật phòng, chống rửa tiền: báo cáo cơ quan có thẩm quyền và xử lý theo pháp luật.",
+            "4. Sau khi khách hàng đồng ý thỏa thuận mở và sử dụng TKTT, ngân hàng/CNNHNN thực hiện mở tài khoản và thông báo số hiệu, tên TKTT, ngày bắt đầu hoạt động của tài khoản.",
+            "5. Ngân hàng/CNNHNN căn cứ điều kiện, khả năng cung ứng để hướng dẫn hồ sơ, trình tự, thủ tục mở TKTT cho khách hàng là người khuyết tật nhưng vẫn phải thu thập đủ tài liệu, thông tin, dữ liệu xác minh nhận biết khách hàng theo Thông tư này.",
+            "6. Ngân hàng/CNNHNN căn cứ điều kiện, khả năng cung ứng để hướng dẫn hồ sơ, trình tự, thủ tục mở TKTT (gồm cả các trường hợp từ chối mở phù hợp Thông tư này và pháp luật phòng, chống rửa tiền), đồng thời chịu trách nhiệm về tính chính xác, chặt chẽ, đầy đủ của hồ sơ mở TKTT với khách hàng."
+          ]
+        },
+        {
+          "article": "Điều 16. Mở tài khoản thanh toán bằng phương tiện điện tử",
+          "page": 12,
+          "clauses": [
+            "1. Ngân hàng/CNNHNN ban hành quy định nội bộ về quy trình mở TKTT điện tử phù hợp Thông tư này và luật phòng, chống rửa tiền, giao dịch điện tử, bảo vệ dữ liệu cá nhân, an toàn bảo mật, gồm tối thiểu 5 bước: (a) Thu thập hồ sơ nhận biết theo khoản 2, 3 Điều 12 và sinh trắc học của chủ tài khoản (cá nhân) hoặc người đại diện hợp pháp (tổ chức); (b) Kiểm tra hồ sơ và đối chiếu khớp đúng sinh trắc học với chip CCCD/thẻ căn cước đã xác thực hoặc tài khoản định danh điện tử (trực tiếp hoặc qua dữ liệu đã thu thập/kiểm tra khớp đúng); (c) Hiển thị cảnh báo các hành vi bị cấm và xác nhận khách hàng đã đọc đầy đủ; (d) Cung cấp thỏa thuận theo Điều 13 và xác nhận chấp thuận theo điểm b khoản 2 Điều 16; (đ) Thông báo số hiệu, tên tài khoản, hạn mức giao dịch và ngày bắt đầu hoạt động.",
+            "2. Ngân hàng/CNNHNN tự quyết định biện pháp, công nghệ, tự chịu rủi ro phát sinh (nếu có) và đáp ứng tối thiểu: (a) Đảm bảo chuẩn an ninh, an toàn, bảo mật của NHNN; (b) Xác nhận chấp thuận thỏa thuận bằng phương tiện điện tử (cá nhân) hoặc người đại diện hợp pháp ký chữ ký điện tử (tổ chức); (c) Lưu trữ, bảo quản đầy đủ, sao lưu dự phòng, toàn vẹn dữ liệu nhận biết, sinh trắc học, âm thanh, hình ảnh, video/ghi âm, số điện thoại giao dịch internet/mobile, địa chỉ MAC thiết bị, nhật ký giao dịch, kết quả đối chiếu sinh trắc học theo thời hạn của luật phòng, chống rửa tiền và giao dịch điện tử; (d) Thường xuyên kiểm tra an toàn bảo mật và tạm dừng dịch vụ để nâng cấp khi có dấu hiệu mất an toàn.",
+            "3. Không áp dụng mở TKTT bằng phương tiện điện tử đối với: (a) TKTT chung; (b) TKTT bằng ngoại tệ; (c) Khách hàng cá nhân thuộc điểm b, c khoản 1 Điều 11 Thông tư này và khách hàng cá nhân từ đủ 15 tuổi đến chưa đủ 18 tuổi."
+          ]
+        },
+        {
+          "article": "Điều 17. Sử dụng tài khoản thanh toán",
+          "page": 14,
+          "clauses": [
+            "1. Chủ tài khoản được dùng TKTT để nộp, rút tiền mặt và yêu cầu cung ứng dịch vụ thanh toán qua tài khoản như phương tiện thanh toán, séc, lệnh chi, ủy nhiệm chi, nhờ thu, ủy nhiệm thu, thẻ ngân hàng, chuyển tiền, thu hộ, chi hộ và dịch vụ gia tăng khác phù hợp pháp luật.",
+            "2. Việc sử dụng TKTT của người chưa đủ 15 tuổi, người bị hạn chế hoặc mất năng lực hành vi dân sự, người có khó khăn trong nhận thức, làm chủ hành vi phải thực hiện thông qua người đại diện theo quy định pháp luật dân sự về giám hộ và đại diện.",
+            "3. TKTT mở để theo dõi tiền ký quỹ, đảm bảo khả năng thanh toán và mục đích khác theo luật định phải tuân thủ pháp luật liên quan; ngân hàng/CNNHNN không được chủ động trích Nợ đối với các khoản tiền ký quỹ, tiền trên tài khoản đảm bảo thanh toán và tiền đảm bảo nghĩa vụ theo luật, trừ trường hợp ký quỹ/đảm bảo nghĩa vụ cho chính ngân hàng/CNNHNN đó.",
+            "4. Nguyên tắc sử dụng TKTT chung (theo văn bản thỏa thuận/hợp đồng): (a) Các chủ tài khoản có quyền, nghĩa vụ ngang nhau, sử dụng phải được tất cả chấp thuận và cùng chịu trách nhiệm toàn bộ nghĩa vụ nợ phát sinh; (b) Thông báo gửi đến tất cả chủ tài khoản trừ khi có thỏa thuận khác; (c) Ủy quyền sử dụng (kể cả cho chủ tài khoản chung còn lại) phải có văn bản đồng ý của tất cả chủ tài khoản còn lại; (d) Khi cá nhân chết, mất tích, mất năng lực hành vi hoặc tổ chức giải thể, phá sản, chấm dứt hoạt động thì xử lý theo pháp luật; (e) Nếu khác quốc tịch/tình trạng cư trú thì chỉ được dùng trong phạm vi được phép của tất cả chủ tài khoản theo luật ngoại hối.",
+            "5. Nguyên tắc hướng dẫn sử dụng TKTT của ngân hàng/CNNHNN: (a) Phạm vi và hạn mức giao dịch theo đối tượng khách hàng phù hợp quản lý rủi ro và điểm c khoản 1 Điều 19; (b) Đủ thông tin để kiểm tra, xác minh nhận biết trong quá trình sử dụng; (c) Chỉ được rút tiền, giao dịch điện tử khi đã đối chiếu khớp đúng giấy tờ tùy thân và sinh trắc học của chủ tài khoản/người đại diện (cá nhân) hoặc người đại diện hợp pháp (tổ chức) với dữ liệu từ chip CCCD/thẻ căn cước xác thực, tài khoản định danh điện tử, thu thập trực tiếp qua gặp mặt (người nước ngoài không dùng danh tính điện tử, người gốc Việt chưa xác định quốc tịch), dữ liệu đã thu thập/kiểm tra khớp đúng, hoặc Cơ sở dữ liệu quốc gia về dân cư (khi CCCD không có chip mã hóa); (d) Áp dụng biện pháp xác thực giao dịch điện tử theo quy định an toàn bảo mật của NHNN; (đ) TKTT bằng VND của người không cư trú, cá nhân nước ngoài cư trú và TKTT ngoại tệ phải tuân thủ Điều này và luật quản lý ngoại hối.",
+            "6. Việc xử lý tra soát, khiếu nại thực hiện theo thỏa thuận giữa chủ tài khoản với ngân hàng/CNNHNN và quy định về dịch vụ thanh toán không dùng tiền mặt."
+          ]
+        },
+        {
+          "article": "Điều 18. Đóng tài khoản thanh toán",
+          "page": 16,
+          "clauses": [
+            "1. Việc đóng TKTT và xử lý số dư còn lại khi đóng tài khoản thực hiện theo Điều 12 Nghị định số 52/2024/NĐ-CP và thỏa thuận giữa ngân hàng/CNNHNN với chủ tài khoản theo điểm h khoản 1 Điều 13 Thông tư này.",
+            "2. Sau khi đóng TKTT, ngân hàng/CNNHNN phải thông báo cho chủ tài khoản, người đại diện hoặc người thừa kế hợp pháp biết (trường hợp chủ TKTT cá nhân chết, bị tuyên bố đã chết). Nếu đã thông báo nhưng không đến nhận thì xử lý số dư còn lại theo thỏa thuận trước với tổ chức cung ứng dịch vụ thanh toán và pháp luật liên quan.",
+            "3. Sau khi đóng TKTT, nếu khách hàng có nhu cầu sử dụng lại thì phải thực hiện thủ tục mở TKTT theo quy định tại Thông tư này."
+          ]
+        },
+        {
+          "article": "Điều 19. Đảm bảo an toàn, bảo mật trong mở và sử dụng tài khoản thanh toán",
+          "page": 16,
+          "clauses": [
+            "1. Ngân hàng/CNNHNN phải ban hành và thường xuyên rà soát, cập nhật quy định nội bộ về quản lý rủi ro gồm: (a) Biện pháp kiểm tra, xác minh nhận biết (tính hợp pháp hồ sơ; chống mạo danh, can thiệp sai lệch; đối chiếu sinh trắc học theo điểm b khoản 1 Điều 16 và điểm c khoản 5 Điều 17; bảo đảm đúng chủ thể sử dụng; biện pháp phòng chống gian lận khác); (b) Bộ tiêu chí nhận diện TKTT nghi ngờ gian lận, lừa đảo, vi phạm pháp luật (tối thiểu về tính hợp lệ hồ sơ; số lượng, giá trị, tần suất giao dịch bất thường; thuộc danh sách cảnh báo) và thường xuyên cập nhật; (c) Loại rủi ro và biện pháp xử lý: phạm vi, hạn mức theo mức độ rủi ro từng đối tượng (có quy định cụ thể cho người chưa đủ 18 tuổi), trường hợp phải cập nhật/xác minh lại thông tin (gồm khoản 4 Điều này), trường hợp từ chối hoặc tạm dừng rút tiền, giao dịch điện tử; (d) Đối chiếu với Hệ thống thông tin phòng ngừa rủi ro gian lận của NHNN và danh sách nghi ngờ do Bộ Công an, cơ quan chức năng cung cấp (nếu có); (đ) Thường xuyên rà soát, bổ sung theo chỉ đạo, cảnh báo và rủi ro thực tế.",
+            "2. Thường xuyên cảnh báo, hướng dẫn khách hàng về phương thức, thủ đoạn tội phạm trong mở và sử dụng TKTT, cách bảo mật thông tin dữ liệu và sử dụng TKTT an toàn.",
+            "3. Theo dõi thời hạn hiệu lực giấy tờ tùy thân của chủ tài khoản và người liên quan; thông báo tối thiểu 30 ngày trước ngày hết hiệu lực để khách hàng kịp thời cập nhật, bổ sung; tạm dừng giao dịch thanh toán, rút tiền khi giấy tờ tùy thân của khách hàng hết hiệu lực hoặc hết thời hạn sử dụng.",
+            "4. Phải xác minh lại thông tin nhận biết khách hàng và kịp thời áp dụng biện pháp theo pháp luật phòng, chống rửa tiền khi: (a) Có dấu hiệu đáng ngờ theo Luật Phòng, chống rửa tiền; (b) Có cơ sở nghi ngờ tính hợp pháp, hợp lệ của giấy tờ trong hồ sơ mở TKTT đã thu thập trước đây; (c) Chủ TKTT cá nhân hoặc người đại diện hợp pháp của tổ chức nằm trong Danh sách đen phòng, chống rửa tiền, danh sách nghi ngờ của Hệ thống thông tin NHNN hoặc danh sách của Bộ Công an, cơ quan chức năng khác (nếu có); (d) Thông tin TKTT, chủ TKTT sai lệch, không khớp dữ liệu cơ quan có thẩm quyền.",
+            "5. Ngân hàng/CNNHNN phải tuân thủ đầy đủ các quy định pháp luật về an toàn, bảo mật thông tin trong hoạt động mở và sử dụng TKTT."
+          ]
+        },
+        {
+          "article": "Điều 20. Quyền và nghĩa vụ của chủ tài khoản thanh toán",
+          "page": 18,
+          "clauses": [
+            "1. Quyền của chủ TKTT: (a) Sử dụng số tiền trên TKTT cho các lệnh thanh toán hợp pháp, hợp lệ; (b) Lựa chọn, thỏa thuận sử dụng phương tiện, dịch vụ, tiện ích thanh toán; (c) Ủy quyền sử dụng TKTT theo Điều 5 Thông tư này; (d) Yêu cầu thực hiện lệnh thanh toán hợp pháp, hợp lệ và được cung cấp thông tin số dư, giao dịch theo thỏa thuận; (đ) Yêu cầu phong tỏa, chấm dứt phong tỏa theo điểm a khoản 1, điểm a khoản 2 Điều 11 Nghị định 52/2024/NĐ-CP, đóng TKTT đã mở, và được gửi thông báo tranh chấp TKTT chung; (e) Yêu cầu hướng dẫn quản lý, sử dụng an toàn và giải đáp, xử lý thắc mắc, khiếu nại; (g) Các quyền khác theo luật hoặc thỏa thuận văn bản không trái luật.",
+            "2 (phần tại trang 19). Nghĩa vụ của chủ TKTT: (a) Đảm bảo đủ tiền trên TKTT để thực hiện lệnh thanh toán đã lập hoặc thực hiện nghĩa vụ thấu chi theo thỏa thuận nếu chi trả vượt số dư Có; (b) Chấp hành quy định mở, sử dụng TKTT tại Thông tư này và thỏa thuận; (c) Kịp thời thông báo khi phát hiện sai sót, nhầm lẫn hoặc nghi ngờ tài khoản bị lợi dụng; (d) Hoàn trả hoặc phối hợp hoàn trả khoản tiền do sai sót, nhầm lẫn đã ghi Có vào TKTT; (đ) Cung cấp đầy đủ, chính xác, cập nhật kịp thời thông tin hồ sơ và thông tin bổ sung theo thỏa thuận, chịu trách nhiệm rủi ro nếu cung cấp/cập nhật thiếu, sai, chậm và thiệt hại do sai sót của mình gây ra.",
+            "e) Duy trì mức số dư tối thiểu trên tài khoản thanh toán theo đúng quy định của ngân hàng, chi nhánh ngân hàng nước ngoài.",
+            "g) Không thực hiện các hành vi bị cấm trong việc mở và sử dụng tài khoản thanh toán quy định tại Điều 8 Nghị định số 52/2024/NĐ-CP."
+          ]
+        },
+        {
+          "article": "Điều 21. Quyền và nghĩa vụ của ngân hàng, chi nhánh ngân hàng nước ngoài",
+          "page": 20,
+          "clauses": [
+            "1. Quyền của ngân hàng, chi nhánh ngân hàng nước ngoài nơi khách hàng mở tài khoản: a) Chủ động trích Nợ tài khoản thanh toán của khách hàng và thông báo cho chủ tài khoản biết trong 4 trường hợp: (i) có yêu cầu bằng văn bản của cơ quan có thẩm quyền để cưỡng chế thi hành quyết định xử phạt vi phạm hành chính, quyết định thi hành án, quyết định thu thuế hoặc nghĩa vụ thanh toán khác theo pháp luật; (ii) điều chỉnh khoản mục hạch toán sai, hạch toán không đúng bản chất hoặc không phù hợp nội dung sử dụng tài khoản theo quy định pháp luật; (iii) khi phát hiện đã ghi Có nhầm vào tài khoản khách hàng hoặc theo yêu cầu hủy lệnh chuyển Có của ngân hàng phục vụ bên chuyển tiền do bên chuyển phát hiện sai sót so với lệnh thanh toán đã lập; (iv) theo thỏa thuận trước bằng văn bản giữa chủ tài khoản và ngân hàng để trả các khoản thanh toán thường xuyên, định kỳ hoặc thu nợ đến hạn, quá hạn, lãi và chi phí phát sinh.",
+            "1. b) Từ chối thực hiện lệnh thanh toán của chủ tài khoản trong 8 trường hợp: (i) lệnh thanh toán không hợp pháp, không hợp lệ; (ii) chủ tài khoản chưa hoàn tất đầy đủ thủ tục thanh toán, các yếu tố trên lệnh không khớp thông tin đăng ký trong hồ sơ mở tài khoản hoặc không phù hợp thỏa thuận mở, sử dụng tài khoản; (iii) tài khoản không đủ số dư hoặc vượt hạn mức thấu chi; (iv) tài khoản đang bị đóng hoặc phong tỏa toàn bộ; (v) có yêu cầu bằng văn bản của cơ quan có thẩm quyền theo quy định pháp luật; (vi) chủ tài khoản vi phạm hành vi bị cấm theo Điều 8 Nghị định số 52/2024/NĐ-CP; (vii) chủ tài khoản từ chối hoặc cung cấp không đầy đủ thông tin nhận biết khách hàng theo yêu cầu, hoặc có nghi ngờ về tính trung thực của thông tin và mục đích giao dịch đối với giao dịch đặc biệt phải giám sát theo pháp luật phòng, chống rửa tiền; (viii) các trường hợp khác theo thỏa thuận trước với khách hàng, bao gồm tài khoản có dấu hiệu liên quan lừa đảo, gian lận, phục vụ mục đích bất hợp pháp theo tiêu chí của ngân hàng, chi nhánh ngân hàng nước ngoài.",
+            "1. c) Từ chối yêu cầu đóng hoặc phong tỏa tài khoản thanh toán của chủ tài khoản khi chủ tài khoản chưa hoàn thành nghĩa vụ thanh toán theo quyết định cưỡng chế của cơ quan có thẩm quyền hoặc chưa thanh toán xong các khoản nợ phải trả cho ngân hàng, chi nhánh ngân hàng nước ngoài.",
+            "1. d) Quy định mức số dư tối thiểu, phạm vi sử dụng, cách thức sử dụng, hạn mức giao dịch trên tài khoản thanh toán và thực hiện thông báo công khai, hướng dẫn cụ thể để khách hàng biết.",
+            "1. đ) Quy định các biện pháp bảo đảm an toàn, bảo mật cho việc mở và sử dụng tài khoản thanh toán phù hợp quy định pháp luật.",
+            "1. e) Thực hiện các quyền khác theo quy định pháp luật hoặc theo thỏa thuận bằng văn bản với chủ tài khoản mà không trái pháp luật hiện hành.",
+            "2. Nghĩa vụ của ngân hàng, chi nhánh ngân hàng nước ngoài: a) Thực hiện lệnh thanh toán của chủ tài khoản sau khi kiểm tra, kiểm soát tính hợp pháp và hợp lệ của lệnh thanh toán.",
+            "2. b) Lưu giữ và cập nhật đầy đủ mẫu chữ ký, mẫu dấu (nếu có) khách hàng đã đăng ký để kiểm tra, đối chiếu trong quá trình sử dụng tài khoản.",
+            "2. c) Ghi Có kịp thời vào tài khoản khách hàng đối với lệnh chuyển tiền đến và giao dịch nộp tiền mặt; hoàn trả các khoản tiền đã ghi Nợ vào tài khoản khách hàng do sai sót; phối hợp hoàn trả các khoản tiền được xác định chuyển nhầm vào tài khoản khách hàng theo đề nghị của ngân hàng, chi nhánh ngân hàng nước ngoài phục vụ bên chuyển tiền do sai sót so với lệnh người chuyển đã lập.",
+            "2. d) Thông tin đầy đủ, kịp thời cho chủ tài khoản về số dư, giao dịch, chứng từ phát sinh và việc phong tỏa tài khoản bằng văn bản hoặc hình thức đã thỏa thuận trong hợp đồng mở, sử dụng tài khoản, đồng thời chịu trách nhiệm về tính chính xác của thông tin cung cấp.",
+            "2. đ) Cập nhật thông tin khách hàng định kỳ hoặc khi khách hàng thông báo thay đổi hồ sơ; kịp thời cập nhật, xác minh thông tin nhận biết khách hàng khi xác định khách hàng có mức độ rủi ro cao theo tiêu chí do ngân hàng ban hành; bảo quản, lưu trữ hồ sơ mở tài khoản và chứng từ giao dịch đúng quy định pháp luật.",
+            "2. e) Bảo mật thông tin, dữ liệu cá nhân do khách hàng cung cấp cùng thông tin về tài khoản thanh toán và giao dịch của khách hàng theo quy định pháp luật.",
+            "2. g) Chịu trách nhiệm về thiệt hại phát sinh trong 3 trường hợp: (i) thiệt hại do sai sót hoặc lỗi của ngân hàng, chi nhánh ngân hàng nước ngoài, bao gồm không tuân thủ quy định pháp luật về an toàn, bảo mật khi cung cấp dịch vụ; (ii) thiệt hại do không thực hiện đúng yêu cầu của cơ quan có thẩm quyền về xử lý các trường hợp gian lận, lừa đảo, vi phạm pháp luật; (iii) thiệt hại do không áp dụng biện pháp xử lý theo quy định nội bộ về quản lý rủi ro khi đã nhận văn bản thông báo của cơ quan có thẩm quyền về khách hàng hoặc tài khoản liên quan gian lận, lừa đảo, vi phạm pháp luật.",
+            "2. h) Tuân thủ quy định pháp luật về phòng, chống rửa tiền, tài trợ khủng bố và không thực hiện hành vi bị cấm tại Điều 8 Nghị định số 52/2024/NĐ-CP.",
+            "2. i) Hướng dẫn khách hàng sử dụng tài khoản an toàn; thông báo, giải thích cho khách hàng về các hành vi bị cấm trong mở, sử dụng tài khoản; giải đáp, xử lý kịp thời thắc mắc, khiếu nại theo quy định tại Thông tư này và thỏa thuận giữa các bên.",
+            "2. k) Ban hành, công khai và hướng dẫn khách hàng thực hiện quy định nội bộ về mở và sử dụng tài khoản thanh toán, tối thiểu gồm 5 nội dung: (i) hồ sơ, trình tự, thủ tục mở tài khoản (kể cả mở bằng phương tiện điện tử và mở cho người khuyết tật, người không đủ năng lực hành vi dân sự, người mất hoặc hạn chế năng lực hành vi dân sự); (ii) thỏa thuận mở và sử dụng tài khoản thanh toán; (iii) việc sử dụng tài khoản thanh toán; (iv) xử lý tra soát, khiếu nại và mẫu giấy đề nghị tra soát khiếu nại; (v) quản lý rủi ro trong mở và sử dụng tài khoản thanh toán phù hợp khoản 1 Điều 19 Thông tư này."
+          ]
+        },
+        {
+          "article": "Điều 22. Cung cấp thông tin",
+          "page": 23,
+          "clauses": [
+            "1. Ngân hàng, chi nhánh ngân hàng nước ngoài thực hiện cung cấp thông tin về tài khoản thanh toán của khách hàng theo hướng dẫn của Ngân hàng Nhà nước để phục vụ công tác quản lý nhà nước.",
+            "2. Chậm nhất vào ngày 10 hằng tháng, ngân hàng, chi nhánh ngân hàng nước ngoài cung cấp theo yêu cầu của Ngân hàng Nhà nước thông tin về các tài khoản có dấu hiệu gian lận, lừa đảo, vi phạm pháp luật theo Phụ lục số 02 ban hành kèm Thông tư này bằng phương tiện điện tử theo hướng dẫn kỹ thuật kết nối của Ngân hàng Nhà nước."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tt17-ch4",
+      "title": "Chương IV: TỔ CHỨC THI HÀNH (Điều 23 – Điều 25)",
+      "source_page": "23-24",
+      "articles": [
+        {
+          "article": "Điều 23. Hiệu lực thi hành",
+          "page": 23,
+          "clauses": [
+            "1. Thông tư có hiệu lực thi hành từ ngày 01 tháng 07 năm 2024, ngoại trừ các trường hợp quy định tại khoản 2, khoản 3, khoản 4 và khoản 5 Điều này.",
+            "2. Các Điều 12, 13, 14, 15, 16 và Điều 19 (trừ khoản 3 Điều 19) có hiệu lực thi hành từ ngày 01 tháng 10 năm 2024.",
+            "3. Quy định tại điểm c khoản 5 Điều 17 áp dụng đối với tài khoản thanh toán của cá nhân và quy định tại khoản 3 Điều 19 có hiệu lực thi hành từ ngày 01 tháng 01 năm 2025.",
+            "4. Quy định tại điểm c khoản 5 Điều 17 áp dụng đối với tài khoản thanh toán của tổ chức có hiệu lực thi hành từ ngày 01 tháng 07 năm 2025.",
+            "5. Đối với tổ chức tín dụng được kiểm soát đặc biệt: a) Điều 16, điểm c khoản 5 Điều 17 áp dụng với tài khoản thanh toán cá nhân và khoản 3 Điều 19 có hiệu lực từ ngày 01 tháng 07 năm 2025; b) Điểm c khoản 5 Điều 17 áp dụng với tài khoản thanh toán của tổ chức có hiệu lực từ ngày 01 tháng 01 năm 2026.",
+            "6. Thông tư số 23/2014/TT-NHNN ngày 19/8/2014 (đã được sửa đổi, bổ sung theo Thông tư số 02/2019/TT-NHNN ngày 28/02/2019 và Thông tư số 16/2020/TT-NHNN ngày 04/12/2020) hết hiệu lực từ ngày Thông tư này có hiệu lực thi hành, riêng các Điều 12, 13, 13a, 14 và Điều 14a của văn bản cũ tiếp tục có hiệu lực đến hết ngày 30 tháng 09 năm 2024."
+          ]
+        },
+        {
+          "article": "Điều 24. Quy định chuyển tiếp",
+          "page": 24,
+          "clauses": [
+            "Đối với khách hàng đã mở tài khoản thanh toán trước ngày 01/10/2024, ngân hàng, chi nhánh ngân hàng nước ngoài phối hợp cùng khách hàng cập nhật, bổ sung tài liệu, thông tin và dữ liệu trong hồ sơ tài khoản bảo đảm tuân thủ Điều 12 Thông tư này, phải hoàn thành trước ngày 01/01/2026."
+          ]
+        },
+        {
+          "article": "Điều 25. Tổ chức thực hiện",
+          "page": 24,
+          "clauses": [
+            "1. Vụ Thanh toán chịu trách nhiệm theo dõi, kiểm tra và phối hợp với các đơn vị liên quan để xử lý vướng mắc phát sinh trong quá trình triển khai Thông tư.",
+            "2. Cơ quan Thanh tra, giám sát ngân hàng và Ngân hàng Nhà nước chi nhánh có trách nhiệm thanh tra, giám sát việc thực hiện Thông tư và xử lý vi phạm theo thẩm quyền.",
+            "3. Chánh Văn phòng, Vụ trưởng Vụ Thanh toán, Thủ trưởng các đơn vị thuộc Ngân hàng Nhà nước cùng các ngân hàng, chi nhánh ngân hàng nước ngoài chịu trách nhiệm tổ chức thi hành Thông tư (ký ban hành bởi Phó Thống đốc Phạm Tiến Dũng, KT. Thống đốc)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tt17-ch5",
+      "title": "Phụ lục: Biểu mẫu & Tiêu chí tài khoản nghi ngờ gian lận",
+      "source_page": "25-27",
+      "articles": [
+        {
+          "article": "Phụ lục số 01. Thông báo thay đổi thông tin về tài khoản thanh toán mở tại Ngân hàng Nhà nước",
+          "page": 25,
+          "clauses": [
+            "Biểu mẫu thông báo do tổ chức mở tài khoản thanh toán (Chủ tài khoản) lập gửi Ngân hàng Nhà nước khi thay đổi thông tin hồ sơ tài khoản mở tại NHNN; gồm các trường định danh chung: Tên tổ chức mở tài khoản, Quyết định thành lập số, Địa chỉ giao dịch, Điện thoại giao dịch, Tên tài khoản thanh toán, Số tài khoản thanh toán, Nơi mở tài khoản thanh toán và Mã ngân hàng.",
+            "1. Thay đổi thông tin về tài khoản thanh toán (chỉ kê khai nội dung thay đổi): tên tổ chức mở tài khoản; địa chỉ và điện thoại giao dịch; người đại diện theo pháp luật hoặc người đại diện theo ủy quyền; kế toán trưởng (hoặc người phụ trách kế toán, người kiểm soát chứng từ giao dịch với NHNN).",
+            "2. Thay đổi mẫu dấu, chữ ký sử dụng tài khoản thanh toán tại NHNN: a) Thay đổi mẫu chữ ký; b) Thay đổi mẫu dấu (nếu có). Chú thích [1] yêu cầu kê khai đầy đủ thông tin cá nhân người đăng ký mẫu chữ ký mới tương tự lần đầu theo mẫu phụ lục tại Nghị định số 52/2024/NĐ-CP.",
+            "3. Thay đổi thông tin, tài liệu trong hồ sơ mở tài khoản: Giấy phép thành lập, quyết định thành lập hoặc Giấy chứng nhận đăng ký doanh nghiệp; giấy tờ tùy thân của người đại diện theo pháp luật, người đại diện theo ủy quyền, kế toán trưởng (người phụ trách kế toán) và người được ủy quyền.",
+            "Phần cam kết và xác nhận: Tổ chức cam kết tính trung thực, chính xác của hồ sơ đính kèm và chấp hành đúng quy định mở, sử dụng tài khoản tại NHNN, do Người đại diện hợp pháp ký, ghi rõ họ tên và đóng dấu. Phần dành cho Ngân hàng Nhà nước xác nhận hồ sơ đầy đủ, hợp pháp, chấp thuận thay đổi và ghi thời điểm bắt đầu có hiệu lực (ký bởi Trưởng phòng Kế toán và Giám đốc Sở Giao dịch NHNN hoặc Giám đốc NHNN chi nhánh)."
+          ]
+        },
+        {
+          "article": "Phụ lục số 02. Danh sách khách hàng cá nhân mở và sử dụng tài khoản thanh toán nghi ngờ liên quan giả mạo, gian lận, lừa đảo",
+          "page": 27,
+          "clauses": [
+            "Biểu mẫu báo cáo định kỳ theo tháng gửi Ngân hàng Nhà nước gồm bảng 14 cột: (1) STT; (2) Mã khách hàng (CIF); (3) Số giấy tờ tùy thân; (4) Loại giấy tờ tùy thân; (5) Họ và tên; (6) Ngày tháng năm sinh; (7) Giới tính; (8) Quốc tịch; (9) Số tài khoản; (10) Ngày mở tài khoản; (11) Số điện thoại đăng ký dịch vụ ngân hàng điện tử; (12) Lý do nghi ngờ; (13) Trạng thái tài khoản; (14) Thông tin định danh duy nhất của thiết bị (địa chỉ MAC).",
+            "Ghi chú thời hạn và kênh nộp: Cung cấp thông tin trước ngày 10 hằng tháng thông qua Hệ thống thông tin hỗ trợ quản lý, giám sát và phòng ngừa rủi ro gian lận trong hoạt động thanh toán của Ngân hàng Nhà nước (SIMO).",
+            "Hướng dẫn Cột 4 (Loại giấy tờ tùy thân): Ghi bằng mã số từ 1 đến 7 gồm: 1. Thẻ căn cước công dân; 2. Thẻ căn cước; 3. Chứng minh nhân dân; 4. Hộ chiếu; 5. Giấy chứng nhận căn cước; 6. Tài khoản định danh và xác thực điện tử; 7. Giấy tờ khác.",
+            "Hướng dẫn giới tính (trong văn bản in nhãn 'Tại Cột 6', tương ứng cột Giới tính trên bảng) và Cột 11: Giới tính ghi 'M' cho Nam và 'F' cho Nữ; Cột 11 ghi số điện thoại đăng ký giao dịch trên phần mềm ứng dụng ngân hàng trên internet hoặc điện thoại di động.",
+            "Hướng dẫn Cột 12 (Lý do nghi ngờ - 8 dấu hiệu gian lận, có thể chọn một hoặc nhiều mã từ 1 đến 8): (1) Thông tin hồ sơ mở tài khoản không trùng khớp với thông tin cá nhân trong Cơ sở dữ liệu quốc gia về dân cư; (2) Tài khoản nằm trong danh sách được quảng cáo, mua, bán, trao đổi trên các website, hội nhóm trên không gian mạng; (3) Tài khoản nhận tiền từ nhiều tài khoản khác rồi chuyển đi hoặc rút ra ngay trong thời gian rất ngắn, không để lại số dư hoặc để lại rất ít; (4) Tài khoản phát sinh hơn 03 giao dịch nhận tiền từ các tài khoản thuộc danh sách nghi ngờ lừa đảo, gian lận, giả mạo; (5) Khách hàng thuộc danh sách cảnh báo của Ngân hàng Nhà nước, Cơ quan Công an hoặc cơ quan có thẩm quyền khác; (6) Tài khoản phát sinh giao dịch bất thường về giá trị, số lượng không phù hợp nghề nghiệp, độ tuổi, địa chỉ cư trú, lịch sử giao dịch, hành vi hoặc có địa điểm, thời gian, tần suất bất thường; (7) Một thông tin định danh duy nhất của thiết bị (địa chỉ MAC) được dùng để giao dịch cho nhiều hơn 01 tài khoản thanh toán; (8) Dấu hiệu khác: phải ghi rõ nội dung cụ thể ở phần footnote.",
+            "Hướng dẫn Cột 13 (Trạng thái tài khoản - 5 trạng thái mã hóa từ 1 đến 5): 1. Đang hoạt động; 2. Tạm ngừng cung cấp dịch vụ ngân hàng điện tử; 3. Tạm khóa; 4. Phong tỏa; 5. Đã đóng. Cuối biểu mẫu có chữ ký của Người lập bảng, Người đại diện hợp pháp của ngân hàng (ký, ghi rõ họ tên, đóng dấu) cùng số điện thoại liên hệ và bộ phận phụ trách."
+          ]
+        }
+      ]
+    }
+  ]
+}

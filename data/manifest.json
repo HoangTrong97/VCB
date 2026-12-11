@@ -1,6 +1,6 @@
 {
   "title": "Vietcombank Exam Prep — Ngân hàng Dữ liệu Ôn Thi Vietcombank",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "question_files": [
     "data/questions/eng_4de.json",
     "data/questions/eng_50cau.json",
@@ -8,12 +8,36 @@
     "data/questions/excel_25cau.json",
     "data/questions/excel_100cau.json",
     "data/questions/nghiepvu_tap2_de5_8.json",
-    "data/questions/nd68_2026_quiz.json"
+    "data/questions/nd68_2026_quiz.json",
+    "data/questions/luat_tctd_2024_quiz.json",
+    "data/questions/tt39_2016_chovay_quiz.json",
+    "data/questions/tt29_2026_chovay_quiz.json",
+    "data/questions/nd52_2024_ttkd_quiz.json",
+    "data/questions/tt17_2024_tktt_quiz.json",
+    "data/questions/qd2345_sinhtrachoc_quiz.json",
+    "data/questions/luat_dn_2020_quiz.json",
+    "data/questions/luat_76_2025_dn_quiz.json",
+    "data/questions/nd168_2025_dkdn_quiz.json",
+    "data/questions/nd296_2026_dkdn_quiz.json",
+    "data/questions/luat_cancuoc_2023_quiz.json",
+    "data/questions/nd59_2022_dinhdanh_quiz.json"
   ],
   "theory_files": {
     "eng_vocab": "data/theory/eng_vocab.json",
     "excel_handbook": "data/theory/excel_handbook.json",
     "vcb_general": "data/theory/vcb_general_theory.json",
+    "luat_tctd_2024": "data/theory/luat_tctd_2024.json",
+    "tt39_2016_chovay": "data/theory/tt39_2016_chovay.json",
+    "tt29_2026_chovay": "data/theory/tt29_2026_chovay.json",
+    "nd52_2024_ttkd": "data/theory/nd52_2024_ttkd.json",
+    "tt17_2024_tktt": "data/theory/tt17_2024_tktt.json",
+    "qd2345_sinhtrachoc": "data/theory/qd2345_sinhtrachoc.json",
+    "luat_dn_2020": "data/theory/luat_dn_2020.json",
+    "luat_76_2025_dn": "data/theory/luat_76_2025_dn.json",
+    "nd168_2025_dkdn": "data/theory/nd168_2025_dkdn.json",
+    "nd296_2026_dkdn": "data/theory/nd296_2026_dkdn.json",
+    "luat_cancuoc_2023": "data/theory/luat_cancuoc_2023.json",
+    "nd59_2022_dinhdanh": "data/theory/nd59_2022_dinhdanh.json",
     "nd68_2026": "data/theory/nd68_2026_law.json"
   },
   "exams": [
@@ -124,6 +148,114 @@
       "durationMinutes": 20,
       "sourceFile": "Bộ_Đề_Thi_Thử_Nghiệp_Vụ_Vietcombank___Tập_2__Đề_5_8_.pdf",
       "description": "15 câu tình huống thẩm định, tỷ giá chéo, lịch trả nợ, CAR, FX Forward & Excel"
+    },
+    {
+      "id": "exam-luat-tctd-2024",
+      "examName": "Luật Các TCTD 32/2024/QH15 (50 câu)",
+      "title": "Luật Các tổ chức tín dụng số 32/2024/QH15 (50 câu)",
+      "subject": "Nghiệp vụ",
+      "durationMinutes": 45,
+      "sourceFile": "1.docx",
+      "description": "50 câu bao phủ toàn bộ 15 Chương / 210 Điều: sở hữu 5%/10%/15%, lộ trình giảm giới hạn cấp tín dụng, cấm & hạn chế cấp tín dụng, can thiệp sớm, kiểm soát đặc biệt, nợ xấu"
+    },
+    {
+      "id": "exam-tt39-2016",
+      "examName": "TT 39/2016/TT-NHNN Hoạt động cho vay (30 câu)",
+      "title": "Thông tư 39/2016/TT-NHNN về Hoạt động cho vay của TCTD (30 câu)",
+      "subject": "Nghiệp vụ",
+      "durationMinutes": 25,
+      "sourceFile": "39-nhnn.signed.pdf",
+      "description": "30 câu bao phủ 35 Điều: nguyên tắc & điều kiện vay vốn, nhu cầu cấm cho vay, lãi suất ưu tiên & quá hạn 150%, thứ tự thu nợ, 9 phương thức cho vay"
+    },
+    {
+      "id": "exam-tt29-2026",
+      "examName": "TT 29/2026/TT-NHNN Sửa TT 39 (15 câu)",
+      "title": "Thông tư 29/2026/TT-NHNN sửa đổi TT 39/2016 về Cho vay (15 câu)",
+      "subject": "Nghiệp vụ",
+      "durationMinutes": 15,
+      "sourceFile": "29-nhnn.signed.pdf",
+      "description": "15 câu bao phủ 11 Điều: khoản vay giá trị nhỏ ≤ 200tr (QTDND) / ≤ 400tr (TCTD khác), cơ cấu nợ, cho vay điện tử & điều khoản chuyển tiếp"
+    },
+    {
+      "id": "exam-nd52-2024",
+      "examName": "NĐ 52/2024/NĐ-CP Thanh toán KDT (35 câu)",
+      "title": "Nghị định 52/2024/NĐ-CP về Thanh toán không dùng tiền mặt (35 câu)",
+      "subject": "Nghiệp vụ",
+      "durationMinutes": 30,
+      "sourceFile": "52-nd-cp.signed.pdf",
+      "description": "35 câu bao phủ 38 Điều + Phụ lục: Tiền điện tử (e-money), ví điện tử, thẻ trả trước, phong tỏa/đóng TKTT, vốn điều lệ 50 tỷ/300 tỷ DV TGTT"
+    },
+    {
+      "id": "exam-tt17-2024",
+      "examName": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+      "title": "Thông tư 17/2024/TT-NHNN về Mở và Sử dụng TKTT (30 câu)",
+      "subject": "Nghiệp vụ",
+      "durationMinutes": 25,
+      "sourceFile": "17-nhnn.pdf",
+      "description": "30 câu bao phủ 25 Điều + Phụ lục: độ tuổi mở TKTT, eKYC, đối chiếu sinh trắc học Điều 17, tạm khóa/phong tỏa/đóng TK và 8 dấu hiệu gian lận"
+    },
+    {
+      "id": "exam-qd2345-sinhtrachoc",
+      "examName": "Sinh trắc học NH - QĐ 2345/QĐ-NHNN (15 câu)",
+      "title": "Sinh trắc học Ngân hàng theo Quyết định 2345/QĐ-NHNN (15 câu)",
+      "subject": "Nghiệp vụ",
+      "durationMinutes": 15,
+      "sourceFile": "4.docx",
+      "description": "15 câu thực tế về ngưỡng >10 triệu/lần, >20 triệu/ngày, quy trình quét NFC & hướng dẫn tại Vietcombank, VietinBank, Sacombank, BIDV, VPBank"
+    },
+    {
+      "id": "exam-luat-dn-2020",
+      "examName": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+      "title": "Luật Doanh nghiệp số 59/2020/QH14 (45 câu)",
+      "subject": "Kiến thức chung",
+      "durationMinutes": 40,
+      "sourceFile": "59.signed.pdf & 59tiep.pdf",
+      "description": "45 câu bao phủ toàn bộ 10 Chương / 218 Điều: 5 loại hình DN, góp vốn 90 ngày, tỷ lệ biểu quyết HĐTV (65%/75%) & ĐHĐCĐ (>50%/65%), cổ đông 5%/10%"
+    },
+    {
+      "id": "exam-luat-76-2025",
+      "examName": "Luật 76/2025/QH15 Sửa Luật DN (20 câu)",
+      "title": "Luật số 76/2025/QH15 sửa đổi Luật Doanh nghiệp (20 câu)",
+      "subject": "Kiến thức chung",
+      "durationMinutes": 20,
+      "sourceFile": "76qh.signed.pdf",
+      "description": "20 câu trọng tâm: Chủ sở hữu hưởng lợi (CSHHL), cổ tức, giá thị trường 30 ngày, giấy tờ pháp lý cá nhân, trái phiếu riêng lẻ & chuyển tiếp từ 01/07/2025"
+    },
+    {
+      "id": "exam-nd168-2025",
+      "examName": "NĐ 168/2025/NĐ-CP Đăng ký DN & HKD (40 câu)",
+      "title": "Nghị định 168/2025/NĐ-CP về Đăng ký doanh nghiệp & HKD (40 câu)",
+      "subject": "Kiến thức chung",
+      "durationMinutes": 35,
+      "sourceFile": "168nd.signed.pdf",
+      "description": "40 câu bao phủ 124 Điều: ĐKDN qua mạng, CSHHL, ĐKKD hộ kinh doanh cấp xã, thời hạn 03 ngày làm việc, tạm ngừng & thay thế NĐ 01/2021"
+    },
+    {
+      "id": "exam-nd296-2026",
+      "examName": "NĐ 296/2026/NĐ-CP Sửa NĐ 168 (20 câu)",
+      "title": "Nghị định 296/2026/NĐ-CP sửa đổi NĐ 168/2025 về ĐKDN (20 câu)",
+      "subject": "Kiến thức chung",
+      "durationMinutes": 20,
+      "sourceFile": "296_2026_nd-cp_23072026-signed.signed.pdf",
+      "description": "20 câu bao phủ 22 Điều: hiệu lực 23/07/2026, cấm đứng tên hộ góp vốn, khai thác CSDL quốc gia không cần nộp bản sao & cập nhật thủ tục HKD/DN"
+    },
+    {
+      "id": "exam-luat-cancuoc-2023",
+      "examName": "Luật Căn cước 26/2023/QH15 (25 câu)",
+      "title": "Luật Căn cước số 26/2023/QH15 (25 câu)",
+      "subject": "Kiến thức chung",
+      "durationMinutes": 25,
+      "sourceFile": "2.docx",
+      "description": "25 câu bao phủ 7 Chương / 46 Điều: độ tuổi cấp đổi (14/25/40/60), sinh trắc học mống mắt/ADN, căn cước điện tử, hiệu lực CMND hết 31/12/2024"
+    },
+    {
+      "id": "exam-nd59-2022",
+      "examName": "NĐ 59/2022/NĐ-CP Định danh ĐT (25 câu)",
+      "title": "Nghị định 59/2022/NĐ-CP về Định danh & Xác thực điện tử (25 câu)",
+      "subject": "Kiến thức chung",
+      "durationMinutes": 25,
+      "sourceFile": "3.docx",
+      "description": "25 câu bao phủ 41 Điều + Phụ lục: VNeID mức độ 1 vs mức độ 2, thời hạn cấp 1/3/7 ngày làm việc, khóa tài khoản & tổ chức xác thực ĐT"
     },
     {
       "id": "exam-nd68-2026",

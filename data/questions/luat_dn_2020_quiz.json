@@ -1,0 +1,1127 @@
+[
+  {
+    "id": "ldn20-c01",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Luật Doanh nghiệp 59/2020/QH14, \"vốn điều lệ\" đối với công ty cổ phần tại thời điểm đăng ký thành lập doanh nghiệp được xác định là:",
+    "options": {
+      "A": "Tổng mệnh giá cổ phần các loại được quyền chào bán ghi trong Điều lệ công ty.",
+      "B": "Tổng mệnh giá cổ phần các loại đã bán hoặc được đăng ký mua khi thành lập công ty.",
+      "C": "Tổng giá trị tài sản thực tế đã góp đủ bằng tiền mặt của các cổ đông sáng lập.",
+      "D": "Tổng thị giá cổ phần phổ thông và cổ phần ưu đãi dự kiến phát hành lần đầu."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 34 Điều 4 Luật Doanh nghiệp 59/2020/QH14 (trang 4), vốn điều lệ là tổng mệnh giá cổ phần đã bán hoặc được đăng ký mua khi thành lập công ty cổ phần (còn với công ty TNHH, hợp danh là tổng giá trị tài sản đã góp hoặc cam kết góp). A sai vì cổ phần được quyền chào bán có thể lớn hơn số đã bán hoặc đăng ký mua; C sai vì tính theo số đã bán/đăng ký mua khi thành lập; D sai vì tính theo mệnh giá, không phải thị giá.",
+    "formula_or_steps": "Vốn điều lệ CTCP (lúc thành lập) = Tổng mệnh giá cổ phần đã bán hoặc được đăng ký mua.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 4,
+      "original_no": 1
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c02",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Luật Doanh nghiệp 59/2020/QH14, một doanh nghiệp muốn đáp ứng tiêu chí là doanh nghiệp xã hội phải sử dụng ít nhất bao nhiêu phần trăm tổng lợi nhuận sau thuế hằng năm của doanh nghiệp để tái đầu tư nhằm thực hiện mục tiêu đã đăng ký?",
+    "options": {
+      "A": "Ít nhất 35% tổng lợi nhuận sau thuế hằng năm.",
+      "B": "Ít nhất 50% tổng lợi nhuận sau thuế hằng năm.",
+      "C": "Ít nhất 51% tổng lợi nhuận sau thuế hằng năm.",
+      "D": "Ít nhất 65% tổng lợi nhuận sau thuế hằng năm."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm c khoản 1 Điều 10 Luật Doanh nghiệp 59/2020/QH14 (trang 6), doanh nghiệp xã hội phải đáp ứng đủ 3 tiêu chí, trong đó sử dụng ít nhất 51% tổng số lợi nhuận sau thuế hằng năm của doanh nghiệp để tái đầu tư nhằm thực hiện mục tiêu xã hội, môi trường đã đăng ký. Các mức 35%, 50%, 65% đều không đúng quy định (35% và 65% là các ngưỡng liên quan đến ĐHĐCĐ/HĐTV).",
+    "formula_or_steps": "Doanh nghiệp xã hội: tái đầu tư ≥ 51% tổng lợi nhuận sau thuế hằng năm.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 6,
+      "original_no": 2
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c03",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Luật Doanh nghiệp 59/2020/QH14, khi doanh nghiệp chỉ còn duy nhất 01 người đại diện theo pháp luật và người này vắng mặt tại Việt Nam quá bao nhiêu ngày mà không ủy quyền cho người khác thì chủ sở hữu, HĐTV hoặc HĐQT phải cử người khác làm người đại diện theo pháp luật (trừ trường hợp khoản 6 Điều 12)?",
+    "options": {
+      "A": "Quá 30 ngày.",
+      "B": "Quá 15 ngày.",
+      "C": "Quá 45 ngày.",
+      "D": "Quá 60 ngày."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 3 và khoản 5 Điều 12 Luật Doanh nghiệp 59/2020/QH14 (trang 8–9), doanh nghiệp phải luôn bảo đảm có ít nhất 01 người đại diện theo pháp luật cư trú tại Việt Nam; trường hợp chỉ còn 01 người đại diện theo pháp luật mà vắng mặt tại Việt Nam quá 30 ngày không ủy quyền (trừ trường hợp khoản 6 Điều 12 đối với TNHH 2 thành viên), chủ sở hữu, HĐTV hoặc HĐQT phải cử người khác thay thế. Các mốc 15, 45, 60 ngày là phương án gây nhiễu.",
+    "formula_or_steps": "Chỉ còn 01 người đại diện theo PL vắng mặt VN > 30 ngày không ủy quyền → cử người thay thế.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 8,
+      "original_no": 3
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c04",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Trường hợp Điều lệ công ty không có quy định khác, tổ chức là cổ đông công ty cổ phần hoặc thành viên công ty TNHH hai thành viên trở lên được cử tối đa 03 người đại diện theo ủy quyền khi đạt tỷ lệ sở hữu tối thiểu nào sau đây?",
+    "options": {
+      "A": "Từ 25% tổng số cổ phần phổ thông (CTCP) hoặc từ 50% vốn điều lệ (TNHH 2TV+).",
+      "B": "Từ 05% tổng số cổ phần phổ thông (CTCP) hoặc từ 20% vốn điều lệ (TNHH 2TV+).",
+      "C": "Từ 20% tổng số cổ phần phổ thông (CTCP) hoặc từ 30% vốn điều lệ (TNHH 2TV+).",
+      "D": "Từ 10% tổng số cổ phần phổ thông (CTCP) hoặc từ 35% vốn điều lệ (TNHH 2TV+)."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 14 Luật Doanh nghiệp 59/2020/QH14 (trang 10), trừ trường hợp Điều lệ quy định khác: tổ chức là thành viên công ty TNHH 2 thành viên trở lên sở hữu ít nhất 35% vốn điều lệ được ủy quyền tối đa 03 người đại diện (điểm a); tổ chức là cổ đông CTCP sở hữu ít nhất 10% tổng số cổ phần phổ thông được ủy quyền tối đa 03 người đại diện (điểm b). Các cặp tỷ lệ tại A, B, C đều không đúng quy định.",
+    "formula_or_steps": "TNHH 2TV+: ≥ 35% VĐL → tối đa 3 người | CTCP: ≥ 10% CPPT → tối đa 3 người.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 10,
+      "original_no": 4
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c05",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 16 Luật Doanh nghiệp 59/2020/QH14 về các hành vi bị nghiêm cấm, nhận định nào sau đây là ĐÚNG?",
+    "options": {
+      "A": "Doanh nghiệp được tạm kinh doanh ngành, nghề có điều kiện trong thời gian chờ cơ quan có thẩm quyền hoàn tất việc cấp giấy phép đủ điều kiện.",
+      "B": "Chỉ nghiêm cấm kê khai khống vốn điều lệ khi đăng ký thành lập mới, không áp dụng đối với trường hợp đăng ký thay đổi tăng vốn điều lệ.",
+      "C": "Nghiêm cấm kinh doanh ngành, nghề cấm đầu tư kinh doanh, ngành, nghề chưa được tiếp cận thị trường với NĐT nước ngoài hoặc thiếu điều kiện kinh doanh.",
+      "D": "Chỉ nghiêm cấm cố ý định giá tài sản góp vốn thấp hơn giá trị thực tế, không cấm trường hợp các bên đồng thuận định giá cao hơn giá trị thực tế."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 6 Điều 16 Luật Doanh nghiệp 59/2020/QH14 (trang 11), pháp luật nghiêm cấm kinh doanh ngành, nghề cấm đầu tư kinh doanh; ngành, nghề chưa được tiếp cận thị trường với nhà đầu tư nước ngoài; hoặc kinh doanh ngành, nghề đầu tư kinh doanh có điều kiện khi chưa đủ điều kiện hoặc không bảo đảm duy trì đủ điều kiện trong quá trình hoạt động. A sai vì phải đủ điều kiện mới được kinh doanh; B sai vì khoản 5 nghiêm cấm kê khai khống, không góp đủ vốn điều lệ nói chung; D sai vì khoản 5 cấm cố ý định giá tài sản góp vốn sai giá trị thực tế (dù cao hơn hay thấp hơn).",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 11,
+      "original_no": 5
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c06",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo khoản 2 Điều 17 Luật Doanh nghiệp 59/2020/QH14, đối tượng nào sau đây thuộc trường hợp ngoại lệ ĐƯỢC phép làm đại diện quản lý tại doanh nghiệp nhà nước?",
+    "options": {
+      "A": "Sĩ quan, quân nhân chuyên nghiệp, công nhân, viên chức quốc phòng được cử làm đại diện quản lý phần vốn nhà nước hoặc quản lý tại doanh nghiệp nhà nước.",
+      "B": "Cán bộ, công chức, viên chức theo quy định của Luật Cán bộ, công chức và Luật Viên chức tự thành lập và điều hành công ty TNHH riêng.",
+      "C": "Người đang bị truy cứu trách nhiệm hình sự, bị tạm giam hoặc đang chấp hành hình phạt tù tại cơ sở giam giữ theo bản án của Tòa án.",
+      "D": "Cơ quan nhà nước, đơn vị lực lượng vũ trang nhân dân sử dụng tài sản nhà nước thành lập doanh nghiệp kinh doanh thu lợi riêng cho đơn vị mình."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm c khoản 2 Điều 17 Luật Doanh nghiệp 59/2020/QH14 (trang 12), sĩ quan, quân nhân chuyên nghiệp, công nhân, viên chức quốc phòng và công an bị cấm thành lập, quản lý doanh nghiệp tại Việt Nam, TRỪ người được cử làm đại diện theo ủy quyền để quản lý phần vốn góp của Nhà nước tại doanh nghiệp khác hoặc quản lý tại doanh nghiệp nhà nước. Các đối tượng tại B (điểm b), C (điểm e) và D (điểm a) đều thuộc diện bị cấm theo khoản 2 Điều 17.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 12,
+      "original_no": 6
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c07",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 18 Luật Doanh nghiệp 59/2020/QH14, đối với hợp đồng được người thành lập doanh nghiệp ký phục vụ việc thành lập và hoạt động trước đăng ký doanh nghiệp, nếu doanh nghiệp KHÔNG được cấp Giấy chứng nhận đăng ký doanh nghiệp thì trách nhiệm thực hiện hợp đồng thuộc về ai?",
+    "options": {
+      "A": "Cơ quan đăng ký kinh doanh nơi đã tiếp nhận và thẩm định hồ sơ đăng ký doanh nghiệp.",
+      "B": "Người ký kết hợp đồng đó và những người khác cùng tham gia thành lập doanh nghiệp (nếu có) liên đới chịu trách nhiệm.",
+      "C": "Hợp đồng đương nhiên vô hiệu toàn bộ và không có chủ thể nào phải chịu trách nhiệm thực hiện.",
+      "D": "Chỉ cá nhân dự kiến làm người đại diện theo pháp luật trong hồ sơ chịu trách nhiệm, người cùng góp vốn được miễn trừ."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 3 Điều 18 Luật Doanh nghiệp 59/2020/QH14 (trang 13), trường hợp doanh nghiệp không được cấp Giấy chứng nhận đăng ký doanh nghiệp thì người ký kết hợp đồng phải chịu trách nhiệm thực hiện hợp đồng đó; trường hợp có người khác tham gia thành lập doanh nghiệp thì những người đó liên đới chịu trách nhiệm thực hiện hợp đồng. A, C, D đều trái với quy định tại khoản 3 Điều 18.",
+    "formula_or_steps": "Hợp đồng trước ĐKDN: Được cấp GCN → DN tiếp tục thực hiện | Không được cấp GCN → người ký (và người cùng thành lập) liên đới chịu trách nhiệm.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 13,
+      "original_no": 7
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c08",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 30 Luật Doanh nghiệp 59/2020/QH14, doanh nghiệp phải đăng ký thay đổi nội dung Giấy chứng nhận đăng ký doanh nghiệp với Cơ quan đăng ký kinh doanh trong thời hạn bao nhiêu ngày kể từ ngày có thay đổi (trường hợp thông thường, không theo bản án hoặc quyết định của Tòa án/Trọng tài)?",
+    "options": {
+      "A": "Trong thời hạn 03 ngày làm việc kể từ ngày có thay đổi.",
+      "B": "Trong thời hạn 07 ngày làm việc kể từ ngày có thay đổi.",
+      "C": "Trong thời hạn 15 ngày kể từ ngày có thay đổi.",
+      "D": "Trong thời hạn 10 ngày kể từ ngày có thay đổi."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 30 Luật Doanh nghiệp 59/2020/QH14 (trang 19), doanh nghiệp chịu trách nhiệm đăng ký thay đổi nội dung Giấy chứng nhận đăng ký doanh nghiệp trong thời hạn 10 ngày kể từ ngày có thay đổi. A (03 ngày làm việc) là thời hạn Cơ quan ĐKKD xem xét cấp GCN mới theo khoản 3 Điều 30 và Điều 26; C (15 ngày) là thời hạn gửi hồ sơ thay đổi theo bản án, quyết định có hiệu lực của Tòa án hoặc Trọng tài tại điểm a khoản 4 Điều 30.",
+    "formula_or_steps": "Thay đổi GCN ĐKDN: DN nộp trong 10 ngày (riêng bản án/quyết định Tòa án/Trọng tài: 15 ngày); Cơ quan ĐKKD xử lý trong 03 ngày làm việc.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 19,
+      "original_no": 8
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c09",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 31 Luật Doanh nghiệp 59/2020/QH14 về thông báo thay đổi nội dung đăng ký doanh nghiệp, trường hợp nào sau đây công ty cổ phần KHÔNG phải thông báo thay đổi cổ đông là nhà đầu tư nước ngoài với Cơ quan đăng ký kinh doanh?",
+    "options": {
+      "A": "Công ty cổ phần đã niêm yết trên thị trường chứng khoán.",
+      "B": "Công ty cổ phần chưa niêm yết nhưng có dưới 100 cổ đông.",
+      "C": "Công ty cổ phần có vốn điều lệ dưới 10 tỷ đồng.",
+      "D": "Công ty cổ phần chuyển nhượng cổ phần giữa hai nhà đầu tư nước ngoài với nhau."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm b khoản 1 Điều 31 Luật Doanh nghiệp 59/2020/QH14 (trang 19), doanh nghiệp phải thông báo bằng văn bản cho Cơ quan đăng ký kinh doanh trong 10 ngày kể từ ngày có thay đổi về cổ đông sáng lập và cổ đông là nhà đầu tư nước ngoài đối với công ty cổ phần, TRỪ trường hợp đối với công ty niêm yết. Các tiêu chí về số lượng cổ đông (B), quy mô vốn (C) hay giao dịch giữa các NĐT nước ngoài với nhau ở công ty chưa niêm yết (D) không thuộc ngoại lệ miễn thông báo.",
+    "formula_or_steps": "Thông báo thay đổi ngành nghề, CĐSL, CĐ nước ngoài: 10 ngày (trừ CTCP niêm yết).",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 19,
+      "original_no": 9
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c10",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo khoản 2 Điều 36 Luật Doanh nghiệp 59/2020/QH14, khi thành lập doanh nghiệp, nếu tài sản góp vốn (không phải Đồng Việt Nam, ngoại tệ tự do chuyển đổi, vàng) được định giá thông qua tổ chức thẩm định giá thì giá trị tài sản góp vốn phải được chấp thuận bởi tỷ lệ nào sau đây?",
+    "options": {
+      "A": "100% số thành viên, cổ đông sáng lập đồng thuận tuyệt đối.",
+      "B": "Từ 65% số thành viên, cổ đông sáng lập trở lên chấp thuận.",
+      "C": "Trên 50% số thành viên, cổ đông sáng lập chấp thuận.",
+      "D": "Từ 75% số thành viên, cổ đông sáng lập trở lên chấp thuận."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 36 Luật Doanh nghiệp 59/2020/QH14 (trang 22), khi thành lập doanh nghiệp, tài sản góp vốn không phải Đồng Việt Nam, ngoại tệ tự do chuyển đổi, vàng do các thành viên, cổ đông sáng lập định giá theo nguyên tắc đồng thuận HOẶC do một tổ chức thẩm định giá định giá; nếu do tổ chức thẩm định giá định giá thì giá trị tài sản góp vốn phải được trên 50% số thành viên, cổ đông sáng lập chấp thuận. Bẫy thi thường nhầm giữa \"nguyên tắc đồng thuận\" (tự định giá) và \"trên 50%\" (qua tổ chức thẩm định giá), hoặc nhầm với ngưỡng 65%/75%.",
+    "formula_or_steps": "Định giá tài sản khi thành lập: Tự định giá → đồng thuận | Tổ chức thẩm định giá → > 50% TV/CĐSL chấp thuận.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 22,
+      "original_no": 10
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c11",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 44 và Điều 45 Luật Doanh nghiệp 59/2020/QH14, nhận định nào sau đây là ĐÚNG về chi nhánh, văn phòng đại diện và địa điểm kinh doanh của doanh nghiệp?",
+    "options": {
+      "A": "Văn phòng đại diện được thực hiện toàn bộ chức năng kinh doanh của doanh nghiệp sau khi được cấp Giấy chứng nhận đăng ký hoạt động.",
+      "B": "Tại một địa phương theo địa giới hành chính, doanh nghiệp chỉ được đặt tối đa 01 chi nhánh hoặc 01 văn phòng đại diện.",
+      "C": "Doanh nghiệp phải thông báo địa điểm kinh doanh đến Cơ quan đăng ký kinh doanh trong thời hạn 30 ngày kể từ ngày quyết định lập.",
+      "D": "Văn phòng đại diện là đơn vị phụ thuộc đại diện theo ủy quyền cho lợi ích của doanh nghiệp, bảo vệ các lợi ích đó và không thực hiện chức năng kinh doanh."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 44 Luật Doanh nghiệp 59/2020/QH14 (trang 26), văn phòng đại diện là đơn vị phụ thuộc của doanh nghiệp, có nhiệm vụ đại diện theo ủy quyền cho lợi ích của doanh nghiệp và bảo vệ các lợi ích đó, KHÔNG thực hiện chức năng kinh doanh (nên A sai). B sai vì khoản 1 Điều 45 cho phép đặt một hoặc nhiều chi nhánh, VPĐD tại một địa phương theo địa giới hành chính. C sai vì khoản 5 Điều 45 quy định thời hạn thông báo địa điểm kinh doanh là 10 ngày kể từ ngày quyết định.",
+    "formula_or_steps": "Chi nhánh: kinh doanh đúng ngành nghề DN | VPĐD: không kinh doanh | Thông báo ĐĐKD/thay đổi CN, VPĐD: 10 ngày.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 26,
+      "original_no": 11
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c12",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 46 Luật Doanh nghiệp 59/2020/QH14, đặc điểm nào sau đây là ĐÚNG đối với công ty trách nhiệm hữu hạn hai thành viên trở lên?",
+    "options": {
+      "A": "Thành viên có thể là tổ chức hoặc cá nhân với số lượng tối thiểu là 02 và không hạn chế số lượng tối đa.",
+      "B": "Số lượng thành viên từ 02 đến 50 (tổ chức, cá nhân); công ty không được phát hành cổ phần trừ trường hợp để chuyển đổi thành công ty cổ phần.",
+      "C": "Công ty chỉ có tư cách pháp nhân kể từ ngày các thành viên hoàn thành góp đủ 100% vốn điều lệ đã cam kết.",
+      "D": "Công ty bị cấm phát hành cả cổ phần lẫn trái phiếu dưới mọi hình thức, kể cả phát hành trái phiếu riêng lẻ."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1, 2, 3 và 4 Điều 46 Luật Doanh nghiệp 59/2020/QH14 (trang 27), công ty TNHH 2 thành viên trở lên có từ 02 đến 50 thành viên (tổ chức, cá nhân), có tư cách pháp nhân kể từ ngày được cấp GCN ĐKDN, không được phát hành cổ phần trừ trường hợp để chuyển đổi thành công ty cổ phần, nhưng được phát hành trái phiếu (phát hành riêng lẻ tuân thủ Điều 128 và Điều 129). A sai vì tối đa 50 thành viên (không giới hạn tối đa là CTCP); C sai vì có tư cách pháp nhân từ ngày cấp GCN ĐKDN; D sai vì được phát hành trái phiếu.",
+    "formula_or_steps": "TNHH 2TV+: 02–50 TV | Tư cách PN từ ngày cấp GCN ĐKDN | Không phát hành CP (trừ chuyển đổi), được phát hành trái phiếu.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 27,
+      "original_no": 12
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c13",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 47 Luật Doanh nghiệp 59/2020/QH14, thành viên công ty TNHH hai thành viên trở lên phải góp vốn đủ trong 90 ngày kể từ ngày cấp GCN ĐKDN; nếu có thành viên chưa góp đủ thì công ty phải đăng ký điều chỉnh vốn điều lệ trong thời hạn nào và trách nhiệm của thành viên đó ra sao?",
+    "options": {
+      "A": "Đăng ký điều chỉnh trong 15 ngày kể từ ngày cuối cùng phải góp đủ; thành viên chưa góp đủ chỉ chịu trách nhiệm theo số vốn thực tế đã góp.",
+      "B": "Đăng ký điều chỉnh trong 30 ngày kể từ ngày cuối cùng phải góp đủ; thành viên chưa góp đủ được miễn trách nhiệm đối với các khoản nợ cũ.",
+      "C": "Đăng ký điều chỉnh trong 30 ngày kể từ ngày cuối cùng phải góp đủ; thành viên đó vẫn chịu trách nhiệm theo tỷ lệ vốn cam kết với nợ phát sinh trước đó.",
+      "D": "Đăng ký điều chỉnh trong 10 ngày kể từ ngày cuối cùng phải góp đủ; các thành viên đã góp đủ phải liên đới góp bù phần vốn còn thiếu."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 và khoản 4 Điều 47 Luật Doanh nghiệp 59/2020/QH14 (trang 27), thời hạn góp vốn là 90 ngày kể từ ngày cấp GCN ĐKDN; nếu có thành viên chưa góp hoặc chưa góp đủ số vốn đã cam kết, công ty phải đăng ký thay đổi vốn điều lệ, tỷ lệ phần vốn góp trong thời hạn 30 ngày kể từ ngày cuối cùng phải góp vốn đủ; thành viên chưa góp hoặc chưa góp đủ phải chịu trách nhiệm tương ứng với tỷ lệ phần vốn góp đã cam kết đối với các nghĩa vụ tài chính của công ty phát sinh trước ngày công ty đăng ký thay đổi. A, B, D sai về thời hạn (15/10 ngày) hoặc cơ chế trách nhiệm.",
+    "formula_or_steps": "Góp vốn TNHH 2TV+: 90 ngày | Giảm VĐL khi thiếu: 30 ngày | Trách nhiệm trước ngày đổi VĐL: theo % cam kết.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 27,
+      "original_no": 13
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c14",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 52 Luật Doanh nghiệp 59/2020/QH14, thành viên công ty TNHH hai thành viên trở lên muốn chuyển nhượng phần vốn góp (không thuộc trường hợp Điều 51, khoản 6 và 7 Điều 53) cho người ngoài công ty thì chỉ được chuyển nhượng với cùng điều kiện chào bán khi các thành viên còn lại không mua hoặc không mua hết trong thời hạn bao lâu?",
+    "options": {
+      "A": "Trong thời hạn 30 ngày kể từ ngày chào bán.",
+      "B": "Trong thời hạn 15 ngày kể từ ngày chào bán.",
+      "C": "Trong thời hạn 10 ngày kể từ ngày chào bán.",
+      "D": "Trong thời hạn 45 ngày kể từ ngày chào bán."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 52 Luật Doanh nghiệp 59/2020/QH14 (trang 31), thành viên muốn chuyển nhượng phần vốn góp phải chào bán phần vốn đó cho các thành viên còn lại theo tỷ lệ tương ứng với phần vốn góp của họ với cùng điều kiện chào bán; chỉ được chuyển nhượng với cùng điều kiện chào bán cho người không phải là thành viên nếu các thành viên còn lại không mua hoặc không mua hết trong thời hạn 30 ngày kể từ ngày chào bán. B (15 ngày) dễ nhầm với thời hạn yêu cầu mua lại/thanh toán tại Điều 51 hoặc đăng ký chuyển sang TNHH 1TV tại khoản 3 Điều 52; C (10 ngày) là thời hạn thông báo thay đổi ĐKDN chung.",
+    "formula_or_steps": "Chuyển nhượng vốn TNHH 2TV+: Chào bán nội bộ theo tỷ lệ → sau 30 ngày không mua hết mới được bán ra ngoài cùng điều kiện.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 31,
+      "original_no": 14
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c15",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 58 Luật Doanh nghiệp 59/2020/QH14 (trường hợp Điều lệ công ty không quy định khác), điều kiện về tỷ lệ sở hữu vốn điều lệ của các thành viên dự họp để tiến hành cuộc họp Hội đồng thành viên công ty TNHH hai thành viên trở lên ở lần triệu tập thứ nhất và thứ hai lần lượt là:",
+    "options": {
+      "A": "Lần 1: trên 50% vốn điều lệ; Lần 2: từ 33% vốn điều lệ trở lên.",
+      "B": "Lần 1: từ 75% vốn điều lệ trở lên; Lần 2: từ 65% vốn điều lệ trở lên.",
+      "C": "Lần 1: trên 65% vốn điều lệ; Lần 2: trên 50% vốn điều lệ.",
+      "D": "Lần 1: từ 65% vốn điều lệ trở lên; Lần 2: từ 50% vốn điều lệ trở lên."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 2 Điều 58 Luật Doanh nghiệp 59/2020/QH14 (trang 36), cuộc họp HĐTV công ty TNHH 2TV+ được tiến hành khi có số thành viên dự họp sở hữu từ 65% vốn điều lệ trở lên (lần 1); nếu không đủ, triệu tập lần 2 trong 15 ngày và tiến hành khi có số thành viên dự họp sở hữu từ 50% vốn điều lệ trở lên (lần 3 trong 10 ngày thì không phụ thuộc). A (>50% / ≥33%) là bẫy kinh điển nhầm sang điều kiện họp ĐHĐCĐ công ty cổ phần tại Điều 145; C sai dấu \"trên\" thay vì \"từ ... trở lên\".",
+    "formula_or_steps": "Họp HĐTV (TNHH 2TV+): Lần 1 ≥ 65% VĐL → Lần 2 (15 ngày) ≥ 50% VĐL → Lần 3 (10 ngày) không phụ thuộc.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 36,
+      "original_no": 15
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c16",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo khoản 3 Điều 59 Luật Doanh nghiệp 59/2020/QH14 (nếu Điều lệ công ty không quy định tỷ lệ khác), nghị quyết, quyết định của Hội đồng thành viên công ty TNHH hai thành viên trở lên tại cuộc họp về việc bán tài sản có giá trị từ 50% tổng giá trị tài sản trở lên ghi trong báo cáo tài chính gần nhất phải được thông qua khi đạt tỷ lệ tán thành nào?",
+    "options": {
+      "A": "Từ 65% tổng số vốn góp của tất cả thành viên dự họp trở lên tán thành.",
+      "B": "Từ 75% tổng số vốn góp của tất cả thành viên dự họp trở lên tán thành.",
+      "C": "Từ 75% tổng số vốn điều lệ của toàn công ty trở lên tán thành.",
+      "D": "Từ 65% tổng số vốn điều lệ của toàn công ty trở lên tán thành."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm b khoản 3 Điều 59 Luật Doanh nghiệp 59/2020/QH14 (trang 37), phải được số thành viên dự họp sở hữu từ 75% tổng số vốn góp của tất cả thành viên dự họp trở lên tán thành đối với nghị quyết, quyết định bán tài sản có giá trị từ 50% tổng giá trị tài sản trở lên ghi trong BCTC gần nhất (hoặc tỷ lệ/giá trị nhỏ hơn theo Điều lệ), sửa đổi/bổ sung Điều lệ, tổ chức lại hoặc giải thể công ty. A (65% dự họp) áp dụng cho các vấn đề thông thường tại điểm a khoản 3; C sai vì tính trên tổng vốn góp của các thành viên DỰ HỌP chứ không phải toàn công ty; D (65% vốn điều lệ) là tỷ lệ thông qua khi lấy ý kiến bằng văn bản tại khoản 5 Điều 59.",
+    "formula_or_steps": "Biểu quyết HĐTV TNHH 2TV+: Tại họp ≥ 65% (thông thường) / ≥ 75% (đặc biệt) vốn góp dự họp | Văn bản ≥ 65% VĐL.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 37,
+      "original_no": 16
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c17",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo khoản 3 Điều 68 Luật Doanh nghiệp 59/2020/QH14, công ty TNHH hai thành viên trở lên được phép giảm vốn điều lệ bằng hình thức hoàn trả một phần vốn góp cho thành viên theo tỷ lệ phần vốn góp của họ khi đáp ứng điều kiện nào sau đây?",
+    "options": {
+      "A": "Đã hoạt động kinh doanh liên tục từ 02 năm trở lên kể từ ngày đăng ký thành lập doanh nghiệp và bảo đảm thanh toán đủ các khoản nợ, nghĩa vụ tài sản khác sau khi hoàn trả.",
+      "B": "Đã hoạt động kinh doanh liên tục từ 01 năm trở lên kể từ ngày đăng ký thành lập doanh nghiệp và được ít nhất 65% số thành viên dự họp tán thành.",
+      "C": "Đã hoạt động kinh doanh liên tục từ 03 năm trở lên kể từ ngày đăng ký thành lập doanh nghiệp và có xác nhận của kiểm toán độc lập về việc không còn lỗ lũy kế.",
+      "D": "Được hoàn trả bất cứ thời điểm nào sau khi góp đủ 100% vốn điều lệ miễn là gửi thông báo bằng văn bản đến Cơ quan đăng ký kinh doanh trong 10 ngày."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm a khoản 3 Điều 68 Luật Doanh nghiệp 59/2020/QH14 (trang 42), công ty TNHH 2TV+ được giảm vốn điều lệ bằng cách hoàn trả một phần vốn góp cho thành viên theo tỷ lệ phần vốn góp nếu đã hoạt động kinh doanh liên tục từ 02 năm trở lên kể từ ngày đăng ký thành lập doanh nghiệp VÀ bảo đảm thanh toán đủ các khoản nợ và nghĩa vụ tài sản khác sau khi đã hoàn trả cho thành viên (kèm nghĩa vụ thông báo trong 10 ngày kể từ ngày hoàn thành tại khoản 4). Các mốc 01 năm, 03 năm hoặc hoàn trả bất cứ lúc nào đều sai.",
+    "formula_or_steps": "Hoàn trả vốn góp giảm VĐL (TNHH 2TV+ & 1TV): Hoạt động liên tục ≥ 02 năm + bảo đảm trả đủ nợ.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 42,
+      "original_no": 17
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c18",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 75 Luật Doanh nghiệp 59/2020/QH14 đối với công ty TNHH một thành viên, nếu chủ sở hữu không góp đủ vốn điều lệ trong thời hạn 90 ngày kể từ ngày được cấp Giấy chứng nhận đăng ký doanh nghiệp thì phải thực hiện và chịu trách nhiệm như thế nào?",
+    "options": {
+      "A": "Đăng ký điều chỉnh vốn điều lệ bằng giá trị thực góp trong 15 ngày kể từ ngày hết hạn và chỉ chịu trách nhiệm hữu hạn trong phạm vi phần vốn đã thực góp.",
+      "B": "Không cần đăng ký giảm vốn điều lệ nhưng phải nộp phạt vi phạm hành chính và được gia hạn thêm 30 ngày để tiếp tục góp đủ phần vốn còn thiếu.",
+      "C": "Bắt buộc làm thủ tục chuyển đổi thành doanh nghiệp tư nhân trong 30 ngày kể từ ngày hết hạn và chấm dứt tư cách pháp nhân của công ty.",
+      "D": "Đăng ký điều chỉnh vốn trong 30 ngày kể từ ngày cuối cùng phải góp đủ và chịu trách nhiệm bằng toàn bộ tài sản với nghĩa vụ tài chính, thiệt hại phát sinh."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2, 3 và 4 Điều 75 Luật Doanh nghiệp 59/2020/QH14 (trang 45), chủ sở hữu phải góp đủ vốn trong 90 ngày kể từ ngày cấp GCN ĐKDN; nếu không góp đủ phải đăng ký thay đổi vốn điều lệ bằng giá trị đã góp trong 30 ngày kể từ ngày cuối cùng phải góp đủ, chịu trách nhiệm tương ứng phần vốn cam kết với nghĩa vụ tài chính phát sinh trước ngày cuối cùng đăng ký thay đổi, và theo khoản 4: chủ sở hữu chịu trách nhiệm bằng TOÀN BỘ tài sản của mình đối với nghĩa vụ tài chính và thiệt hại xảy ra do không góp, góp không đủ hoặc không đúng hạn vốn điều lệ. A, B, C đều sai quy định.",
+    "formula_or_steps": "TNHH 1TV góp vốn: 90 ngày góp đủ → quá hạn: 30 ngày điều chỉnh VĐL + chịu trách nhiệm bằng toàn bộ TS về thiệt hại do vi phạm.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 45,
+      "original_no": 18
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c19",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 79, Điều 85 và Điều 87 Luật Doanh nghiệp 59/2020/QH14, nhận định nào sau đây là ĐÚNG về công ty TNHH một thành viên?",
+    "options": {
+      "A": "Công ty TNHH một thành viên do cá nhân làm chủ sở hữu được tổ chức quản lý theo mô hình Hội đồng thành viên và Giám đốc hoặc Tổng giám đốc.",
+      "B": "Công ty TNHH một thành viên do tổ chức làm chủ sở hữu luôn bắt buộc phải thành lập Ban kiểm soát trong mọi trường hợp không có ngoại lệ.",
+      "C": "Công ty TNHH một thành viên huy động thêm vốn góp của người khác dẫn đến có từ 02 thành viên trở lên phải thông báo thay đổi ĐKDN trong 10 ngày từ ngày hoàn thành tăng vốn.",
+      "D": "Công ty TNHH một thành viên được phép phát hành cổ phần phổ thông để huy động vốn từ bên ngoài mà không cần chuyển đổi loại hình doanh nghiệp."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 87 Luật Doanh nghiệp 59/2020/QH14 (trang 53), khi công ty TNHH 1TV huy động thêm vốn góp của người khác thì phải tổ chức quản lý theo loại hình TNHH 2TV+ (và thông báo thay đổi nội dung ĐKDN trong 10 ngày kể từ ngày hoàn thành việc thay đổi vốn điều lệ) hoặc chuyển đổi thành CTCP theo Điều 202. A sai vì theo Điều 85 (trang 51), TNHH 1TV do cá nhân làm chủ chỉ có mô hình Chủ tịch công ty và Giám đốc/TGĐ; B sai vì theo khoản 2 Điều 79 (trang 48), chỉ bắt buộc lập BKS khi chủ sở hữu là DNNN theo khoản 1 Điều 88; D sai theo khoản 3 Điều 74 (trang 45).",
+    "formula_or_steps": "TNHH 1TV (cá nhân): Chủ tịch CT + GĐ/TGĐ | (tổ chức): Chủ tịch CT + GĐ/TGĐ hoặc HĐTV + GĐ/TGĐ; bắt buộc BKS nếu chủ sở hữu là DNNN.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 48,
+      "original_no": 19
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c20",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 88 Luật Doanh nghiệp 59/2020/QH14, \"Doanh nghiệp nhà nước\" được quy định bao gồm những doanh nghiệp nào sau đây?",
+    "options": {
+      "A": "Chỉ bao gồm các công ty trách nhiệm hữu hạn một thành viên do Nhà nước nắm giữ 100% vốn điều lệ.",
+      "B": "Doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ và doanh nghiệp do Nhà nước nắm giữ trên 50% vốn điều lệ hoặc tổng số cổ phần có quyền biểu quyết.",
+      "C": "Doanh nghiệp do Nhà nước nắm giữ từ 50% vốn điều lệ hoặc tổng số cổ phần có quyền biểu quyết trở lên theo Luật Doanh nghiệp.",
+      "D": "Doanh nghiệp do Nhà nước nắm giữ từ 51% vốn điều lệ trở lên dưới mọi loại hình doanh nghiệp, bao gồm cả công ty hợp danh."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 88 Luật Doanh nghiệp 59/2020/QH14 (trang 53), doanh nghiệp nhà nước được tổ chức quản lý dưới hình thức công ty TNHH, công ty cổ phần, bao gồm hai nhóm: (a) doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ; (b) doanh nghiệp do Nhà nước nắm giữ trên 50% vốn điều lệ hoặc tổng số cổ phần có quyền biểu quyết (trừ nhóm điểm a). A là quy định cũ của Luật DN 2014 (bẫy kinh điển); C sai vì luật quy định \"trên 50%\" chứ không phải \"từ 50% trở lên\"; D sai vì DNNN chỉ tổ chức dưới hình thức công ty TNHH hoặc CTCP và ngưỡng là \"trên 50%\", không phải 51% hay công ty hợp danh.",
+    "formula_or_steps": "DNNN (Điều 88): TNHH hoặc CTCP có Nhà nước nắm 100% VĐL HOẶC > 50% VĐL / tổng số CP có quyền biểu quyết.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 53,
+      "original_no": 20
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c21",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 91 Luật Doanh nghiệp 59/2020/QH14 đối với doanh nghiệp nhà nước nắm giữ 100% vốn điều lệ tổ chức theo mô hình Hội đồng thành viên, số lượng thành viên và nhiệm kỳ của Hội đồng thành viên được quy định như thế nào?",
+    "options": {
+      "A": "Tối đa 07 người; nhiệm kỳ không quá 05 năm, không giữ quá 02 nhiệm kỳ tại một công ty (trừ trường hợp đã làm việc liên tục tại công ty đó trên 15 năm trước lần bổ nhiệm đầu).",
+      "B": "Từ 03 đến 11 thành viên; nhiệm kỳ không quá 05 năm và được bổ nhiệm lại không hạn chế số nhiệm kỳ liên tục đối với tất cả thành viên.",
+      "C": "Tối đa 05 thành viên; nhiệm kỳ không quá 03 năm và chỉ được giữ tối đa 02 nhiệm kỳ liên tục tại công ty đó không có ngoại lệ.",
+      "D": "Từ 03 đến 09 thành viên; nhiệm kỳ 05 năm và tối đa 03 nhiệm kỳ liên tục đối với Chủ tịch và các thành viên Hội đồng thành viên."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 và khoản 3 Điều 91 Luật Doanh nghiệp 59/2020/QH14 (trang 54), Hội đồng thành viên của DNNN gồm Chủ tịch và các thành viên khác với số lượng không quá 07 người; nhiệm kỳ không quá 05 năm, có thể được bổ nhiệm lại nhưng một cá nhân không được giữ quá 02 nhiệm kỳ tại một công ty, TRỪ trường hợp đã có trên 15 năm làm việc liên tục tại công ty đó trước khi được bổ nhiệm lần đầu. B (3–11 thành viên) là quy định cho HĐQT công ty cổ phần tại Điều 154; C và D sai về số lượng, nhiệm kỳ và quy định ngoại lệ.",
+    "formula_or_steps": "HĐTV của DNNN 100%: ≤ 07 người | Nhiệm kỳ ≤ 05 năm | Tối đa 02 nhiệm kỳ (trừ làm liên tục > 15 năm trước đó).",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 54,
+      "original_no": 21
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c22",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 98 và Điều 103 Luật Doanh nghiệp 59/2020/QH14 áp dụng cho doanh nghiệp nhà nước, quy định nào sau đây là ĐÚNG về cuộc họp Hội đồng thành viên và Ban kiểm soát?",
+    "options": {
+      "A": "Cuộc họp HĐTV hợp lệ khi có hơn 1/2 tổng số thành viên dự họp; một cá nhân được giữ chức Kiểm soát viên tại tối đa 02 doanh nghiệp nhà nước.",
+      "B": "HĐTV họp định kỳ ít nhất mỗi tháng một lần; tài liệu họp sửa đổi Điều lệ phải gửi chậm nhất 03 ngày làm việc trước ngày họp.",
+      "C": "Cuộc họp HĐTV chỉ hợp lệ khi có từ 3/4 tổng số thành viên trở lên dự họp và nghị quyết thông qua khi có ít nhất 2/3 số thành viên dự họp tán thành.",
+      "D": "Cuộc họp HĐTV tiến hành khi có ít nhất 2/3 tổng số thành viên dự họp, nghị quyết thông qua khi hơn 1/2 số thành viên dự họp tán thành; một cá nhân làm KSV tại tối đa 04 DNNN."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 4 Điều 98 (trang 58), cuộc họp HĐTV DNNN hợp lệ khi có ít nhất 2/3 tổng số thành viên HĐTV dự họp và nghị quyết thông qua khi có hơn 1/2 tổng số thành viên dự họp tán thành (nếu phiếu ngang nhau thì theo phía Chủ tịch HĐTV/người chủ trì); đồng thời theo khoản 2 Điều 103 (trang 63), một cá nhân có thể đồng thời giữ chức Trưởng Ban kiểm soát hoặc Kiểm soát viên tại tối đa 04 doanh nghiệp nhà nước. A sai về điều kiện dự họp (2/3) và số DNNN kiêm nhiệm (4); B sai vì HĐTV DNNN họp ít nhất mỗi quý 01 lần và tài liệu sửa đổi Điều lệ gửi chậm nhất 05 ngày làm việc (khoản 1, 2 Điều 98); C nhầm với tỷ lệ 3/4 của HĐQT công ty cổ phần.",
+    "formula_or_steps": "Họp HĐTV DNNN: dự họp ≥ 2/3, thông qua > 1/2 | KSV DNNN: tối đa tại 04 DNNN.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 58,
+      "original_no": 22
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c23",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 109 và Điều 110 Luật Doanh nghiệp 59/2020/QH14, doanh nghiệp nhà nước phải công bố thông tin định kỳ báo cáo tài chính năm đã kiểm toán độc lập và công bố thông tin bất thường (khi có sự kiện như phong tỏa tài khoản, thay đổi lãnh đạo chủ chốt) trong thời hạn nào?",
+    "options": {
+      "A": "BCTC năm trong 90 ngày kể từ ngày kết thúc năm tài chính; thông tin bất thường trong 24 giờ kể từ khi xảy ra sự kiện.",
+      "B": "BCTC năm trong 120 ngày kể từ ngày kết thúc năm tài chính; thông tin bất thường trong 48 giờ kể từ khi xảy ra sự kiện.",
+      "C": "BCTC năm trong 150 ngày kể từ ngày kết thúc năm tài chính; thông tin bất thường trong 36 giờ kể từ khi xảy ra sự kiện.",
+      "D": "BCTC năm trước ngày 31/7 hằng năm; thông tin bất thường trong 03 ngày làm việc kể từ khi xảy ra sự kiện."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 109 Luật Doanh nghiệp 59/2020/QH14 (trang 66), công ty phải công bố báo cáo và tóm tắt báo cáo tài chính năm đã được kiểm toán bởi tổ chức kiểm toán độc lập trong thời hạn 150 ngày kể từ ngày kết thúc năm tài chính (riêng báo cáo giữa năm trước ngày 31/7 hằng năm); và theo khoản 1 Điều 110 (trang 67), phải công bố thông tin bất thường trong thời hạn 36 giờ kể từ khi xảy ra một trong các sự kiện bất thường luật định. D nhầm mốc 31/7 của báo cáo tài chính giữa năm; A, B sai về số ngày và số giờ.",
+    "formula_or_steps": "Công bố thông tin DNNN: BCTC năm ≤ 150 ngày | BCTC giữa năm < 31/7 | Bất thường ≤ 36 giờ.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 66,
+      "original_no": 23
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c24",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 111 và Điều 120 Luật Doanh nghiệp 59/2020/QH14, quy định về số lượng cổ đông và tỷ lệ đăng ký mua cổ phần phổ thông của cổ đông sáng lập khi đăng ký thành lập mới công ty cổ phần là:",
+    "options": {
+      "A": "Tối thiểu 03 và tối đa 50 cổ đông; cổ đông sáng lập phải cùng đăng ký mua ít nhất 25% tổng số cổ phần phổ thông được quyền chào bán.",
+      "B": "Tối thiểu 03 cổ đông và không hạn chế số lượng tối đa; cổ đông sáng lập phải cùng đăng ký mua ít nhất 20% tổng số cổ phần phổ thông được quyền chào bán.",
+      "C": "Tối thiểu 02 cổ đông và không hạn chế tối đa; cổ đông sáng lập phải cùng đăng ký mua ít nhất 20% tổng số cổ phần các loại được quyền chào bán.",
+      "D": "Tối thiểu 03 cổ đông sáng lập trong mọi trường hợp kể cả chuyển đổi từ công ty TNHH; cùng đăng ký mua ít nhất 35% tổng số cổ phần phổ thông."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 111 (trang 68), công ty cổ phần phải có tối thiểu 03 cổ đông và không hạn chế số lượng tối đa; đồng thời theo khoản 2 Điều 120 (trang 75), các cổ đông sáng lập phải cùng nhau đăng ký mua ít nhất 20% tổng số cổ phần phổ thông được quyền chào bán tại thời điểm đăng ký thành lập doanh nghiệp. A sai ở giới hạn tối đa 50 (là của TNHH 2TV+) và tỷ lệ 25%; C sai ở tối thiểu 02; D sai vì khoản 1 Điều 120 quy định CTCP chuyển đổi từ DNNN, TNHH hoặc chia/tách/hợp nhất/sáp nhập từ CTCP không bắt buộc phải có cổ đông sáng lập.",
+    "formula_or_steps": "CTCP: ≥ 03 cổ đông, không giới hạn tối đa | CĐSL đăng ký mua ≥ 20% tổng CPPT được quyền chào bán.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 68,
+      "original_no": 24
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c25",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 113 Luật Doanh nghiệp 59/2020/QH14 (trừ trường hợp Điều lệ quy định khác), trong thời hạn 90 ngày kể từ ngày cấp GCN ĐKDN để thanh toán cổ phần đã đăng ký mua, số phiếu biểu quyết của cổ đông phổ thông được tính như thế nào và công ty phải điều chỉnh vốn điều lệ trong bao lâu nếu chưa thanh toán đủ?",
+    "options": {
+      "A": "Tính theo số cổ phần đã thực tế thanh toán; đăng ký điều chỉnh vốn điều lệ trong 15 ngày kể từ ngày kết thúc thời hạn.",
+      "B": "Chỉ cổ đông đã thanh toán đủ 100% mới có quyền biểu quyết; đăng ký điều chỉnh vốn điều lệ trong 30 ngày kể từ ngày kết thúc thời hạn.",
+      "C": "Tính theo số cổ phần phổ thông đã đăng ký mua; đăng ký điều chỉnh vốn điều lệ trong 10 ngày kể từ ngày kết thúc thời hạn.",
+      "D": "Tính theo số cổ phần phổ thông đã đăng ký mua; đăng ký điều chỉnh vốn điều lệ và thay đổi cổ đông sáng lập trong 30 ngày kể từ ngày kết thúc thời hạn."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 và khoản 3 Điều 113 Luật Doanh nghiệp 59/2020/QH14 (trang 69–70), trong thời hạn từ ngày được cấp GCN ĐKDN đến ngày cuối cùng phải thanh toán đủ số cổ phần đã đăng ký mua (90 ngày), số phiếu biểu quyết của cổ đông được tính theo số cổ phần phổ thông đã ĐĂNG KÝ MUA (trừ trường hợp Điều lệ quy định khác); hết thời hạn 90 ngày nếu chưa thanh toán đủ, trong 30 ngày kể từ ngày kết thúc thời hạn công ty phải đăng ký điều chỉnh vốn điều lệ bằng mệnh giá số cổ phần đã được thanh toán đủ (trừ khi đã bán hết số cổ phần chưa thanh toán trong hạn này) và đăng ký thay đổi cổ đông sáng lập. A, B, C sai về cách tính phiếu biểu quyết trong hạn 90 ngày hoặc thời hạn 30 ngày.",
+    "formula_or_steps": "Thanh toán CP (90 ngày): Trong hạn tính phiếu theo số đăng ký mua → Quá hạn 30 ngày phải điều chỉnh VĐL.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 69,
+      "original_no": 25
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c26",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 115 Luật Doanh nghiệp 59/2020/QH14 (nếu Điều lệ không quy định tỷ lệ nhỏ hơn), quy định nào sau đây là ĐÚNG về quyền của cổ đông hoặc nhóm cổ đông sở hữu từ 05% và từ 10% tổng số cổ phần phổ thông trở lên?",
+    "options": {
+      "A": "Sở hữu từ 05% được xem trích lục biên bản/nghị quyết HĐQT, BCTC, yêu cầu BKS kiểm tra, yêu cầu triệu tập ĐHĐCĐ; sở hữu từ 10% được đề cử vào HĐQT, BKS (không yêu cầu thời hạn giữ 06 tháng).",
+      "B": "Cả cổ đông sở hữu từ 05% và từ 10% đều phải nắm giữ cổ phần liên tục trong thời hạn ít nhất 06 tháng mới được thực hiện các quyền kiểm tra, triệu tập ĐHĐCĐ và đề cử vào HĐQT, BKS.",
+      "C": "Sở hữu từ 05% đã có quyền đề cử người vào HĐQT và BKS; phải sở hữu từ 10% tổng số cổ phần phổ thông trở lên mới được quyền yêu cầu triệu tập họp ĐHĐCĐ bất thường.",
+      "D": "Sở hữu từ 05% có quyền xem toàn bộ tài liệu kể cả bí mật thương mại, bí mật kinh doanh của công ty và trực tiếp ra quyết định bãi nhiệm thành viên HĐQT."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2, 3 và 5 Điều 115 Luật Doanh nghiệp 59/2020/QH14 (trang 71–72), điểm mới quan trọng của Luật 2020 là bãi bỏ điều kiện nắm giữ liên tục 06 tháng: cổ đông/nhóm cổ đông sở hữu từ 05% tổng số CPPT trở lên có quyền xem, tra cứu, trích lục sổ biên bản/nghị quyết HĐQT, BCTC, báo cáo BKS, yêu cầu BKS kiểm tra và yêu cầu triệu tập họp ĐHĐCĐ theo khoản 3; còn sở hữu từ 10% tổng số CPPT trở lên có quyền đề cử người vào HĐQT, BKS. B là bẫy quy định cũ của Luật DN 2014; C đảo ngược ngưỡng 5% và 10%; D sai vì khoản 2 loại trừ bí mật thương mại, kinh doanh.",
+    "formula_or_steps": "Cổ đông ≥ 5% CPPT: xem tài liệu (trừ bí mật KD), yêu cầu BKS kiểm tra, triệu tập ĐHĐCĐ | ≥ 10% CPPT: đề cử HĐQT, BKS (không cần giữ 6 tháng).",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 71,
+      "original_no": 26
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c27",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 116 Luật Doanh nghiệp 59/2020/QH14 về cổ phần ưu đãi biểu quyết, nhận định nào sau đây là ĐÚNG?",
+    "options": {
+      "A": "Mọi cổ đông chiến lược là tổ chức tín dụng hoặc quỹ đầu tư trong nước đều được quyền mua cổ phần ưu đãi biểu quyết và tự do chuyển nhượng sau 01 năm.",
+      "B": "Cổ phần ưu đãi biểu quyết của cổ đông sáng lập có hiệu lực vĩnh viễn suốt thời gian công ty hoạt động và được tự do chuyển nhượng cho cổ đông phổ thông khác.",
+      "C": "Chỉ tổ chức Chính phủ ủy quyền và CĐSL được nắm giữ; ưu đãi của CĐSL hiệu lực 03 năm và cấm chuyển nhượng trừ thừa kế hoặc bản án Tòa án.",
+      "D": "Cổ đông sở hữu cổ phần ưu đãi cổ tức và cổ phần ưu đãi hoàn lại cũng có quyền biểu quyết ngang bằng cổ đông phổ thông trong mọi kỳ họp ĐHĐCĐ."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 3 Điều 116 Luật Doanh nghiệp 59/2020/QH14 (trang 73), chỉ tổ chức được Chính phủ ủy quyền và cổ đông sáng lập mới được quyền nắm giữ cổ phần ưu đãi biểu quyết; ưu đãi biểu quyết của cổ đông sáng lập chỉ có hiệu lực trong 03 năm kể từ ngày công ty được cấp GCN ĐKDN (sau đó chuyển đổi thành CPPT) và cổ đông sở hữu cổ phần ưu đãi biểu quyết không được chuyển nhượng cổ phần đó cho người khác, TRỪ trường hợp chuyển nhượng theo bản án, quyết định có hiệu lực pháp luật của Tòa án hoặc thừa kế. A, B sai về đối tượng, thời hạn 03 năm và cấm chuyển nhượng; D sai vì theo khoản 3 Điều 117 và khoản 3 Điều 118, cổ đông ưu đãi cổ tức và ưu đãi hoàn lại không có quyền biểu quyết (trừ ngoại lệ khoản 5 Điều 114, khoản 6 Điều 148).",
+    "formula_or_steps": "CPUĐ biểu quyết (CĐSL): Hiệu lực 03 năm → thành CPPT; Cấm chuyển nhượng (trừ bản án/quyết định Tòa án hoặc thừa kế).",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 73,
+      "original_no": 27
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c28",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo khoản 3 và khoản 4 Điều 120 Luật Doanh nghiệp 59/2020/QH14, trong thời hạn 03 năm kể từ ngày công ty cổ phần được cấp Giấy chứng nhận đăng ký doanh nghiệp, việc chuyển nhượng cổ phần phổ thông của cổ đông sáng lập được quy định như thế nào?",
+    "options": {
+      "A": "Cổ đông sáng lập bị cấm hoàn toàn việc chuyển nhượng cổ phần phổ thông cho cả cổ đông sáng lập khác lẫn người không phải là cổ đông sáng lập.",
+      "B": "Tự do chuyển nhượng cho CĐSL khác; chỉ bán cho người ngoài nếu ĐHĐCĐ chấp thuận (trừ cổ phần có thêm sau ĐKDN và cổ phần đã bán ra ngoài).",
+      "C": "Cổ đông sáng lập được tự do chuyển nhượng cổ phần phổ thông cho người không phải là cổ đông sáng lập nếu được Hội đồng quản trị chấp thuận bằng đa số phiếu.",
+      "D": "Cổ đông sáng lập muốn chuyển nhượng cho người ngoài phải được ít nhất 75% cổ đông sáng lập còn lại chấp thuận và người dự định chuyển nhượng vẫn có quyền biểu quyết."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 3 và khoản 4 Điều 120 Luật Doanh nghiệp 59/2020/QH14 (trang 75), trong 03 năm kể từ ngày được cấp GCN ĐKDN, cổ phần phổ thông của cổ đông sáng lập được tự do chuyển nhượng cho cổ đông sáng lập khác và chỉ được chuyển nhượng cho người không phải là cổ đông sáng lập nếu được sự chấp thuận của ĐHĐCĐ (cổ đông dự định chuyển nhượng không có quyền biểu quyết về việc chuyển nhượng đó); hạn chế này không áp dụng với cổ phần mà cổ đông sáng lập có thêm sau khi ĐKDN và cổ phần đã được chuyển nhượng cho người không phải CĐSL. A sai vì vẫn tự do chuyển nhượng nội bộ CĐSL; C sai vì thẩm quyền là ĐHĐCĐ chứ không phải HĐQT; D sai vì người dự định chuyển nhượng KHÔNG có quyền biểu quyết.",
+    "formula_or_steps": "CPPT của CĐSL trong 03 năm đầu: Tự do bán cho CĐSL khác | Bán cho người ngoài → ĐHĐCĐ chấp thuận (người bán không biểu quyết).",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 75,
+      "original_no": 28
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c29",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 132 và Điều 135 Luật Doanh nghiệp 59/2020/QH14, thời hạn cổ đông gửi văn bản yêu cầu công ty mua lại cổ phần (khi biểu quyết không thông qua nghị quyết tổ chức lại hoặc thay đổi quyền, nghĩa vụ cổ đông) và thời hạn tối đa công ty phải thanh toán đầy đủ cổ tức sau khi kết thúc họp ĐHĐCĐ thường niên lần lượt là:",
+    "options": {
+      "A": "15 ngày kể từ ngày thông qua nghị quyết; và 03 tháng kể từ ngày kết thúc họp ĐHĐCĐ thường niên.",
+      "B": "30 ngày kể từ ngày thông qua nghị quyết; và 06 tháng kể từ ngày kết thúc họp ĐHĐCĐ thường niên.",
+      "C": "10 ngày kể từ ngày thông qua nghị quyết; và 90 ngày kể từ ngày kết thúc họp ĐHĐCĐ thường niên.",
+      "D": "10 ngày kể từ ngày thông qua nghị quyết; và 06 tháng kể từ ngày kết thúc họp ĐHĐCĐ thường niên."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 132 (trang 81), cổ đông phản đối nghị quyết ĐHĐCĐ về tổ chức lại công ty hoặc thay đổi quyền, nghĩa vụ cổ đông có quyền gửi yêu cầu bằng văn bản tới công ty trong thời hạn 10 ngày kể từ ngày ĐHĐCĐ thông qua nghị quyết (và công ty phải mua lại trong 90 ngày theo khoản 2); còn theo khoản 4 Điều 135 (trang 83), cổ tức phải được thanh toán đầy đủ trong thời hạn 06 tháng kể từ ngày kết thúc họp ĐHĐCĐ thường niên. A nhầm mốc 15 ngày của TNHH (Điều 51); B, C sai các mốc thời gian tương ứng.",
+    "formula_or_steps": "Cổ đông yêu cầu mua lại CP: gửi trong 10 ngày (CT mua lại trong 90 ngày) | Trả cổ tức: ≤ 06 tháng sau ĐHĐCĐ thường niên.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 81,
+      "original_no": 29
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c30",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo khoản 1 Điều 137 Luật Doanh nghiệp 59/2020/QH14 (trừ trường hợp pháp luật chứng khoán có quy định khác), quy định nào sau đây là ĐÚNG về hai mô hình cơ cấu tổ chức quản lý của công ty cổ phần?",
+    "options": {
+      "A": "Mô hình có BKS không bắt buộc lập BKS nếu có dưới 11 cổ đông và cổ đông tổ chức sở hữu dưới 50% tổng cổ phần; mô hình không có BKS phải có ít nhất 20% thành viên HĐQT độc lập và Ủy ban kiểm toán trực thuộc HĐQT.",
+      "B": "Mô hình có BKS không bắt buộc lập BKS nếu có dưới 20 cổ đông và cổ đông tổ chức sở hữu dưới 35% tổng cổ phần; mô hình không có BKS phải có ít nhất 30% thành viên HĐQT độc lập.",
+      "C": "Mọi công ty cổ phần chọn mô hình điểm a đều bắt buộc phải có Ban kiểm soát không có ngoại lệ; mô hình không có BKS phải có ít nhất 50% thành viên HĐQT độc lập.",
+      "D": "Mô hình có BKS không bắt buộc lập BKS nếu cổ đông tổ chức sở hữu dưới 35% vốn điều lệ; mô hình không có BKS thì Ủy ban kiểm toán trực thuộc trực tiếp Đại hội đồng cổ đông."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 137 Luật Doanh nghiệp 59/2020/QH14 (trang 84), CTCP có quyền chọn 01 trong 02 mô hình: (a) ĐHĐCĐ, HĐQT, BKS và GĐ/TGĐ — trong đó không bắt buộc có BKS nếu công ty có dưới 11 cổ đông VÀ các cổ đông là tổ chức sở hữu dưới 50% tổng số cổ phần của công ty; hoặc (b) ĐHĐCĐ, HĐQT và GĐ/TGĐ — trong đó phải có ít nhất 20% số thành viên HĐQT là thành viên độc lập và có Ủy ban kiểm toán trực thuộc HĐQT. B, C, D sai về ngưỡng 11 cổ đông, 50% sở hữu tổ chức, 20% thành viên độc lập hoặc vị trí trực thuộc của Ủy ban kiểm toán.",
+    "formula_or_steps": "CTCP không cần BKS: (< 11 CĐ & CĐ tổ chức < 50% CP) hoặc chọn mô hình (≥ 20% TV HĐQT độc lập + Ủy ban kiểm toán).",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 84,
+      "original_no": 30
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c31",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 145 Luật Doanh nghiệp 59/2020/QH14 (trường hợp Điều lệ công ty không quy định khác), điều kiện về tỷ lệ đại diện tổng số phiếu biểu quyết để tiến hành cuộc họp Đại hội đồng cổ đông công ty cổ phần qua 3 lần triệu tập lần lượt là:",
+    "options": {
+      "A": "Lần 1: từ 65% trở lên; Lần 2 (trong 15 ngày): từ 50% trở lên; Lần 3 (trong 10 ngày): không phụ thuộc tổng số phiếu biểu quyết.",
+      "B": "Lần 1: trên 50%; Lần 2 (trong 30 ngày): từ 33% trở lên; Lần 3 (trong 20 ngày): không phụ thuộc tổng số phiếu biểu quyết.",
+      "C": "Lần 1: từ 51% trở lên; Lần 2 (trong 30 ngày): từ 35% trở lên; Lần 3 (trong 15 ngày): ít nhất 20% tổng số phiếu biểu quyết.",
+      "D": "Lần 1: trên 50%; Lần 2 (trong 20 ngày): từ 33% trở lên; Lần 3 (trong 30 ngày): không phụ thuộc tổng số phiếu biểu quyết."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1, 2 và 3 Điều 145 Luật Doanh nghiệp 59/2020/QH14 (trang 89), cuộc họp ĐHĐCĐ được tiến hành khi có số cổ đông dự họp đại diện TRÊN 50% tổng số phiếu biểu quyết (lần 1); nếu lần 1 không đủ thì gửi thông báo mời họp lần 2 trong 30 ngày và tiến hành khi đại diện từ 33% tổng số phiếu biểu quyết trở lên; nếu lần 2 vẫn không đủ thì gửi thông báo mời họp lần 3 trong 20 ngày và tiến hành không phụ thuộc tổng số phiếu biểu quyết. A (65%/50%, 15/10 ngày) là của HĐTV TNHH 2TV+ (Điều 58); C, D sai về tỷ lệ hoặc đảo lộn thời hạn 30/20 ngày.",
+    "formula_or_steps": "Họp ĐHĐCĐ (CTCP): Lần 1 > 50% → Lần 2 (30 ngày) ≥ 33% → Lần 3 (20 ngày) không phụ thuộc.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 89,
+      "original_no": 31
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c32",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 148 Luật Doanh nghiệp 59/2020/QH14 (nếu Điều lệ công ty không quy định tỷ lệ khác), tỷ lệ biểu quyết tối thiểu để thông qua nghị quyết ĐHĐCĐ đối với: (1) vấn đề thông thường tại cuộc họp; (2) bán tài sản từ 35% tổng giá trị tài sản trở lên tại cuộc họp; và (3) lấy ý kiến cổ đông bằng văn bản lần lượt là:",
+    "options": {
+      "A": "(1) Từ 65% phiếu dự họp; (2) Từ 75% phiếu dự họp; (3) Từ 65% tổng số phiếu có quyền biểu quyết.",
+      "B": "(1) Trên 50% phiếu dự họp; (2) Từ 75% phiếu dự họp; (3) Trên 50% tổng số phiếu có quyền biểu quyết.",
+      "C": "(1) Trên 50% phiếu dự họp; (2) Từ 65% phiếu dự họp; (3) Trên 50% tổng số phiếu có quyền biểu quyết.",
+      "D": "(1) Từ 51% phiếu dự họp; (2) Từ 65% tổng số phiếu công ty; (3) Trên 50% phiếu dự họp."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1, 2 và 4 Điều 148 Luật Doanh nghiệp 59/2020/QH14 (trang 92): (1) nghị quyết thông thường tại cuộc họp được thông qua khi được TRÊN 50% tổng số phiếu biểu quyết của tất cả cổ đông dự họp tán thành; (2) các vấn đề trọng yếu (loại cổ phần, thay đổi ngành nghề, cơ cấu tổ chức, dự án đầu tư/bán tài sản từ 35% tổng giá trị tài sản trở lên, tổ chức lại, giải thể) cần từ 65% tổng số phiếu biểu quyết trở lên của tất cả cổ đông dự họp tán thành; (3) lấy ý kiến bằng văn bản cần TRÊN 50% tổng số phiếu biểu quyết của tất cả cổ đông có quyền biểu quyết tán thành. A và B nhầm sang tỷ lệ 65%/75% của TNHH 2TV+; D sai ở điểm tính trên tổng phiếu công ty/dự họp.",
+    "formula_or_steps": "Biểu quyết ĐHĐCĐ: Thông thường > 50% dự họp | Đặc biệt (bán TS ≥ 35%, tổ chức lại...) ≥ 65% dự họp | Văn bản > 50% tổng phiếu có quyền BQ.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 92,
+      "original_no": 32
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c33",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 154, Điều 156 và Điều 157 Luật Doanh nghiệp 59/2020/QH14, nhận định nào sau đây là ĐÚNG về Hội đồng quản trị (HĐQT) công ty cổ phần?",
+    "options": {
+      "A": "HĐQT có từ 03 đến 11 thành viên; thành viên độc lập HĐQT được bầu lại không hạn chế số nhiệm kỳ liên tục tại một công ty cổ phần.",
+      "B": "Chủ tịch HĐQT của mọi công ty cổ phần (kể cả công ty chưa đại chúng, không có vốn nhà nước) đều bị cấm kiêm Giám đốc hoặc Tổng giám đốc.",
+      "C": "Cuộc họp HĐQT lần thứ nhất tiến hành khi có hơn 1/2 tổng số thành viên dự họp; nếu không đủ thì triệu tập lần hai khi có từ 1/3 tổng số thành viên dự họp.",
+      "D": "HĐQT có từ 03 đến 11 thành viên (thành viên độc lập tối đa 02 nhiệm kỳ liên tục); cuộc họp HĐQT lần 1 cần từ 3/4 tổng số thành viên dự họp (lần 2 hơn 1/2)."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 2 Điều 154 (trang 98), HĐQT có từ 03 đến 11 thành viên, nhiệm kỳ không quá 05 năm và thành viên độc lập HĐQT chỉ được bầu tối đa 02 nhiệm kỳ liên tục tại một công ty (nên A sai); theo khoản 8 Điều 157 (trang 101), cuộc họp HĐQT tiến hành khi có từ 3/4 tổng số thành viên trở lên dự họp, lần 2 (trong 07 ngày) tiến hành khi có hơn 1/2 số thành viên dự họp (nên C sai); theo khoản 2 Điều 156 (trang 99), chỉ Chủ tịch HĐQT công ty đại chúng và CTCP theo điểm b khoản 1 Điều 88 (DNNN nắm >50%) mới không được kiêm GĐ/TGĐ (nên B sai).",
+    "formula_or_steps": "HĐQT CTCP: 3–11 TV, nhiệm kỳ ≤ 5 năm (TV độc lập ≤ 2 NK liên tục) | Họp: Lần 1 ≥ 3/4, Lần 2 (7 ngày) > 1/2.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 98,
+      "original_no": 33
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c34",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 177 Luật Doanh nghiệp 59/2020/QH14, quy định nào sau đây là ĐÚNG về công ty hợp danh?",
+    "options": {
+      "A": "Phải có ít nhất 02 thành viên hợp danh là cá nhân chịu trách nhiệm vô hạn, có thể có thành viên góp vốn chịu trách nhiệm hữu hạn và cấm phát hành mọi loại chứng khoán.",
+      "B": "Thành viên hợp danh có thể là tổ chức hoặc cá nhân; công ty có tư cách pháp nhân và được phép phát hành trái phiếu riêng lẻ để huy động vốn.",
+      "C": "Cả thành viên hợp danh và thành viên góp vốn đều bắt buộc phải là cá nhân và cùng liên đới chịu trách nhiệm bằng toàn bộ tài sản của mình.",
+      "D": "Công ty hợp danh không có tư cách pháp nhân kể từ ngày được cấp GCN ĐKDN và không được phép phát hành cổ phần nhưng được phát hành trái phiếu."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1, 2 và 3 Điều 177 Luật Doanh nghiệp 59/2020/QH14 (trang 115), công ty hợp danh phải có ít nhất 02 thành viên là chủ sở hữu chung của công ty (thành viên hợp danh, bắt buộc là cá nhân, chịu trách nhiệm bằng toàn bộ tài sản của mình), ngoài ra có thể có thành viên góp vốn (tổ chức hoặc cá nhân, chỉ chịu trách nhiệm trong phạm vi số vốn đã cam kết góp); công ty có tư cách pháp nhân kể từ ngày được cấp GCN ĐKDN và không được phát hành bất kỳ loại chứng khoán nào. B sai vì TVHD phải là cá nhân và công ty không được phát hành chứng khoán (kể cả trái phiếu); C sai vì TV góp vốn có thể là tổ chức và chịu trách nhiệm hữu hạn; D sai vì công ty hợp danh CÓ tư cách pháp nhân và cấm phát hành mọi loại chứng khoán.",
+    "formula_or_steps": "Hợp danh: ≥ 02 TVHD (cá nhân, TNHH vô hạn) + có thể có TVGV (tổ chức/cá nhân, TNHH hữu hạn) | Có tư cách PN | Cấm phát hành chứng khoán.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 115,
+      "original_no": 34
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c35",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 180 và Điều 187 Luật Doanh nghiệp 59/2020/QH14, quy định hạn chế quyền nào sau đây áp dụng cho thành viên hợp danh NHƯNG KHÔNG áp dụng cho thành viên góp vốn của công ty hợp danh?",
+    "options": {
+      "A": "Phải tuân thủ Điều lệ công ty và chấp hành các nghị quyết, quyết định hợp pháp của Hội đồng thành viên.",
+      "B": "Phải thực hiện nghĩa vụ góp đủ và đúng thời hạn số vốn đã cam kết góp vào công ty hợp danh.",
+      "C": "Cấm nhân danh cá nhân hoặc người khác kinh doanh cùng ngành, nghề công ty và cấm chuyển nhượng vốn góp nếu thiếu chấp thuận của TVHD còn lại.",
+      "D": "Không được tham gia quản lý công ty và không được tiến hành các hoạt động kinh doanh nhân danh công ty hợp danh."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 và khoản 3 Điều 180 (trang 116), thành viên hợp danh không được làm chủ DNTN/TVHD công ty khác (trừ khi tất cả TVHD còn lại nhất trí), không được nhân danh cá nhân hoặc người khác kinh doanh cùng ngành, nghề của công ty và không được chuyển nhượng phần vốn góp nếu không được các TVHD còn lại chấp thuận. Ngược lại, theo khoản 1 Điều 187 (trang 122), thành viên góp vốn ĐƯỢC quyền nhân danh cá nhân hoặc người khác tiến hành kinh doanh ngành, nghề của công ty và được chuyển nhượng phần vốn góp của mình. A và B áp dụng cho cả hai loại thành viên; D là hạn chế riêng của thành viên góp vốn (khoản 2 Điều 187), không phải của TVHD.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 116,
+      "original_no": 35
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c36",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 182 và Điều 185 Luật Doanh nghiệp 59/2020/QH14 (trường hợp Điều lệ không quy định khác), tỷ lệ tán thành tối thiểu tại HĐTV để tiếp nhận thành viên mới và thời hạn thành viên hợp danh chấm dứt tư cách (do rút vốn/bị khai trừ) vẫn liên đới chịu trách nhiệm về nợ cũ lần lượt là:",
+    "options": {
+      "A": "Ít nhất 2/3 tổng số thành viên hợp danh; và trong thời hạn 01 năm kể từ ngày chấm dứt tư cách.",
+      "B": "Ít nhất 3/4 tổng số thành viên hợp danh; và trong thời hạn 02 năm kể từ ngày chấm dứt tư cách.",
+      "C": "Ít nhất 3/4 tổng số thành viên hợp danh; và trong thời hạn 05 năm kể từ ngày chấm dứt tư cách.",
+      "D": "100% tổng số thành viên hợp danh; và chấm dứt mọi trách nhiệm ngay tại ngày rời khỏi công ty."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 3 Điều 182 (trang 118), các quyết định quan trọng của HĐTV công ty hợp danh (như tiếp nhận thành viên mới, sửa Điều lệ, chấp thuận TVHD rút hoặc khai trừ, dự án đầu tư, vay/cho vay từ 50% VĐL trở lên, giải thể...) cần ít nhất 3/4 tổng số thành viên hợp danh tán thành (các vấn đề khác cần ít nhất 2/3 theo khoản 4); đồng thời theo khoản 5 Điều 185 (trang 121), trong thời hạn 02 năm kể từ ngày chấm dứt tư cách thành viên hợp danh theo điểm a, c, d, đ khoản 1 Điều 185, người đó vẫn phải liên đới chịu trách nhiệm bằng toàn bộ tài sản đối với các khoản nợ của công ty đã phát sinh trước ngày chấm dứt. A, C, D sai về tỷ lệ hoặc thời hạn 02 năm.",
+    "formula_or_steps": "HĐTV Hợp danh: Vấn đề lớn ≥ 3/4 TVHD | Vấn đề khác ≥ 2/3 TVHD | Chấm dứt tư cách TVHD: vẫn chịu trách nhiệm nợ cũ trong 02 năm.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 118,
+      "original_no": 36
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c37",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 188 Luật Doanh nghiệp 59/2020/QH14, nhận định nào sau đây là SAI về doanh nghiệp tư nhân (DNTN)?",
+    "options": {
+      "A": "DNTN do một cá nhân làm chủ và tự chịu trách nhiệm bằng toàn bộ tài sản của mình về mọi hoạt động của doanh nghiệp.",
+      "B": "DNTN không được phép phát hành bất kỳ loại chứng khoán nào (kể cả cổ phần lẫn trái phiếu).",
+      "C": "Mỗi cá nhân chỉ được thành lập một DNTN; chủ DNTN không được đồng thời là chủ hộ kinh doanh, thành viên hợp danh của công ty hợp danh.",
+      "D": "DNTN có tư cách pháp nhân và được quyền góp vốn thành lập hoặc mua cổ phần, phần vốn góp trong công ty TNHH hoặc công ty cổ phần."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 4 Điều 188 Luật Doanh nghiệp 59/2020/QH14 (trang 122), doanh nghiệp tư nhân KHÔNG được quyền góp vốn thành lập hoặc mua cổ phần, phần vốn góp trong công ty hợp danh, công ty TNHH hoặc công ty cổ phần (ngoài ra DNTN không có tư cách pháp nhân). Các phương án A (khoản 1), B (khoản 2), C (khoản 3 Điều 188) đều phản ánh đúng quy định hiện hành (lưu ý Luật 2020 dùng cụm từ \"thành viên hợp danh của công ty hợp danh\" tại khoản 3 Điều 188).",
+    "formula_or_steps": "DNTN: 1 cá nhân, trách nhiệm vô hạn, không tư cách PN, cấm phát hành CK, cấm góp vốn/mua CP vào công ty khác.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 122,
+      "original_no": 37
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c38",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 191 và Điều 192 Luật Doanh nghiệp 59/2020/QH14 về cho thuê và bán doanh nghiệp tư nhân (DNTN), nhận định nào sau đây là ĐÚNG?",
+    "options": {
+      "A": "Khi cho thuê phải báo Cơ quan ĐKKD và cơ quan thuế trong 03 ngày làm việc và vẫn chịu trách nhiệm; khi bán vẫn chịu trách nhiệm nợ cũ (trừ thỏa thuận khác).",
+      "B": "Khi cho thuê toàn bộ DNTN, bên thuê trở thành chủ sở hữu tạm thời và chủ DNTN được miễn hoàn toàn trách nhiệm pháp lý trong thời gian cho thuê.",
+      "C": "Sau khi bán DNTN, mọi khoản nợ và nghĩa vụ tài sản phát sinh trước ngày chuyển giao đương nhiên chuyển hết cho người mua mà không cần hỏi ý kiến chủ nợ.",
+      "D": "Khi cho thuê DNTN, chủ doanh nghiệp phải gửi thông báo đến Cơ quan ĐKKD trong thời hạn 10 ngày làm việc và không bắt buộc thông báo cho cơ quan thuế."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo Điều 191 (trang 123), chủ DNTN cho thuê toàn bộ doanh nghiệp phải báo cáo bằng văn bản kèm bản sao hợp đồng cho thuê có công chứng đến Cơ quan ĐKKD, cơ quan thuế trong 03 ngày làm việc kể từ ngày hợp đồng có hiệu lực và trong thời gian cho thuê vẫn phải chịu trách nhiệm trước pháp luật với tư cách chủ sở hữu. Theo khoản 2 Điều 192 (trang 124), sau khi bán doanh nghiệp, chủ DNTN vẫn phải chịu trách nhiệm về các khoản nợ và nghĩa vụ tài sản khác phát sinh trước ngày chuyển giao, trừ trường hợp chủ DNTN, người mua và chủ nợ có thỏa thuận khác. B, C, D đều trái với Điều 191 và Điều 192.",
+    "formula_or_steps": "Cho thuê DNTN: báo Cơ quan ĐKKD + Thuế trong 03 ngày làm việc, vẫn chịu trách nhiệm | Bán DNTN: vẫn chịu nợ cũ (trừ thỏa thuận 3 bên).",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 123,
+      "original_no": 38
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c39",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 194 và Điều 195 Luật Doanh nghiệp 59/2020/QH14 về nhóm công ty và quan hệ công ty mẹ - công ty con, quy định nào sau đây là ĐÚNG?",
+    "options": {
+      "A": "Tập đoàn kinh tế, tổng công ty là một loại hình doanh nghiệp độc lập, có tư cách pháp nhân và phải đăng ký thành lập theo Luật Doanh nghiệp.",
+      "B": "Một công ty chỉ được xác định là công ty mẹ khi sở hữu từ 65% vốn điều lệ trở lên của công ty khác hoặc nắm quyền bổ nhiệm toàn bộ HĐQT.",
+      "C": "Công ty con không được đầu tư mua cổ phần, góp vốn vào công ty mẹ; các công ty con của cùng một công ty mẹ không được sở hữu chéo lẫn nhau.",
+      "D": "Các công ty con có cùng công ty mẹ là doanh nghiệp sở hữu ít nhất 65% vốn nhà nước vẫn được tự do cùng nhau góp vốn thành lập doanh nghiệp mới."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 195 Luật Doanh nghiệp 59/2020/QH14 (trang 125), công ty con không được đầu tư mua cổ phần, góp vốn vào công ty mẹ; các công ty con của cùng một công ty mẹ không được đồng thời cùng nhau góp vốn, mua cổ phần để sở hữu chéo lẫn nhau. A sai theo khoản 1 Điều 194 (tập đoàn kinh tế, tổng công ty không phải loại hình DN, không có tư cách pháp nhân, không phải đăng ký thành lập); B sai theo khoản 1 Điều 195 (sở hữu TRÊN 50% VĐL/CPPT hoặc quyền bổ nhiệm đa số/tất cả HĐQT, GĐ/TGĐ hoặc quyền sửa Điều lệ); D sai theo khoản 3 Điều 195 (cấm với công ty mẹ sở hữu ít nhất 65% vốn nhà nước).",
+    "formula_or_steps": "Nhóm công ty: Tập đoàn/TCT không có tư cách PN | Công ty mẹ: > 50% VĐL/CPPT hoặc quyền chi phối | Cấm công ty con góp vốn ngược công ty mẹ & sở hữu chéo.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 125,
+      "original_no": 39
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c40",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo khoản 3 và khoản 5 Điều 196 Luật Doanh nghiệp 59/2020/QH14, nếu công ty mẹ can thiệp ngoài thẩm quyền buộc công ty con kinh doanh trái thông lệ hoặc không sinh lợi gây thiệt hại mà không đền bù hợp lý, chủ thể nào tại công ty con có quyền nhân danh chính mình hoặc công ty con yêu cầu công ty mẹ đền bù?",
+    "options": {
+      "A": "Chỉ Ban kiểm soát hoặc Chủ tịch công ty con mới có thẩm quyền khởi kiện yêu cầu công ty mẹ đền bù thiệt hại.",
+      "B": "Chủ nợ, hoặc thành viên, cổ đông sở hữu ít nhất 01% vốn điều lệ của công ty con.",
+      "C": "Thành viên, cổ đông sở hữu từ 05% vốn điều lệ của công ty con trở lên (chủ nợ không có quyền yêu cầu đền bù).",
+      "D": "Chỉ nhóm cổ đông sở hữu từ 10% tổng số cổ phần phổ thông trở lên của công ty mẹ."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 5 Điều 196 Luật Doanh nghiệp 59/2020/QH14 (trang 126), trường hợp công ty mẹ không đền bù cho công ty con theo khoản 3 thì chủ nợ hoặc thành viên, cổ đông có sở hữu ít nhất 01% vốn điều lệ của công ty con có quyền nhân danh chính mình hoặc nhân danh công ty con yêu cầu công ty mẹ phải đền bù thiệt hại cho công ty con. A, C (05% là ngưỡng quyền chung tại Điều 115 CTCP), D (10%) đều sai với ngưỡng 01% và quyền của chủ nợ quy định tại khoản 5 Điều 196.",
+    "formula_or_steps": "Công ty mẹ can thiệp gây hại không đền bù → Chủ nợ hoặc TV/CĐ ≥ 01% VĐL công ty con được quyền đòi đền bù.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 125,
+      "original_no": 40
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c41",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo các Điều 198, 199, 200 và 201 Luật Doanh nghiệp 59/2020/QH14 về tổ chức lại doanh nghiệp, hình thức nào sau đây KHÔNG làm chấm dứt sự tồn tại của công ty ban đầu?",
+    "options": {
+      "A": "Chia công ty (chuyển toàn bộ tài sản, quyền, nghĩa vụ sang các công ty mới được thành lập).",
+      "B": "Hợp nhất công ty (hai hoặc một số công ty hợp nhất lại thành một công ty mới duy nhất).",
+      "C": "Sáp nhập công ty (đối với công ty bị sáp nhập chuyển toàn bộ tài sản sang công ty nhận sáp nhập).",
+      "D": "Tách công ty (chuyển một phần tài sản, quyền, nghĩa vụ, thành viên, cổ đông sang công ty mới)."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 199 Luật Doanh nghiệp 59/2020/QH14 (trang 128), công ty TNHH, CTCP có thể tách bằng cách chuyển một phần tài sản, quyền, nghĩa vụ, thành viên, cổ đông hiện có để thành lập một hoặc một số công ty mới MÀ KHÔNG CHẤM DỨT TỒN TẠI của công ty bị tách (công ty bị tách chỉ đăng ký thay đổi vốn điều lệ và số lượng thành viên, cổ đông giảm xuống nếu có). Ngược lại, chia công ty (khoản 4 Điều 198), hợp nhất công ty (khoản 4 Điều 200) và công ty bị sáp nhập (khoản 1 Điều 201) đều chấm dứt tồn tại sau khi đăng ký doanh nghiệp mới/thay đổi.",
+    "formula_or_steps": "Tách: công ty bị tách VẪN tồn tại | Chia, Hợp nhất, Bị sáp nhập: CHẤM DỨT tồn tại.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 128,
+      "original_no": 41
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c42",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 206 và Điều 212 Luật Doanh nghiệp 59/2020/QH14, khi tạm ngừng kinh doanh hoặc tiếp tục kinh doanh trước hạn, doanh nghiệp phải thông báo cho Cơ quan ĐKKD chậm nhất bao lâu và bị thu hồi GCN ĐKDN nếu ngừng hoạt động không thông báo trong thời hạn nào?",
+    "options": {
+      "A": "Thông báo chậm nhất 03 ngày làm việc trước ngày tạm ngừng/tiếp tục trước hạn; bị thu hồi GCN ĐKDN nếu ngừng hoạt động 01 năm không thông báo.",
+      "B": "Thông báo chậm nhất 10 ngày trước ngày tạm ngừng/tiếp tục trước hạn; bị thu hồi GCN ĐKDN nếu ngừng hoạt động 06 tháng không thông báo.",
+      "C": "Thông báo chậm nhất 15 ngày trước ngày tạm ngừng/tiếp tục trước hạn; bị thu hồi GCN ĐKDN nếu ngừng hoạt động 02 năm không thông báo.",
+      "D": "Không cần thông báo trước nếu trong thời gian tạm ngừng doanh nghiệp không phát sinh doanh thu và vẫn kê khai thuế đầy đủ."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 206 Luật Doanh nghiệp 59/2020/QH14 (trang 133), doanh nghiệp phải thông báo bằng văn bản cho Cơ quan ĐKKD chậm nhất 03 ngày làm việc trước ngày tạm ngừng kinh doanh hoặc tiếp tục kinh doanh trước thời hạn đã thông báo (và trong thời gian tạm ngừng vẫn phải nộp đủ thuế, BHXH, BHYT, BHTN còn nợ, thanh toán nợ và hoàn thành hợp đồng theo khoản 3). Theo điểm c khoản 1 Điều 212 (trang 138), doanh nghiệp bị thu hồi GCN ĐKDN nếu ngừng hoạt động kinh doanh 01 năm mà không thông báo với Cơ quan ĐKKD và cơ quan thuế. B, C, D sai về các mốc thời gian và nghĩa vụ.",
+    "formula_or_steps": "Tạm ngừng KD: báo trước ≥ 03 ngày làm việc | Ngừng KD 01 năm không thông báo → thu hồi GCN ĐKDN.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 133,
+      "original_no": 42
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c43",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 207, Điều 208 và Điều 211 Luật Doanh nghiệp 59/2020/QH14 về giải thể doanh nghiệp, nhận định nào sau đây là ĐÚNG?",
+    "options": {
+      "A": "Khi giải thể, thứ tự ưu tiên thanh toán nợ lần lượt là: (1) Nợ thuế; (2) Lương, trợ cấp, BHXH của người lao động; (3) Các khoản nợ khác.",
+      "B": "Doanh nghiệp bị giải thể nếu thiếu số lượng thành viên tối thiểu trong 06 tháng liên tục mà không chuyển đổi; khi giải thể phải trả nợ lương/BHXH trước nợ thuế.",
+      "C": "Kể từ khi có quyết định giải thể, doanh nghiệp vẫn được quyền huy động vốn vay mới và chuyển nợ không có bảo đảm thành nợ có bảo đảm bằng tài sản công ty.",
+      "D": "Người đại diện theo pháp luật phải gửi hồ sơ giải thể tới Cơ quan đăng ký kinh doanh trong thời hạn 15 ngày làm việc kể từ ngày thanh toán hết nợ."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm c khoản 1 Điều 207 (trang 134), doanh nghiệp bị giải thể nếu không còn đủ số lượng thành viên tối thiểu theo quy định trong 06 tháng liên tục mà không làm thủ tục chuyển đổi loại hình doanh nghiệp; và theo khoản 5 Điều 208 (trang 135), thứ tự ưu tiên thanh toán nợ khi giải thể là: (a) lương, trợ cấp thôi việc, BHXH, BHYT, BHTN và quyền lợi khác của người lao động -> (b) nợ thuế -> (c) các khoản nợ khác (nên A đảo ngược sai thứ tự). C sai vì khoản 1 Điều 211 (trang 137) nghiêm cấm huy động vốn dưới mọi hình thức và chuyển nợ không bảo đảm thành có bảo đảm kể từ khi có quyết định giải thể; D sai vì thời hạn gửi hồ sơ giải thể tại khoản 7 Điều 208 là 05 ngày làm việc (không phải 15 ngày).",
+    "formula_or_steps": "Giải thể: Thiếu TV tối thiểu 06 tháng liên tục | Trả nợ: (1) Người lao động → (2) Thuế → (3) Nợ khác | Nộp HS: 05 ngày làm việc.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 134,
+      "original_no": 43
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c44",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 216 Luật Doanh nghiệp 59/2020/QH14 quy định về nhiệm vụ, quyền hạn của Cơ quan đăng ký kinh doanh, phạm vi trách nhiệm của cơ quan này đối với hồ sơ và hoạt động của doanh nghiệp là gì?",
+    "options": {
+      "A": "Chịu trách nhiệm liên đới với doanh nghiệp về mọi vi phạm pháp luật của doanh nghiệp xảy ra trước và sau khi đăng ký doanh nghiệp.",
+      "B": "Chỉ chịu trách nhiệm lưu trữ dữ liệu quốc gia, không có quyền xử lý vi phạm hành chính hay thu hồi Giấy chứng nhận đăng ký doanh nghiệp.",
+      "C": "Chịu trách nhiệm về tính hợp lệ của hồ sơ đăng ký doanh nghiệp, không chịu trách nhiệm về vi phạm của doanh nghiệp trước và sau đăng ký.",
+      "D": "Chịu trách nhiệm thẩm định và bảo đảm tính trung thực tuyệt đối của tài sản góp vốn thực tế trước khi cấp Giấy chứng nhận ĐKDN."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm đ và điểm e khoản 1 Điều 216 Luật Doanh nghiệp 59/2020/QH14 (trang 139–140), Cơ quan đăng ký kinh doanh chịu trách nhiệm về tính hợp lệ của hồ sơ đăng ký doanh nghiệp, KHÔNG chịu trách nhiệm về những vi phạm pháp luật của doanh nghiệp xảy ra trước và sau khi đăng ký doanh nghiệp; đồng thời có quyền xử lý vi phạm, thu hồi GCN ĐKDN và yêu cầu doanh nghiệp làm thủ tục giải thể. Do đó A, B và D đều sai.",
+    "formula_or_steps": "Cơ quan ĐKKD: chịu trách nhiệm về tính hợp lệ của hồ sơ ĐKDN, không chịu trách nhiệm về vi phạm trước/sau ĐKDN của DN.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 139,
+      "original_no": 44
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "ldn20-c45",
+    "subject": "Kiến thức chung",
+    "topic": "Luật Doanh nghiệp 59/2020/QH14",
+    "exam": "Luật Doanh nghiệp 59/2020/QH14 (45 câu)",
+    "question": "Theo Điều 217 và Điều 218 Luật Doanh nghiệp 59/2020/QH14, nhận định nào sau đây là ĐÚNG về hiệu lực thi hành và quy định chuyển tiếp?",
+    "options": {
+      "A": "Luật Doanh nghiệp 59/2020/QH14 có hiệu lực từ ngày 01/07/2020 (ngay sau khi thông qua) và thay thế Luật Doanh nghiệp số 68/2014/QH13.",
+      "B": "Cụm từ \"doanh nghiệp nhà nước\" tại Luật Ngân sách nhà nước, Luật Phòng, chống tham nhũng được thay bằng \"doanh nghiệp do Nhà nước nắm giữ trên 50% vốn điều lệ\".",
+      "C": "Mọi công ty không có vốn nhà nước đã góp vốn, mua cổ phần sở hữu chéo trước ngày 01/7/2015 đều phải thoái toàn bộ vốn trước ngày 01/01/2021.",
+      "D": "Luật có hiệu lực từ 01/01/2021 (thay Luật 68/2014/QH13), đổi \"DNNN\" ở một số luật thành \"DN 100% vốn nhà nước\" và giữ nguyên sở hữu chéo trước 01/7/2015."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1, 2 và 3 Điều 217 (trang 140), Luật Doanh nghiệp 59/2020/QH14 có hiệu lực thi hành từ ngày 01/01/2021, thay thế Luật Doanh nghiệp 68/2014/QH13, và thay thế cụm từ \"doanh nghiệp nhà nước\" bằng \"doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ\" tại các luật liệt kê ở khoản 3 Điều 217 (như Luật NSNN 2015, Luật PCTN 2018...). Ngoài ra, khoản 1 Điều 218 (trang 141) quy định chuyển tiếp: công ty không có cổ phần/phần vốn góp do Nhà nước nắm giữ đã góp vốn, mua cổ phần trước ngày 01/7/2015 không phải áp dụng khoản 2 Điều 195 nhưng không được tăng tỷ lệ sở hữu chéo. A sai ngày hiệu lực (17/6/2020 là ngày thông qua, hiệu lực 01/01/2021); B và C đều sai với khoản 3 Điều 217 và khoản 1 Điều 218.",
+    "formula_or_steps": "Hiệu lực: 01/01/2021 (thông qua 17/06/2020) | Thay thế Luật DN 68/2014/QH13 | Mốc chuyển tiếp sở hữu chéo: trước 01/07/2015.",
+    "vocab": [],
+    "source": {
+      "file": "59.signed.pdf & 59tiep.pdf",
+      "page": 140,
+      "original_no": 45
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  }
+]

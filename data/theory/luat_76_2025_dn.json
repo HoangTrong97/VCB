@@ -1,0 +1,107 @@
+{
+  "id": "theory-luat-76-2025",
+  "doc_type": "legal_document",
+  "subject": "Kiến thức chung",
+  "short_title": "Luật 76/2025/QH15 (Sửa Luật DN)",
+  "title": "Luật số 76/2025/QH15 sửa đổi, bổ sung một số điều của Luật Doanh nghiệp (3 Điều)",
+  "source_file": "76qh.signed.pdf",
+  "quiz_exam_id": "exam-luat-76-2025",
+  "quiz_button_label": "📝 Làm ngay 20 câu trắc nghiệm Luật số 76/2025/QH15",
+  "metadata": {
+    "document_no": "Luật số 76/2025/QH15",
+    "issuer": "QUỐC HỘI KHÓA XV (Kỳ họp thứ 9 — Chủ tịch Quốc hội Trần Thanh Mẫn ký)",
+    "date": "Thông qua 17/06/2025 — Có hiệu lực thi hành từ ngày 01/07/2025",
+    "total_pages": "7 trang, 3 Điều (76qh.signed.pdf)",
+    "scope": "Sửa đổi, bổ sung Luật Doanh nghiệp 59/2020/QH14 (đã sửa bởi Luật 03/2022/QH15), bổ sung khái niệm và nghĩa vụ kê khai Chủ sở hữu hưởng lợi, quy định trái phiếu riêng lẻ, giá thị trường, giấy tờ pháp lý cá nhân..."
+  },
+  "key_thresholds": [
+    {
+      "milestone": "Hiệu lực thi hành",
+      "rule": "Luật số 76/2025/QH15 có hiệu lực thi hành từ ngày 01/07/2025.",
+      "ref": "Điều 2"
+    },
+    {
+      "milestone": "Khái niệm mới: Chủ sở hữu hưởng lợi của doanh nghiệp (CSHHL)",
+      "rule": "Bổ sung khoản 35 Điều 4: Là cá nhân có quyền sở hữu trên thực tế vốn điều lệ hoặc có quyền chi phối đối với doanh nghiệp có tư cách pháp nhân (trừ người đại diện chủ sở hữu trực tiếp tại DN do Nhà nước nắm 100% vốn hoặc người đại diện phần vốn NN).",
+      "ref": "Điều 1.1d"
+    },
+    {
+      "milestone": "Nghĩa vụ lưu giữ & kê khai thông tin CSHHL",
+      "rule": "DN phải thu thập, cập nhật, lưu giữ thông tin về CSHHL và thông báo cho Cơ quan ĐKKD khi đăng ký thành lập hoặc khi thay đổi thông tin (DN thành lập trước 01/07/2025 bổ sung đồng thời tại kỳ đăng ký/thông báo thay đổi gần nhất hoặc sớm hơn nếu có nhu cầu).",
+      "ref": "Điều 1, Điều 3.1"
+    },
+    {
+      "milestone": "Sửa định nghĩa Cổ tức & Giá thị trường phần vốn góp/cổ phần",
+      "rule": "Cổ tức là khoản lợi nhuận sau thuế trả cho mỗi cổ phần bằng tiền hoặc tài sản khác. Giá thị trường: bình quân 30 ngày liền kề (với CP niêm yết/đăng ký giao dịch) hoặc giá giao dịch liền kề/thỏa thuận/thẩm định giá.",
+      "ref": "Điều 1.1a,b"
+    },
+    {
+      "milestone": "Giấy tờ pháp lý của cá nhân",
+      "rule": "Gồm: Thẻ Căn cước, Thẻ Căn cước công dân, Hộ chiếu, hoặc giấy tờ chứng thực cá nhân hợp pháp khác (đồng bộ Luật Căn cước 2023).",
+      "ref": "Điều 1.1c"
+    },
+    {
+      "milestone": "Điều kiện chào bán trái phiếu riêng lẻ",
+      "rule": "Bổ sung quy định quản lý nợ phải trả so với vốn chủ sở hữu và chuyển tiếp cho các đợt chào bán trái phiếu DN riêng lẻ đã gửi công bố thông tin trước ngày 01/07/2025.",
+      "ref": "Điều 1, Điều 3.2"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "l76-ch1",
+      "title": "Chương I: SỬA ĐỔI, BỔ SUNG LUẬT DOANH NGHIỆP (Điều 1 – Điều 3)",
+      "source_page": "1-7",
+      "articles": [
+        {
+          "article": "Điều 1. Sửa đổi, bổ sung Luật Doanh nghiệp",
+          "page": 1,
+          "clauses": [
+            "1. Sửa đổi, bổ sung Điều 4 (Giải thích từ ngữ): (a) Khoản 5: Cổ tức là khoản lợi nhuận sau thuế được trả cho mỗi cổ phần bằng tiền hoặc bằng tài sản khác. (b) Khoản 14: Giá thị trường của cổ phiếu niêm yết/đăng ký giao dịch trên hệ thống giao dịch chứng khoán là giá giao dịch bình quân trong vòng 30 ngày liền kề trước ngày xác định giá, giá thỏa thuận hoặc giá do tổ chức thẩm định giá xác định; với phần vốn góp/cổ phần khác là giá giao dịch trên thị trường tại thời điểm liền kề trước đó, giá thỏa thuận hoặc giá thẩm định giá. (c) Khoản 16: Giấy tờ pháp lý của cá nhân gồm thẻ Căn cước, thẻ Căn cước công dân, Hộ chiếu, hoặc giấy tờ chứng thực cá nhân hợp pháp khác. (d) Bổ sung khoản 35: Chủ sở hữu hưởng lợi của doanh nghiệp có tư cách pháp nhân là cá nhân có quyền sở hữu trên thực tế vốn điều lệ hoặc có quyền chi phối doanh nghiệp đó, trừ người đại diện chủ sở hữu trực tiếp tại doanh nghiệp 100% vốn nhà nước và người đại diện phần vốn nhà nước tại CTCP, công ty TNHH 2 thành viên trở lên theo pháp luật về quản lý và đầu tư vốn nhà nước tại doanh nghiệp.",
+            "2. Bổ sung khoản 5a Điều 8 (Nghĩa vụ của doanh nghiệp): Doanh nghiệp có nghĩa vụ thu thập, cập nhật, lưu giữ thông tin về chủ sở hữu hưởng lợi của doanh nghiệp; cung cấp thông tin cho cơ quan nhà nước có thẩm quyền để xác định chủ sở hữu hưởng lợi khi được yêu cầu.",
+            "3. Bổ sung điểm h khoản 1 Điều 11 (Chế độ lưu giữ tài liệu): Doanh nghiệp phải lưu giữ Danh sách chủ sở hữu hưởng lợi của doanh nghiệp (nếu có).",
+            "4. Sửa đổi, bổ sung khoản 2 Điều 13 (Người đại diện theo pháp luật): Người đại diện theo pháp luật của doanh nghiệp chịu trách nhiệm cá nhân theo quy định pháp luật đối với thiệt hại cho doanh nghiệp do vi phạm trách nhiệm quy định tại khoản 1 Điều 13.",
+            "5. Sửa đổi, bổ sung khoản 4 và khoản 5 Điều 16 (Hành vi bị nghiêm cấm): Cấm kê khai giả mạo, không trung thực, không chính xác hồ sơ đăng ký doanh nghiệp và hồ sơ đăng ký thay đổi nội dung đăng ký doanh nghiệp; cấm kê khai khống vốn điều lệ thông qua việc không góp đủ vốn đã đăng ký mà không đăng ký điều chỉnh vốn điều lệ theo quy định, và cố ý định giá tài sản góp vốn không đúng giá trị.",
+            "6. Sửa đổi, bổ sung Điều 17 (Quyền thành lập, góp vốn, quản lý doanh nghiệp): (a) Điểm b khoản 2 và điểm b khoản 3: Cán bộ, công chức, viên chức và các đối tượng theo Luật Cán bộ, công chức, Luật Viên chức, Luật Phòng, chống tham nhũng không được thành lập, quản lý hoặc góp vốn vào doanh nghiệp, trừ trường hợp được thực hiện theo pháp luật về khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số quốc gia. (b) Điểm e khoản 2: Mở rộng trường hợp bị cấm thành lập, quản lý gồm người đang bị truy cứu TNHS, bị tạm giam, đang chấp hành hình phạt tù, đang chấp hành biện pháp xử lý hành chính tại cơ sở cai nghiện bắt buộc, cơ sở giáo dục bắt buộc hoặc bị Tòa án cấm đảm nhiệm chức vụ, cấm hành nghề/làm công việc nhất định; cùng các trường hợp theo Luật Phá sản và Luật Phòng, chống tham nhũng.",
+            "7. Sửa đổi, bổ sung khoản 3 Điều 20 (Hồ sơ đăng ký công ty hợp danh): Bắt buộc gồm Danh sách thành viên và danh sách chủ sở hữu hưởng lợi của doanh nghiệp (nếu có).",
+            "8. Sửa đổi, bổ sung khoản 3 Điều 21 (Hồ sơ đăng ký công ty TNHH): Bắt buộc gồm Danh sách thành viên và danh sách chủ sở hữu hưởng lợi của doanh nghiệp (nếu có).",
+            "9. Sửa đổi, bổ sung khoản 3 Điều 22 (Hồ sơ đăng ký công ty cổ phần): Bắt buộc gồm Danh sách cổ đông sáng lập, danh sách cổ đông là nhà đầu tư nước ngoài và danh sách chủ sở hữu hưởng lợi của doanh nghiệp (nếu có).",
+            "10. Bổ sung khoản 10 Điều 23 (Nội dung Giấy đề nghị đăng ký doanh nghiệp): Bổ sung nội dung thông tin về chủ sở hữu hưởng lợi của doanh nghiệp (nếu có).",
+            "11. Sửa đổi, bổ sung Điều 25 (Tên điều, đoạn mở đầu và bổ sung khoản 5): Bổ sung danh sách chủ sở hữu hưởng lợi vào tên điều và đoạn mở đầu; khoản 5 quy định danh sách chủ sở hữu hưởng lợi gồm các thông tin chủ yếu: họ, tên; ngày, tháng, năm sinh; quốc tịch; dân tộc; giới tính; địa chỉ liên lạc; tỷ lệ sở hữu hoặc quyền chi phối; thông tin về giấy tờ pháp lý của cá nhân chủ sở hữu hưởng lợi.",
+            "12. Sửa đổi, bổ sung, bãi bỏ một số khoản Điều 26 (Trình tự, thủ tục đăng ký doanh nghiệp): Bãi bỏ khoản 3 và khoản 4; sửa đổi khoản 6 giao Chính phủ quy định về hồ sơ, trình tự, thủ tục, liên thông trong đăng ký doanh nghiệp và đăng ký doanh nghiệp qua mạng thông tin điện tử.",
+            "13. Sửa đổi, bổ sung khoản 1 Điều 31 (Thông báo thay đổi nội dung đăng ký doanh nghiệp): Doanh nghiệp phải thông báo cho Cơ quan ĐKKD khi thay đổi: (a) ngành, nghề kinh doanh; (b) cổ đông sáng lập và cổ đông là nhà đầu tư nước ngoài đối với CTCP (trừ công ty niêm yết và công ty đăng ký giao dịch chứng khoán); (c) thông tin về chủ sở hữu hưởng lợi của doanh nghiệp (trừ công ty niêm yết và công ty đăng ký giao dịch chứng khoán); (d) nội dung khác trong hồ sơ đăng ký doanh nghiệp.",
+            "14. Bổ sung khoản 1a Điều 33 (Cung cấp thông tin ĐKDN): Cơ quan nhà nước có thẩm quyền được quyền đề nghị Cơ quan quản lý nhà nước về ĐKKD cung cấp thông tin về chủ sở hữu hưởng lợi lưu giữ trên Hệ thống thông tin quốc gia về ĐKKD để phục vụ công tác phòng, chống rửa tiền và không phải trả phí.",
+            "15. Sửa đổi, bổ sung điểm a khoản 1 Điều 52 (Chuyển nhượng phần vốn góp trong công ty TNHH 2 thành viên trở lên): Phải chào bán phần vốn góp đó cho thành viên còn lại theo tỷ lệ tương ứng với phần vốn góp của thành viên còn lại trong công ty với cùng điều kiện chào bán.",
+            "16. Bổ sung khoản 9 Điều 57 (Thủ tục mời họp Hội đồng thành viên): Trình tự, thủ tục mời họp, triệu tập họp HĐTV trong trường hợp tại khoản 4 Điều 56 thực hiện tương ứng theo các khoản 2, 3, 4, 5 và 6 Điều 57; chi phí hợp lý cho việc triệu tập và tiến hành họp HĐTV được công ty hoàn lại.",
+            "17. Sửa đổi, bổ sung điểm a và bổ sung điểm d khoản 5 Điều 112 (Hoàn trả vốn góp tại CTCP): (a) Theo quyết định của ĐHĐCĐ, công ty hoàn trả một phần vốn góp cho cổ đông theo tỷ lệ sở hữu nếu đã hoạt động kinh doanh từ 02 năm trở lên kể từ ngày đăng ký thành lập (không kể thời gian đăng ký tạm ngừng kinh doanh) và bảo đảm thanh toán đủ các khoản nợ, nghĩa vụ tài sản khác sau khi hoàn trả; (d) Hoàn lại vốn góp theo yêu cầu, điều kiện ghi tại cổ phiếu cho cổ đông sở hữu cổ phần có quyền ưu đãi hoàn lại theo Luật Doanh nghiệp và Điều lệ công ty.",
+            "18. Sửa đổi, bổ sung khoản 4 Điều 115 (Yêu cầu triệu tập họp ĐHĐCĐ): Yêu cầu bằng văn bản phải nêu rõ thông tin cổ đông cá nhân (họ tên, địa chỉ liên lạc, quốc tịch, số giấy tờ pháp lý cá nhân) hoặc tổ chức (tên, mã số DN/số giấy tờ pháp lý tổ chức, địa chỉ trụ sở chính), số lượng cổ phần và thời điểm đăng ký cổ phần từng cổ đông, tổng số cổ phần và tỷ lệ sở hữu của cả nhóm, căn cứ và lý do yêu cầu; kèm tài liệu, chứng cứ về vi phạm của HĐQT, mức độ vi phạm hoặc quyết định vượt quá thẩm quyền. Cổ đông hoặc nhóm cổ đông chịu hoàn toàn trách nhiệm trước pháp luật về tính chính xác, trung thực của tài liệu, chứng cứ cung cấp cho cơ quan có thẩm quyền.",
+            "19. Sửa đổi, bổ sung Điều 128 (Chào bán trái phiếu riêng lẻ của công ty không phải công ty đại chúng): (a) Điểm b khoản 2: Nhà đầu tư chứng khoán chuyên nghiệp tham gia mua, giao dịch, chuyển nhượng trái phiếu riêng lẻ thực hiện theo pháp luật về chứng khoán. (b) Bổ sung điểm c1 khoản 3: Điều kiện phát hành trái phiếu riêng lẻ là có nợ phải trả (bao gồm giá trị trái phiếu dự kiến phát hành) không vượt quá 05 lần vốn chủ sở hữu của tổ chức phát hành theo báo cáo tài chính năm liền kề trước năm phát hành được kiểm toán; trừ tổ chức phát hành là doanh nghiệp nhà nước, doanh nghiệp phát hành trái phiếu để thực hiện dự án bất động sản, tổ chức tín dụng, doanh nghiệp bảo hiểm/tái bảo hiểm/môi giới bảo hiểm, công ty chứng khoán, công ty quản lý quỹ đầu tư chứng khoán thực hiện theo pháp luật có liên quan.",
+            "20. Bổ sung khoản 4a Điều 140 (Triệu tập họp ĐHĐCĐ): Đối với công ty có cơ cấu tổ chức quản lý theo điểm b khoản 1 Điều 137, nếu HĐQT không triệu tập họp ĐHĐCĐ theo khoản 2 Điều 140 thì trong thời hạn 30 ngày tiếp theo, cổ đông hoặc nhóm cổ đông theo khoản 2 Điều 115 có quyền đại diện công ty triệu tập họp ĐHĐCĐ; chi phí hợp lý được công ty hoàn lại.",
+            "21. Sửa đổi, bổ sung khoản 1 Điều 141 (Danh sách cổ đông có quyền dự họp ĐHĐCĐ): Lập dựa trên sổ đăng ký cổ đông, sổ đăng ký người sở hữu chứng khoán của công ty; thời điểm lập không quá 10 ngày trước ngày gửi giấy mời họp ĐHĐCĐ nếu Điều lệ công ty không quy định thời hạn ngắn hơn.",
+            "22. Sửa đổi, bổ sung khoản 3 Điều 176 (Thông báo thông tin cổ đông nước ngoài): CTCP (trừ công ty niêm yết và công ty đăng ký giao dịch chứng khoán) phải thông báo cho Cơ quan ĐKKD chậm nhất là 03 ngày làm việc sau khi có thông tin hoặc thay đổi thông tin về cổ đông cá nhân nước ngoài (họ tên, quốc tịch, số hộ chiếu, địa chỉ liên lạc, số và loại cổ phần) hoặc cổ đông tổ chức nước ngoài (tên, mã số DN, địa chỉ trụ sở chính, số và loại cổ phần cùng họ tên, quốc tịch, số hộ chiếu, địa chỉ liên lạc người đại diện theo ủy quyền).",
+            "23. Sửa đổi, bổ sung điểm c khoản 1 Điều 207 (Các trường hợp giải thể doanh nghiệp): Doanh nghiệp bị giải thể khi công ty không còn đủ số lượng thành viên, cổ đông tối thiểu theo quy định của Luật Doanh nghiệp trong thời hạn 06 tháng liên tục mà không làm thủ tục chuyển đổi loại hình doanh nghiệp.",
+            "24. Sửa đổi, bổ sung khoản 1 Điều 213 (Chấm dứt hoạt động đơn vị phụ thuộc): Chi nhánh, văn phòng đại diện, địa điểm kinh doanh chấm dứt hoạt động theo quyết định của chính doanh nghiệp hoặc theo quyết định thu hồi Giấy chứng nhận ĐKDN, hoạt động chi nhánh, văn phòng đại diện, địa điểm kinh doanh của cơ quan nhà nước có thẩm quyền.",
+            "25. Sửa đổi, bổ sung Điều 215 (Quản lý nhà nước đối với doanh nghiệp): (a) Khoản 3: UBND cấp tỉnh quản lý nhà nước đối với doanh nghiệp tại địa phương, tổ chức Cơ quan ĐKKD và ban hành quy trình kiểm tra nội dung ĐKKD bảo đảm công khai, minh bạch. (b) Điểm c khoản 4: Phối hợp, chia sẻ thông tin về tình hình hoạt động và tình trạng pháp lý của doanh nghiệp. (c) Bổ sung khoản 4a: Doanh nghiệp thành lập và hoạt động theo luật quản lý ngành, lĩnh vực thì cơ quan cấp đăng ký phải tích hợp, chia sẻ, cập nhật thông tin đăng ký, thành lập với Hệ thống thông tin quốc gia về ĐKKD.",
+            "26. Bổ sung điểm h khoản 1 Điều 216 (Nhiệm vụ, quyền hạn của Cơ quan ĐKKD): Lưu giữ thông tin về chủ sở hữu hưởng lợi của doanh nghiệp ít nhất 05 năm kể từ ngày doanh nghiệp giải thể, phá sản theo quy định pháp luật.",
+            "27. Bổ sung khoản 6 Điều 217 (Quy định chi tiết thi hành): Chính phủ quy định chi tiết tiêu chí xác định, chủ thể kê khai, việc kê khai thông tin chủ sở hữu hưởng lợi, thông tin để xác định chủ sở hữu hưởng lợi, cung cấp, lưu giữ và chia sẻ thông tin về chủ sở hữu hưởng lợi của doanh nghiệp.",
+            "28. Thay thế từ ngữ tại khoản 1 Điều 16: Thay thế từ “sách nhiễu” bằng từ “nhũng nhiễu” tại khoản 1 Điều 16 Luật Doanh nghiệp."
+          ]
+        },
+        {
+          "article": "Điều 2. Hiệu lực thi hành",
+          "page": 7,
+          "clauses": [
+            "Luật số 76/2025/QH15 có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025."
+          ]
+        },
+        {
+          "article": "Điều 3. Điều khoản chuyển tiếp",
+          "page": 7,
+          "clauses": [
+            "1. Doanh nghiệp đã đăng ký thành lập trước ngày 01/7/2025 thực hiện bổ sung thông tin về chủ sở hữu hưởng lợi (nếu có) và thông tin để xác định chủ sở hữu hưởng lợi (nếu có) đồng thời tại thời điểm thực hiện thủ tục đăng ký thay đổi nội dung ĐKDN hoặc thông báo thay đổi nội dung ĐKDN gần nhất, trừ trường hợp doanh nghiệp yêu cầu bổ sung sớm hơn.",
+            "2. Các đợt chào bán trái phiếu doanh nghiệp riêng lẻ đã gửi nội dung công bố thông tin trước đợt chào bán cho Sở giao dịch chứng khoán trước ngày 01/7/2025 thì tiếp tục thực hiện theo Luật Doanh nghiệp số 59/2020/QH14 đã được sửa đổi, bổ sung theo Luật số 03/2022/QH15."
+          ]
+        }
+      ]
+    }
+  ]
+}

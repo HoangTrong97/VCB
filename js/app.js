@@ -46,11 +46,14 @@
       subjectCounts[q.subject] = (subjectCounts[q.subject] || 0) + 1;
     });
 
+    const aiQuestionCount = data.questions.filter((q) => q.is_ai_generated_question).length;
+    const pdfQuestionCount = totalQs - aiQuestionCount;
+
     container.innerHTML = `
       <div class="page-header">
         <div>
           <h1 class="page-title">Tổng Quan Ôn Thi Vietcombank</h1>
-          <p class="page-subtitle">Hệ thống học tập &amp; thi thử offline bám sát 100% tài liệu đầu vào (${data.manifest.exams.length} bộ đề • ${totalQs} câu hỏi)</p>
+          <p class="page-subtitle">Hệ thống học tập &amp; thi thử offline bám sát 100% tài liệu đầu vào (${data.manifest.exams.length} bộ đề • ${totalQs} câu hỏi • 13 văn bản pháp luật)</p>
         </div>
         <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
           <a href="#theory" class="btn btn-secondary">📚 Học lý thuyết</a>
@@ -62,7 +65,7 @@
         <div class="card stat-card">
           <div class="stat-label">Ngân hàng câu hỏi</div>
           <div class="stat-value">${totalQs} câu</div>
-          <div class="stat-foot">351 câu PDF gốc + 25 câu NĐ 68/2026</div>
+          <div class="stat-foot">${pdfQuestionCount} câu PDF gốc + ${aiQuestionCount} câu pháp luật &amp; quy định</div>
         </div>
         <div class="card stat-card">
           <div class="stat-label">Tiến độ lý thuyết</div>
@@ -103,10 +106,12 @@
         <div class="card">
           <h3 style="margin-top:0;color:var(--vcb-primary);">Lối tắt luyện tập nhanh</h3>
           <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0.6rem;">
+            <button class="btn btn-secondary" data-quick-exam="exam-luat-tctd-2024">🏦 Luật TCTD 2024</button>
+            <button class="btn btn-secondary" data-quick-exam="exam-tt39-2016">💳 TT 39/2016 &amp; Cho vay</button>
+            <button class="btn btn-secondary" data-quick-exam="exam-luat-dn-2020">🏢 Luật DN 59/2020</button>
+            <button class="btn btn-secondary" data-quick-exam="exam-nd168-2025">📜 NĐ 168/2025 ĐKDN</button>
             <button class="btn btn-secondary" data-quick-exam="exam-eng-de1">🇬🇧 Tiếng Anh Đề 1</button>
             <button class="btn btn-secondary" data-quick-exam="exam-excel-100">📊 100 câu Excel</button>
-            <button class="btn btn-secondary" data-quick-exam="exam-nv-de5">🏦 Nghiệp vụ Đề 5</button>
-            <button class="btn btn-secondary" data-quick-exam="exam-nd68-2026">📜 25 câu NĐ 68/2026</button>
             <a href="#flashcards" class="btn btn-secondary">🎴 Flashcard Từ vựng</a>
             <a href="#practice" class="btn btn-primary">🎲 Tạo đề ngẫu nhiên</a>
           </div>

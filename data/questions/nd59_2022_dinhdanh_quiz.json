@@ -1,0 +1,627 @@
+[
+  {
+    "id": "nd59-c01",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 59/2022/NĐ-CP (Định danh ĐT)",
+    "exam": "NĐ 59/2022/NĐ-CP Định danh ĐT (25 câu)",
+    "question": "Theo khoản 1 Điều 3 Nghị định số 59/2022/NĐ-CP, \"Danh tính điện tử\" được hiểu như thế nào?",
+    "options": {
+      "A": "Hoạt động đăng ký, đối soát, tạo lập và gắn thông tin nhận dạng với chủ thể trên môi trường điện tử.",
+      "B": "Thông tin của một cá nhân hoặc một tổ chức trong hệ thống định danh và xác thực điện tử cho phép xác định duy nhất cá nhân hoặc tổ chức đó trên môi trường điện tử.",
+      "C": "Tập hợp gồm tên đăng nhập, mật khẩu hoặc hình thức xác thực khác do cơ quan quản lý định danh và xác thực điện tử tạo lập.",
+      "D": "Hoạt động xác nhận, khẳng định thông tin gắn với chủ thể thông qua đối chiếu với các cơ sở dữ liệu quốc gia và chuyên ngành."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 3 Nghị định 59/2022/NĐ-CP, \"Danh tính điện tử\" là thông tin của một cá nhân hoặc một tổ chức trong hệ thống định danh và xác thực điện tử cho phép xác định duy nhất cá nhân hoặc tổ chức đó trên môi trường điện tử. A là khái niệm \"Định danh điện tử\" (khoản 3 Điều 3); C là khái niệm \"Tài khoản định danh điện tử\" (khoản 6 Điều 3); D là khái niệm \"Xác thực điện tử\" (khoản 8 Điều 3).",
+    "formula_or_steps": "Danh tính ĐT = Thông tin xác định duy nhất | Định danh ĐT = Hoạt động tạo lập/gắn | Tài khoản ĐDĐT = Tên đăng nhập + mật khẩu/xác thực | Xác thực ĐT = Hoạt động đối chiếu/khẳng định",
+    "vocab": [],
+    "source": {
+      "file": "3.docx",
+      "page": "3.docx",
+      "original_no": 1
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd59-c02",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 59/2022/NĐ-CP (Định danh ĐT)",
+    "exam": "NĐ 59/2022/NĐ-CP Định danh ĐT (25 câu)",
+    "question": "Theo khoản 14 Điều 3 Nghị định số 59/2022/NĐ-CP, \"Mã định danh điện tử của tổ chức\" được xác định bằng yếu tố nào?",
+    "options": {
+      "A": "Luôn là dãy 12 chữ số tự nhiên duy nhất do Bộ Công an cấp độc lập hoàn toàn với mã số thuế.",
+      "B": "Được xác định bằng số giấy chứng nhận đăng ký doanh nghiệp hoặc số quyết định thành lập của tổ chức.",
+      "C": "Được xác định bằng mã số thuế của tổ chức đó; trường hợp không có mã số thuế thì hệ thống định danh và xác thực điện tử xác lập một dãy số tự nhiên duy nhất để quản lý.",
+      "D": "Được xác định bằng mã đơn vị tham gia bảo hiểm xã hội hoặc mã số tài khoản thanh toán chính của tổ chức."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 14 Điều 3 Nghị định 59/2022/NĐ-CP, mã định danh điện tử của tổ chức được xác định bằng mã số thuế của tổ chức đó; trường hợp tổ chức không có mã số thuế thì hệ thống định danh và xác thực điện tử xác lập một dãy số tự nhiên duy nhất để quản lý danh tính điện tử của tổ chức. A sai vì chỉ cấp dãy số tự nhiên khi tổ chức không có mã số thuế; B và D không đúng quy định.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "3.docx",
+      "page": "3.docx",
+      "original_no": 2
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd59-c03",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 59/2022/NĐ-CP (Định danh ĐT)",
+    "exam": "NĐ 59/2022/NĐ-CP Định danh ĐT (25 câu)",
+    "question": "Theo khoản 3 Điều 5 Nghị định số 59/2022/NĐ-CP, khi chủ thể danh tính điện tử khai thác, chia sẻ thông tin của mình đã được tích hợp vào tài khoản định danh điện tử với cá nhân, tổ chức khác qua ứng dụng VNeID, loại thông tin nào bị loại trừ (không được chia sẻ)?",
+    "options": {
+      "A": "Thông tin sinh trắc học.",
+      "B": "Thông tin về giấy phép lái xe và chứng nhận đăng ký phương tiện giao thông.",
+      "C": "Thông tin về thẻ bảo hiểm y tế và mã số thuế cá nhân.",
+      "D": "Thông tin họ, chữ đệm, tên và số định danh cá nhân."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 3 Điều 5 Nghị định 59/2022/NĐ-CP, chủ thể danh tính điện tử khai thác, chia sẻ thông tin danh tính điện tử (trừ thông tin sinh trắc học) và thông tin khác của mình đã được tích hợp vào tài khoản định danh điện tử với cá nhân, tổ chức khác qua ứng dụng VNeID. Các thông tin ở B, C (theo khoản 7 Điều 3) và D đều có thể được đồng bộ, chia sẻ theo quy định.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "3.docx",
+      "page": "3.docx",
+      "original_no": 3
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd59-c04",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 59/2022/NĐ-CP (Định danh ĐT)",
+    "exam": "NĐ 59/2022/NĐ-CP Định danh ĐT (25 câu)",
+    "question": "Theo Điều 7, Điều 8 và Điều 12 Nghị định số 59/2022/NĐ-CP, điểm khác biệt cơ bản về thông tin sinh trắc học giữa tài khoản định danh điện tử mức độ 1 và mức độ 2 của cá nhân là gì?",
+    "options": {
+      "A": "Mức độ 1 chưa có bất kỳ thông tin sinh trắc học nào; mức độ 2 chỉ bổ sung duy nhất ảnh chân dung.",
+      "B": "Mức độ 1 chỉ thu thập dấu vân tay; mức độ 2 bổ sung thêm ảnh chân dung và dữ liệu mống mắt.",
+      "C": "Cả mức độ 1 và mức độ 2 đều có đầy đủ ảnh chân dung và vân tay, chỉ khác nhau ở phương thức cấp mã OTP.",
+      "D": "Mức độ 1 chỉ có ảnh chân dung (chưa có vân tay); mức độ 2 bao gồm đầy đủ cả ảnh chân dung và vân tay."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 12 dẫn chiếu khoản 1 và điểm a khoản 2 Điều 7 (công dân VN) hoặc Điều 8 (người nước ngoài), tài khoản định danh điện tử mức độ 1 chỉ gồm thông tin cá nhân và ảnh chân dung (điểm a khoản 2). Theo khoản 2 Điều 12, tài khoản mức độ 2 gồm toàn bộ Điều 7 hoặc Điều 8, tức có cả ảnh chân dung (điểm a khoản 2) và vân tay (điểm b khoản 2). Nghị định 59/2022/NĐ-CP không quy định mống mắt nên B sai.",
+    "formula_or_steps": "Mức 1 = Thông tin cá nhân + Ảnh chân dung | Mức 2 = Thông tin cá nhân + Ảnh chân dung + Vân tay",
+    "vocab": [],
+    "source": {
+      "file": "3.docx",
+      "page": "3.docx",
+      "original_no": 4
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd59-c05",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 59/2022/NĐ-CP (Định danh ĐT)",
+    "exam": "NĐ 59/2022/NĐ-CP Định danh ĐT (25 câu)",
+    "question": "Theo Điều 11 Nghị định số 59/2022/NĐ-CP, quy định về độ tuổi đối với cá nhân được cấp tài khoản định danh điện tử là như thế nào?",
+    "options": {
+      "A": "Từ đủ 18 tuổi trở lên được cấp tài khoản riêng; người dưới 18 tuổi đăng ký theo tài khoản của cha, mẹ hoặc người giám hộ.",
+      "B": "Từ đủ 16 tuổi trở lên được cấp tài khoản riêng; người dưới 16 tuổi không được đăng ký định danh điện tử.",
+      "C": "Từ đủ 14 tuổi trở lên được cấp tài khoản riêng; người chưa đủ 14 tuổi hoặc người được giám hộ đăng ký theo tài khoản của cha, mẹ hoặc người giám hộ.",
+      "D": "Công dân Việt Nam từ đủ 14 tuổi trở lên được cấp tài khoản riêng; người nước ngoài phải từ đủ 18 tuổi trở lên mới được cấp tài khoản riêng."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 2 Điều 11 Nghị định 59/2022/NĐ-CP, cả công dân Việt Nam và người nước ngoài nhập cảnh vào Việt Nam từ đủ 14 tuổi trở lên đều là đối tượng được cấp tài khoản định danh điện tử riêng; người chưa đủ 14 tuổi hoặc là người được giám hộ được đăng ký theo tài khoản định danh điện tử của cha, mẹ hoặc người giám hộ. Các mốc 16 tuổi, 18 tuổi ở A, B, D đều sai.",
+    "formula_or_steps": "Cá nhân (VN & nước ngoài): >= 14 tuổi -> tài khoản riêng; < 14 tuổi / được giám hộ -> theo tài khoản cha/mẹ/người giám hộ",
+    "vocab": [],
+    "source": {
+      "file": "3.docx",
+      "page": "3.docx",
+      "original_no": 5
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd59-c06",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 59/2022/NĐ-CP (Định danh ĐT)",
+    "exam": "NĐ 59/2022/NĐ-CP Định danh ĐT (25 câu)",
+    "question": "Theo khoản 3 Điều 12 Nghị định số 59/2022/NĐ-CP, tài khoản định danh điện tử của cơ quan, tổ chức (gồm các thông tin quy định tại Điều 9) được xếp vào mức độ nào?",
+    "options": {
+      "A": "Tài khoản định danh điện tử mức độ 1.",
+      "B": "Tài khoản định danh điện tử mức độ 2.",
+      "C": "Tài khoản định danh điện tử mức độ 3.",
+      "D": "Tùy chọn mức độ 1 hoặc mức độ 2 theo quy mô vốn điều lệ của tổ chức."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 3 Điều 12 Nghị định 59/2022/NĐ-CP, tài khoản định danh điện tử của tổ chức gồm những thông tin quy định tại Điều 9 Nghị định này là tài khoản định danh điện tử mức độ 2. Tổ chức không phân chia mức độ 1 hay mức độ 3 (A, C, D sai).",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "3.docx",
+      "page": "3.docx",
+      "original_no": 6
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd59-c07",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 59/2022/NĐ-CP (Định danh ĐT)",
+    "exam": "NĐ 59/2022/NĐ-CP Định danh ĐT (25 câu)",
+    "question": "Theo Điều 13 Nghị định số 59/2022/NĐ-CP, giá trị sử dụng của tài khoản định danh điện tử mức độ 1 và mức độ 2 khi thực hiện các giao dịch có yêu cầu xuất trình thẻ Căn cước công dân hoặc hộ chiếu được quy định như thế nào?",
+    "options": {
+      "A": "Chỉ tài khoản mức độ 2 mới có giá trị tương đương việc sử dụng thẻ Căn cước công dân (với công dân VN) hoặc hộ chiếu/giấy tờ có giá trị đi lại quốc tế (với người nước ngoài); mức độ 1 chỉ chứng minh thông tin cá nhân cơ bản.",
+      "B": "Cả tài khoản mức độ 1 và mức độ 2 đều có giá trị thay thế hoàn toàn thẻ Căn cước công dân bản cứng trong mọi giao dịch có yêu cầu xuất trình giấy tờ tùy thân.",
+      "C": "Tài khoản mức độ 2 chỉ có giá trị trong giao dịch hành chính công trực tuyến, không có giá trị tương đương thẻ Căn cước công dân trong các giao dịch khác.",
+      "D": "Tài khoản mức độ 1 tương đương thẻ Căn cước công dân đối với công dân Việt Nam, còn mức độ 2 chỉ có giá trị thay thế hộ chiếu đối với người nước ngoài."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 4, 5, 6 Điều 13 Nghị định 59/2022/NĐ-CP, tài khoản mức độ 1 chỉ có giá trị chứng minh các thông tin cá nhân quy định tại khoản 1 Điều 7 (hoặc khoản 1 Điều 8) trong hoạt động có yêu cầu cung cấp thông tin cá nhân; tài khoản mức độ 2 mới có giá trị tương đương việc sử dụng thẻ CCCD (với công dân VN) hoặc hộ chiếu/giấy tờ đi lại quốc tế (với người nước ngoài) và giá trị cung cấp thông tin giấy tờ đã đồng bộ. B, C, D đều sai với Điều 13.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "3.docx",
+      "page": "3.docx",
+      "original_no": 7
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd59-c08",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 59/2022/NĐ-CP (Định danh ĐT)",
+    "exam": "NĐ 59/2022/NĐ-CP Định danh ĐT (25 câu)",
+    "question": "Theo Điều 10 Nghị định số 59/2022/NĐ-CP, khi thông tin danh tính điện tử của cá nhân hoặc tổ chức có sự thay đổi trong các cơ sở dữ liệu quốc gia (dân cư, hộ tịch điện tử, căn cước công dân, xuất nhập cảnh, đăng ký doanh nghiệp) hoặc cơ sở dữ liệu chuyên ngành khác thì hệ thống xử lý ra sao?",
+    "options": {
+      "A": "Hệ thống tự động khóa vĩnh viễn tài khoản cũ và yêu cầu chủ thể nộp hồ sơ cấp mới tại cơ quan Công an.",
+      "B": "Hệ thống giữ nguyên thông tin ban đầu và chỉ cập nhật sau khi chủ thể đến trụ sở Công an xác nhận bằng văn bản.",
+      "C": "Chỉ tự động cập nhật đối với cá nhân là công dân Việt Nam; thông tin của tổ chức phải do doanh nghiệp tự chỉnh sửa thủ công trên VNeID.",
+      "D": "Thông tin thay đổi được tự động cập nhật vào tài khoản định danh điện tử của cá nhân hoặc tổ chức trong hệ thống định danh và xác thực điện tử."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 2 Điều 10 Nghị định 59/2022/NĐ-CP, khi thông tin về danh tính điện tử của cá nhân (trong CSDL quốc gia về dân cư, hộ tịch điện tử, CCCD, XNC) hoặc của tổ chức (trong CSDL quốc gia về đăng ký doanh nghiệp, CSDL quốc gia, CSDL chuyên ngành khác) có sự thay đổi thì đều được tự động cập nhật vào tài khoản định danh điện tử tương ứng trong hệ thống. A, B, C đều trái với quy định tự động cập nhật này.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "3.docx",
+      "page": "3.docx",
+      "original_no": 8
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd59-c09",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 59/2022/NĐ-CP (Định danh ĐT)",
+    "exam": "NĐ 59/2022/NĐ-CP Định danh ĐT (25 câu)",
+    "question": "Theo khoản 1 Điều 16 Nghị định số 59/2022/NĐ-CP, người đại diện theo pháp luật hoặc người đứng đầu của tổ chức khi đăng ký tài khoản định danh điện tử cho tổ chức qua ứng dụng VNeID phải đáp ứng điều kiện tiên quyết nào?",
+    "options": {
+      "A": "Đã có tài khoản định danh điện tử mức độ 1 trở lên trên ứng dụng VNeID.",
+      "B": "Phải có văn bản ủy quyền có công chứng nộp trực tiếp tại Bộ Công an trước khi sử dụng ứng dụng VNeID.",
+      "C": "Đã có tài khoản định danh điện tử mức độ 2 để đăng nhập ứng dụng VNeID thực hiện đăng ký cho tổ chức.",
+      "D": "Phải sở hữu chứng thư số chuyên dùng Chính phủ do Ban Cơ yếu Chính phủ cấp."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 16 Nghị định 59/2022/NĐ-CP, người đại diện theo pháp luật, người đứng đầu của tổ chức (đã có tài khoản định danh điện tử mức độ 2) đăng nhập ứng dụng VNeID để đăng ký tài khoản định danh điện tử cho tổ chức và gửi yêu cầu tới cơ quan quản lý định danh và xác thực điện tử qua VNeID. Mức độ 1 (A) không đủ điều kiện; B và D không phải điều kiện quy định tại Điều 16.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "3.docx",
+      "page": "3.docx",
+      "original_no": 9
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd59-c10",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 59/2022/NĐ-CP (Định danh ĐT)",
+    "exam": "NĐ 59/2022/NĐ-CP Định danh ĐT (25 câu)",
+    "question": "Theo khoản 1 Điều 17 Nghị định số 59/2022/NĐ-CP, kể từ ngày nhận đủ hồ sơ hợp lệ, thời hạn cơ quan Công an giải quyết cấp tài khoản định danh điện tử cho công dân Việt Nam được quy định như thế nào?",
+    "options": {
+      "A": "Mức độ 1 không quá 02 ngày làm việc; mức độ 2 (đã có CCCD gắn chíp) không quá 05 ngày làm việc; chưa có CCCD gắn chíp không quá 10 ngày làm việc.",
+      "B": "Đã có CCCD gắn chíp: không quá 01 ngày làm việc (mức độ 1) và không quá 03 ngày làm việc (mức độ 2); chưa có CCCD gắn chíp: không quá 07 ngày làm việc.",
+      "C": "Đã có CCCD gắn chíp: không quá 01 ngày làm việc (mức độ 1) và không quá 07 ngày làm việc (mức độ 2); chưa có CCCD gắn chíp: không quá 15 ngày làm việc.",
+      "D": "Mức độ 1 cấp ngay trong ngày; mức độ 2 áp dụng chung một thời hạn không quá 05 ngày làm việc bất kể đã có CCCD gắn chíp hay chưa."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 17 Nghị định 59/2022/NĐ-CP, với công dân Việt Nam đã có thẻ CCCD gắn chíp, thời hạn giải quyết không quá 01 ngày làm việc (mức độ 1) và không quá 03 ngày làm việc (mức độ 2); trường hợp chưa có thẻ CCCD gắn chíp thì không quá 07 ngày làm việc. Các mốc 02/05/10 hay 15 ngày làm việc ở A, C, D đều sai.",
+    "formula_or_steps": "Công dân VN: Mức 1 <= 01 ngày LV | Mức 2 (có CCCD chíp) <= 03 ngày LV | Chưa có CCCD chíp <= 07 ngày LV",
+    "vocab": [],
+    "source": {
+      "file": "3.docx",
+      "page": "3.docx",
+      "original_no": 10
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd59-c11",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 59/2022/NĐ-CP (Định danh ĐT)",
+    "exam": "NĐ 59/2022/NĐ-CP Định danh ĐT (25 câu)",
+    "question": "Theo khoản 3 Điều 17 Nghị định số 59/2022/NĐ-CP, thời hạn giải quyết cấp tài khoản định danh điện tử đối với tổ chức kể từ ngày nhận đủ hồ sơ hợp lệ là bao lâu?",
+    "options": {
+      "A": "Không quá 03 ngày làm việc nếu đã có thông tin trong CSDL quốc gia/chuyên ngành và không quá 07 ngày làm việc nếu chưa có thông tin.",
+      "B": "Không quá 01 ngày làm việc nếu đã có thông tin trong CSDL quốc gia/chuyên ngành và không quá 07 ngày làm việc nếu chưa có thông tin.",
+      "C": "Không quá 03 ngày làm việc nếu đã có thông tin trong CSDL quốc gia/chuyên ngành và không quá 30 ngày nếu chưa có thông tin.",
+      "D": "Không quá 01 ngày làm việc nếu thông tin cần xác thực đã có trong CSDL quốc gia, CSDL chuyên ngành; không quá 15 ngày nếu thông tin chưa có trong các CSDL này."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm a và điểm b khoản 3 Điều 17 Nghị định 59/2022/NĐ-CP, thời hạn cấp tài khoản định danh điện tử cho tổ chức là không quá 01 ngày làm việc nếu thông tin cần xác thực đã có trong cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành; và không quá 15 ngày nếu thông tin chưa có trong các cơ sở dữ liệu này. B và A nhầm sang mốc 07 ngày làm việc của cá nhân; C nhầm sang mốc 30 ngày thẩm định cấp phép dịch vụ.",
+    "formula_or_steps": "Tổ chức: Đã có dữ liệu trong CSDL <= 01 ngày làm việc | Chưa có dữ liệu trong CSDL <= 15 ngày",
+    "vocab": [],
+    "source": {
+      "file": "3.docx",
+      "page": "3.docx",
+      "original_no": 11
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd59-c12",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 59/2022/NĐ-CP (Định danh ĐT)",
+    "exam": "NĐ 59/2022/NĐ-CP Định danh ĐT (25 câu)",
+    "question": "Theo Điều 18 Nghị định số 59/2022/NĐ-CP, chủ thể danh tính điện tử phải thực hiện kích hoạt tài khoản định danh điện tử trên ứng dụng VNeID trong thời hạn bao lâu kể từ ngày nhận được thông báo kết quả cấp tài khoản?",
+    "options": {
+      "A": "Trong vòng 07 ngày; sau 07 ngày nếu chưa kích hoạt phải liên hệ cơ quan quản lý định danh và xác thực điện tử qua tổng đài để kích hoạt.",
+      "B": "Trong vòng 03 ngày làm việc; quá thời hạn này tài khoản bị hủy bỏ và phải đăng ký cấp lại từ đầu.",
+      "C": "Trong vòng 15 ngày; quá thời hạn này chủ thể phải đến trực tiếp Công an cấp xã nơi thường trú để kích hoạt.",
+      "D": "Trong vòng 30 ngày; sau thời hạn này hệ thống sẽ tự động kích hoạt tài khoản nếu không có yêu cầu từ chối."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo Điều 18 Nghị định 59/2022/NĐ-CP, chủ thể danh tính điện tử thực hiện kích hoạt tài khoản định danh điện tử trên ứng dụng VNeID trong vòng 07 ngày kể từ ngày nhận thông báo kết quả cấp tài khoản; sau 07 ngày nếu không được kích hoạt thì liên hệ cơ quan quản lý định danh và xác thực điện tử qua tổng đài tiếp nhận và giải quyết yêu cầu để kích hoạt. B, C, D sai cả về số ngày và cách xử lý quá hạn.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "3.docx",
+      "page": "3.docx",
+      "original_no": 12
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd59-c13",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 59/2022/NĐ-CP (Định danh ĐT)",
+    "exam": "NĐ 59/2022/NĐ-CP Định danh ĐT (25 câu)",
+    "question": "Theo Điều 19 Nghị định số 59/2022/NĐ-CP, khi có đề nghị khóa hoặc mở khóa tài khoản định danh điện tử từ cơ quan tiến hành tố tụng, cơ quan chức năng có thẩm quyền hoặc bên sử dụng dịch vụ, thủ trưởng cơ quan Công an nơi tiếp nhận đề nghị phải xem xét, phê duyệt (hoặc trả lời từ chối bằng văn bản nêu rõ lý do) trong thời hạn bao lâu?",
+    "options": {
+      "A": "Ngay trong vòng 24 giờ kể từ khi nhận được đề nghị.",
+      "B": "Trong thời hạn 01 ngày làm việc kể từ ngày tiếp nhận đề nghị.",
+      "C": "Trong thời hạn 02 ngày làm việc kể từ ngày tiếp nhận đề nghị.",
+      "D": "Trong thời hạn 05 ngày làm việc kể từ ngày tiếp nhận đề nghị."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm c khoản 1, điểm c khoản 2, điểm c khoản 3 và điểm c khoản 4 Điều 19 Nghị định 59/2022/NĐ-CP, trong thời hạn 02 ngày làm việc, thủ trưởng cơ quan Công an nơi tiếp nhận đề nghị phê duyệt việc khóa hoặc mở khóa tài khoản và thông báo tới cơ quan, tổ chức đề nghị và chủ thể (trừ trường hợp hệ thống tự động khóa/mở khóa ngay theo điểm a). Các mốc 24 giờ, 01 ngày làm việc hay 05 ngày làm việc ở A, B, D không chính xác.",
+    "formula_or_steps": "Khóa/mở khóa tự động (chết, thu hồi CCCD, hết hạn hộ chiếu/cư trú, giải thể...) -> Hệ thống xử lý tự động | Theo đề nghị CQ tố tụng/chức năng/bên dùng DV -> Phê duyệt trong 02 ngày làm việc",
+    "vocab": [],
+    "source": {
+      "file": "3.docx",
+      "page": "3.docx",
+      "original_no": 13
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd59-c14",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 59/2022/NĐ-CP (Định danh ĐT)",
+    "exam": "NĐ 59/2022/NĐ-CP Định danh ĐT (25 câu)",
+    "question": "Theo Điều 21 Nghị định số 59/2022/NĐ-CP, thời hạn lưu trữ thông tin trong hệ thống định danh và xác thực điện tử được quy định như thế nào?",
+    "options": {
+      "A": "Thông tin về tài khoản định danh điện tử và thông tin lịch sử sử dụng tài khoản đều được lưu trữ tối đa 10 năm.",
+      "B": "Thông tin về tài khoản định danh điện tử được lưu trữ vĩnh viễn; thông tin lịch sử về việc sử dụng tài khoản được lưu trữ trong thời hạn 05 năm kể từ thời điểm sử dụng tài khoản.",
+      "C": "Thông tin về tài khoản định danh điện tử được lưu trữ 20 năm kể từ khi khóa tài khoản; thông tin lịch sử sử dụng được lưu trữ 02 năm.",
+      "D": "Thông tin về tài khoản định danh điện tử được lưu trữ vĩnh viễn; thông tin lịch sử về việc sử dụng tài khoản chỉ được lưu trữ 01 năm."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 2 Điều 21 Nghị định 59/2022/NĐ-CP, thông tin về tài khoản định danh điện tử được lưu trữ vĩnh viễn trong hệ thống định danh và xác thực điện tử; còn thông tin lịch sử về việc sử dụng tài khoản định danh điện tử được lưu trữ với thời hạn 05 năm kể từ thời điểm sử dụng tài khoản. A, C, D sai thời hạn lưu trữ.",
+    "formula_or_steps": "Thông tin tài khoản ĐDĐT: Vĩnh viễn | Lịch sử sử dụng tài khoản: 05 năm",
+    "vocab": [],
+    "source": {
+      "file": "3.docx",
+      "page": "3.docx",
+      "original_no": 14
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd59-c15",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 59/2022/NĐ-CP (Định danh ĐT)",
+    "exam": "NĐ 59/2022/NĐ-CP Định danh ĐT (25 câu)",
+    "question": "Theo Điều 22 Nghị định số 59/2022/NĐ-CP, tổ chức có nhu cầu kết nối hệ thống thông tin của mình với hệ thống định danh và xác thực điện tử phải bảo đảm an toàn thông tin theo tiêu chí cấp độ nào trở lên và được cơ quan quản lý xem xét, quyết định cho phép kết nối trong thời hạn bao lâu?",
+    "options": {
+      "A": "Hệ thống thông tin cấp độ 2 trở lên; thời hạn xem xét là 15 ngày kể từ ngày nhận đề nghị.",
+      "B": "Hệ thống thông tin cấp độ 4 trở lên; thời hạn xem xét là 10 ngày làm việc kể từ ngày nhận đề nghị.",
+      "C": "Hệ thống thông tin cấp độ 3 trở lên; thời hạn xem xét là 15 ngày làm việc kể từ ngày nhận đề nghị.",
+      "D": "Hệ thống thông tin cấp độ 3 trở lên; thời hạn xem xét, quyết định cho phép kết nối là 30 ngày kể từ ngày nhận được đề nghị kết nối."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm b khoản 1 Điều 22 Nghị định 59/2022/NĐ-CP, hệ thống thông tin phục vụ kết nối phải bảo đảm an toàn theo tiêu chí hệ thống thông tin cấp độ 3 trở lên. Theo điểm c khoản 2 Điều 22, trong thời hạn 30 ngày kể từ ngày nhận được đề nghị kết nối, cơ quan quản lý định danh và xác thực điện tử xem xét, quyết định cho phép kết nối bằng văn bản (hoặc trả lời nêu rõ lý do nếu không đồng ý). A, B sai cấp độ; C sai thời hạn 15 ngày làm việc.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "3.docx",
+      "page": "3.docx",
+      "original_no": 15
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd59-c16",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 59/2022/NĐ-CP (Định danh ĐT)",
+    "exam": "NĐ 59/2022/NĐ-CP Định danh ĐT (25 câu)",
+    "question": "Theo Điều 24 Nghị định số 59/2022/NĐ-CP quy định về 04 mức độ xác thực tài khoản định danh điện tử, sự khác biệt chính giữa xác thực mức độ 2 và xác thực mức độ 3 là gì?",
+    "options": {
+      "A": "Mức độ 2 dựa trên 02 yếu tố xác thực khác nhau không có sinh trắc học; mức độ 3 dựa trên từ 02 yếu tố xác thực khác nhau trở lên trong đó có 01 thông tin về sinh trắc học.",
+      "B": "Mức độ 2 dựa trên 01 yếu tố xác thực không có sinh trắc học; mức độ 3 dựa trên 02 yếu tố xác thực không có sinh trắc học.",
+      "C": "Mức độ 2 dùng cho giao dịch qua ứng dụng VNeID; mức độ 3 bắt buộc phải đối chiếu đồng thời ảnh chân dung và vân tay trực tiếp với thẻ CCCD.",
+      "D": "Mức độ 2 chỉ áp dụng cho công dân Việt Nam; mức độ 3 chỉ áp dụng riêng cho tài khoản của tổ chức và doanh nghiệp."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo Điều 24 Nghị định 59/2022/NĐ-CP: Mức độ 1 dựa trên 01 yếu tố (không có sinh trắc học); Mức độ 2 dựa trên 02 yếu tố khác nhau (không có sinh trắc học); Mức độ 3 dựa trên từ 02 yếu tố khác nhau trở lên trong đó có 01 thông tin về sinh trắc học; Mức độ 4 dựa trên ảnh chân dung, vân tay đối chiếu với thẻ CCCD/CSDL CCCD/CSDL XNC. Vì vậy B nhầm định nghĩa Mức 1 và Mức 2, C nhầm sang Mức 4, D sai đối tượng áp dụng.",
+    "formula_or_steps": "Mức 1: 1 yếu tố (0 STH) | Mức 2: 2 yếu tố (0 STH) | Mức 3: >=2 yếu tố (có 1 STH) | Mức 4: Ảnh chân dung + vân tay đối khớp CSDL",
+    "vocab": [],
+    "source": {
+      "file": "3.docx",
+      "page": "3.docx",
+      "original_no": 16
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd59-c17",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 59/2022/NĐ-CP (Định danh ĐT)",
+    "exam": "NĐ 59/2022/NĐ-CP Định danh ĐT (25 câu)",
+    "question": "Theo Điều 27 Nghị định số 59/2022/NĐ-CP, tổ chức muốn cung cấp dịch vụ xác thực điện tử phải đáp ứng điều kiện nào về loại hình tổ chức và nhân sự?",
+    "options": {
+      "A": "Là mọi doanh nghiệp công nghệ thông tin thành lập hợp pháp tại Việt Nam, có nhân sự tốt nghiệp cao đẳng CNTT trở lên.",
+      "B": "Là ngân hàng thương mại hoặc doanh nghiệp viễn thông có vốn nhà nước chi phối, người đại diện pháp luật có thể là người nước ngoài cư trú tại Việt Nam.",
+      "C": "Phải là đơn vị sự nghiệp công lập, doanh nghiệp trong Công an nhân dân; người đứng đầu/đại diện pháp luật là công dân Việt Nam thường trú tại Việt Nam và có nhân sự trình độ đại học trở lên chuyên ngành an toàn thông tin, CNTT hoặc điện tử viễn thông.",
+      "D": "Là tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng, có nhân sự tốt nghiệp đại học chuyên ngành tài chính – ngân hàng hoặc luật."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 2 Điều 27 Nghị định 59/2022/NĐ-CP, tổ chức cung cấp dịch vụ xác thực điện tử phải là đơn vị sự nghiệp công lập, doanh nghiệp trong Công an nhân dân; người đứng đầu tổ chức/người đại diện theo pháp luật là công dân Việt Nam thường trú tại Việt Nam; và có nhân sự có bằng đại học trở lên chuyên ngành an toàn thông tin hoặc công nghệ thông tin hoặc điện tử viễn thông. Các phương án A, B, D đều sai điều kiện chủ thể hoặc trình độ nhân sự.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "3.docx",
+      "page": "3.docx",
+      "original_no": 17
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd59-c18",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 59/2022/NĐ-CP (Định danh ĐT)",
+    "exam": "NĐ 59/2022/NĐ-CP Định danh ĐT (25 câu)",
+    "question": "Theo điểm d khoản 2 Điều 28 Nghị định số 59/2022/NĐ-CP, kể từ ngày nhận đủ hồ sơ hợp lệ, Bộ Công an thực hiện việc thẩm định, kiểm tra thực tế và cấp Giấy xác nhận đủ điều kiện kinh doanh dịch vụ xác thực điện tử trong thời hạn bao lâu?",
+    "options": {
+      "A": "10 ngày làm việc.",
+      "B": "15 ngày làm việc.",
+      "C": "20 ngày.",
+      "D": "30 ngày."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm d khoản 2 Điều 28 Nghị định 59/2022/NĐ-CP, trong thời hạn 30 ngày kể từ ngày nhận đủ hồ sơ hợp lệ, Bộ Công an thực hiện thẩm định, kiểm tra thực tế tại tổ chức, doanh nghiệp và cấp Giấy xác nhận đủ điều kiện kinh doanh dịch vụ xác thực điện tử theo Mẫu XT03 (hoặc thông báo bằng văn bản nêu rõ lý do nếu từ chối). Trong quy trình này, mốc 03 ngày làm việc áp dụng cho thông báo bổ sung hồ sơ/lấy ý kiến bộ ngành và 10 ngày là thời hạn bộ ngành trả lời ý kiến.",
+    "formula_or_steps": "Cấp mới Giấy xác nhận (Điều 28): 30 ngày | Thông báo bổ sung / lấy ý kiến bộ ngành: 03 ngày làm việc | Bộ ngành trả lời: 10 ngày",
+    "vocab": [],
+    "source": {
+      "file": "3.docx",
+      "page": "3.docx",
+      "original_no": 18
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd59-c19",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 59/2022/NĐ-CP (Định danh ĐT)",
+    "exam": "NĐ 59/2022/NĐ-CP Định danh ĐT (25 câu)",
+    "question": "Theo Điều 29 Nghị định số 59/2022/NĐ-CP, thời hạn Bộ Công an giải quyết đối với trường hợp thay đổi người đại diện theo pháp luật, địa chỉ trụ sở, tên giao dịch trên Giấy xác nhận đủ điều kiện kinh doanh dịch vụ xác thực điện tử và trường hợp cấp lại do bị mất hoặc hư hỏng lần lượt là bao lâu?",
+    "options": {
+      "A": "15 ngày đối với thay đổi thông tin và 05 ngày làm việc đối với cấp lại do mất hoặc hư hỏng.",
+      "B": "10 ngày đối với thay đổi thông tin (kể từ ngày nhận đủ hồ sơ hợp lệ) và 03 ngày làm việc đối với cấp lại do bị mất hoặc hư hỏng.",
+      "C": "30 ngày đối với thay đổi thông tin và 10 ngày làm việc đối với cấp lại do bị mất hoặc hư hỏng.",
+      "D": "07 ngày làm việc đối với thay đổi thông tin và 01 ngày làm việc đối với cấp lại do bị mất hoặc hư hỏng."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm a khoản 1 Điều 29 Nghị định 59/2022/NĐ-CP, khi thay đổi người đại diện theo pháp luật, địa chỉ trụ sở, tên giao dịch thì thời hạn giải quyết là 10 ngày kể từ ngày nhận đủ hồ sơ hợp lệ (chỉ trường hợp thay đổi phương án, quy trình hoạt động mới là 30 ngày theo điểm b khoản 1). Theo điểm b khoản 2 Điều 29, cấp lại do bị mất hoặc hư hỏng giải quyết trong 03 ngày làm việc. A, C, D sai các mốc thời hạn này.",
+    "formula_or_steps": "Thay đổi đại diện/trụ sở/tên: 10 ngày | Thay đổi phương án, quy trình: 30 ngày | Cấp lại do mất/hư hỏng: 03 ngày làm việc",
+    "vocab": [],
+    "source": {
+      "file": "3.docx",
+      "page": "3.docx",
+      "original_no": 19
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd59-c20",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 59/2022/NĐ-CP (Định danh ĐT)",
+    "exam": "NĐ 59/2022/NĐ-CP Định danh ĐT (25 câu)",
+    "question": "Theo điểm a khoản 1 Điều 30 Nghị định số 59/2022/NĐ-CP, tổ chức cung cấp dịch vụ xác thực điện tử bị thu hồi Giấy xác nhận đủ điều kiện kinh doanh dịch vụ xác thực điện tử nếu không hoạt động liên tục trong thời gian bao lâu?",
+    "options": {
+      "A": "Từ 06 tháng trở lên.",
+      "B": "Từ 03 tháng trở lên.",
+      "C": "Từ 09 tháng trở lên.",
+      "D": "Từ 12 tháng trở lên."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 30 Nghị định 59/2022/NĐ-CP, tổ chức cung cấp dịch vụ xác thực điện tử bị thu hồi Giấy xác nhận trong các trường hợp: (a) Không hoạt động liên tục từ 06 tháng trở lên; (b) Bị giải thể hoặc phá sản; (c) Không tiếp tục cung cấp dịch vụ; (d) Vi phạm pháp luật về bảo vệ dữ liệu cá nhân, an toàn thông tin, an ninh mạng. Các mốc 03, 09, 12 tháng ở B, C, D đều sai.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "3.docx",
+      "page": "3.docx",
+      "original_no": 20
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd59-c21",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 59/2022/NĐ-CP (Định danh ĐT)",
+    "exam": "NĐ 59/2022/NĐ-CP Định danh ĐT (25 câu)",
+    "question": "Theo khoản 1 Điều 34 Nghị định số 59/2022/NĐ-CP, trách nhiệm của tổ chức cung cấp dịch vụ xác thực điện tử về thời gian duy trì dịch vụ và chế độ báo cáo định kỳ được quy định như thế nào?",
+    "options": {
+      "A": "Duy trì dịch vụ trong giờ hành chính các ngày làm việc và gửi báo cáo định kỳ hằng quý cho Bộ Thông tin và Truyền thông.",
+      "B": "Bảo đảm dịch vụ liên tục 24/7 và gửi báo cáo định kỳ 01 tháng, 06 tháng cho Ủy ban nhân dân cấp tỉnh.",
+      "C": "Bảo đảm kênh tiếp nhận thông tin và việc sử dụng dịch vụ liên tục 24 giờ trong ngày và 7 ngày trong tuần; gửi báo cáo định kỳ 06 tháng, 01 năm về hoạt động xác thực điện tử cho cơ quan quản lý định danh và xác thực điện tử.",
+      "D": "Bảo đảm dịch vụ liên tục 24/7 và chỉ phải lập báo cáo tổng kết 01 năm một lần gửi Văn phòng Chính phủ."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm b và điểm đ khoản 1 Điều 34 Nghị định 59/2022/NĐ-CP, tổ chức cung cấp dịch vụ xác thực điện tử phải bảo đảm kênh tiếp nhận thông tin và việc sử dụng dịch vụ liên tục 24 giờ trong ngày và 7 ngày trong tuần (24/7), đồng thời gửi báo cáo định kỳ 06 tháng, 01 năm về hoạt động xác thực điện tử cho cơ quan quản lý định danh và xác thực điện tử (hoặc khi có yêu cầu). A, B, D sai tần suất báo cáo hoặc cơ quan nhận báo cáo.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "3.docx",
+      "page": "3.docx",
+      "original_no": 21
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd59-c22",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 59/2022/NĐ-CP (Định danh ĐT)",
+    "exam": "NĐ 59/2022/NĐ-CP Định danh ĐT (25 câu)",
+    "question": "Theo Điều 38 Nghị định số 59/2022/NĐ-CP, cơ quan nào có trách nhiệm chủ trì, phối hợp với Bộ Công an đánh giá an toàn mật mã đối với bên sử dụng dịch vụ xác thực điện tử và hướng dẫn áp dụng tiêu chuẩn, quy chuẩn kỹ thuật mật mã dân sự?",
+    "options": {
+      "A": "Bộ Thông tin và Truyền thông.",
+      "B": "Ban Cơ yếu Chính phủ.",
+      "C": "Bộ Quốc phòng.",
+      "D": "Bộ Khoa học và Công nghệ."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 2 Điều 38 Nghị định 59/2022/NĐ-CP, Ban Cơ yếu Chính phủ có trách nhiệm hướng dẫn áp dụng tiêu chuẩn, quy chuẩn kỹ thuật mật mã dân sự và sử dụng dịch vụ chứng thực chữ ký số chuyên dùng Chính phủ trong hoạt động định danh và xác thực điện tử; đồng thời chủ trì, phối hợp với Bộ Công an đánh giá an toàn mật mã đối với bên sử dụng dịch vụ xác thực điện tử. Bộ TT&TT (Điều 36) chủ trì kết nối Nền tảng tích hợp, chia sẻ dữ liệu quốc gia; Bộ Quốc phòng (Điều 37) hướng dẫn trong lĩnh vực quốc phòng.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "3.docx",
+      "page": "3.docx",
+      "original_no": 22
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd59-c23",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 59/2022/NĐ-CP (Định danh ĐT)",
+    "exam": "NĐ 59/2022/NĐ-CP Định danh ĐT (25 câu)",
+    "question": "Theo khoản 1 Điều 39 Nghị định số 59/2022/NĐ-CP, các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ và Ủy ban nhân dân cấp tỉnh phải hoàn thành việc kết nối hệ thống định danh và xác thực điện tử với Cổng dịch vụ công quốc gia, Hệ thống thông tin giải quyết thủ tục hành chính cấp bộ, cấp tỉnh chậm nhất vào ngày nào?",
+    "options": {
+      "A": "Ngày 31 tháng 12 năm 2022.",
+      "B": "Ngày 01 tháng 01 năm 2024.",
+      "C": "Ngày 31 tháng 12 năm 2023.",
+      "D": "Ngày 30 tháng 6 năm 2024."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 39 Nghị định 59/2022/NĐ-CP, các bộ khác, cơ quan ngang bộ, cơ quan thuộc Chính phủ, UBND tỉnh, thành phố trực thuộc trung ương phối hợp với Bộ Công an thực hiện kết nối hệ thống định danh và xác thực điện tử với Cổng dịch vụ công quốc gia, Hệ thống thông tin giải quyết thủ tục hành chính cấp bộ, cấp tỉnh với thời hạn chậm nhất hoàn thành là ngày 30 tháng 6 năm 2024. Các mốc ở A, B, C đều không đúng.",
+    "formula_or_steps": "Hạn chót hoàn thành kết nối (Điều 39): 30/06/2024 -> Hết hạn dùng tài khoản Cổng DVC cũ (Điều 40): 01/07/2024",
+    "vocab": [],
+    "source": {
+      "file": "3.docx",
+      "page": "3.docx",
+      "original_no": 23
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd59-c24",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 59/2022/NĐ-CP (Định danh ĐT)",
+    "exam": "NĐ 59/2022/NĐ-CP Định danh ĐT (25 câu)",
+    "question": "Theo khoản 1 và khoản 2 Điều 40 Nghị định số 59/2022/NĐ-CP, Nghị định có hiệu lực thi hành từ ngày nào và tài khoản do Cổng dịch vụ công quốc gia, Hệ thống thông tin giải quyết thủ tục hành chính cấp bộ, cấp tỉnh tạo lập được sử dụng để thực hiện thủ tục hành chính trên môi trường điện tử đến thời điểm nào?",
+    "options": {
+      "A": "Có hiệu lực từ ngày 20/10/2022; tài khoản của Cổng dịch vụ công quốc gia và hệ thống giải quyết TTHC cấp bộ, cấp tỉnh được sử dụng đến ngày 01/7/2024.",
+      "B": "Có hiệu lực từ ngày 05/09/2022; tài khoản của Cổng dịch vụ công quốc gia và hệ thống giải quyết TTHC cấp bộ, cấp tỉnh được sử dụng đến ngày 30/6/2024.",
+      "C": "Có hiệu lực từ ngày 20/10/2022; tài khoản cũ được tiếp tục sử dụng song song đến hết ngày 31/12/2024.",
+      "D": "Có hiệu lực từ ngày 01/01/2023; tài khoản cũ được tiếp tục sử dụng đến ngày 01/7/2025."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 40 Nghị định 59/2022/NĐ-CP, Nghị định có hiệu lực thi hành từ ngày 20/10/2022 (ngày 05/09/2022 ở phương án B là ngày ban hành, không phải ngày có hiệu lực). Theo khoản 2 Điều 40, tài khoản do Cổng dịch vụ công quốc gia, Hệ thống thông tin giải quyết TTHC cấp bộ, cấp tỉnh được sử dụng trên môi trường điện tử đến ngày 01/7/2024. Phương án C và D sai mốc chuyển tiếp.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "3.docx",
+      "page": "3.docx",
+      "original_no": 24
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd59-c25",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 59/2022/NĐ-CP (Định danh ĐT)",
+    "exam": "NĐ 59/2022/NĐ-CP Định danh ĐT (25 câu)",
+    "question": "Theo Phụ lục ban hành kèm theo Nghị định số 59/2022/NĐ-CP (danh mục 05 biểu mẫu từ Mẫu XT01 đến Mẫu XT05), phát biểu nào sau đây là ĐÚNG?",
+    "options": {
+      "A": "Mẫu XT01 là Giấy xác nhận đủ điều kiện kinh doanh dịch vụ xác thực điện tử; Mẫu XT03 là Tờ khai đề nghị cấp Giấy xác nhận.",
+      "B": "Mẫu XT02 là Báo cáo định kỳ về hoạt động cung cấp dịch vụ xác thực điện tử; Mẫu XT05 là Tờ khai đề nghị cấp lại/thay đổi Giấy xác nhận.",
+      "C": "Mẫu XT01 là Tờ khai đề nghị cấp, Mẫu XT02 là Tờ khai đề nghị cấp lại/thay đổi, Mẫu XT03 là Giấy xác nhận, Mẫu XT04 là Quyết định thu hồi Giấy xác nhận và Mẫu XT05 là Báo cáo định kỳ về hoạt động cung cấp dịch vụ xác thực điện tử.",
+      "D": "Mẫu XT03 là Quyết định về việc thu hồi Giấy xác nhận đủ điều kiện kinh doanh dịch vụ xác thực điện tử; Mẫu XT04 là Giấy xác nhận đủ điều kiện kinh doanh dịch vụ xác thực điện tử."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo Phụ lục Nghị định 59/2022/NĐ-CP, 05 biểu mẫu gồm: Mẫu XT01 (Tờ khai đề nghị cấp Giấy xác nhận), Mẫu XT02 (Tờ khai đề nghị cấp lại/thay đổi Giấy xác nhận), Mẫu XT03 (Giấy xác nhận đủ điều kiện kinh doanh dịch vụ xác thực điện tử), Mẫu XT04 (Quyết định về việc thu hồi Giấy xác nhận) và Mẫu XT05 (Báo cáo định kỳ về hoạt động cung cấp dịch vụ xác thực điện tử). A đảo ngược XT01 và XT03; B đảo ngược XT02 và XT05; D đảo ngược XT03 và XT04.",
+    "formula_or_steps": "XT01: Cấp mới | XT02: Cấp lại/thay đổi | XT03: Giấy xác nhận | XT04: QĐ thu hồi | XT05: Báo cáo định kỳ",
+    "vocab": [],
+    "source": {
+      "file": "3.docx",
+      "page": "Phụ lục",
+      "original_no": 25
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  }
+]

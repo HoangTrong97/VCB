@@ -1,0 +1,752 @@
+[
+  {
+    "id": "tt17-c01",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 17/2024/TT-NHNN (Mở TKTT)",
+    "exam": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+    "question": "Theo Điều 2 Thông tư 17/2024/TT-NHNN, nhóm tổ chức cung ứng dịch vụ thanh toán nào sau đây được mở tài khoản thanh toán cho khách hàng?",
+    "options": {
+      "A": "Ngân hàng Nhà nước Việt Nam, ngân hàng thương mại, công ty tài chính và quỹ tín dụng nhân dân.",
+      "B": "Ngân hàng Nhà nước Việt Nam, ngân hàng (NHTM, ngân hàng chính sách, ngân hàng hợp tác xã) và chi nhánh ngân hàng nước ngoài.",
+      "C": "Ngân hàng thương mại, tổ chức tài chính vi mô, quỹ tín dụng nhân dân và chi nhánh ngân hàng nước ngoài.",
+      "D": "Ngân hàng Nhà nước Việt Nam, ngân hàng thương mại, công ty cho thuê tài chính và tổ chức cung ứng dịch vụ trung gian thanh toán."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 2 Thông tư 17/2024/TT-NHNN (trang 1), tổ chức cung ứng dịch vụ thanh toán được mở tài khoản thanh toán gồm: (a) Ngân hàng Nhà nước Việt Nam; (b) Ngân hàng thương mại, ngân hàng chính sách, ngân hàng hợp tác xã; (c) Chi nhánh ngân hàng nước ngoài. Các phương án A, C, D sai vì đưa thêm công ty tài chính, quỹ tín dụng nhân dân, tổ chức tài chính vi mô, công ty cho thuê tài chính hoặc tổ chức trung gian thanh toán không thuộc phạm vi quy định tại khoản này.",
+    "formula_or_steps": "3 nhóm TCCC DVTT mở TKTT: NHNN + Ngân hàng (NHTM, NHCS, NHHTX) + Chi nhánh NH nước ngoài.",
+    "vocab": [],
+    "source": {
+      "file": "17-nhnn.pdf",
+      "page": 1,
+      "original_no": 1
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt17-c02",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 17/2024/TT-NHNN (Mở TKTT)",
+    "exam": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+    "question": "Theo Điều 3 và Điều 4 Thông tư 17/2024/TT-NHNN, phát biểu nào sau đây đúng về các hình thức tài khoản thanh toán và việc trả lãi đối với số dư tài khoản thanh toán?",
+    "options": {
+      "A": "Tài khoản chung chỉ dành cho cá nhân cùng đứng tên và được trả lãi theo mức lãi suất thỏa thuận riêng với khách hàng.",
+      "B": "Số dư TKTT tại ngân hàng thương mại không được trả lãi, chỉ số dư tại NHNN mới được trả lãi theo quyết định của Thống đốc.",
+      "C": "TKTT chung có ít nhất hai chủ thể là tổ chức, cá nhân cùng đứng tên; số dư tại ngân hàng hưởng lãi không kỳ hạn niêm yết công khai.",
+      "D": "Tài khoản thanh toán gồm hai hình thức là cá nhân và tổ chức; mức lãi suất do Hiệp hội Ngân hàng quy định thống nhất hằng năm."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1, 4 Điều 3 và khoản 1 Điều 4 Thông tư 17/2024/TT-NHNN (trang 2), tài khoản thanh toán gồm 3 hình thức (cá nhân, tổ chức, tài khoản chung có ít nhất 2 chủ thể trở lên là tổ chức, cá nhân cùng đứng tên); số dư trên TKTT mở tại ngân hàng, chi nhánh ngân hàng nước ngoài được tính lãi theo mức lãi suất tiền gửi không kỳ hạn do ngân hàng ấn định và niêm yết công khai phù hợp quyết định của Thống đốc NHNN. A sai vì chủ TKTT chung có thể là tổ chức hoặc cá nhân; B và D sai về chính sách trả lãi và số lượng hình thức TKTT.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "17-nhnn.pdf",
+      "page": 2,
+      "original_no": 2
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt17-c03",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 17/2024/TT-NHNN (Mở TKTT)",
+    "exam": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+    "question": "Theo Điều 5 Thông tư 17/2024/TT-NHNN, quy định nào sau đây đúng về việc ủy quyền trong sử dụng tài khoản thanh toán?",
+    "options": {
+      "A": "Chủ tài khoản là cá nhân chỉ được ủy quyền bằng văn bản cho một cá nhân khác, không được phép ủy quyền cho pháp nhân.",
+      "B": "Đối với tài khoản của tổ chức, văn bản ủy quyền chỉ cần chữ ký của người đại diện hợp pháp, không cần kế toán trưởng.",
+      "C": "Ngân hàng chỉ cần lưu giữ văn bản ủy quyền của chủ tài khoản, không bắt buộc xác minh thông tin người được ủy quyền.",
+      "D": "Cá nhân được ủy quyền cho cá nhân hoặc pháp nhân; tổ chức ủy quyền cho cá nhân và phải xác minh người được ủy quyền."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm a, b khoản 1 và khoản 2 Điều 5 Thông tư 17/2024/TT-NHNN (trang 2), chủ TK cá nhân gửi văn bản ủy quyền kèm tài liệu xác minh nhận biết đối với cá nhân hoặc pháp nhân được ủy quyền (theo khoản 2, 3 Điều 12); chủ TK tổ chức gửi văn bản ủy quyền của người đại diện hợp pháp và kế toán trưởng (hoặc người phụ trách kế toán) kèm tài liệu xác minh đối với cá nhân được ủy quyền (theo khoản 2 Điều 12), đồng thời ngân hàng phải áp dụng biện pháp xác minh thông tin nhận biết người được ủy quyền theo khoản 2 Điều 15. Do đó A, B, C đều sai.",
+    "formula_or_steps": "TK cá nhân -> ủy quyền cho cá nhân/pháp nhân. TK tổ chức -> văn bản của (Người ĐD hợp pháp + KTT) ủy quyền cho cá nhân.",
+    "vocab": [],
+    "source": {
+      "file": "17-nhnn.pdf",
+      "page": 2,
+      "original_no": 3
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt17-c04",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 17/2024/TT-NHNN (Mở TKTT)",
+    "exam": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+    "question": "Theo Điều 6 Thông tư 17/2024/TT-NHNN, sau khi thực hiện phong tỏa một phần số dư trên tài khoản thanh toán của khách hàng, ngân hàng phải xử lý như thế nào?",
+    "options": {
+      "A": "Thông báo lý do, phạm vi cho chủ tài khoản (trừ khi cơ quan thẩm quyền yêu cầu không báo); phần không phong tỏa vẫn dùng bình thường.",
+      "B": "Bắt buộc thông báo ngay cho chủ tài khoản trong mọi trường hợp không ngoại lệ, đồng thời tạm ngừng toàn bộ giao dịch trên phần số dư còn lại.",
+      "C": "Chỉ thông báo cho chủ tài khoản khi chấm dứt phong tỏa và tạm chuyển toàn bộ phần không bị phong tỏa sang tài khoản tạm giữ của ngân hàng.",
+      "D": "Thông báo bằng văn bản trước 03 ngày làm việc khi phong tỏa một phần và tự động phong tỏa nốt phần còn lại nếu khách hàng không khiếu nại."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 3 và khoản 4 Điều 6 Thông tư 17/2024/TT-NHNN (trang 3), sau khi phong tỏa, tổ chức cung ứng dịch vụ thanh toán phải thông báo cho chủ tài khoản hoặc người đại diện về lý do và phạm vi phong tỏa (theo hình thức đã thỏa thuận tại Điều 13), trừ trường hợp cơ quan có thẩm quyền có văn bản yêu cầu không thông báo; đối với phần không bị phong tỏa thì vẫn được sử dụng bình thường. B, C, D sai về ngoại lệ không thông báo và quyền sử dụng phần số dư không bị phong tỏa.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "17-nhnn.pdf",
+      "page": 3,
+      "original_no": 4
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt17-c05",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 17/2024/TT-NHNN (Mở TKTT)",
+    "exam": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+    "question": "Theo Điều 7 Thông tư 17/2024/TT-NHNN, đơn vị nào của Ngân hàng Nhà nước mở tài khoản thanh toán cho Kho bạc Nhà nước Trung ương và trụ sở chính của các tổ chức tín dụng?",
+    "options": {
+      "A": "Ngân hàng Nhà nước chi nhánh tỉnh, thành phố trực thuộc Trung ương nơi đặt trụ sở chính.",
+      "B": "Vụ Thanh toán thuộc Ngân hàng Nhà nước Việt Nam.",
+      "C": "Sở Giao dịch Ngân hàng Nhà nước.",
+      "D": "Cục Phát hành và Kho quỹ Ngân hàng Nhà nước."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 7 Thông tư 17/2024/TT-NHNN (trang 3), Sở Giao dịch Ngân hàng Nhà nước mở tài khoản thanh toán cho các tổ chức: (a) Tổ chức tín dụng (trụ sở chính); (b) Chi nhánh ngân hàng nước ngoài tại Việt Nam; (c) Kho bạc Nhà nước Trung ương; (d) Các tổ chức khác theo khoản 2 Điều 13 Nghị định 52/2024/NĐ-CP. A sai vì NHNN chi nhánh tỉnh/thành phố mở tài khoản cho Kho bạc Nhà nước cấp tỉnh, huyện và các TCTD, CNNHNN trên địa bàn (khoản 2 Điều 7); B và D không có thẩm quyền mở TKTT.",
+    "formula_or_steps": "Sở GD NHNN: TCTD (trụ sở chính), CNNHNN, KBNN Trung ương. NHNN chi nhánh: KBNN tỉnh/huyện, TCTD/CNNHNN trên địa bàn.",
+    "vocab": [],
+    "source": {
+      "file": "17-nhnn.pdf",
+      "page": 3,
+      "original_no": 5
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt17-c06",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 17/2024/TT-NHNN (Mở TKTT)",
+    "exam": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+    "question": "Theo Điều 8 và Điều 9 Thông tư 17/2024/TT-NHNN, tài khoản thanh toán của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài mở tại Sở Giao dịch Ngân hàng Nhà nước được sử dụng để thực hiện các giao dịch đặc thù nào?",
+    "options": {
+      "A": "Chỉ dùng để nộp, rút tiền mặt phục vụ công tác điều hòa tiền mặt nội bộ, không được dùng cho giao dịch giấy tờ có giá.",
+      "B": "Thanh toán nghiệp vụ thị trường mở, mua bán công cụ chuyển nhượng, trái phiếu Chính phủ, tín phiếu Kho bạc và tín phiếu NHNN.",
+      "C": "Nhận tiền gửi tiết kiệm trực tiếp từ khách hàng cá nhân thông qua hệ thống thanh toán điện tử liên ngân hàng của NHNN.",
+      "D": "Thanh toán các khoản chi tiêu hành chính nội bộ của Vụ Thanh toán và thực hiện cấp vốn điều lệ cho các ngân hàng mới thành lập."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 9 Thông tư 17/2024/TT-NHNN (trang 4), tài khoản thanh toán của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài mở tại Sở Giao dịch Ngân hàng Nhà nước được sử dụng để thực hiện giao dịch thanh toán khi tham gia nghiệp vụ thị trường mở, mua bán công cụ chuyển nhượng, trái phiếu Chính phủ, tín phiếu Kho bạc, tín phiếu Ngân hàng Nhà nước và các hoạt động khác theo quy định pháp luật. A sai vì bỏ sót giao dịch thị trường mở/giấy tờ có giá; C và D không thuộc mục đích sử dụng quy định tại Điều 9.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "17-nhnn.pdf",
+      "page": 4,
+      "original_no": 6
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt17-c07",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 17/2024/TT-NHNN (Mở TKTT)",
+    "exam": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+    "question": "Theo điểm a khoản 3 Điều 9 Thông tư 17/2024/TT-NHNN, Sở Giao dịch Ngân hàng Nhà nước hoặc Ngân hàng Nhà nước chi nhánh KHÔNG được chủ động trích (ghi Nợ) tài khoản thanh toán của khách hàng trong trường hợp nào sau đây?",
+    "options": {
+      "A": "Thu các khoản nợ đến hạn, quá hạn, tiền lãi và phí phát sinh trong quá trình quản lý tài khoản và cung ứng dịch vụ thanh toán.",
+      "B": "Điều chỉnh khoản mục hạch toán sai, không đúng bản chất hoặc không phù hợp nội dung tài khoản thanh toán theo quy định pháp luật.",
+      "C": "Khi phát hiện đã ghi Có nhầm vào tài khoản khách hàng hoặc theo yêu cầu hủy/hoàn trả lệnh chuyển Có của bên chuyển tiền do sai sót so với lệnh thanh toán.",
+      "D": "Khi nhận được đề nghị bằng miệng qua điện thoại của một tổ chức tín dụng khác nhằm thu hồi khoản vay liên ngân hàng chưa đến hạn."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm a khoản 3 Điều 9 Thông tư 17/2024/TT-NHNN (trang 4), Sở Giao dịch NHNN và NHNN chi nhánh chỉ được chủ động trích (ghi Nợ) trong 4 trường hợp: (i) thu nợ đến hạn/quá hạn, lãi, phí theo quy định NHNN; (ii) điều chỉnh hạch toán sai/không đúng bản chất; (iii) ghi Có nhầm hoặc theo yêu cầu hủy/hoàn trả lệnh chuyển Có do sai sót so với lệnh người chuyển; (iv) theo yêu cầu bằng văn bản của cơ quan có thẩm quyền trong cưỡng chế thi hành án, xử phạt vi phạm hành chính, thu thuế hoặc nghĩa vụ thanh toán khác. Phương án D sai vì không có căn cứ văn bản của cơ quan có thẩm quyền và khoản vay chưa đến hạn.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "17-nhnn.pdf",
+      "page": 4,
+      "original_no": 7
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt17-c08",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 17/2024/TT-NHNN (Mở TKTT)",
+    "exam": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+    "question": "Theo Điều 10 và Phụ lục số 01 Thông tư 17/2024/TT-NHNN, quy định nào sau đây đúng về việc đóng tài khoản và thông báo thay đổi thông tin tài khoản thanh toán mở tại Ngân hàng Nhà nước?",
+    "options": {
+      "A": "Đóng TKTT của NHTW nước ngoài thực hiện theo điều ước/thỏa thuận quốc tế; thay đổi mẫu chữ ký phải kê khai đầy đủ thông tin cá nhân như lần đầu.",
+      "B": "Đóng TKTT của Kho bạc Nhà nước và tổ chức tín dụng tại NHNN thực hiện theo quy định nội bộ riêng của Sở Giao dịch NHNN, không theo Nghị định 52/2024.",
+      "C": "Khi gửi Thông báo thay đổi thông tin theo Phụ lục số 01, tổ chức mở tài khoản phải kê khai lại toàn bộ các trường thông tin cũ dù không có sự thay đổi.",
+      "D": "Phần xác nhận chấp thuận thay đổi tại Phụ lục số 01 chỉ cần chữ ký của Kế toán trưởng của tổ chức mở tài khoản mà không cần sự xác nhận của NHNN."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1, 2 Điều 10 (trang 6) và Phụ lục số 01 (trang 25) Thông tư 17/2024/TT-NHNN, đóng TKTT của KBNN, TCTD, CNNHNN tại NHNN thực hiện theo khoản 4 Điều 14 Nghị định 52/2024/NĐ-CP; của ngân hàng trung ương các nước, ngân hàng nước ngoài, tổ chức tiền tệ quốc tế, ngân hàng quốc tế thực hiện theo điều ước và thỏa thuận quốc tế mà Việt Nam tham gia. Tại Phụ lục số 01, chỉ kê khai nội dung thay đổi, nhưng Chú thích [1] yêu cầu khi thay đổi mẫu chữ ký phải kê khai đầy đủ thông tin cá nhân người đăng ký mẫu chữ ký mới tương tự lần đầu theo mẫu phụ lục tại Nghị định 52/2024/NĐ-CP, và có xác nhận của Trưởng phòng Kế toán cùng Giám đốc Sở Giao dịch NHNN hoặc Giám đốc NHNN chi nhánh. Vì vậy B, C, D sai.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "17-nhnn.pdf",
+      "page": 6,
+      "original_no": 8
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt17-c09",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 17/2024/TT-NHNN (Mở TKTT)",
+    "exam": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+    "question": "Theo Điều 11 Thông tư 17/2024/TT-NHNN, trường hợp nào sau đây phải mở tài khoản thanh toán tại ngân hàng thương mại thông qua người giám hộ?",
+    "options": {
+      "A": "Cá nhân từ đủ 15 tuổi đến dưới 18 tuổi không bị hạn chế hoặc mất năng lực hành vi dân sự.",
+      "B": "Người có khó khăn trong nhận thức, làm chủ hành vi theo quy định pháp luật Việt Nam.",
+      "C": "Cá nhân chưa đủ 15 tuổi theo quy định pháp luật Việt Nam.",
+      "D": "Người bị mất năng lực hành vi dân sự theo quyết định của Tòa án."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 11 Thông tư 17/2024/TT-NHNN (trang 6): (a) Người từ đủ 15 tuổi trở lên không bị hạn chế hoặc mất năng lực hành vi dân sự được tự mở TKTT (A sai); (b) Người chưa đủ 15 tuổi, người bị hạn chế hoặc mất năng lực hành vi dân sự mở TKTT thông qua người đại diện theo pháp luật (C, D sai vì dùng từ 'người đại diện theo pháp luật'); (c) Người có khó khăn trong nhận thức, làm chủ hành vi mở TKTT thông qua người giám hộ (B đúng).",
+    "formula_or_steps": ">=15 tuổi (đủ NLHV) -> tự mở | <15 tuổi, mất/hạn chế NLHV -> Người đại diện theo PL | Khó khăn nhận thức, làm chủ hành vi -> Người giám hộ.",
+    "vocab": [],
+    "source": {
+      "file": "17-nhnn.pdf",
+      "page": 6,
+      "original_no": 9
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt17-c10",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 17/2024/TT-NHNN (Mở TKTT)",
+    "exam": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+    "question": "Theo Điều 12 Thông tư 17/2024/TT-NHNN, quy định nào sau đây đúng về giấy tờ tùy thân và tài liệu trong hồ sơ mở tài khoản thanh toán tại ngân hàng?",
+    "options": {
+      "A": "Công dân Việt Nam dưới 14 tuổi bắt buộc phải xuất trình Thẻ căn cước công dân gắn chip mới được mở tài khoản thông qua người đại diện.",
+      "B": "Người nước ngoài cư trú tại Việt Nam mở tài khoản chỉ cần xuất trình hộ chiếu, không cần giấy tờ về thị thực hoặc giấy tờ miễn thị thực.",
+      "C": "Tài liệu tiếng nước ngoài được thỏa thuận dịch hoặc không dịch ra tiếng Việt, nhưng phải dịch khi cơ quan có thẩm quyền yêu cầu.",
+      "D": "Tài liệu do cơ quan có thẩm quyền nước ngoài cấp chỉ cần công chứng bản sao trong nước mà không phải làm thủ tục hợp pháp hóa lãnh sự."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm c khoản 6 Điều 12 Thông tư 17/2024/TT-NHNN (trang 6), tài liệu, thông tin, dữ liệu bằng tiếng nước ngoài được thỏa thuận với khách hàng về việc dịch hoặc không dịch ra tiếng Việt nhưng ngân hàng phải kiểm tra, xác nhận đáp ứng đủ thông tin và phải dịch khi cơ quan có thẩm quyền yêu cầu (bản dịch có xác nhận của người có thẩm quyền của ngân hàng hoặc công chứng, chứng thực). A sai vì khoản 2 Điều 12 chấp nhận Giấy khai sinh đối với người dưới 14 tuổi; B sai vì người nước ngoài cư trú tại VN dùng hộ chiếu phải có thêm thị thực/giấy tờ thay thị thực hoặc chứng minh miễn thị thực (trừ trường hợp dùng Danh tính điện tử mức độ 02); D sai vì điểm a khoản 6 Điều 12 yêu cầu tài liệu nước ngoài cấp phải hợp pháp hóa lãnh sự.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "17-nhnn.pdf",
+      "page": 6,
+      "original_no": 10
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt17-c11",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 17/2024/TT-NHNN (Mở TKTT)",
+    "exam": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+    "question": "Theo Điều 13 và Điều 14 Thông tư 17/2024/TT-NHNN, quy định nào sau đây đúng về thỏa thuận mở, sử dụng tài khoản thanh toán và thu thập thông tin khách hàng?",
+    "options": {
+      "A": "Thỏa thuận theo mẫu/điều kiện giao dịch chung phải niêm yết công khai tại điểm giao dịch, website/ứng dụng và xác nhận khách hàng đã đọc, đồng ý.",
+      "B": "Khi chủ tài khoản cá nhân chết hoặc bị tuyên bố đã chết, ngân hàng tuyệt đối không được cung cấp thông tin số dư tài khoản cho người thừa kế.",
+      "C": "Khách hàng cá nhân có từ 02 quốc tịch trở lên chỉ cần khai báo thông tin của quốc tịch Việt Nam hoặc một quốc tịch đang sử dụng mở tài khoản.",
+      "D": "Thỏa thuận mở tài khoản thanh toán không cần quy định nội dung duy trì số dư tối thiểu và thời điểm hết hạn hiệu lực của giấy tờ tùy thân."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 13 Thông tư 17/2024/TT-NHNN (trang 8), nếu thỏa thuận mở và sử dụng TKTT theo mẫu, điều kiện giao dịch chung, ngân hàng phải niêm yết công khai tại điểm giao dịch, đăng tải trên trang thông tin điện tử, ứng dụng giao dịch (nếu có), cung cấp đầy đủ thông tin và có biện pháp xác nhận khách hàng đã đọc, đồng ý là đã được cung cấp đầy đủ thông tin. B sai vì điểm n khoản 1 Điều 13 cho phép cung cấp thông tin số dư TKTT cho người đại diện, người thừa kế khi chủ TK chết/bị tuyên bố đã chết; C sai vì điểm c khoản 1 Điều 14 yêu cầu cung cấp hộ chiếu, quốc tịch, địa chỉ cư trú ở quốc gia mang quốc tịch còn lại; D sai vì điểm đ, i khoản 1 Điều 13 bắt buộc các nội dung này.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "17-nhnn.pdf",
+      "page": 8,
+      "original_no": 11
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt17-c12",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 17/2024/TT-NHNN (Mở TKTT)",
+    "exam": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+    "question": "Theo Điều 15 Thông tư 17/2024/TT-NHNN, khi kiểm tra, đối chiếu hồ sơ mở tài khoản thanh toán mà phát hiện tài liệu, dữ liệu giả mạo hoặc khách hàng thuộc Danh sách đen theo pháp luật phòng, chống rửa tiền, ngân hàng phải xử lý như thế nào?",
+    "options": {
+      "A": "Trả lại toàn bộ hồ sơ cho khách hàng tự chỉnh sửa rồi tiếp nhận lại sau 05 ngày làm việc.",
+      "B": "Vẫn mở tài khoản thanh toán nhưng áp dụng hạn mức giao dịch điện tử tối thiểu và báo cáo nội bộ.",
+      "C": "Chỉ từ chối miệng tại quầy và không cần báo cáo cho cơ quan chức năng để bảo mật thông tin khách hàng.",
+      "D": "Báo cáo cơ quan có thẩm quyền và xử lý theo quy định của pháp luật."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm c khoản 3 Điều 15 Thông tư 17/2024/TT-NHNN (trang 11), trường hợp phát hiện tài liệu, dữ liệu giả mạo, không hợp pháp hoặc khách hàng thuộc Danh sách đen theo quy định pháp luật về phòng, chống rửa tiền, ngân hàng/chi nhánh ngân hàng nước ngoài phải báo cáo cơ quan có thẩm quyền và xử lý theo quy định pháp luật. Các phương án A (dành cho trường hợp hồ sơ chưa đầy đủ/chưa khớp đúng thông thường ở điểm b), B và C đều trái quy định.",
+    "formula_or_steps": "Điểm b khoản 3 Điều 15: thiếu/sai sót -> yêu cầu hoàn thiện hoặc từ chối nêu rõ lý do. Điểm c: giả mạo/Danh sách đen -> báo cáo CQ có thẩm quyền & xử lý theo PL.",
+    "vocab": [],
+    "source": {
+      "file": "17-nhnn.pdf",
+      "page": 11,
+      "original_no": 12
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt17-c13",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 17/2024/TT-NHNN (Mở TKTT)",
+    "exam": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+    "question": "Theo khoản 3 Điều 16 Thông tư 17/2024/TT-NHNN, nhóm đối tượng hoặc loại tài khoản nào sau đây KHÔNG được áp dụng mở tài khoản thanh toán bằng phương tiện điện tử (eKYC)?",
+    "options": {
+      "A": "Công dân Việt Nam từ đủ 18 tuổi trở lên dùng thẻ CCCD gắn chip để mở tài khoản thanh toán cá nhân bằng đồng Việt Nam.",
+      "B": "Tổ chức thành lập hợp pháp tại Việt Nam mở tài khoản bằng đồng Việt Nam qua người đại diện hợp pháp ký chữ ký điện tử.",
+      "C": "Tài khoản chung, tài khoản ngoại tệ, cá nhân từ đủ 15 đến chưa đủ 18 tuổi và cá nhân mở qua người đại diện hoặc giám hộ.",
+      "D": "Công dân Việt Nam từ đủ 18 tuổi trở lên dùng tài khoản định danh điện tử mức độ 02 mở tài khoản cá nhân bằng đồng Việt Nam."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 3 Điều 16 Thông tư 17/2024/TT-NHNN (trang 12), không áp dụng mở TKTT bằng phương tiện điện tử đối với: (a) TKTT chung; (b) TKTT bằng ngoại tệ; (c) Khách hàng cá nhân thuộc điểm b, c khoản 1 Điều 11 (chưa đủ 15 tuổi, mất/hạn chế NLHVDS, khó khăn nhận thức/làm chủ hành vi) và khách hàng cá nhân từ đủ 15 tuổi đến chưa đủ 18 tuổi. Lưu ý cá nhân 15–<18 tuổi được tự mở tại quầy nhưng không được mở qua eKYC; tổ chức được mở eKYC nếu đáp ứng quy định (B đúng là được phép), nên A, B, D đều là các đối tượng được mở eKYC.",
+    "formula_or_steps": "3 trường hợp CẤM mở eKYC (Điều 16.3): (1) TKTT chung; (2) TKTT ngoại tệ; (3) Cá nhân <18 tuổi hoặc mất/hạn chế NLHVDS/khó khăn nhận thức.",
+    "vocab": [],
+    "source": {
+      "file": "17-nhnn.pdf",
+      "page": 12,
+      "original_no": 13
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt17-c14",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 17/2024/TT-NHNN (Mở TKTT)",
+    "exam": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+    "question": "Theo khoản 1 và khoản 2 Điều 16 Thông tư 17/2024/TT-NHNN, yêu cầu nào sau đây bắt buộc phải thực hiện khi mở tài khoản thanh toán bằng phương tiện điện tử (eKYC)?",
+    "options": {
+      "A": "Chỉ cần lưu hình ảnh chụp hai mặt giấy tờ tùy thân trong 06 tháng mà không cần lưu địa chỉ MAC thiết bị hay nhật ký giao dịch.",
+      "B": "Quy trình tối thiểu 05 bước có cảnh báo hành vi bị cấm; với tổ chức, người đại diện hợp pháp phải ký chữ ký điện tử xác nhận.",
+      "C": "Ngân hàng được miễn trách nhiệm rủi ro từ công nghệ eKYC nếu đã thuê bên thứ ba cung cấp giải pháp đối chiếu sinh trắc học.",
+      "D": "Sau khi mở tài khoản thành công, ngân hàng không cần thông báo hạn mức giao dịch mà chỉ cần thông báo số tài khoản và tên."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 2 Điều 16 Thông tư 17/2024/TT-NHNN (trang 12), quy trình mở TKTT bằng phương tiện điện tử gồm tối thiểu 5 bước, trong đó bước (c) hiển thị cảnh báo các hành vi bị cấm và xác nhận khách hàng đã đọc đầy đủ, bước (đ) thông báo số hiệu, tên tài khoản, hạn mức giao dịch và ngày bắt đầu hoạt động; điểm b khoản 2 yêu cầu cá nhân xác nhận chấp thuận bằng phương tiện điện tử còn tổ chức phải do người đại diện hợp pháp ký chữ ký điện tử. A sai vì phải lưu trữ đầy đủ dữ liệu nhận biết, sinh trắc học, âm thanh, hình ảnh, video, SĐT, địa chỉ MAC, nhật ký giao dịch theo thời hạn luật PCRT và giao dịch điện tử; C sai vì ngân hàng tự chịu rủi ro phát sinh; D sai vì phải thông báo cả hạn mức giao dịch.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "17-nhnn.pdf",
+      "page": 12,
+      "original_no": 14
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt17-c15",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 17/2024/TT-NHNN (Mở TKTT)",
+    "exam": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+    "question": "Theo khoản 3 và khoản 4 Điều 17 Thông tư 17/2024/TT-NHNN, quy định nào sau đây đúng về tài khoản ký quỹ và tài khoản thanh toán chung?",
+    "options": {
+      "A": "Không được trích Nợ tiền ký quỹ trừ khi ký quỹ cho chính NH đó; ủy quyền TK chung phải có văn bản đồng ý của tất cả chủ TK còn lại.",
+      "B": "Trong tài khoản thanh toán chung, một đồng chủ tài khoản có thể tự ủy quyền cho đồng chủ tài khoản khác mà không cần hỏi các chủ tài khoản còn lại.",
+      "C": "Ngân hàng luôn được chủ động trích Nợ tài khoản ký quỹ của khách hàng để thu phí quản lý tài khoản thanh toán thông thường trong mọi trường hợp.",
+      "D": "Nếu các đồng chủ tài khoản chung khác quốc tịch hoặc tình trạng cư trú thì tài khoản được sử dụng theo phạm vi rộng nhất của một trong các chủ thể."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 3 và điểm c, e khoản 4 Điều 17 Thông tư 17/2024/TT-NHNN (trang 14), ngân hàng không được chủ động trích Nợ đối với các khoản tiền ký quỹ, tiền trên tài khoản đảm bảo thanh toán và tiền đảm bảo nghĩa vụ theo luật, trừ trường hợp ký quỹ/đảm bảo nghĩa vụ cho chính ngân hàng đó (loại trừ C); đối với TKTT chung, việc ủy quyền sử dụng (kể cả cho chủ tài khoản chung còn lại) phải có văn bản đồng ý của tất cả chủ tài khoản còn lại (loại trừ B); nếu khác quốc tịch/tình trạng cư trú thì chỉ được dùng trong phạm vi được phép của tất cả chủ tài khoản theo luật ngoại hối (loại trừ D).",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "17-nhnn.pdf",
+      "page": 14,
+      "original_no": 15
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt17-c16",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 17/2024/TT-NHNN (Mở TKTT)",
+    "exam": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+    "question": "Theo điểm c khoản 5 Điều 17 Thông tư 17/2024/TT-NHNN, điều kiện bắt buộc trước khi khách hàng được thực hiện rút tiền, giao dịch thanh toán bằng phương tiện điện tử trên tài khoản thanh toán là gì?",
+    "options": {
+      "A": "Khách hàng chỉ cần đăng ký mã PIN tĩnh và xác thực qua tin nhắn SMS OTP mà không cần đối chiếu sinh trắc học.",
+      "B": "Chỉ áp dụng đối chiếu sinh trắc học đối với giao dịch chuyển tiền có giá trị từ 10 triệu đồng trở lên theo Thông tư 17.",
+      "C": "Với tài khoản tổ chức, chỉ cần đối chiếu sinh trắc học của kế toán trưởng hoặc nhân viên giao dịch, không cần người đại diện.",
+      "D": "Hoàn thành đối chiếu khớp đúng giấy tờ tùy thân và sinh trắc học của chủ TK/người đại diện cá nhân hoặc đại diện hợp pháp tổ chức."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm c khoản 5 Điều 17 Thông tư 17/2024/TT-NHNN (trang 14), chỉ được thực hiện rút tiền, giao dịch thanh toán bằng phương tiện điện tử trên TKTT khi đã hoàn thành đối chiếu khớp đúng giấy tờ tùy thân và thông tin sinh trắc học của chủ tài khoản hoặc người đại diện (cá nhân) hoặc người đại diện hợp pháp (tổ chức) với dữ liệu từ chip CCCD/thẻ căn cước xác thực, tài khoản định danh điện tử, thu thập trực tiếp qua gặp mặt (đối với người nước ngoài không dùng danh tính điện tử, người gốc Việt chưa xác định quốc tịch), dữ liệu đã thu thập/kiểm tra khớp đúng, hoặc CSDL quốc gia về dân cư (khi CCCD không có chip mã hóa). Bẫy B là ngưỡng 10 triệu thuộc Quyết định 2345/QĐ-NHNN, không phải điều kiện của điểm c khoản 5 Điều 17; C sai vì tổ chức phải đối chiếu người đại diện hợp pháp.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "17-nhnn.pdf",
+      "page": 14,
+      "original_no": 16
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt17-c17",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 17/2024/TT-NHNN (Mở TKTT)",
+    "exam": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+    "question": "Theo Điều 18 Thông tư 17/2024/TT-NHNN, khi đã đóng tài khoản thanh toán mà khách hàng (hoặc người thừa kế) đã được thông báo nhưng không đến nhận số dư còn lại, hoặc khách hàng muốn sử dụng lại tài khoản sau khi đóng thì xử lý thế nào?",
+    "options": {
+      "A": "Ngân hàng sung công toàn bộ số dư sau 30 ngày và có thể kích hoạt lại ngay số tài khoản cũ khi khách hàng đến yêu cầu.",
+      "B": "Ngân hàng tự động chuyển số dư còn lại vào quỹ dự phòng rủi ro nội bộ và giữ nguyên hiệu lực hợp đồng mở tài khoản cũ.",
+      "C": "Xử lý số dư theo thỏa thuận trước và pháp luật liên quan; nếu muốn dùng lại phải thực hiện thủ tục mở tài khoản mới.",
+      "D": "Ngân hàng phải giữ tiền trong tài khoản chờ vô thời hạn và chỉ cần mở khóa lại tài khoản cũ bằng một văn bản đề nghị."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 và khoản 3 Điều 18 Thông tư 17/2024/TT-NHNN (trang 16), sau khi đóng TKTT, ngân hàng phải thông báo cho chủ tài khoản, người đại diện hoặc người thừa kế hợp pháp; nếu đã thông báo nhưng không đến nhận thì xử lý số dư còn lại theo thỏa thuận trước với tổ chức cung ứng dịch vụ thanh toán và pháp luật liên quan. Nếu khách hàng có nhu cầu sử dụng lại sau khi đóng TKTT thì phải thực hiện thủ tục mở TKTT theo quy định tại Thông tư này. A, B, D sai về cách xử lý số dư và việc mở lại tài khoản.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "17-nhnn.pdf",
+      "page": 16,
+      "original_no": 17
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt17-c18",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 17/2024/TT-NHNN (Mở TKTT)",
+    "exam": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+    "question": "Theo khoản 3 Điều 19 Thông tư 17/2024/TT-NHNN, ngân hàng phải thông báo cho khách hàng tối thiểu bao nhiêu ngày trước ngày giấy tờ tùy thân hết hiệu lực và phải áp dụng biện pháp gì khi giấy tờ tùy thân đã hết hiệu lực?",
+    "options": {
+      "A": "Thông báo tối thiểu 15 ngày trước khi hết hiệu lực; đóng ngay tài khoản thanh toán khi giấy tờ hết hạn.",
+      "B": "Thông báo tối thiểu 30 ngày trước ngày hết hiệu lực; tạm dừng giao dịch thanh toán, rút tiền khi hết hạn.",
+      "C": "Thông báo tối thiểu 45 ngày trước khi hết hiệu lực; chỉ dừng rút tiền mặt tại quầy nhưng vẫn cho giao dịch điện tử.",
+      "D": "Thông báo tối thiểu 60 ngày trước khi hết hiệu lực; phong tỏa toàn bộ số dư và thu phí phạt chậm cập nhật."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 3 Điều 19 Thông tư 17/2024/TT-NHNN (trang 16), ngân hàng, chi nhánh ngân hàng nước ngoài phải theo dõi thời hạn hiệu lực giấy tờ tùy thân của chủ tài khoản và người liên quan; thông báo tối thiểu 30 ngày trước ngày hết hiệu lực để khách hàng kịp thời cập nhật, bổ sung; và tạm dừng giao dịch thanh toán, rút tiền khi giấy tờ tùy thân của khách hàng hết hiệu lực hoặc hết thời hạn sử dụng. Các mốc 15, 45, 60 ngày và biện pháp đóng tài khoản hay chỉ dừng tại quầy đều sai.",
+    "formula_or_steps": "Nhắc trước >= 30 ngày -> Hết hạn GTTT: Tạm dừng giao dịch thanh toán, rút tiền.",
+    "vocab": [],
+    "source": {
+      "file": "17-nhnn.pdf",
+      "page": 16,
+      "original_no": 18
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt17-c19",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 17/2024/TT-NHNN (Mở TKTT)",
+    "exam": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+    "question": "Theo khoản 4 Điều 19 Thông tư 17/2024/TT-NHNN, trường hợp nào sau đây KHÔNG bắt buộc ngân hàng phải xác minh lại thông tin nhận biết khách hàng?",
+    "options": {
+      "A": "Có dấu hiệu đáng ngờ theo quy định của Luật Phòng, chống rửa tiền hoặc có cơ sở nghi ngờ tính hợp pháp, hợp lệ của giấy tờ đã thu thập trước đây.",
+      "B": "Chủ tài khoản cá nhân hoặc người đại diện hợp pháp của tổ chức nằm trong Danh sách đen phòng, chống rửa tiền hoặc danh sách nghi ngờ của NHNN, Bộ Công an.",
+      "C": "Thông tin tài khoản thanh toán, chủ tài khoản thanh toán có sai lệch, không khớp với dữ liệu của cơ quan có thẩm quyền.",
+      "D": "Khách hàng thay đổi thiết bị điện thoại mới để đăng nhập ứng dụng ngân hàng nhưng giấy tờ tùy thân và thông tin định danh vẫn trùng khớp hoàn toàn."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 4 Điều 19 Thông tư 17/2024/TT-NHNN (trang 16), 4 trường hợp phải xác minh lại thông tin nhận biết khách hàng gồm: (a) có dấu hiệu đáng ngờ theo Luật PCRT; (b) có cơ sở nghi ngờ tính hợp pháp, hợp lệ của giấy tờ trong hồ sơ đã thu thập trước đây; (c) chủ TK cá nhân hoặc người đại diện hợp pháp tổ chức nằm trong Danh sách đen PCRT, danh sách nghi ngờ của Hệ thống thông tin NHNN hoặc danh sách Bộ Công an/cơ quan chức năng; (d) thông tin TKTT, chủ TKTT sai lệch, không khớp dữ liệu cơ quan có thẩm quyền. Trường hợp D không nằm trong 4 trường hợp bắt buộc xác minh lại tại khoản 4 Điều 19.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "17-nhnn.pdf",
+      "page": 16,
+      "original_no": 19
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt17-c20",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 17/2024/TT-NHNN (Mở TKTT)",
+    "exam": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+    "question": "Theo Điều 20 Thông tư 17/2024/TT-NHNN, nội dung nào sau đây thuộc NGHĨA VỤ của chủ tài khoản thanh toán?",
+    "options": {
+      "A": "Hoàn trả khoản tiền ghi Có nhầm do sai sót và duy trì mức số dư tối thiểu theo quy định của ngân hàng.",
+      "B": "Tự ban hành hạn mức giao dịch điện tử cho tài khoản của mình và miễn trách nhiệm nếu cập nhật chậm.",
+      "C": "Yêu cầu ngân hàng xóa bỏ toàn bộ nhật ký giao dịch trên tài khoản thanh toán sau mỗi kỳ sao kê tháng.",
+      "D": "Ủy quyền bằng lời nói cho người thân sử dụng tài khoản thanh toán khi chủ tài khoản đi công tác xa."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 20 Thông tư 17/2024/TT-NHNN (trang 18–19), chủ TKTT có nghĩa vụ: (d) hoàn trả hoặc phối hợp hoàn trả khoản tiền do sai sót, nhầm lẫn đã ghi Có vào TKTT; (e) duy trì mức số dư tối thiểu theo quy định của ngân hàng; (đ) cung cấp đầy đủ, chính xác, cập nhật kịp thời thông tin và chịu trách nhiệm rủi ro nếu sai, thiếu, chậm. B sai vì hạn mức do ngân hàng quy định và chủ TK phải chịu trách nhiệm khi cập nhật chậm; C sai quy định lưu trữ chứng từ; D sai vì Điều 5 bắt buộc ủy quyền bằng văn bản.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "17-nhnn.pdf",
+      "page": 18,
+      "original_no": 20
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt17-c21",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 17/2024/TT-NHNN (Mở TKTT)",
+    "exam": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+    "question": "Theo điểm c khoản 1 Điều 21 Thông tư 17/2024/TT-NHNN, ngân hàng được quyền từ chối yêu cầu ĐÓNG hoặc PHONG TỎA tài khoản thanh toán của chủ tài khoản trong trường hợp nào?",
+    "options": {
+      "A": "Khi chủ tài khoản không có bất kỳ giao dịch phát sinh nào trong vòng 03 tháng gần nhất.",
+      "B": "Khi chủ tài khoản yêu cầu đóng tài khoản tại quầy giao dịch khác chi nhánh mở tài khoản ban đầu.",
+      "C": "Khi chủ tài khoản chưa hoàn thành nghĩa vụ theo quyết định cưỡng chế hoặc chưa trả xong nợ cho ngân hàng.",
+      "D": "Khi chủ tài khoản đang duy trì số dư trên tài khoản cao hơn mức số dư tối thiểu theo quy định."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm c khoản 1 Điều 21 Thông tư 17/2024/TT-NHNN (trang 20), ngân hàng, chi nhánh ngân hàng nước ngoài có quyền từ chối yêu cầu đóng hoặc phong tỏa tài khoản thanh toán của chủ tài khoản khi chủ tài khoản chưa hoàn thành nghĩa vụ thanh toán theo quyết định cưỡng chế của cơ quan có thẩm quyền hoặc chưa thanh toán xong các khoản nợ phải trả cho ngân hàng, chi nhánh ngân hàng nước ngoài. Các phương án A, B, D không phải căn cứ từ chối đóng hoặc phong tỏa tài khoản theo yêu cầu của chủ tài khoản.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "17-nhnn.pdf",
+      "page": 20,
+      "original_no": 21
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt17-c22",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 17/2024/TT-NHNN (Mở TKTT)",
+    "exam": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+    "question": "Theo điểm g khoản 2 Điều 21 Thông tư 17/2024/TT-NHNN, ngân hàng KHÔNG phải chịu trách nhiệm về thiệt hại phát sinh trong trường hợp nào sau đây?",
+    "options": {
+      "A": "Thiệt hại do sai sót hoặc lỗi của ngân hàng, bao gồm việc không tuân thủ quy định pháp luật về an toàn, bảo mật khi cung cấp dịch vụ.",
+      "B": "Thiệt hại phát sinh hoàn toàn do chủ tài khoản cung cấp thông tin không chính xác, không kịp thời hoặc tự thực hiện sai sót trên lệnh thanh toán đã lập.",
+      "C": "Thiệt hại do ngân hàng không thực hiện đúng yêu cầu của cơ quan có thẩm quyền về xử lý các trường hợp gian lận, lừa đảo, vi phạm pháp luật.",
+      "D": "Thiệt hại do ngân hàng không áp dụng biện pháp xử lý theo quy định nội bộ về quản lý rủi ro khi đã nhận văn bản thông báo của cơ quan có thẩm quyền về tài khoản liên quan gian lận."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm g khoản 2 Điều 21 Thông tư 17/2024/TT-NHNN (trang 20), ngân hàng chịu trách nhiệm về thiệt hại phát sinh trong 3 trường hợp: (i) sai sót/lỗi của ngân hàng gồm không tuân thủ quy định an toàn, bảo mật (A); (ii) không thực hiện đúng yêu cầu của cơ quan có thẩm quyền về xử lý gian lận, lừa đảo, vi phạm pháp luật (C); (iii) không áp dụng biện pháp xử lý theo quy định nội bộ về quản lý rủi ro khi đã nhận văn bản thông báo của cơ quan có thẩm quyền về khách hàng/tài khoản liên quan gian lận, lừa đảo (D). Ngược lại, theo điểm đ khoản 2 Điều 20, chủ tài khoản chịu trách nhiệm về thiệt hại do sai sót của mình gây ra (B).",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "17-nhnn.pdf",
+      "page": 20,
+      "original_no": 22
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt17-c23",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 17/2024/TT-NHNN (Mở TKTT)",
+    "exam": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+    "question": "Theo khoản 1, khoản 2 và khoản 6 Điều 23 Thông tư 17/2024/TT-NHNN, mốc hiệu lực thi hành chung của Thông tư 17/2024/TT-NHNN và hiệu lực của các Điều 12, 13, 14, 15, 16, 19 (trừ khoản 3 Điều 19) lần lượt là ngày nào?",
+    "options": {
+      "A": "Hiệu lực chung từ 01/01/2025; các Điều 12–16 và Điều 19 (trừ khoản 3) từ 01/07/2025.",
+      "B": "Hiệu lực chung từ 01/10/2024; các Điều 12–16 và Điều 19 (trừ khoản 3) từ 01/01/2025.",
+      "C": "Toàn bộ Thông tư có hiệu lực từ 01/07/2024, đồng thời TT 23/2014/TT-NHNN hết hiệu lực hoàn toàn từ ngày này.",
+      "D": "Hiệu lực chung từ 01/07/2024; các Điều 12–16 và Điều 19 (trừ khoản 3) từ 01/10/2024 (các điều cũ giữ đến 30/09/2024)."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1, 2 và 6 Điều 23 Thông tư 17/2024/TT-NHNN (trang 23), Thông tư có hiệu lực từ 01/07/2024 (trừ các khoản 2, 3, 4, 5); các Điều 12, 13, 14, 15, 16 và Điều 19 (trừ khoản 3 Điều 19) có hiệu lực từ 01/10/2024; tương ứng các Điều 12, 13, 13a, 14 và 14a của Thông tư 23/2014/TT-NHNN tiếp tục có hiệu lực đến hết ngày 30/09/2024. Vì vậy A, B, C đều sai mốc hiệu lực.",
+    "formula_or_steps": "01/07/2024: hiệu lực chung | 01/10/2024: Điều 12–16, Điều 19 (trừ khoản 3) | 01/01/2025: sinh trắc học cá nhân & khoản 3 Điều 19.",
+    "vocab": [],
+    "source": {
+      "file": "17-nhnn.pdf",
+      "page": 23,
+      "original_no": 23
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt17-c24",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 17/2024/TT-NHNN (Mở TKTT)",
+    "exam": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+    "question": "Theo khoản 3 và khoản 4 Điều 23 Thông tư 17/2024/TT-NHNN, đối với ngân hàng thương mại thông thường (không thuộc diện kiểm soát đặc biệt), quy định đối chiếu sinh trắc học khi giao dịch điện tử (điểm c khoản 5 Điều 17) áp dụng đối với tài khoản cá nhân và tài khoản tổ chức lần lượt từ thời điểm nào?",
+    "options": {
+      "A": "Từ ngày 01/01/2025 đối với tài khoản thanh toán cá nhân và từ ngày 01/07/2025 đối với tài khoản thanh toán của tổ chức.",
+      "B": "Từ ngày 01/10/2024 đối với tài khoản thanh toán cá nhân và từ ngày 01/01/2025 đối với tài khoản thanh toán của tổ chức.",
+      "C": "Từ ngày 01/07/2024 đối với tài khoản thanh toán cá nhân và từ ngày 01/01/2026 đối với tài khoản thanh toán của tổ chức.",
+      "D": "Từ ngày 01/07/2025 đối với tài khoản thanh toán cá nhân và từ ngày 01/01/2026 đối với tài khoản thanh toán của tổ chức."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 3 và khoản 4 Điều 23 Thông tư 17/2024/TT-NHNN (trang 23), quy định tại điểm c khoản 5 Điều 17 áp dụng đối với TKTT cá nhân (cùng với khoản 3 Điều 19 về GTTT hết hạn) có hiệu lực từ 01/01/2025; áp dụng đối với TKTT của tổ chức có hiệu lực từ 01/07/2025. Lưu ý bẫy D (01/07/2025 và 01/01/2026) là lộ trình dành riêng cho tổ chức tín dụng được kiểm soát đặc biệt tại khoản 5 Điều 23.",
+    "formula_or_steps": "NH thông thường: Cá nhân 01/01/2025 -> Tổ chức 01/07/2025. TCTD kiểm soát đặc biệt: lùi 6 tháng (01/07/2025 -> 01/01/2026).",
+    "vocab": [],
+    "source": {
+      "file": "17-nhnn.pdf",
+      "page": 23,
+      "original_no": 24
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt17-c25",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 17/2024/TT-NHNN (Mở TKTT)",
+    "exam": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+    "question": "Theo khoản 5 Điều 23 Thông tư 17/2024/TT-NHNN, đối với tổ chức tín dụng được kiểm soát đặc biệt, lộ trình hiệu lực của điểm c khoản 5 Điều 17 (sinh trắc học khi giao dịch điện tử) đối với tài khoản thanh toán của TỔ CHỨC là từ ngày nào?",
+    "options": {
+      "A": "Ngày 01/10/2024.",
+      "B": "Ngày 01/07/2025.",
+      "C": "Ngày 01/01/2026.",
+      "D": "Ngày 01/01/2025."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm a, b khoản 5 Điều 23 Thông tư 17/2024/TT-NHNN (trang 23), đối với tổ chức tín dụng được kiểm soát đặc biệt: (a) Điều 16, điểm c khoản 5 Điều 17 đối với TKTT cá nhân và khoản 3 Điều 19 có hiệu lực từ ngày 01/07/2025; (b) điểm c khoản 5 Điều 17 đối với TKTT của tổ chức có hiệu lực từ ngày 01/01/2026. Do đó B (01/07/2025) là bẫy dành cho cá nhân tại TCTD kiểm soát đặc biệt (hoặc tổ chức tại NH thông thường); A và D không đúng lộ trình khoản 5.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "17-nhnn.pdf",
+      "page": 23,
+      "original_no": 25
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt17-c26",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 17/2024/TT-NHNN (Mở TKTT)",
+    "exam": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+    "question": "Theo Điều 24 và Điều 25 Thông tư 17/2024/TT-NHNN, đối với khách hàng đã mở tài khoản thanh toán trước ngày 01/10/2024, ngân hàng phải phối hợp cập nhật, bổ sung hồ sơ tuân thủ Điều 12 hoàn thành trước mốc thời gian nào?",
+    "options": {
+      "A": "Trước ngày 01/07/2025, dưới sự thanh tra, giám sát trực tiếp của Vụ Thanh toán.",
+      "B": "Trước ngày 01/01/2026; Cơ quan Thanh tra, giám sát NH và NHNN chi nhánh thanh tra.",
+      "C": "Trước ngày 01/01/2025, không phân biệt giữa tài khoản cá nhân hay tài khoản tổ chức.",
+      "D": "Trước ngày 01/10/2025, chỉ áp dụng đối với khách hàng tổ chức có giao dịch ngoại tệ."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo Điều 24 Thông tư 17/2024/TT-NHNN (trang 24), đối với khách hàng đã mở TKTT trước ngày 01/10/2024, ngân hàng, chi nhánh ngân hàng nước ngoài phối hợp cùng khách hàng cập nhật, bổ sung tài liệu, thông tin và dữ liệu trong hồ sơ tài khoản bảo đảm tuân thủ Điều 12, phải hoàn thành trước ngày 01/01/2026. Theo khoản 1, 2 Điều 25 (trang 24), Vụ Thanh toán theo dõi, kiểm tra, phối hợp xử lý vướng mắc; còn Cơ quan Thanh tra, giám sát ngân hàng và NHNN chi nhánh có trách nhiệm thanh tra, giám sát và xử lý vi phạm theo thẩm quyền. Vì vậy A, C, D sai.",
+    "formula_or_steps": "TK mở trước 01/10/2024 -> hoàn thành cập nhật hồ sơ Điều 12 trước 01/01/2026.",
+    "vocab": [],
+    "source": {
+      "file": "17-nhnn.pdf",
+      "page": 24,
+      "original_no": 26
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt17-c27",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 17/2024/TT-NHNN (Mở TKTT)",
+    "exam": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+    "question": "Theo Điều 22 và Phụ lục số 02 Thông tư 17/2024/TT-NHNN, báo cáo danh sách khách hàng cá nhân mở và sử dụng tài khoản thanh toán nghi ngờ liên quan giả mạo, gian lận, lừa đảo được nộp theo thời hạn và qua hệ thống nào?",
+    "options": {
+      "A": "Nộp hằng quý trước ngày 15 tháng đầu quý sau qua hệ thống thanh toán điện tử liên ngân hàng (IBPS).",
+      "B": "Nộp định kỳ 06 tháng một lần qua cổng thông tin của Cục Phòng, chống rửa tiền bằng hồ sơ bản giấy.",
+      "C": "Nộp hằng tuần vào thứ Sáu qua thư điện tử của Vụ Thanh toán theo biểu mẫu gồm 10 cột thông tin.",
+      "D": "Nộp hằng tháng trước/chậm nhất ngày 10 qua hệ thống giám sát rủi ro gian lận NHNN (SIMO), bảng 14 cột."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 22 (trang 23) và Phụ lục số 02 Thông tư 17/2024/TT-NHNN (trang 27), ngân hàng cung cấp thông tin về các tài khoản cá nhân nghi ngờ giả mạo, gian lận, lừa đảo chậm nhất/trước ngày 10 hằng tháng qua phương tiện điện tử là Hệ thống thông tin hỗ trợ quản lý, giám sát và phòng ngừa rủi ro gian lận trong hoạt động thanh toán của NHNN (SIMO), theo biểu mẫu bảng gồm 14 cột (từ STT đến địa chỉ MAC). A, B, C sai về chu kỳ, kênh nộp và số cột biểu mẫu.",
+    "formula_or_steps": "Báo cáo Phụ lục 02: Hằng tháng (trước/chậm nhất ngày 10) -> Kênh: Hệ thống SIMO -> Bảng 14 cột.",
+    "vocab": [],
+    "source": {
+      "file": "17-nhnn.pdf",
+      "page": 27,
+      "original_no": 27
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt17-c28",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 17/2024/TT-NHNN (Mở TKTT)",
+    "exam": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+    "question": "Trong 8 dấu hiệu nhận biết tài khoản nghi ngờ gian lận, lừa đảo tại Cột 12 Phụ lục số 02 Thông tư 17/2024/TT-NHNN, các ngưỡng định lượng nào được quy định cụ thể cho dấu hiệu (4) và dấu hiệu (7)?",
+    "options": {
+      "A": "Từ 02 giao dịch trở lên nhận từ tài khoản nghi ngờ; 01 địa chỉ MAC giao dịch cho từ 03 tài khoản thanh toán trở lên.",
+      "B": "Hơn 03 giao dịch nhận từ TK thuộc danh sách nghi ngờ; 01 địa chỉ MAC giao dịch cho nhiều hơn 01 tài khoản thanh toán.",
+      "C": "Hơn 05 giao dịch chuyển tiền đi trong cùng một ngày; 01 địa chỉ MAC dùng giao dịch cho nhiều hơn 02 tài khoản thanh toán.",
+      "D": "Hơn 03 giao dịch rút tiền mặt tại ATM mỗi tuần; 01 số điện thoại đăng ký cho nhiều hơn 01 tài khoản thanh toán khác nhau."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo hướng dẫn Cột 12 Phụ lục số 02 Thông tư 17/2024/TT-NHNN (trang 27): Dấu hiệu (4) là 'Tài khoản phát sinh hơn 03 giao dịch nhận tiền từ các tài khoản thuộc danh sách nghi ngờ lừa đảo, gian lận, giả mạo'; Dấu hiệu (7) là 'Một thông tin định danh duy nhất của thiết bị (địa chỉ MAC) được dùng để giao dịch cho nhiều hơn 01 tài khoản thanh toán'. Các mốc số ở A, C, D đều bị sửa sai so với Phụ lục số 02.",
+    "formula_or_steps": "Dấu hiệu (4): > 03 giao dịch nhận từ TK nghi ngờ. Dấu hiệu (7): 1 địa chỉ MAC -> > 01 TKTT.",
+    "vocab": [],
+    "source": {
+      "file": "17-nhnn.pdf",
+      "page": 27,
+      "original_no": 28
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt17-c29",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 17/2024/TT-NHNN (Mở TKTT)",
+    "exam": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+    "question": "Theo hướng dẫn Cột 12 Phụ lục số 02 Thông tư 17/2024/TT-NHNN, dấu hiệu nào sau đây KHÔNG nằm trong 8 dấu hiệu tài khoản cá nhân nghi ngờ liên quan giả mạo, gian lận, lừa đảo?",
+    "options": {
+      "A": "Thông tin hồ sơ mở tài khoản không trùng khớp với thông tin cá nhân trong Cơ sở dữ liệu quốc gia về dân cư.",
+      "B": "Tài khoản nhận tiền từ nhiều tài khoản khác rồi chuyển đi hoặc rút ra ngay trong thời gian rất ngắn, không để lại số dư hoặc để lại rất ít.",
+      "C": "Tài khoản không phát sinh giao dịch nào trong vòng 06 tháng liên tiếp dù số dư vẫn cao hơn mức tối thiểu quy định.",
+      "D": "Tài khoản nằm trong danh sách được quảng cáo, mua, bán, trao đổi trên các website, hội nhóm trên không gian mạng."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo hướng dẫn Cột 12 Phụ lục số 02 Thông tư 17/2024/TT-NHNN (trang 27), 8 dấu hiệu gồm: (1) thông tin hồ sơ không khớp CSDL quốc gia về dân cư (A); (2) thuộc danh sách quảng cáo, mua bán, trao đổi trên mạng (D); (3) nhận tiền từ nhiều TK rồi chuyển/rút ngay trong thời gian rất ngắn, để lại rất ít hoặc không để lại số dư (B); (4) >03 giao dịch nhận từ TK nghi ngờ; (5) thuộc danh sách cảnh báo của NHNN, Công an, cơ quan thẩm quyền; (6) giao dịch bất thường không phù hợp nghề nghiệp, độ tuổi, địa chỉ, lịch sử, hành vi hoặc địa điểm, thời gian, tần suất bất thường; (7) 1 địa chỉ MAC giao dịch >01 TKTT; (8) dấu hiệu khác (ghi rõ ở footnote). Tài khoản ngủ đông không phát sinh giao dịch (C) không nằm trong 8 dấu hiệu nghi ngờ lừa đảo này.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "17-nhnn.pdf",
+      "page": 27,
+      "original_no": 29
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "tt17-c30",
+    "subject": "Nghiệp vụ",
+    "topic": "TT 17/2024/TT-NHNN (Mở TKTT)",
+    "exam": "TT 17/2024/TT-NHNN Tài khoản TT (30 câu)",
+    "question": "Theo hướng dẫn Cột 13 (Trạng thái tài khoản) và hướng dẫn ghi chú tại Phụ lục số 02 Thông tư 17/2024/TT-NHNN, 05 mã trạng thái tài khoản báo cáo gồm những trạng thái nào và dấu hiệu (8) 'Dấu hiệu khác' ở Cột 12 phải được thể hiện thế nào?",
+    "options": {
+      "A": "5 mã (1–5): Hoạt động; Tạm ngừng DV NHĐT; Tạm khóa; Phong tỏa; Đã đóng; dấu hiệu (8) ghi rõ ở phần footnote.",
+      "B": "5 mã (1–5): Chờ duyệt; Hoạt động; Hạn chế rút tiền mặt; Phong tỏa toàn bộ; Đã tất toán; dấu hiệu (8) không cần giải thích.",
+      "C": "5 mã (1–5): Hoạt động; Ngừng giao dịch tại quầy; Tạm khóa; Cưỡng chế; Chuyển nợ xấu; dấu hiệu (8) gửi công văn riêng.",
+      "D": "4 mã (1–4): Hoạt động; Tạm khóa; Phong tỏa; Đã đóng; không có mã trạng thái tạm ngừng dịch vụ ngân hàng điện tử."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo hướng dẫn Cột 13 và Cột 12 Phụ lục số 02 Thông tư 17/2024/TT-NHNN (trang 27), Cột 13 quy định 5 trạng thái tài khoản mã hóa từ 1 đến 5 gồm: 1. Đang hoạt động; 2. Tạm ngừng cung cấp dịch vụ ngân hàng điện tử; 3. Tạm khóa; 4. Phong tỏa; 5. Đã đóng. Đồng thời, tại hướng dẫn Cột 12, nếu chọn mã (8) 'Dấu hiệu khác' thì phải ghi rõ nội dung cụ thể ở phần footnote. Các phương án B, C, D sai về tên trạng thái hoặc cách ghi chú dấu hiệu (8).",
+    "formula_or_steps": "5 trạng thái Cột 13: (1) Hoạt động -> (2) Tạm ngừng NHĐT -> (3) Tạm khóa -> (4) Phong tỏa -> (5) Đã đóng.",
+    "vocab": [],
+    "source": {
+      "file": "17-nhnn.pdf",
+      "page": 27,
+      "original_no": 30
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  }
+]

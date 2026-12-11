@@ -1,0 +1,377 @@
+[
+  {
+    "id": "qd2345-c01",
+    "subject": "Nghiệp vụ",
+    "topic": "Sinh trắc học QĐ 2345/QĐ-NHNN",
+    "exam": "Sinh trắc học NH - QĐ 2345/QĐ-NHNN (15 câu)",
+    "question": "Theo Quyết định 2345/QĐ-NHNN áp dụng bắt buộc từ ngày 01/07/2024, trường hợp khách hàng thực hiện một lần chuyển tiền trực tuyến hoặc nạp tiền vào ví điện tử với giá trị ĐÚNG BẰNG 10 triệu đồng (giả sử là giao dịch đầu tiên trong ngày, không đổi thiết bị) thì có bắt buộc phải xác thực sinh trắc học theo ngưỡng giao dịch từng lần hay không?",
+    "options": {
+      "A": "Có, vì quy định bắt buộc xác thực sinh trắc học áp dụng cho mọi giao dịch từ 10 triệu đồng trở lên.",
+      "B": "Không bắt buộc theo ngưỡng từng lần, vì quy định chỉ áp dụng cho giao dịch có giá trị TRÊN 10 triệu đồng/lần.",
+      "C": "Có, nếu giao dịch thực hiện ngoài giờ hành chính hoặc vào ngày nghỉ cuối tuần theo quy định bảo mật.",
+      "D": "Không bắt buộc nếu chuyển tiền nội bộ trong cùng hệ thống ngân hàng, nhưng bắt buộc nếu chuyển liên ngân hàng."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo Phần 1, Mục \"Ngưỡng giao dịch bắt buộc xác thực sinh trắc học từ 01/07/2024\" (Khoản 1) và key_thresholds trong tài liệu lý thuyết, từ 01/07/2024 giao dịch chuyển tiền trực tuyến hoặc nạp ví điện tử TRÊN 10 triệu đồng/giao dịch mới bắt buộc xác thực sinh trắc học. Bẫy đề thi nằm ở phương án A (nhầm \"trên 10 triệu\" thành \"từ 10 triệu trở lên\"); C và D là điều kiện không có trong quy định.",
+    "formula_or_steps": "Ngưỡng từng lần: Chuyển tiền / nạp ví điện tử > 10 triệu đồng/lần (đúng bằng 10 triệu chưa vượt ngưỡng này).",
+    "vocab": [],
+    "source": {
+      "file": "4.docx",
+      "page": "4.docx",
+      "original_no": 1
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "qd2345-c02",
+    "subject": "Nghiệp vụ",
+    "topic": "Sinh trắc học QĐ 2345/QĐ-NHNN",
+    "exam": "Sinh trắc học NH - QĐ 2345/QĐ-NHNN (15 câu)",
+    "question": "Trong cùng một ngày, khách hàng A thực hiện lần lượt các giao dịch chuyển tiền trực tuyến: lần 1 chuyển 9 triệu đồng, lần 2 chuyển 8 triệu đồng và lần 3 chuyển 4 triệu đồng (không thay đổi thiết bị). Theo Quyết định 2345/QĐ-NHNN, yêu cầu xác thực sinh trắc học được áp dụng như thế nào đối với 3 giao dịch này?",
+    "options": {
+      "A": "Cả 3 giao dịch đều không phải xác thực sinh trắc học vì mỗi lần đều không vượt quá 10 triệu đồng.",
+      "B": "Chỉ phải xác thực sinh trắc học từ lần 2 trở đi vì tổng cộng dồn sau lần 2 đã vượt ngưỡng 15 triệu đồng.",
+      "C": "Lần 1 và lần 2 chưa bắt buộc; đến lần 3 phải xác thực sinh trắc học vì tổng giá trị trong ngày vượt quá 20 triệu đồng.",
+      "D": "Bắt buộc xác thực sinh trắc học ngay từ lần 1 để hệ thống ghi nhận hạn mức cộng dồn trong ngày."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo Phần 1, Mục \"Ngưỡng giao dịch bắt buộc xác thực sinh trắc học từ 01/07/2024\" (Khoản 2) và key_thresholds, khi tổng giá trị giao dịch chuyển tiền/nạp ví điện tử cộng dồn trong 01 ngày VƯỢT QUÁ 20 triệu đồng, giao dịch làm vượt ngưỡng và các giao dịch tiếp theo trong ngày phải xác thực sinh trắc học. Ở đây 9 + 8 = 17 triệu (chưa vượt 20 triệu), đến lần 3 cộng dồn 21 triệu (> 20 triệu) nên lần 3 bắt buộc xác thực. A sai vì bỏ sót ngưỡng tổng ngày > 20 triệu; B sai mốc ngưỡng.",
+    "formula_or_steps": "Tổng ngày = 9 + 8 = 17 triệu (≤ 20 triệu) → Lần 3: 17 + 4 = 21 triệu (> 20 triệu) → Bắt buộc sinh trắc học ở lần 3.",
+    "vocab": [],
+    "source": {
+      "file": "4.docx",
+      "page": "4.docx",
+      "original_no": 2
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "qd2345-c03",
+    "subject": "Nghiệp vụ",
+    "topic": "Sinh trắc học QĐ 2345/QĐ-NHNN",
+    "exam": "Sinh trắc học NH - QĐ 2345/QĐ-NHNN (15 câu)",
+    "question": "Theo nội dung hướng dẫn Quyết định 2345/QĐ-NHNN trong tài liệu, giao dịch thanh toán hóa đơn/hàng hóa, dịch vụ qua tổ chức cung ứng dịch vụ thanh toán hoặc trung gian thanh toán phải xác thực sinh trắc học khi đạt ngưỡng giá trị nào sau đây?",
+    "options": {
+      "A": "Từ 100 triệu đồng/giao dịch trở lên (≥ 100 triệu đồng/lần).",
+      "B": "Trên 10 triệu đồng/giao dịch hoặc tổng ngày vượt quá 20 triệu đồng.",
+      "C": "Từ 50 triệu đồng/giao dịch trở lên đối với mọi hóa đơn dịch vụ.",
+      "D": "Trên 200 triệu đồng/giao dịch khi thanh toán qua ví điện tử trung gian."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo Phần 1, Mục \"Ngưỡng giao dịch bắt buộc xác thực sinh trắc học từ 01/07/2024\" (Khoản 3) và key_thresholds, giao dịch thanh toán hàng hóa, dịch vụ qua tổ chức cung ứng DVTT/TGTT có giá trị từ 100 triệu đồng/giao dịch trở lên (≥ 100 triệu đồng/lần) phải xác thực sinh trắc học. Phương án B là bẫy nhầm sang ngưỡng chuyển tiền/nạp ví điện tử (> 10 triệu/lần, > 20 triệu/ngày); C và D sai con số quy định.",
+    "formula_or_steps": "Phân biệt: Chuyển tiền/nạp ví (> 10 triệu/lần; > 20 triệu/ngày) vs Thanh toán hàng hóa, dịch vụ (≥ 100 triệu/lần).",
+    "vocab": [],
+    "source": {
+      "file": "4.docx",
+      "page": "4.docx",
+      "original_no": 3
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "qd2345-c04",
+    "subject": "Nghiệp vụ",
+    "topic": "Sinh trắc học QĐ 2345/QĐ-NHNN",
+    "exam": "Sinh trắc học NH - QĐ 2345/QĐ-NHNN (15 câu)",
+    "question": "Những loại giao dịch nào sau đây bắt buộc phải xác thực sinh trắc học theo Quyết định 2345/QĐ-NHNN BẤT KỂ giá trị giao dịch lớn hay nhỏ (kể cả dưới 10 triệu đồng)?",
+    "options": {
+      "A": "Chuyển tiền nội bộ cùng chủ tài khoản giữa hai tài khoản thanh toán tại cùng một ngân hàng.",
+      "B": "Thanh toán hóa đơn điện, nước, cước viễn thông định kỳ có giá trị từ 1 triệu đồng trở lên.",
+      "C": "Nạp tiền vào ví điện tử liên kết trực tiếp với tài khoản ngân hàng lần thứ hai trong ngày.",
+      "D": "Chuyển tiền quốc tế, chuyển tiền theo lô, giao dịch lần đầu trên app Mobile Banking hoặc khi đổi thiết bị đăng nhập."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo Phần 1, Mục \"Ngưỡng giao dịch bắt buộc xác thực sinh trắc học từ 01/07/2024\" (Khoản 3) và key_thresholds (mục \"Các giao dịch bắt buộc bất kể giá trị\"), các giao dịch gồm chuyển tiền quốc tế (bất kỳ giá trị nào), chuyển tiền theo lô, giao dịch lần đầu qua ứng dụng Mobile Banking hoặc khi thay đổi thiết bị đăng nhập (loại C/D theo QĐ 2345) đều bắt buộc xác thực sinh trắc học không phụ thuộc hạn mức 10 triệu. A, B, C đều không thuộc nhóm bắt buộc bất kể giá trị nếu chưa chạm ngưỡng.",
+    "formula_or_steps": "Nhóm bắt buộc bất kể giá trị: (1) Chuyển tiền quốc tế; (2) Chuyển tiền theo lô; (3) Giao dịch lần đầu trên Mobile Banking hoặc khi đổi thiết bị.",
+    "vocab": [],
+    "source": {
+      "file": "4.docx",
+      "page": "4.docx",
+      "original_no": 4
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "qd2345-c05",
+    "subject": "Nghiệp vụ",
+    "topic": "Sinh trắc học QĐ 2345/QĐ-NHNN",
+    "exam": "Sinh trắc học NH - QĐ 2345/QĐ-NHNN (15 câu)",
+    "question": "Theo khuyến cáo tại mục Cảnh báo phòng chống lừa đảo giả mạo hỗ trợ cài đặt sinh trắc học trong tài liệu, hành động nào sau đây là ĐÚNG và an toàn cho khách hàng?",
+    "options": {
+      "A": "Cài đặt ứng dụng hỗ trợ đọc chip NFC từ đường link do người tự xưng nhân viên ngân hàng gửi qua tin nhắn.",
+      "B": "Cung cấp mã OTP hoặc mật khẩu đăng nhập để tổng đài viên cập nhật hộ dữ liệu sinh trắc học từ xa.",
+      "C": "Chỉ cập nhật trên ứng dụng chính thức của ngân hàng hoặc trực tiếp tại Chi nhánh/Phòng giao dịch; tuyệt đối không bấm link lạ hay cung cấp OTP/PIN/số thẻ.",
+      "D": "Gửi ảnh chụp hai mặt CCCD gắn chip qua mạng xã hội cho nhân viên ngân hàng kiểm tra trước khi đến quầy."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo Phần 1, Mục \"Cảnh báo phòng chống lừa đảo giả mạo hỗ trợ cài đặt sinh trắc học\" (Khoản 1 và Khoản 2), khách hàng chỉ cập nhật sinh trắc học qua ứng dụng chính thức của ngân hàng (VCB Digibank, VietinBank iPay, Sacombank Pay, BIDV SmartBanking, VPBank NEO...) hoặc trực tiếp tại Chi nhánh/PGD; tuyệt đối KHÔNG truy cập đường link lạ, KHÔNG cài file/ứng dụng ngoài kho ứng dụng chính thức và KHÔNG cung cấp OTP, mật khẩu, mã PIN, số thẻ cho bất kỳ ai gọi điện \"hỗ trợ\". A, B, D đều vi phạm nghiêm trọng nguyên tắc bảo mật.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "4.docx",
+      "page": "4.docx",
+      "original_no": 5
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "qd2345-c06",
+    "subject": "Nghiệp vụ",
+    "topic": "Sinh trắc học QĐ 2345/QĐ-NHNN",
+    "exam": "Sinh trắc học NH - QĐ 2345/QĐ-NHNN (15 câu)",
+    "question": "Theo quy trình 4 bước cài đặt sinh trắc học chung trên ứng dụng ngân hàng (sau bước chuẩn bị thẻ CCCD gắn chip, bật NFC và cập nhật app mới nhất), thứ tự thực hiện ĐÚNG là gì?",
+    "options": {
+      "A": "Mở app chọn 'Cập nhật/Cài đặt sinh trắc học' → Chụp 2 mặt CCCD gắn chip → Đọc chip CCCD qua NFC → Chụp/quét khuôn mặt để đối chiếu.",
+      "B": "Mở app chọn 'Cập nhật/Cài đặt sinh trắc học' → Quét khuôn mặt trước → Đọc chip CCCD qua NFC → Chụp 2 mặt CCCD gắn chip để lưu hồ sơ.",
+      "C": "Đọc chip CCCD qua NFC trước → Mở app chọn 'Cài đặt sinh trắc học' → Chụp 2 mặt CCCD gắn chip → Nhập mã PIN Smart OTP để hoàn tất.",
+      "D": "Chụp 2 mặt CCCD gắn chip → Quét khuôn mặt đối chiếu → Nhập mã PIN thẻ ATM → Đọc dữ liệu chip CCCD qua NFC."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo Phần 2, Mục \"4 Bước cài đặt sinh trắc học chung trên ứng dụng ngân hàng\" (Bước 1 đến Bước 4), trình tự chuẩn gồm: Bước 1 mở app đăng nhập và chọn 'Cập nhật / Cài đặt sinh trắc học'; Bước 2 chụp 2 mặt (trước và sau) thẻ CCCD gắn chip; Bước 3 đọc dữ liệu chip CCCD qua NFC; Bước 4 chụp ảnh/quét khuôn mặt đối chiếu khớp dữ liệu và hoàn tất. Phương án B là bẫy đảo thứ tự (quét mặt trước khi đọc chip chỉ là thao tác đặc thù ở một số app như VietinBank FacePay chứ không phải quy trình 4 bước chung); C và D sai trình tự.",
+    "formula_or_steps": "4 bước chung: (1) Chọn tính năng → (2) Chụp 2 mặt CCCD → (3) Đọc chip NFC → (4) Quét khuôn mặt.",
+    "vocab": [],
+    "source": {
+      "file": "4.docx",
+      "page": "4.docx",
+      "original_no": 6
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "qd2345-c07",
+    "subject": "Nghiệp vụ",
+    "topic": "Sinh trắc học QĐ 2345/QĐ-NHNN",
+    "exam": "Sinh trắc học NH - QĐ 2345/QĐ-NHNN (15 câu)",
+    "question": "Khi thực hiện bước quét NFC để đọc dữ liệu chip trên thẻ CCCD gắn chip trong quy trình chung, khách hàng cần đặt thẻ theo chiều nào và giữ cố định trong bao lâu?",
+    "options": {
+      "A": "Đặt mặt trước của thẻ CCCD (có ảnh chân dung) áp sát màn hình điện thoại và giữ yên từ 1 đến 2 giây.",
+      "B": "Đặt mặt trước của thẻ CCCD áp sát mặt lưng điện thoại và di chuyển liên tục trong khoảng 15 đến 20 giây.",
+      "C": "Đặt mặt sau của thẻ CCCD áp sát màn hình điện thoại và giữ yên trong khoảng 30 giây đến 1 phút.",
+      "D": "Đặt mặt sau của thẻ CCCD (nơi chứa con chip đồng) áp sát mặt lưng điện thoại và giữ yên từ 5 đến 10 giây."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo Phần 2, Mục \"4 Bước cài đặt sinh trắc học chung...\" (Bước 3) và Mục \"5 Lỗi thường gặp khi quét NFC & Cách khắc phục\" (Khoản 5), khách hàng phải đặt MẶT SAU của thẻ CCCD (nơi chứa con chip đồng) áp sát hướng về mặt lưng điện thoại và giữ yên từ 5 đến 10 giây. Phương án A, B sai chiều đặt thẻ (đặt mặt trước hoặc di chuyển liên tục); C sai cả vị trí áp (màn hình) lẫn thời gian (30 giây–1 phút).",
+    "formula_or_steps": "Mặt sau CCCD (chip đồng) + áp sát mặt lưng điện thoại + giữ yên 5–10 giây.",
+    "vocab": [],
+    "source": {
+      "file": "4.docx",
+      "page": "4.docx",
+      "original_no": 7
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "qd2345-c08",
+    "subject": "Nghiệp vụ",
+    "topic": "Sinh trắc học QĐ 2345/QĐ-NHNN",
+    "exam": "Sinh trắc học NH - QĐ 2345/QĐ-NHNN (15 câu)",
+    "question": "Trong 5 lỗi thường gặp khi quét NFC, nếu điện thoại của khách hàng CÓ hỗ trợ NFC nhưng hệ thống báo không nhận thẻ tại vị trí đặt ban đầu, hoặc trường hợp điện thoại KHÔNG tích hợp NFC, hướng xử lý đúng lần lượt là gì?",
+    "options": {
+      "A": "Gỡ bỏ và cài lại ứng dụng ngân hàng cho cả hai trường hợp; nếu vẫn lỗi thì đợi sau 24 giờ thực hiện lại.",
+      "B": "Nếu có NFC nhưng không nhận, di chuyển chậm mặt sau thẻ quanh vùng gần cụm camera/logo hãng; nếu máy không có NFC, mượn điện thoại có NFC để cài đặt hoặc ra quầy giao dịch.",
+      "C": "Bật chế độ máy bay để tắt nhiễu sóng cho máy có NFC; với máy không có NFC thì tải thêm phần mềm giả lập NFC trên mạng.",
+      "D": "Chụp ảnh cận cảnh con chip đồng gửi qua ứng dụng ngân hàng để hệ thống tự nhận diện thay thế thao tác quét NFC."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo Phần 2, Mục \"5 Lỗi thường gặp khi quét NFC & Cách khắc phục\" (Khoản 1 và Khoản 2): với lỗi đặt không đúng vị trí đầu đọc NFC (thường nằm ở mặt lưng gần cụm camera hoặc logo hãng), cần di chuyển chậm mặt sau thẻ sang vị trí khác trên lưng máy; với lỗi điện thoại không tích hợp NFC (thường ở dòng máy cũ), khách hàng có thể mượn điện thoại có NFC của người thân đăng nhập app để cài đặt hoặc mang CCCD ra quầy giao dịch ngân hàng. A, C, D đều sai và không có phần mềm giả lập NFC hay chụp ảnh chip thay thế.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "4.docx",
+      "page": "4.docx",
+      "original_no": 8
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "qd2345-c09",
+    "subject": "Nghiệp vụ",
+    "topic": "Sinh trắc học QĐ 2345/QĐ-NHNN",
+    "exam": "Sinh trắc học NH - QĐ 2345/QĐ-NHNN (15 câu)",
+    "question": "Hai nguyên nhân vật lý phổ biến khiến quá trình đọc chip CCCD qua NFC bị chập chờn hoặc không nhận diện được chip dù đã đặt đúng mặt thẻ và đúng vị trí đầu đọc là gì?",
+    "options": {
+      "A": "Độ sáng màn hình điện thoại quá thấp và dung lượng pin thiết bị đang dưới mức 50%.",
+      "B": "Kết nối Wi-Fi yếu và khách hàng chưa đăng xuất tài khoản khỏi các thiết bị khác trước khi quét.",
+      "C": "Chưa tháo ốp lưng điện thoại (nhất là ốp dày hoặc có kim loại) và cầm thẻ lơ lửng trên tay không đặt lên mặt phẳng cố định.",
+      "D": "Sử dụng thẻ CCCD gắn chip mới cấp dưới 6 tháng và chưa kích hoạt mã PIN thẻ ATM trước đó."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo Phần 2, Mục \"5 Lỗi thường gặp khi quét NFC & Cách khắc phục\" (Khoản 3 và Khoản 4), việc cầm lơ lửng trên tay khiến thẻ không nằm cố định, gây rung và mất kết nối (cần đặt cả điện thoại và thẻ lên mặt phẳng cố định); đồng thời ốp lưng dày hoặc có kim loại làm giảm khả năng nhận diện chip nên cần tháo ốp lưng trước khi quét NFC. A, B, D không phải nguyên nhân lỗi quét NFC được nêu trong tài liệu.",
+    "formula_or_steps": "Khắc phục lỗi vật lý NFC: Tháo ốp lưng (dày/kim loại) + Đặt máy và thẻ trên mặt phẳng cố định.",
+    "vocab": [],
+    "source": {
+      "file": "4.docx",
+      "page": "4.docx",
+      "original_no": 9
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "qd2345-c10",
+    "subject": "Nghiệp vụ",
+    "topic": "Sinh trắc học QĐ 2345/QĐ-NHNN",
+    "exam": "Sinh trắc học NH - QĐ 2345/QĐ-NHNN (15 câu)",
+    "question": "Đối với Vietcombank (VCB Digibank), điểm tiên phong nổi bật khi triển khai cập nhật sinh trắc học từ ngày 01/07/2024 và điều kiện đi kèm của phương thức này là gì?",
+    "options": {
+      "A": "VCB là ngân hàng đầu tiên triển khai kết nối App-to-App giữa VCB Digibank và VNeID, yêu cầu tài khoản VNeID mức độ 2 và VCB Digibank bản mới nhất.",
+      "B": "VCB là ngân hàng đầu tiên cho phép cập nhật sinh trắc học qua tin nhắn SMS OTP mà không cần CCCD gắn chip hay VNeID.",
+      "C": "VCB chỉ hỗ trợ cập nhật sinh trắc học bằng cách quét NFC qua VCB Digibank và tại quầy, chưa hỗ trợ kết nối trực tiếp với VNeID.",
+      "D": "VCB cho phép kết nối App-to-App qua VNeID với tài khoản VNeID mức độ 1, áp dụng cho mọi phiên bản VCB Digibank cũ."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo Phần 3, Mục \"Vietcombank (VCB Digibank) — 3 cách cập nhật sinh trắc học\" (Cách 1, Cách 2, Cách 3) và key_thresholds, VCB có 3 kênh: (1) Kết nối App-to-App giữa VCB Digibank và VNeID (yêu cầu VNeID mức độ 2 và VCB Digibank bản mới nhất — VCB là ngân hàng ĐẦU TIÊN triển khai từ 01/07/2024); (2) Quét NFC CCCD gắn chip qua VCB Digibank >> Tiện ích >> Cập nhật sinh trắc học; (3) Trực tiếp tại điểm giao dịch VCB. B và C sai sự thật; D sai ở chỗ yêu cầu VNeID mức độ 2 và app bản mới nhất.",
+    "formula_or_steps": "3 kênh VCB: (1) App-to-App VNeID mức 2 (đầu tiên từ 01/07/2024); (2) NFC CCCD trên VCB Digibank; (3) Tại điểm giao dịch VCB.",
+    "vocab": [],
+    "source": {
+      "file": "4.docx",
+      "page": "4.docx",
+      "original_no": 10
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "qd2345-c11",
+    "subject": "Nghiệp vụ",
+    "topic": "Sinh trắc học QĐ 2345/QĐ-NHNN",
+    "exam": "Sinh trắc học NH - QĐ 2345/QĐ-NHNN (15 câu)",
+    "question": "Khi cài đặt FacePay trên ứng dụng VietinBank iPay, thao tác nào sau đây phản ánh ĐÚNG quy trình hướng dẫn và quyền tùy chỉnh của khách hàng sau khi hoàn tất?",
+    "options": {
+      "A": "Vào mục Tiện ích >> Chọn cập nhật VNeID mức 2 >> Đọc chip NFC trước khi chụp 2 mặt CCCD; hạn mức tối thiểu cố định 10 triệu đồng không thể sửa.",
+      "B": "Vào mục Thông tin cá nhân >> Chụp mặt trước CCCD → Quét chip NFC → Chụp mặt sau CCCD → Quét khuôn mặt; không cần nhập mã PIN xác nhận.",
+      "C": "Vào mục Mở rộng >> Xác minh sinh trắc học >> Xác thực khuôn mặt cuối cùng; hệ thống bắt buộc giữ yên thẻ 5–10 giây ngay từ đầu không cần di chuyển.",
+      "D": "Tại trang chủ chọn Ảnh đại diện (avatar) >> Cài đặt FacePay → Chụp 2 mặt CCCD → Quét khuôn mặt rồi mới đặt CCCD di chuyển dọc mặt lưng đến khi máy rung; điền mã PIN và có thể tự điều chỉnh hạn mức tối thiểu."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo Phần 3, Mục \"VietinBank (VietinBank iPay — FacePay)\" (Bước 1 đến Bước 4): Bước 1 chọn Ảnh đại diện (avatar) >> Cài đặt FacePay; Bước 2 chụp 2 mặt CCCD gắn chip; Bước 3 quét khuôn mặt trước, sau đó đặt CCCD sát mặt lưng di chuyển từ trên xuống dưới tìm vị trí đọc chip, khi điện thoại rung lên thì giữ nguyên đến khi đọc xong; Bước 4 đăng ký sinh trắc học, cập nhật hồ sơ, điền mã PIN xác nhận và khách hàng có thể chủ động điều chỉnh hạn mức tối thiểu xác thực khuôn mặt thay vì mức mặc định 10 triệu đồng. A nhầm với VCB; B nhầm với Sacombank Pay; C nhầm với VPBank NEO.",
+    "formula_or_steps": "",
+    "vocab": [],
+    "source": {
+      "file": "4.docx",
+      "page": "4.docx",
+      "original_no": 11
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "qd2345-c12",
+    "subject": "Nghiệp vụ",
+    "topic": "Sinh trắc học QĐ 2345/QĐ-NHNN",
+    "exam": "Sinh trắc học NH - QĐ 2345/QĐ-NHNN (15 câu)",
+    "question": "Trên ứng dụng Sacombank Pay, trình tự chụp/quét giấy tờ khi cài đặt sinh trắc học và cơ chế xác thực 2 lần khi thực hiện giao dịch chuyển tiền được quy định như thế nào?",
+    "options": {
+      "A": "Chụp cả 2 mặt CCCD xong mới quét chip NFC và quét khuôn mặt; khi giao dịch chỉ xác thực 1 lần duy nhất bằng sinh trắc học.",
+      "B": "Chọn Thông tin cá nhân → Chụp mặt trước CCCD, quét chip, chụp mặt sau CCCD rồi đăng ký khuôn mặt; khi giao dịch xác thực lần 1 bằng sinh trắc học, lần 2 bằng Smart OTP / mSign / SMS OTP.",
+      "C": "Chọn Ảnh đại diện >> Cài đặt FacePay; khi giao dịch xác thực lần 1 bằng mã PIN thẻ, lần 2 bằng vân tay hoặc khuôn mặt.",
+      "D": "Chọn 'Cài đặt sinh trắc học' → Nhập hạn mức tối thiểu trước; khi giao dịch dưới 10 triệu đồng vẫn bắt buộc xác thực cả sinh trắc học và mSign."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo Phần 3, Mục \"Sacombank (Sacombank Pay)\", phần Cài đặt gồm: (B1) Đăng nhập Sacombank Pay, chọn Thông tin cá nhân; (B2) Chụp mặt trước CCCD, quét chip, chụp mặt sau CCCD và đăng ký khuôn mặt; (B3) Bấm Xác nhận hoàn tất. Khi giao dịch: (B1) Nhập thông tin & bấm 'Xác nhận'; (B2) Xác thực lần 1 bằng sinh trắc học; (B3) Xác thực lần 2 bằng Smart OTP / mSign / SMS OTP (tổng đài 24/7: 1800 5858 88). A sai thứ tự quét chip và thiếu lớp OTP thứ 2; C nhầm với VietinBank; D nhầm với BIDV.",
+    "formula_or_steps": "Sacombank Pay: Mặt trước → Quét chip → Mặt sau → Khuôn mặt; Giao dịch: Lần 1 Sinh trắc học + Lần 2 Smart OTP / mSign / SMS OTP.",
+    "vocab": [],
+    "source": {
+      "file": "4.docx",
+      "page": "4.docx",
+      "original_no": 12
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "qd2345-c13",
+    "subject": "Nghiệp vụ",
+    "topic": "Sinh trắc học QĐ 2345/QĐ-NHNN",
+    "exam": "Sinh trắc học NH - QĐ 2345/QĐ-NHNN (15 câu)",
+    "question": "Theo infographic hướng dẫn 5 bước cài đặt sinh trắc học trên BIDV SmartBanking, bước nào được thực hiện ngay sau khi chọn tính năng 'Cài đặt sinh trắc học' và trước bước chụp 2 mặt CCCD gắn chip?",
+    "options": {
+      "A": "Đọc thông tin Chip CCCD qua NFC trên mặt lưng điện thoại trong 5 đến 10 giây.",
+      "B": "Chụp ảnh khuôn mặt của chủ tài khoản để hệ thống lưu mẫu sinh trắc học trước.",
+      "C": "Tích chọn các chức năng bảo mật (đăng nhập/giao dịch tài chính) và nhập hạn mức tối thiểu cần xác thực sinh trắc học.",
+      "D": "Nhập mã PIN Smart OTP hoặc SMS OTP để kích hoạt quyền truy cập dữ liệu định danh VNeID."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo Phần 3, Mục \"BIDV (BIDV SmartBanking)\", quy trình cài đặt 5 bước gồm: B1 chọn tính năng 'Cài đặt sinh trắc học'; B2 tích chọn các chức năng bảo mật (đăng nhập/giao dịch tài chính) & nhập hạn mức tối thiểu cần xác thực sinh trắc học; B3 chụp 2 mặt CCCD gắn chip; B4 đọc thông tin Chip CCCD qua NFC; B5 chụp ảnh khuôn mặt hoàn tất (tổng đài CSKH 24/7: 1900 9247). A và B là B4 và B5; D không phải bước 2 của BIDV SmartBanking.",
+    "formula_or_steps": "BIDV (5 bước): B1 Chọn tính năng → B2 Chọn bảo mật & hạn mức → B3 Chụp 2 mặt CCCD → B4 Đọc chip NFC → B5 Chụp khuôn mặt.",
+    "vocab": [],
+    "source": {
+      "file": "4.docx",
+      "page": "4.docx (infographic)",
+      "original_no": 13
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "qd2345-c14",
+    "subject": "Nghiệp vụ",
+    "topic": "Sinh trắc học QĐ 2345/QĐ-NHNN",
+    "exam": "Sinh trắc học NH - QĐ 2345/QĐ-NHNN (15 câu)",
+    "question": "Theo hướng dẫn của VPBank trên ứng dụng VPBank NEO, điều kiện tối thiểu về hệ điều hành điện thoại có NFC và bước cuối cùng (Bước 5) để hoàn tất quy trình cài đặt sinh trắc học (trong chưa tới 30 giây) là gì?",
+    "options": {
+      "A": "Hệ điều hành iOS ≥ 14 hoặc Android ≥ 7; Bước 5 là kiểm tra thông tin và nhập Smart OTP xác nhận.",
+      "B": "Hệ điều hành iOS ≥ 12 hoặc Android ≥ 6; Bước 5 là chụp ảnh khuôn mặt để đối chiếu với chip CCCD.",
+      "C": "Hệ điều hành iOS ≥ 15 hoặc Android ≥ 10; Bước 5 là gọi điện đến tổng đài 1900 545415 để kích hoạt.",
+      "D": "Hệ điều hành iOS ≥ 14 hoặc Android ≥ 7; Bước 5 là đặt CCCD vào mặt lưng giữ yên 5–10 giây để đọc chip."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo Phần 3, Mục \"VPBank (VPBank NEO)\", điều kiện cài đặt yêu cầu CCCD gắn chip, điện thoại có NFC chạy iOS ≥ 14 hoặc Android ≥ 7, app bản mới nhất và nên đăng ký Smart OTP. Quy trình 5 bước gồm: B1 chọn 'Xác minh sinh trắc học' >> 'Cập nhật giấy tờ tùy thân'; B2 xác thực giấy tờ tùy thân; B3 xác thực khuôn mặt; B4 NFC đọc CCCD (giữ yên 5–10 giây); B5 kiểm tra & nhập Smart OTP xác nhận. B và C sai phiên bản hệ điều hành và bước 5; D nhầm Bước 4 (đọc NFC) thành Bước 5.",
+    "formula_or_steps": "VPBank NEO: iOS ≥ 14 / Android ≥ 7; 5 bước: Giấy tờ (B1-B2) → Khuôn mặt (B3) → NFC 5–10s (B4) → Smart OTP (B5).",
+    "vocab": [],
+    "source": {
+      "file": "4.docx",
+      "page": "4.docx + infographic",
+      "original_no": 14
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "qd2345-c15",
+    "subject": "Nghiệp vụ",
+    "topic": "Sinh trắc học QĐ 2345/QĐ-NHNN",
+    "exam": "Sinh trắc học NH - QĐ 2345/QĐ-NHNN (15 câu)",
+    "question": "Khi đối chiếu thao tác cài đặt sinh trắc học giữa 5 ngân hàng (Vietcombank, VietinBank, Sacombank, BIDV, VPBank) trong tài liệu, nhận định so sánh nào sau đây là CHÍNH XÁC?",
+    "options": {
+      "A": "Cả 5 ngân hàng đều bắt buộc khách hàng phải quét khuôn mặt trước rồi mới đọc chip CCCD qua NFC.",
+      "B": "Vietcombank nổi bật với kênh App-to-App qua VNeID mức 2; VietinBank FacePay và VPBank NEO xác thực khuôn mặt trước bước đọc chip NFC, còn BIDV SmartBanking đọc chip NFC trước bước chụp khuôn mặt.",
+      "C": "Chỉ có Sacombank Pay yêu cầu xác thực thêm OTP khi giao dịch vượt ngưỡng, còn BIDV SmartBanking và VPBank NEO chỉ cần xác thực khuôn mặt.",
+      "D": "Tất cả 5 ngân hàng đều không cho phép khách hàng tự thiết lập hoặc điều chỉnh hạn mức tối thiểu cần xác thực sinh trắc học."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Đối chiếu Phần 3 của tài liệu lý thuyết: Vietcombank (Mục VCB, Cách 1) triển khai kết nối App-to-App qua VNeID mức độ 2; VietinBank FacePay (Bước 3) và VPBank NEO (Bước 3 → Bước 4) thực hiện quét/xác thực khuôn mặt trước rồi mới đọc chip NFC; ngược lại BIDV SmartBanking (Bước 4 → Bước 5) đọc Chip CCCD qua NFC trước rồi mới chụp ảnh khuôn mặt hoàn tất. A sai vì BIDV (và quy trình chung Phần 2) đọc chip trước khi chụp khuôn mặt; C sai vì cả BIDV và VPBank khi giao dịch đều nhập mã PIN/Smart OTP/SMS OTP sau bước khuôn mặt; D sai vì VietinBank và BIDV đều cho phép chọn/điều chỉnh hạn mức tối thiểu.",
+    "formula_or_steps": "Thứ tự Mặt vs NFC: VTB & VPBank (Mặt → NFC) | BIDV & Quy trình chung (NFC → Mặt) | Sacombank (Trước → Chip → Sau → Mặt) | VCB (thêm App-to-App VNeID).",
+    "vocab": [],
+    "source": {
+      "file": "4.docx",
+      "page": "4.docx",
+      "original_no": 15
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  }
+]

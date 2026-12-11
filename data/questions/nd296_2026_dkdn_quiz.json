@@ -1,0 +1,502 @@
+[
+  {
+    "id": "nd296-c01",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 296/2026/NĐ-CP (Sửa NĐ 168)",
+    "exam": "NĐ 296/2026/NĐ-CP Sửa NĐ 168 (20 câu)",
+    "question": "Theo khoản 1 Điều 1 Nghị định số 296/2026/NĐ-CP (sửa đổi, bổ sung khoản 1 Điều 4 Nghị định 168/2025/NĐ-CP), quy định nào sau đây về trách nhiệm kê khai và góp vốn vào doanh nghiệp là ĐÚNG?",
+    "options": {
+      "A": "Cơ quan đăng ký kinh doanh cấp tỉnh thẩm định tính trung thực của tài sản góp vốn và tự chịu trách nhiệm trước pháp luật về hồ sơ đã cấp.",
+      "B": "Người thành lập doanh nghiệp tự kê khai, chịu trách nhiệm trước pháp luật; chủ sở hữu, cổ đông, thành viên không được đứng tên thay người khác để góp vốn.",
+      "C": "Thành viên hoặc cổ đông được đứng tên hộ người khác để góp vốn vào doanh nghiệp nếu có hợp đồng ủy quyền được công chứng hoặc chứng thực hợp lệ.",
+      "D": "Chỉ người đại diện theo pháp luật chịu trách nhiệm về tính chính xác của hồ sơ đăng ký doanh nghiệp, không áp dụng đối với cổ đông hay thành viên góp vốn."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 Điều 1 Nghị định 296/2026/NĐ-CP (sửa đổi khoản 1 Điều 4 Nghị định 168/2025/NĐ-CP, trang 1), người thành lập doanh nghiệp hoặc doanh nghiệp tự kê khai và chịu trách nhiệm trước pháp luật về tính hợp pháp, trung thực, chính xác của hồ sơ và các báo cáo; đồng thời chủ sở hữu, cổ đông, thành viên công ty thực hiện đầy đủ quy định về tài sản góp vốn tại khoản 2 Điều 34 Luật Doanh nghiệp và không đứng tên thay người khác để góp vốn. Phương án A sai vì người thành lập DN tự kê khai, tự chịu trách nhiệm; phương án C sai vì hành vi đứng tên hộ bị cấm; phương án D sai vì trách nhiệm áp dụng với người thành lập DN, DN và các chủ thể góp vốn.",
+    "formula_or_steps": "Nguyên tắc: Tự kê khai – Tự chịu trách nhiệm + Cấm đứng tên hộ góp vốn (khoản 1 Điều 1).",
+    "vocab": [],
+    "source": {
+      "file": "296_2026_nd-cp_23072026-signed.signed.pdf",
+      "page": 1,
+      "original_no": 1
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd296-c02",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 296/2026/NĐ-CP (Sửa NĐ 168)",
+    "exam": "NĐ 296/2026/NĐ-CP Sửa NĐ 168 (20 câu)",
+    "question": "Theo khoản 2 Điều 1 Nghị định số 296/2026/NĐ-CP (bổ sung khoản 7 Điều 4 Nghị định 168/2025/NĐ-CP), khi giải quyết thủ tục đăng ký doanh nghiệp, Cơ quan đăng ký kinh doanh cấp tỉnh chỉ yêu cầu nộp bổ sung bản sao Giấy chứng nhận đăng ký doanh nghiệp, Giấy chứng nhận đăng ký hợp tác xã hoặc Giấy chứng nhận đăng ký đầu tư khi nào?",
+    "options": {
+      "A": "Trong mọi thủ tục thay đổi nội dung đăng ký doanh nghiệp có liên quan đến nhà đầu tư nước ngoài hoặc tổ chức kinh tế có vốn đầu tư nước ngoài.",
+      "B": "Khi doanh nghiệp nộp hồ sơ trực tiếp bằng bản giấy tại bộ phận một cửa thay vì thực hiện thủ tục qua mạng thông tin điện tử.",
+      "C": "Khi không khai thác được thông tin từ Cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành hoặc thông tin khai thác được không đầy đủ, không chính xác.",
+      "D": "Khi người nộp hồ sơ chưa hoàn tất bước xác thực điện tử bằng tài khoản định danh điện tử mức độ 2 trên Cổng dịch vụ công quốc gia."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 1 Nghị định 296/2026/NĐ-CP (bổ sung khoản 7 Điều 4 Nghị định 168/2025/NĐ-CP, trang 1), Cơ quan đăng ký kinh doanh cấp tỉnh tự khai thác, sử dụng thông tin đã có trong Cơ sở dữ liệu quốc gia về ĐKDN và các CSDL khác, không yêu cầu nộp bản sao GCN ĐKDN, GCN ĐK HTX, GCN ĐK HKD, GCN ĐK thuế, GCN ĐK đầu tư... Trường hợp duy nhất phải yêu cầu bổ sung bản sao là khi không khai thác được thông tin hoặc thông tin khai thác được không đầy đủ, không chính xác. Các phương án A, B, D đều đặt ra điều kiện không có trong quy định.",
+    "formula_or_steps": "Mặc định: Tự khai thác CSDL -> KHÔNG yêu cầu bản sao. Ngoại lệ: Không khai thác được / thiếu / sai -> Yêu cầu bổ sung.",
+    "vocab": [],
+    "source": {
+      "file": "296_2026_nd-cp_23072026-signed.signed.pdf",
+      "page": 1,
+      "original_no": 2
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd296-c03",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 296/2026/NĐ-CP (Sửa NĐ 168)",
+    "exam": "NĐ 296/2026/NĐ-CP Sửa NĐ 168 (20 câu)",
+    "question": "Theo Điều 2 Nghị định số 296/2026/NĐ-CP (sửa đổi khoản 5 Điều 12 Nghị định 168/2025/NĐ-CP), khi ủy quyền thực hiện thủ tục đăng ký doanh nghiệp mà người ủy quyền chưa có tài khoản định danh điện tử để xác thực điện tử thì hồ sơ phải kèm theo giấy tờ nào?",
+    "options": {
+      "A": "Bản sao thẻ Căn cước, thẻ Căn cước công dân, hộ chiếu hoặc hộ chiếu nước ngoài (hoặc giấy tờ thay thế hợp lệ) còn hiệu lực của người ủy quyền.",
+      "B": "Văn bản xác nhận nhân thân của Ủy ban nhân dân cấp xã nơi người ủy quyền cư trú để thay thế hoàn toàn cho việc xác thực điện tử.",
+      "C": "Bản sao giấy tờ pháp lý cá nhân có chứng thực trong thời hạn 06 tháng gần nhất của cả người ủy quyền và người được ủy quyền.",
+      "D": "Văn bản cam kết tự chịu trách nhiệm của người được ủy quyền kèm theo chữ ký số chuyên dùng công vụ đã được cấp hợp lệ."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo Điều 2 Nghị định 296/2026/NĐ-CP (sửa đổi, bổ sung khoản 5 Điều 12 Nghị định 168/2025/NĐ-CP, trang 2), trường hợp chưa có tài khoản định danh điện tử để thực hiện xác thực điện tử thì hồ sơ đăng ký doanh nghiệp phải kèm theo bản sao thẻ Căn cước hoặc thẻ CCCD hoặc hộ chiếu hoặc hộ chiếu nước ngoài hoặc giấy tờ có giá trị thay thế hộ chiếu nước ngoài còn hiệu lực của người ủy quyền. Phương án B sai vì không quy định xác nhận của UBND cấp xã; phương án C sai về yêu cầu thời hạn 06 tháng và đối tượng; phương án D sai vì không dùng cam kết thay thế giấy tờ tùy thân.",
+    "formula_or_steps": "Ủy quyền ĐKDN: Xác thực điện tử bắt buộc -> Nếu gián đoạn: xác thực sau -> Nếu chưa có VNeID: nộp kèm bản sao Căn cước/CCCD/Hộ chiếu còn hiệu lực của người ủy quyền.",
+    "vocab": [],
+    "source": {
+      "file": "296_2026_nd-cp_23072026-signed.signed.pdf",
+      "page": 2,
+      "original_no": 3
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd296-c04",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 296/2026/NĐ-CP (Sửa NĐ 168)",
+    "exam": "NĐ 296/2026/NĐ-CP Sửa NĐ 168 (20 câu)",
+    "question": "Theo khoản 1 Điều 3 Nghị định số 296/2026/NĐ-CP (sửa đổi Điều 17 Nghị định 168/2025/NĐ-CP) về chủ sở hữu hưởng lợi của doanh nghiệp, phát biểu nào sau đây là ĐÚNG?",
+    "options": {
+      "A": "Cá nhân đại diện cho phần vốn nhà nước trong doanh nghiệp từ 25% vốn điều lệ trở lên mặc nhiên là chủ sở hữu hưởng lợi của doanh nghiệp đó.",
+      "B": "Đối với công ty hợp danh, chỉ những thành viên hợp danh góp từ 25% vốn điều lệ trở lên mới được xác định là chủ sở hữu hưởng lợi của doanh nghiệp.",
+      "C": "Ngưỡng sở hữu để xác định chủ sở hữu hưởng lợi là cá nhân sở hữu trực tiếp từ 51% vốn điều lệ trở lên, không bao gồm hình thức sở hữu gián tiếp.",
+      "D": "Đối với công ty hợp danh, tất cả thành viên hợp danh đều là chủ sở hữu hưởng lợi mà không phụ thuộc vào tỷ lệ góp vốn điều lệ hay quyền biểu quyết."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo phần mở đầu và khoản 1 Điều 3 Nghị định 296/2026/NĐ-CP (sửa đổi Điều 17 Nghị định 168/2025/NĐ-CP, trang 3), đối với công ty hợp danh, tất cả thành viên hợp danh đều là chủ sở hữu hưởng lợi của doanh nghiệp không phụ thuộc vào tỷ lệ góp vốn điều lệ hay quyền biểu quyết. Phương án A sai vì khái niệm chủ sở hữu hưởng lợi không bao gồm cá nhân đại diện cho vốn nhà nước; phương án B sai vì không áp dụng ngưỡng 25% cho thành viên hợp danh; phương án C sai vì ngưỡng là từ 25% trở lên (trực tiếp hoặc gián tiếp hoặc vừa trực tiếp và gián tiếp).",
+    "formula_or_steps": "CSHHL (khoản 1 Điều 3): Sở hữu >= 25% vốn điều lệ/CP biểu quyết (trực tiếp, gián tiếp, nhóm gia đình/hợp đồng); Công ty hợp danh: 100% thành viên hợp danh; Loại trừ: đại diện vốn nhà nước.",
+    "vocab": [],
+    "source": {
+      "file": "296_2026_nd-cp_23072026-signed.signed.pdf",
+      "page": 3,
+      "original_no": 4
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd296-c05",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 296/2026/NĐ-CP (Sửa NĐ 168)",
+    "exam": "NĐ 296/2026/NĐ-CP Sửa NĐ 168 (20 câu)",
+    "question": "Theo Điều 3 và Điều 4 Nghị định số 296/2026/NĐ-CP (sửa đổi Điều 17 và Điều 18 Nghị định 168/2025/NĐ-CP), khi không có cá nhân nào đáp ứng tiêu chí sở hữu từ 25% trở lên và cũng không có cá nhân có quyền kiểm soát thực tế, doanh nghiệp phải kê khai ai làm chủ sở hữu hưởng lợi?",
+    "options": {
+      "A": "Cá nhân giữ chức vụ Kế toán trưởng hoặc Trưởng ban kiểm soát đang công tác tại trụ sở chính của doanh nghiệp.",
+      "B": "Một cá nhân là người quản lý doanh nghiệp có quyền hạn lớn nhất thay mặt doanh nghiệp (trừ đại diện vốn nhà nước).",
+      "C": "Cổ đông hoặc thành viên góp vốn có tỷ lệ sở hữu cao nhất trong cơ cấu vốn điều lệ tại thời điểm nộp hồ sơ kê khai.",
+      "D": "Chủ tịch Hội đồng quản trị hoặc Chủ tịch Hội đồng thành viên kể cả khi người đó là cá nhân đại diện phần vốn nhà nước."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 3 Điều 3 và điểm c khoản 2 Điều 4 Nghị định 296/2026/NĐ-CP (sửa đổi Điều 17 và Điều 18 Nghị định 168/2025/NĐ-CP, trang 3–4), thứ tự xác định chủ sở hữu hưởng lợi gồm 3 bước: (1) tiêu chí sở hữu >=25%; (2) tiêu chí quyền kiểm soát thực tế; (3) nếu không có cá nhân đáp ứng hai tiêu chí trên thì doanh nghiệp xác định và kê khai một cá nhân là người quản lý doanh nghiệp có quyền hạn lớn nhất để hành động thay mặt cho doanh nghiệp, trừ trường hợp cá nhân đại diện vốn nhà nước. Phương án A, C không đúng quy định; phương án D sai ở chỗ loại trừ cá nhân đại diện vốn nhà nước.",
+    "formula_or_steps": "Thứ tự 3 bước kê khai CSHHL (Điều 4.2): Bước 1 (Sở hữu >=25%) -> Bước 2 (Quyền chi phối thực tế) -> Bước 3 (01 người quản lý quyền hạn lớn nhất, trừ đại diện vốn nhà nước).",
+    "vocab": [],
+    "source": {
+      "file": "296_2026_nd-cp_23072026-signed.signed.pdf",
+      "page": 4,
+      "original_no": 5
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd296-c06",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 296/2026/NĐ-CP (Sửa NĐ 168)",
+    "exam": "NĐ 296/2026/NĐ-CP Sửa NĐ 168 (20 câu)",
+    "question": "Theo Điều 5 Nghị định số 296/2026/NĐ-CP (sửa đổi khoản 2 Điều 20 Nghị định 168/2025/NĐ-CP), cơ quan nào là Cơ quan đăng ký kinh doanh giải quyết thủ tục đăng ký hộ kinh doanh ở cấp xã?",
+    "options": {
+      "A": "Phòng chuyên môn thuộc UBND cấp xã (nếu có thành lập phòng) hoặc UBND cấp xã (nếu không thành lập phòng); cả hai đều có tài khoản và con dấu.",
+      "B": "Phòng Tài chính - Kế hoạch thuộc Ủy ban nhân dân cấp huyện nơi hộ kinh doanh đặt địa điểm kinh doanh chính trên địa bàn quản lý.",
+      "C": "Chỉ duy nhất Chủ tịch Ủy ban nhân dân cấp xã trực tiếp giải quyết thủ tục, không được giao cho phòng chuyên môn thuộc UBND cấp xã thực hiện.",
+      "D": "Trung tâm phục vụ hành chính công cấp tỉnh tiếp nhận hồ sơ và trực tiếp ra quyết định cấp Giấy chứng nhận đăng ký hộ kinh doanh."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo Điều 5 Nghị định 296/2026/NĐ-CP (sửa đổi khoản 2 Điều 20 Nghị định 168/2025/NĐ-CP, trang 4), ở cấp xã: nếu thành lập phòng chuyên môn thì cơ quan ĐKKD giải quyết thủ tục đăng ký HKD là phòng chuyên môn thuộc UBND cấp xã có chức năng, nhiệm vụ theo quyết định của UBND cấp tỉnh; nếu không thành lập phòng chuyên môn thì là UBND cấp xã; và Cơ quan ĐKKD cấp xã này có tài khoản và con dấu. Phương án B sai vì đã chuyển thẩm quyền về cấp xã; phương án C, D không đúng thẩm quyền quy định.",
+    "formula_or_steps": "ĐKKD hộ kinh doanh (Điều 5): Cấp xã có phòng chuyên môn -> Phòng chuyên môn; Không có -> UBND cấp xã. Cả 2 đều có tài khoản & con dấu.",
+    "vocab": [],
+    "source": {
+      "file": "296_2026_nd-cp_23072026-signed.signed.pdf",
+      "page": 4,
+      "original_no": 6
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd296-c07",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 296/2026/NĐ-CP (Sửa NĐ 168)",
+    "exam": "NĐ 296/2026/NĐ-CP Sửa NĐ 168 (20 câu)",
+    "question": "Theo Điều 6 Nghị định số 296/2026/NĐ-CP (bổ sung khoản 8a vào sau khoản 8 Điều 21 Nghị định 168/2025/NĐ-CP), thông tin về cổ đông của công ty cổ phần không phải công ty niêm yết và công ty đăng ký giao dịch chứng khoán phải được cập nhật, lưu trữ trong Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp trong thời hạn bao lâu kể từ ngày công ty giải thể?",
+    "options": {
+      "A": "03 năm kể từ ngày công ty hoàn tất thủ tục giải thể.",
+      "B": "05 năm kể từ ngày công ty hoàn tất thủ tục giải thể.",
+      "C": "06 năm kể từ ngày công ty hoàn tất thủ tục giải thể.",
+      "D": "10 năm kể từ ngày công ty hoàn tất thủ tục giải thể."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo Điều 6 Nghị định 296/2026/NĐ-CP (bổ sung khoản 8a vào sau khoản 8 Điều 21 Nghị định 168/2025/NĐ-CP, trang 5), nhiệm vụ cập nhật, lưu trữ thông tin về cổ đông của công ty cổ phần không phải là công ty niêm yết và công ty đăng ký giao dịch chứng khoán trong Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp được thực hiện trong thời hạn 06 năm kể từ ngày công ty giải thể. Các mốc 03 năm, 05 năm, 10 năm đều là bẫy số thời hạn phổ biến không đúng với quy định tại Điều 6.",
+    "formula_or_steps": "Thời hạn lưu trữ thông tin cổ đông CTCP chưa niêm yết/chưa ĐKGD sau giải thể = 06 năm (Điều 6).",
+    "vocab": [],
+    "source": {
+      "file": "296_2026_nd-cp_23072026-signed.signed.pdf",
+      "page": 5,
+      "original_no": 7
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd296-c08",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 296/2026/NĐ-CP (Sửa NĐ 168)",
+    "exam": "NĐ 296/2026/NĐ-CP Sửa NĐ 168 (20 câu)",
+    "question": "Theo Điều 7 Nghị định số 296/2026/NĐ-CP (bổ sung khoản 6 vào sau khoản 5 Điều 24 Nghị định 168/2025/NĐ-CP), khi nhà đầu tư nước ngoài thành lập doanh nghiệp TRƯỚC khi thực hiện thủ tục cấp, điều chỉnh Giấy chứng nhận đăng ký đầu tư thì hồ sơ đăng ký doanh nghiệp có điểm đặc thù gì?",
+    "options": {
+      "A": "Phải nộp kèm văn bản bảo lãnh của ngân hàng thương mại về năng lực tài chính để thay thế cho bản sao Giấy chứng nhận đăng ký đầu tư.",
+      "B": "Vẫn phải nộp bản sao Giấy chứng nhận đăng ký đầu tư ngay từ đầu hoặc cam kết bổ sung trong thời hạn 30 ngày sau khi thành lập.",
+      "C": "Được miễn toàn bộ hồ sơ kê khai thông tin chủ sở hữu hưởng lợi cũng như danh sách cổ đông sáng lập trong giai đoạn thành lập.",
+      "D": "Không gồm bản sao Giấy chứng nhận đăng ký đầu tư, nhưng giấy đề nghị ĐKDN phải có cam kết đáp ứng điều kiện tiếp cận thị trường."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo Điều 7 Nghị định 296/2026/NĐ-CP (bổ sung khoản 6 vào sau khoản 5 Điều 24 Nghị định 168/2025/NĐ-CP, trang 5), khi nhà đầu tư nước ngoài thành lập doanh nghiệp trước khi thực hiện thủ tục cấp, điều chỉnh GCN ĐKĐT, hồ sơ ĐKDN không bao gồm bản sao GCN ĐKĐT; đồng thời giấy đề nghị ĐKDN phải bao gồm nội dung cam kết đáp ứng điều kiện tiếp cận thị trường đối với nhà đầu tư nước ngoài theo quy định pháp luật. Các phương án A, B, C đều sai so với nội dung bổ sung tại Điều 7.",
+    "formula_or_steps": "NĐT nước ngoài lập DN trước khi có GCN ĐKĐT (Điều 7): Miễn bản sao GCN ĐKĐT + Bắt buộc cam kết điều kiện tiếp cận thị trường trong giấy đề nghị.",
+    "vocab": [],
+    "source": {
+      "file": "296_2026_nd-cp_23072026-signed.signed.pdf",
+      "page": 5,
+      "original_no": 8
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd296-c09",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 296/2026/NĐ-CP (Sửa NĐ 168)",
+    "exam": "NĐ 296/2026/NĐ-CP Sửa NĐ 168 (20 câu)",
+    "question": "Theo Điều 9 Nghị định số 296/2026/NĐ-CP (sửa đổi Điều 39 Nghị định 168/2025/NĐ-CP) về trình tự đăng ký doanh nghiệp qua mạng thông tin điện tử, trường hợp nào người nộp hồ sơ KHÔNG phải thực hiện ký số hoặc ký trực tiếp và KHÔNG phải tải giấy đề nghị hoặc thông báo lên hệ thống?",
+    "options": {
+      "A": "Người nộp hồ sơ là người được ủy quyền nộp hồ sơ thay cho người đại diện theo pháp luật hoặc chủ sở hữu của doanh nghiệp.",
+      "B": "Người có thẩm quyền ký văn bản đề nghị ĐKDN trực tiếp nộp, đối với giấy đề nghị/thông báo đã kê khai trên hệ thống và chỉ yêu cầu mình người đó ký.",
+      "C": "Tất cả các giấy tờ trong thành phần hồ sơ đăng ký doanh nghiệp kể cả những văn bản bắt buộc nhiều thành viên hoặc cổ đông cùng ký.",
+      "D": "Mọi trường hợp nộp hồ sơ qua Cổng dịch vụ công quốc gia đều được miễn hoàn toàn việc ký số và tải tài liệu điện tử lên hệ thống."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo điểm a khoản 1 Điều 9 Nghị định 296/2026/NĐ-CP (sửa đổi Điều 39 Nghị định 168/2025/NĐ-CP, trang 6), nếu người nộp hồ sơ là người có thẩm quyền ký văn bản đề nghị ĐKDN thì đối với giấy đề nghị/thông báo đã kê khai trên Hệ thống thông tin quốc gia về ĐKDN và chỉ yêu cầu người nộp hồ sơ ký, người đó không phải ký số/ký trực tiếp và không phải tải lên hệ thống. Ngược lại, giấy tờ cần nhiều người ký, giấy tờ khác trong hồ sơ (điểm a) hoặc trường hợp người được ủy quyền nộp (điểm b) vẫn phải ký số hoặc ký trực tiếp dạng văn bản điện tử và tải lên hệ thống. Do đó A, C, D sai.",
+    "formula_or_steps": "Nộp ĐKDN qua mạng (Điều 9.1): Chính chủ nộp + Giấy đề nghị chỉ 1 chữ ký của người nộp -> Miễn ký số & miễn tải lên; Ủy quyền hoặc nhiều người ký -> Bắt buộc ký số/ký trực tiếp & tải lên.",
+    "vocab": [],
+    "source": {
+      "file": "296_2026_nd-cp_23072026-signed.signed.pdf",
+      "page": 6,
+      "original_no": 9
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd296-c10",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 296/2026/NĐ-CP (Sửa NĐ 168)",
+    "exam": "NĐ 296/2026/NĐ-CP Sửa NĐ 168 (20 câu)",
+    "question": "Theo Điều 10 Nghị định số 296/2026/NĐ-CP (sửa đổi điểm c khoản 1 Điều 51 Nghị định 168/2025/NĐ-CP), khi cổ đông là nhà đầu tư nước ngoài mua cổ phần chào bán riêng lẻ, thành phần hồ sơ đăng ký thay đổi phải bao gồm tài liệu nào sau đây?",
+    "options": {
+      "A": "Giấy tờ chứng minh việc góp vốn theo quy định.",
+      "B": "Hợp đồng tặng cho cổ phần đã được công chứng.",
+      "C": "Biên bản thanh lý hợp đồng chuyển nhượng cổ phần.",
+      "D": "Văn bản xác nhận niêm yết của Sở giao dịch chứng khoán."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo Điều 10 Nghị định 296/2026/NĐ-CP (sửa đổi điểm c khoản 1 Điều 51 Nghị định 168/2025/NĐ-CP, trang 7), hồ sơ gồm: bản sao hoặc bản chính hợp đồng chuyển nhượng cổ phần hoặc giấy tờ chứng minh hoàn tất chuyển nhượng (nếu chuyển nhượng cổ phần); giấy tờ chứng minh việc góp vốn (nếu cổ đông là nhà đầu tư nước ngoài mua cổ phần chào bán riêng lẻ); hợp đồng tặng cho cổ phần (nếu tặng cho cổ phần). Phương án B là cho trường hợp tặng cho; C là chuyển nhượng; D không có trong quy định.",
+    "formula_or_steps": "Điểm c khoản 1 Điều 51 (Điều 10): Chuyển nhượng -> HĐ/chứng minh hoàn tất chuyển nhượng; NĐTNN mua CP riêng lẻ -> Giấy tờ chứng minh góp vốn; Tặng cho -> HĐ tặng cho.",
+    "vocab": [],
+    "source": {
+      "file": "296_2026_nd-cp_23072026-signed.signed.pdf",
+      "page": 7,
+      "original_no": 10
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd296-c11",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 296/2026/NĐ-CP (Sửa NĐ 168)",
+    "exam": "NĐ 296/2026/NĐ-CP Sửa NĐ 168 (20 câu)",
+    "question": "Theo khoản 1 và khoản 2 Điều 11 Nghị định số 296/2026/NĐ-CP (sửa đổi khoản 1 và điểm a khoản 2 Điều 60 Nghị định 168/2025/NĐ-CP), quy định nào sau đây về thời hạn và nội dung thông báo tạm ngừng kinh doanh của doanh nghiệp là ĐÚNG?",
+    "options": {
+      "A": "Gửi thông báo chậm nhất 05 ngày làm việc trước ngày tạm ngừng; mỗi lần tối đa 12 tháng; tổng thời gian tạm ngừng liên tiếp không quá 36 tháng.",
+      "B": "Gửi thông báo chậm nhất 03 ngày làm việc trước ngày tạm ngừng; mỗi lần tối đa 24 tháng; không giới hạn tổng thời gian tạm ngừng liên tiếp.",
+      "C": "Gửi thông báo chậm nhất 03 ngày làm việc trước ngày tạm ngừng; mỗi lần không quá 12 tháng; tổng liên tiếp tối đa 24 tháng; kèm SĐT và email người ĐDPL.",
+      "D": "Gửi thông báo chậm nhất 02 ngày làm việc trước ngày tạm ngừng; mỗi lần không quá 06 tháng; tổng thời gian tạm ngừng liên tiếp không quá 12 tháng."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 2 Điều 11 Nghị định 296/2026/NĐ-CP (sửa đổi Điều 60 Nghị định 168/2025/NĐ-CP, trang 7), doanh nghiệp phải gửi hồ sơ thông báo chậm nhất 03 ngày làm việc trước ngày tạm ngừng, tiếp tục kinh doanh trước hạn hoặc tiếp tục tạm ngừng; thời hạn tạm ngừng mỗi lần không quá 12 tháng; tổng thời gian tạm ngừng kinh doanh liên tiếp không quá 24 tháng; thông báo phải có số điện thoại và địa chỉ thư điện tử của người đại diện theo pháp luật. Các phương án A, B, D đều sai các mốc 03 ngày làm việc, 12 tháng và 24 tháng.",
+    "formula_or_steps": "Tạm ngừng KD (Điều 11.1-2): Báo trước >= 03 ngày làm việc | Mỗi lần <= 12 tháng | Tổng liên tiếp <= 24 tháng | Kèm SĐT + Email người ĐDPL.",
+    "vocab": [],
+    "source": {
+      "file": "296_2026_nd-cp_23072026-signed.signed.pdf",
+      "page": 7,
+      "original_no": 11
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd296-c12",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 296/2026/NĐ-CP (Sửa NĐ 168)",
+    "exam": "NĐ 296/2026/NĐ-CP Sửa NĐ 168 (20 câu)",
+    "question": "Theo khoản 3 Điều 11 Nghị định số 296/2026/NĐ-CP (bổ sung khoản 8 Điều 60 Nghị định 168/2025/NĐ-CP), khi kết thúc thời hạn tạm ngừng kinh doanh đã thông báo, nghĩa vụ xác nhận hoạt động trở lại và chế tài xử lý khi không thực hiện được quy định như thế nào?",
+    "options": {
+      "A": "Trong 03 ngày làm việc phải xác nhận hoạt động trở lại; nếu quá hạn sẽ bị thu hồi ngay Giấy chứng nhận đăng ký doanh nghiệp không cần yêu cầu báo cáo.",
+      "B": "Trong 10 ngày làm việc phải xác nhận hoạt động trở lại; nếu quá hạn chỉ bị xử phạt vi phạm hành chính và không áp dụng thu hồi giấy chứng nhận.",
+      "C": "Trong 15 ngày làm việc phải xác nhận hoạt động trở lại; nếu quá 03 tháng không nộp báo cáo giải trình sẽ bị cơ quan thuế khóa mã số thuế và giải thể.",
+      "D": "Trong 05 ngày làm việc phải xác nhận hoạt động trở lại; quá hạn thì trong 10 ngày làm việc ĐKKD yêu cầu báo cáo, quá 06 tháng không nộp sẽ thu hồi GCN và giải thể."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 3 Điều 11 Nghị định 296/2026/NĐ-CP (bổ sung khoản 8 Điều 60 Nghị định 168/2025/NĐ-CP, trang 7), trong 05 ngày làm việc kể từ ngày kết thúc thời hạn tạm ngừng, người đại diện theo pháp luật phải xác nhận hoạt động trở lại và cam kết hoàn thành nghĩa vụ ĐKDN qua Hệ thống thông tin quốc gia về ĐKDN. Nếu quá hạn, trong 10 ngày làm việc tiếp theo Cơ quan ĐKKD cấp tỉnh gửi văn bản yêu cầu báo cáo (đồng gửi cơ quan thuế); quá 06 tháng kể từ ngày hết hạn gửi báo cáo mà không nộp thì bị thu hồi GCN ĐKDN theo Điều 69 và phải giải thể theo Điều 65. Các phương án A, B, C sai về các mốc 05 ngày, 10 ngày và 06 tháng.",
+    "formula_or_steps": "Hết hạn tạm ngừng (Điều 11.3 - khoản 8): 05 ngày LV phải xác nhận hoạt động lại -> Quá hạn: 10 ngày LV gửi yêu cầu báo cáo -> Quá 06 tháng không nộp: Thu hồi GCN ĐKDN & giải thể.",
+    "vocab": [],
+    "source": {
+      "file": "296_2026_nd-cp_23072026-signed.signed.pdf",
+      "page": 7,
+      "original_no": 12
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd296-c13",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 296/2026/NĐ-CP (Sửa NĐ 168)",
+    "exam": "NĐ 296/2026/NĐ-CP Sửa NĐ 168 (20 câu)",
+    "question": "Theo khoản 3 Điều 11 và Điều 12 Nghị định số 296/2026/NĐ-CP (bổ sung khoản 7 Điều 60 và khoản 3 Điều 61 Nghị định 168/2025/NĐ-CP), doanh nghiệp đang tạm ngừng kinh doanh, bị đình chỉ hoạt động hoặc chấm dứt kinh doanh theo yêu cầu của cơ quan nhà nước có thẩm quyền xử lý thế nào khi phát sinh thay đổi thông tin ĐKDN?",
+    "options": {
+      "A": "Vẫn phải thực hiện đăng ký hoặc thông báo thay đổi nội dung đăng ký doanh nghiệp theo quy định tại Điều 30, Điều 31 Luật Doanh nghiệp và Nghị định này.",
+      "B": "Được tạm miễn mọi thủ tục đăng ký hoặc thông báo thay đổi thông tin cho đến khi kết thúc thời hạn tạm ngừng hoặc hết thời hạn đình chỉ.",
+      "C": "Chỉ bắt buộc thông báo thay đổi người đại diện theo pháp luật, các nội dung đăng ký doanh nghiệp khác không cần thực hiện thông báo.",
+      "D": "Không được phép thay đổi bất kỳ thông tin đăng ký doanh nghiệp nào trong suốt thời gian đang bị đình chỉ hoạt động hoặc tạm ngừng."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 3 Điều 11 (bổ sung khoản 7 Điều 60) và Điều 12 (bổ sung khoản 3 Điều 61) Nghị định 296/2026/NĐ-CP (trang 7–8), trong thời gian tạm ngừng kinh doanh hoặc khi bị đình chỉ hoạt động, chấm dứt kinh doanh theo yêu cầu của cơ quan nhà nước có thẩm quyền, nếu phát sinh thay đổi thông tin ĐKDN theo Điều 30 và Điều 31 Luật Doanh nghiệp 2020 (sửa đổi, bổ sung năm 2025) và Nghị định này thì doanh nghiệp vẫn phải đăng ký hoặc thông báo thay đổi nội dung ĐKDN. Các phương án B, C, D đều mâu thuẫn với nghĩa vụ cập nhật liên tục này.",
+    "formula_or_steps": "Đang tạm ngừng / Bị đình chỉ / Chấm dứt KD theo yêu cầu cơ quan NN -> Phát sinh thay đổi (Đ.30, 31 LDN) -> VẪN PHẢI ĐK/thông báo thay đổi.",
+    "vocab": [],
+    "source": {
+      "file": "296_2026_nd-cp_23072026-signed.signed.pdf",
+      "page": 8,
+      "original_no": 13
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd296-c14",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 296/2026/NĐ-CP (Sửa NĐ 168)",
+    "exam": "NĐ 296/2026/NĐ-CP Sửa NĐ 168 (20 câu)",
+    "question": "Theo Điều 13 Nghị định số 296/2026/NĐ-CP (sửa đổi khoản 3 Điều 64 Nghị định 168/2025/NĐ-CP), trong thời hạn 05 ngày làm việc kể từ ngày thanh toán hết các khoản nợ khi giải thể, công ty cổ phần KHÔNG phải công ty niêm yết và KHÔNG phải công ty đăng ký giao dịch chứng khoán phải nộp kèm tài liệu đặc thù nào?",
+    "options": {
+      "A": "Báo cáo kiểm toán độc lập xác nhận hoàn tất nghĩa vụ tài chính và thanh lý toàn bộ tài sản cố định.",
+      "B": "Biên bản họp Đại hội đồng cổ đông thông qua việc giải thể có xác nhận của Ủy ban Chứng khoán Nhà nước.",
+      "C": "Bản sao sổ đăng ký cổ đông được nộp kèm theo trong thông báo giải thể gửi Cơ quan đăng ký kinh doanh.",
+      "D": "Giấy xác nhận đã hoàn thành đóng toàn bộ tài khoản thanh toán tại các tổ chức tín dụng nơi mở tài khoản."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo Điều 13 Nghị định 296/2026/NĐ-CP (sửa đổi khoản 3 Điều 64 Nghị định 168/2025/NĐ-CP, trang 8), trong 05 ngày làm việc kể từ ngày thanh toán hết các khoản nợ, doanh nghiệp nộp hồ sơ đăng ký giải thể gồm các giấy tờ tại khoản 1 Điều 210 Luật Doanh nghiệp tới Cơ quan ĐKKD cấp tỉnh nơi đặt trụ sở chính; riêng công ty cổ phần không phải công ty niêm yết và không phải công ty đăng ký giao dịch chứng khoán phải kèm bản sao sổ đăng ký cổ đông trong thông báo giải thể (phục vụ lưu trữ 06 năm theo Điều 6). Các phương án A, B, D không phải tài liệu đặc thù quy định tại Điều 13.",
+    "formula_or_steps": "Giải thể (Điều 13): Nộp trong 05 ngày LV từ ngày trả hết nợ; CTCP chưa niêm yết/chưa ĐKGD -> Kèm bản sao Sổ đăng ký cổ đông.",
+    "vocab": [],
+    "source": {
+      "file": "296_2026_nd-cp_23072026-signed.signed.pdf",
+      "page": 8,
+      "original_no": 14
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd296-c15",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 296/2026/NĐ-CP (Sửa NĐ 168)",
+    "exam": "NĐ 296/2026/NĐ-CP Sửa NĐ 168 (20 câu)",
+    "question": "Theo Điều 14 Nghị định số 296/2026/NĐ-CP (sửa đổi Điều 72 Nghị định 168/2025/NĐ-CP), khi nhận được quyết định đình chỉ thủ tục phá sản của Tòa án trên Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp, Cơ quan đăng ký kinh doanh cấp tỉnh phải xử lý trong thời hạn bao lâu và chuyển trạng thái như thế nào?",
+    "options": {
+      "A": "Trong 02 ngày làm việc, chuyển doanh nghiệp sang trạng thái đang hoạt động bình thường bất kể trạng thái pháp lý trước khi mở thủ tục phá sản.",
+      "B": "Trong 03 ngày làm việc, khôi phục tình trạng pháp lý của doanh nghiệp và chi nhánh, VPĐD, địa điểm KD về trạng thái trước khi có quyết định mở thủ tục phá sản.",
+      "C": "Trong 05 ngày làm việc, giữ nguyên trạng thái đang làm thủ tục phá sản cho đến khi hết thời hạn khiếu nại hoặc kiến nghị quyết định của Tòa án.",
+      "D": "Trong 03 ngày làm việc, thu hồi Giấy chứng nhận đăng ký doanh nghiệp và truyền thông tin sang Hệ thống ứng dụng đăng ký thuế để đóng mã số thuế."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 2 Điều 14 Nghị định 296/2026/NĐ-CP (sửa đổi Điều 72 Nghị định 168/2025/NĐ-CP, trang 9), trong 03 ngày làm việc từ ngày nhận quyết định đình chỉ thủ tục phá sản của Tòa án, Cơ quan ĐKKD cấp tỉnh khôi phục tình trạng pháp lý của doanh nghiệp và các chi nhánh, VPĐD, địa điểm kinh doanh về trạng thái trước thời điểm có quyết định mở thủ tục phá sản. Phương án A sai về thời hạn (02 ngày) và sai nguyên tắc khôi phục trạng thái cũ (ví dụ trước đó có thể đang tạm ngừng); phương án C sai thời hạn 05 ngày và cách xử lý; phương án D sai hoàn toàn bản chất của việc đình chỉ thủ tục phá sản.",
+    "formula_or_steps": "Quyết định phá sản từ Tòa án (Điều 14): Thời hạn xử lý = 03 ngày LV | Đình chỉ thủ tục phá sản -> Khôi phục trạng thái trước thời điểm có QĐ mở thủ tục phá sản.",
+    "vocab": [],
+    "source": {
+      "file": "296_2026_nd-cp_23072026-signed.signed.pdf",
+      "page": 9,
+      "original_no": 15
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd296-c16",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 296/2026/NĐ-CP (Sửa NĐ 168)",
+    "exam": "NĐ 296/2026/NĐ-CP Sửa NĐ 168 (20 câu)",
+    "question": "Theo Điều 15 và Điều 16 Nghị định số 296/2026/NĐ-CP (sửa đổi khoản 5 Điều 93 và bổ sung khoản 5 Điều 103 Nghị định 168/2025/NĐ-CP), quy định nào sau đây đối với hộ kinh doanh là CHÍNH XÁC?",
+    "options": {
+      "A": "Trong thời gian tạm ngừng kinh doanh, hộ kinh doanh được miễn thực hiện thủ tục đăng ký thay đổi nội dung đăng ký hộ kinh doanh khi phát sinh thay đổi.",
+      "B": "Khi thành lập hộ kinh doanh, nếu người ủy quyền chưa có tài khoản định danh điện tử thì không được phép ủy quyền cho cá nhân khác nộp hồ sơ.",
+      "C": "Nếu người ủy quyền không xác nhận ủy quyền đăng ký hộ kinh doanh thì Cơ quan ĐKKD cấp tỉnh ra quyết định thu hồi giấy chứng nhận ngay lập tức.",
+      "D": "Nếu người ủy quyền chưa có tài khoản định danh điện tử thì nộp kèm bản sao Căn cước/CCCD còn hiệu lực; khi tạm ngừng, HKD vẫn phải ĐK thay đổi theo Điều 100."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo Điều 15 (sửa đổi khoản 5 Điều 93) và Điều 16 (bổ sung khoản 5 Điều 103) Nghị định 296/2026/NĐ-CP (trang 10), khi ủy quyền thành lập HKD, thay đổi chủ hộ hoặc thành viên hộ gia đình mà chưa có tài khoản định danh điện tử thì hồ sơ phải kèm bản sao thẻ Căn cước hoặc CCCD còn hiệu lực của người ủy quyền (nếu không xác nhận/xác nhận không ủy quyền thì Cơ quan ĐKKD cấp xã yêu cầu HKD báo cáo theo khoản 6 Điều 22); và trong thời gian tạm ngừng kinh doanh, HKD vẫn phải đăng ký thay đổi nội dung ĐK HKD khi phát sinh thay đổi theo Điều 100. Phương án A, B, C đều trái với quy định nêu trên.",
+    "formula_or_steps": "HKD (Điều 15 & 16): Chưa có VNeID khi ủy quyền -> Nộp kèm bản sao Căn cước/CCCD còn hiệu lực; Đang tạm ngừng -> VẪN phải ĐK thay đổi khi phát sinh.",
+    "vocab": [],
+    "source": {
+      "file": "296_2026_nd-cp_23072026-signed.signed.pdf",
+      "page": 10,
+      "original_no": 16
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd296-c17",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 296/2026/NĐ-CP (Sửa NĐ 168)",
+    "exam": "NĐ 296/2026/NĐ-CP Sửa NĐ 168 (20 câu)",
+    "question": "Theo khoản 4 Điều 17 và khoản 2 Điều 18 Nghị định số 296/2026/NĐ-CP (sửa đổi, bổ sung Điều 112 và Điều 113 Nghị định 168/2025/NĐ-CP) về đăng ký hộ kinh doanh qua mạng điện tử, nhận định nào sau đây là ĐÚNG?",
+    "options": {
+      "A": "Hồ sơ tiếp nhận ngoài giờ hành chính hoặc vào ngày nghỉ, ngày lễ, Tết được tính thời hạn trả kết quả ngay từ thời điểm hệ thống ghi nhận gửi thành công.",
+      "B": "Thông tin đăng ký hộ kinh doanh trên hệ thống chỉ lưu trữ nội bộ tại UBND cấp xã, không truyền sang Hệ thống ứng dụng đăng ký thuế.",
+      "C": "Hồ sơ tiếp nhận ngoài giờ hành chính/ngày nghỉ tính thời hạn từ ngày làm việc kế tiếp; thông tin được truyền sang Hệ thống ứng dụng đăng ký thuế.",
+      "D": "Tên văn bản điện tử tải lên hệ thống có thể đặt tự do bằng mã số bất kỳ mà không cần đặt tương ứng với tên loại giấy tờ trong hồ sơ bản giấy."
+    },
+    "answer": "C",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 4 Điều 17 (bổ sung khoản 4 Điều 112, trang 11) và khoản 2 Điều 18 (sửa đổi Điều 113, trang 12) Nghị định 296/2026/NĐ-CP, hồ sơ tiếp nhận trên Hệ thống thông tin về đăng ký HKD ngoài giờ hành chính hoặc vào ngày nghỉ, ngày lễ, Tết thì thời hạn trả kết quả giải quyết được tính từ ngày làm việc kế tiếp của ngày tiếp nhận; đồng thời thông tin đăng ký HKD trên hệ thống được truyền sang Hệ thống ứng dụng đăng ký thuế để phối hợp, trao đổi giữa Cơ quan ĐKKD cấp xã và cơ quan thuế. Phương án A sai mốc tính thời hạn; phương án B sai về liên thông thuế; phương án D sai vì điểm a khoản 2 Điều 17 yêu cầu tên văn bản điện tử phải đặt tương ứng với tên loại giấy tờ bản giấy.",
+    "formula_or_steps": "HKD điện tử (Điều 17–18): Tiếp nhận ngoài giờ/ngày nghỉ -> Tính từ ngày làm việc kế tiếp; Đặt tên file tương ứng bản giấy; Liên thông Cơ quan ĐKKD cấp xã <-> Thuế.",
+    "vocab": [],
+    "source": {
+      "file": "296_2026_nd-cp_23072026-signed.signed.pdf",
+      "page": 11,
+      "original_no": 17
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd296-c18",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 296/2026/NĐ-CP (Sửa NĐ 168)",
+    "exam": "NĐ 296/2026/NĐ-CP Sửa NĐ 168 (20 câu)",
+    "question": "Theo khoản 1 và khoản 3 Điều 19 Nghị định số 296/2026/NĐ-CP, sự sửa đổi nào sau đây về thuật ngữ chứng thực bản dịch và thời hạn giải quyết tại Nghị định 168/2025/NĐ-CP là ĐÚNG?",
+    "options": {
+      "A": "Rút ngắn thời hạn từ 05 ngày làm việc xuống 03 ngày làm việc và thay “bản dịch tiếng Việt công chứng” bằng “bản dịch tiếng Việt có hợp pháp hóa lãnh sự”.",
+      "B": "Rút ngắn thời hạn từ “03 ngày làm việc” thành “02 ngày làm việc” tại nhiều điều khoản và thay “bản dịch tiếng Việt công chứng” bằng “bản dịch tiếng Việt được chứng thực chữ ký người dịch”.",
+      "C": "Kéo dài thời hạn giải quyết từ “03 ngày làm việc” lên “05 ngày làm việc” đối với cả hồ sơ đăng ký hộ kinh doanh và hồ sơ đăng ký thay đổi nội dung doanh nghiệp.",
+      "D": "Giữ nguyên thời hạn “03 ngày làm việc” ở tất cả các điều khoản và bãi bỏ hoàn toàn yêu cầu nộp bản dịch tiếng Việt đối với tài liệu tiếng nước ngoài."
+    },
+    "answer": "B",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1 và khoản 3 Điều 19 Nghị định 296/2026/NĐ-CP (trang 12), Nghị định thay cụm từ “bản dịch tiếng Việt công chứng” bằng “bản dịch tiếng Việt được chứng thực chữ ký người dịch” tại khoản 2 Điều 10; đồng thời rút ngắn thời hạn “03 ngày làm việc” thành “02 ngày làm việc” tại khoản 6 Điều 31, khoản 5 Điều 56, khoản 4 Điều 66, các khoản 1–4 Điều 77, khoản 5 Điều 95 và các khoản 1–4 Điều 115. Các phương án A, C, D đều sai mốc thời hạn hoặc sai thuật ngữ thay thế.",
+    "formula_or_steps": "Cải cách thủ tục (Điều 19): Dịch công chứng -> Chứng thực chữ ký người dịch | Thời hạn: 03 ngày làm việc -> 02 ngày làm việc.",
+    "vocab": [],
+    "source": {
+      "file": "296_2026_nd-cp_23072026-signed.signed.pdf",
+      "page": 12,
+      "original_no": 18
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd296-c19",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 296/2026/NĐ-CP (Sửa NĐ 168)",
+    "exam": "NĐ 296/2026/NĐ-CP Sửa NĐ 168 (20 câu)",
+    "question": "Theo Điều 20 và Điều 21 Nghị định số 296/2026/NĐ-CP về xử lý hồ sơ chuyển tiếp, loại hồ sơ nào đã tiếp nhận nhưng CHƯA được Cơ quan đăng ký kinh doanh cấp tỉnh chấp thuận trước ngày Nghị định có hiệu lực thì giải quyết theo Nghị định 296/2026/NĐ-CP?",
+    "options": {
+      "A": "Hồ sơ đăng ký giải thể và thông báo tạm ngừng kinh doanh của doanh nghiệp.",
+      "B": "Toàn bộ hồ sơ thành lập mới doanh nghiệp và hồ sơ đăng ký hộ kinh doanh cấp xã.",
+      "C": "Chỉ hồ sơ thay đổi người đại diện theo pháp luật và tăng vốn điều lệ công ty cổ phần.",
+      "D": "Không có hồ sơ nào; mọi hồ sơ tiếp nhận trước ngày hiệu lực đều theo Nghị định 168/2025/NĐ-CP."
+    },
+    "answer": "A",
+    "explanation": "Giải thích do AI bổ sung: Theo khoản 1, 2, 3 Điều 20 Nghị định 296/2026/NĐ-CP (trang 13), chỉ hồ sơ đăng ký giải thể và thông báo tạm ngừng kinh doanh đã tiếp nhận nhưng chưa được Cơ quan ĐKKD cấp tỉnh chấp thuận trước ngày Nghị định có hiệu lực thì giải quyết theo Nghị định 296/2026/NĐ-CP; các hồ sơ ĐKDN khác và hồ sơ đăng ký hộ kinh doanh chưa được chấp thuận trước ngày hiệu lực tiếp tục giải quyết theo Nghị định 168/2025/NĐ-CP. Ngoài ra, theo Điều 21 (trang 13–14), quy định xác nhận hoạt động trở lại (khoản 3 Điều 11) chỉ áp dụng cho doanh nghiệp thông báo tạm ngừng kể từ ngày Nghị định có hiệu lực, còn trần 24 tháng tính cả thời gian đã đăng ký trước đó. Do đó B, C, D sai.",
+    "formula_or_steps": "Chuyển tiếp hồ sơ tồn đọng (Điều 20): Giải thể + Tạm ngừng KD (chưa chấp thuận) -> Theo NĐ 296/2026; Hồ sơ ĐKDN khác & HKD -> Theo NĐ 168/2025.",
+    "vocab": [],
+    "source": {
+      "file": "296_2026_nd-cp_23072026-signed.signed.pdf",
+      "page": 13,
+      "original_no": 19
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  },
+  {
+    "id": "nd296-c20",
+    "subject": "Kiến thức chung",
+    "topic": "NĐ 296/2026/NĐ-CP (Sửa NĐ 168)",
+    "exam": "NĐ 296/2026/NĐ-CP Sửa NĐ 168 (20 câu)",
+    "question": "Theo Điều 22 Nghị định số 296/2026/NĐ-CP (điều khoản thi hành), Nghị định này bắt đầu có hiệu lực thi hành từ ngày nào và giao trách nhiệm thi hành cho cấp chính quyền cơ sở nào?",
+    "options": {
+      "A": "Có hiệu lực sau 45 ngày kể từ ngày ký ban hành (từ 06/09/2026); Chủ tịch UBND quận, huyện, thị xã, thành phố thuộc tỉnh chịu trách nhiệm thi hành.",
+      "B": "Có hiệu lực từ ngày 01/01/2027; Chủ tịch UBND cấp tỉnh chịu trách nhiệm toàn bộ và không giao trách nhiệm thi hành cho cấp chính quyền cơ sở.",
+      "C": "Có hiệu lực sau 15 ngày kể từ ngày đăng Công báo; Trưởng phòng Đăng ký kinh doanh cấp huyện và Chi cục trưởng Thuế khu vực chịu trách nhiệm thi hành.",
+      "D": "Có hiệu lực từ ngày 23/07/2026; Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch UBND cấp tỉnh và Chủ tịch UBND xã, phường, đặc khu chịu trách nhiệm thi hành."
+    },
+    "answer": "D",
+    "explanation": "Giải thích do AI bổ sung: Theo Điều 22 Nghị định 296/2026/NĐ-CP (trang 14), Nghị định có hiệu lực thi hành từ ngày 23 tháng 7 năm 2026 (ngay từ ngày ký); Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch UBND tỉnh/thành phố trực thuộc trung ương, Chủ tịch UBND xã, phường, đặc khu và các đối tượng áp dụng chịu trách nhiệm thi hành. Phương án A, B, C đều sai về ngày hiệu lực 23/07/2026 (bẫy 45 ngày/15 ngày/đầu năm) và sai tên cấp hành chính (vẫn nhắc cấp quận/huyện thay vì mô hình xã, phường, đặc khu).",
+    "formula_or_steps": "Hiệu lực thi hành (Điều 22): Từ ngày ký 23/07/2026 | Chính quyền địa phương 2 cấp: Tỉnh/TP trực thuộc TW + Xã, phường, đặc khu.",
+    "vocab": [],
+    "source": {
+      "file": "296_2026_nd-cp_23072026-signed.signed.pdf",
+      "page": 14,
+      "original_no": 20
+    },
+    "explanation_origin": "ai_bo_sung",
+    "needs_review": false,
+    "is_ai_generated_question": true
+  }
+]
