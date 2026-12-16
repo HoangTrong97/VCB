@@ -7,6 +7,69 @@
   let currentIndex = 0;
   let isFlipped = false;
   let keyBound = false;
+  let studyMode = "quiz";
+  let quizState = null;
+
+  function getChoices(card) {
+    const splitTerms = (value) => String(value || "")
+      .split(/[,/;]/)
+      .map((term) => term.trim())
+      .filter(Boolean);
+    const allCorrectChoices = unique(splitTerms(card.relatedValue));
+    const distractors = allCards
+      .filter((other) => other.kind === card.kind && other.id !== card.id)
+      .flatMap((other) => splitTerms(other.relatedValue));
+    const correctChoices = [...allCorrectChoices];
+    const wrong = unique(distractors.filter((item) => !allCorrectChoices.some((answer) => answer.toLowerCase() === item.toLowerCase())));
+    const shuffle = (items) => {
+      for (let i = items.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [items[i], items[j]] = [items[j], items[i]];
+      }
+      return items;
+    };
+    shuffle(correctChoices);
+    shuffle(wrong);
+    // Mỗi câu có nhiều đáp án đúng; lấy tối đa ba từ đúng để vẫn có phương án nhiễu.
+    const correct = correctChoices.slice(0, Math.min(3, correctChoices.length));
+    const choices = [...correct, ...wrong.slice(0, 4 - correct.length)];
+    for (let i = choices.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [choices[i], choices[j]] = [choices[j], choices[i]];
+    }
+    return { choices, correct, selected: [], submitted: false };
+  }
+
+  function unique(items) {
+    return [...new Map(items.map((item) => [item.toLowerCase(), item])).values()];
+  }
+
+  function normalizeTerm(term) {
+    return String(term || "")
+      .replace(/\([^)]*\)/g, "")
+      .trim()
+      .toLowerCase();
+  }
+
+  function getOppositeCards(card) {
+    const oppositeKind = card.kind === "Đồng nghĩa" ? "Trái nghĩa" : "Đồng nghĩa";
+    const currentTerms = card.kind === "Đồng nghĩa"
+      ? [normalizeTerm(card.term)]
+      : String(card.term).split("/").map(normalizeTerm);
+
+    return allCards.filter((other) => {
+      if (other.kind !== oppositeKind) return false;
+      const otherTerms = card.kind === "Đồng nghĩa"
+        ? String(other.term).split("/").map(normalizeTerm)
+        : [normalizeTerm(other.term)];
+      return currentTerms.some((term) => term && otherTerms.includes(term));
+    });
+  }
+
+  function startQuiz() {
+    studyMode = "quiz";
+    quizState = filteredCards.length ? getChoices(filteredCards[currentIndex]) : null;
+  }
 
   function buildCards(theory) {
     const vocabData = theory.eng_vocab;
@@ -71,6 +134,9 @@
     if (!allCards.length) {
       allCards = buildCards(data.theory);
       applyFilter(currentFilter);
+      if (studyMode === "quiz" && filteredCards.length) {
+        quizState = getChoices(filteredCards[currentIndex]);
+      }
     }
 
     const totalAll = allCards.length;
@@ -89,12 +155,50 @@
 
     const card = filteredCards[currentIndex];
     const isKnown = card ? window.VCBStorage.isVocabKnown(card.id) : false;
+    const oppositeCards = card ? getOppositeCards(card) : [];
+    const quizHtml = studyMode === "quiz" && card && quizState ? `
+      <div class="card" style="max-width:760px;margin:0 auto 1rem;">
+        <div style="display:flex;justify-content:space-between;gap:0.5rem;align-items:center;">
+          <span class="badge badge-green">${escHtml(card.kind)}</span>
+          <span style="color:var(--text-muted);font-size:0.85rem;">Từ ${currentIndex + 1} / ${filteredCards.length}</span>
+        </div>
+        <h2 style="text-align:center;font-size:2rem;margin:1.2rem 0;">${escHtml(card.term)}</h2>
+        <p style="text-align:center;color:var(--text-muted);">Chọn tất cả đáp án ${card.kind === "Đồng nghĩa" ? "đồng nghĩa" : "trái nghĩa"}. Câu này có nhiều đáp án đúng.</p>
+        <div class="options-list">
+          ${quizState.choices.map((choice, i) => {
+            const key = ["A", "B", "C", "D"][i];
+            let cls = "option-btn";
+            const isSelected = quizState.selected.includes(choice);
+            if (quizState.submitted) {
+              if (quizState.correct.includes(choice)) cls += " is-correct";
+              else if (isSelected) cls += " is-wrong";
+            } else if (isSelected) {
+              cls += " selected";
+            }
+            return `<button class="${cls}" data-vocab-choice="${i}" aria-pressed="${isSelected}" ${quizState.submitted ? "disabled" : ""}><span class="option-key">${key}</span><span>${escHtml(choice)}</span>${isSelected ? " ✓" : ""}</button>`;
+          }).join("")}
+        </div>
+        ${quizState.submitted ? `
+          <div class="explanation-box">
+            <strong>${quizState.selected.length === quizState.correct.length && quizState.correct.every((choice) => quizState.selected.includes(choice)) ? "✓ Chính xác!" : "✕ Chưa đúng."} Đáp án đúng: ${escHtml(quizState.correct.join("; "))}</strong>
+            <div style="margin-top:0.35rem;">${escHtml(card.term)}: ${escHtml(card.meaning_vi)}<br/>Các từ ${card.kind === "Đồng nghĩa" ? "đồng nghĩa" : "trái nghĩa"} khác: ${escHtml(card.relatedValue)}</div>
+            <div style="margin-top:0.5rem;"><strong>${card.kind === "Đồng nghĩa" ? "Từ trái nghĩa liên quan" : "Nhóm từ đồng nghĩa liên quan"}:</strong>
+              ${oppositeCards.length
+                ? oppositeCards.map((item) => `${escHtml(item.term)}: ${escHtml(item.relatedValue)}`).join("<br/>")
+                : "Ngân hàng hiện chưa có cặp từ tương ứng cho mục này."}
+            </div>
+          </div>
+          <div style="display:flex;justify-content:flex-end;margin-top:0.8rem;"><button class="btn btn-primary" id="btnVocabNext">Từ tiếp theo →</button></div>
+        ` : `<div style="display:flex;justify-content:flex-end;margin-top:0.8rem;"><button class="btn btn-primary" id="btnVocabCheck" ${quizState.selected.length ? "" : "disabled"}>Kiểm tra đáp án</button></div>`}
+      </div>
+    ` : "";
 
     container.innerHTML = `
       <div class="page-header">
         <div>
-          <h1 class="page-title">Flashcard Từ Vựng Tiếng Anh Chuyên Ngành</h1>
-          <p class="page-subtitle">68 thuật ngữ đồng nghĩa + 20 cặp từ trái nghĩa hay bẫy • Bấm vào thẻ hoặc nhấn <code>Space</code> để lật</p>
+          <h1 class="page-title">${studyMode === "quiz" ? "Trắc nghiệm Từ vựng Tiếng Anh Ngân hàng" : "Flashcard Từ Vựng Tiếng Anh Chuyên Ngành"}</h1>
+          <p class="page-subtitle">68 thuật ngữ đồng nghĩa + 20 cặp từ trái nghĩa hay bẫy${studyMode === "quiz" ? " • Chọn nhiều đáp án A, B, C hoặc D rồi kiểm tra" : " • Bấm vào thẻ hoặc nhấn <code>Space</code> để lật"}</p>
+          <button class="btn ${studyMode === "quiz" ? "btn-secondary" : "btn-primary"}" id="btnVocabMode">${studyMode === "quiz" ? "🎴 Chuyển sang flashcard" : "📝 Luyện trắc nghiệm ABCD"}</button>
         </div>
         <div style="min-width:220px;">
           <div style="display:flex;justify-content:space-between;font-size:0.85rem;font-weight:700;margin-bottom:4px;">
@@ -111,7 +215,8 @@
         `).join("")}
       </div>
 
-      ${!card ? `
+      ${studyMode === "quiz" ? quizHtml : ""}
+      ${studyMode === "quiz" ? "" : !card ? `
         <div class="card" style="text-align:center;padding:2.5rem 1rem;">
           <h3>Tuyệt vời! Bạn đã thuộc hết các thẻ trong bộ lọc này.</h3>
           <p style="color:var(--text-muted);">Chọn "Tất cả" để ôn lại hoặc chuyển sang làm đề thi Tiếng Anh.</p>
@@ -170,8 +275,43 @@
     container.querySelectorAll("[data-fc-filter]").forEach((btn) => {
       btn.addEventListener("click", () => {
         applyFilter(btn.getAttribute("data-fc-filter"));
+        if (studyMode === "quiz") startQuiz();
         render(container, data);
       });
+    });
+
+    const modeBtn = document.getElementById("btnVocabMode");
+    if (modeBtn) modeBtn.addEventListener("click", () => {
+      if (studyMode === "quiz") {
+        studyMode = "flashcard";
+        quizState = null;
+      } else {
+        startQuiz();
+      }
+      render(container, data);
+    });
+
+    container.querySelectorAll("[data-vocab-choice]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const choice = quizState.choices[Number(btn.getAttribute("data-vocab-choice"))];
+        if (quizState.selected.includes(choice)) {
+          quizState.selected = quizState.selected.filter((item) => item !== choice);
+        } else {
+          quizState.selected.push(choice);
+        }
+        render(container, data);
+      });
+    });
+    const quizCheckBtn = document.getElementById("btnVocabCheck");
+    if (quizCheckBtn) quizCheckBtn.addEventListener("click", () => {
+      quizState.submitted = true;
+      render(container, data);
+    });
+    const quizNextBtn = document.getElementById("btnVocabNext");
+    if (quizNextBtn) quizNextBtn.addEventListener("click", () => {
+      currentIndex = (currentIndex + 1) % filteredCards.length;
+      quizState = getChoices(filteredCards[currentIndex]);
+      render(container, data);
     });
 
     const btnShowAll = document.getElementById("btnFcShowAll");

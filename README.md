@@ -5,11 +5,11 @@ Website học tập và thi thử tuyển dụng Vietcombank chạy hoàn toàn 
 ## Cách chạy nhanh (chọn 1 trong 2 cách)
 
 ### Cách 1: Chạy bằng 1 lệnh / 1 cú nhấp chuột (Khuyên dùng)
-- Nhấp đúp file `start.bat` trong thư mục dự án, hoặc mở Terminal tại thư mục `D:\HỌC TẬP\VCB\vcb-exam-prep` và chạy:
+- Nhấp đúp file `start.bat` trong thư mục dự án (tự mở tại `http://localhost:8080`), hoặc mở Terminal tại thư mục `D:\HỌC TẬP\VCB\vcb-exam-prep` và chạy:
   ```powershell
-  py -m http.server 8000
+  py -m http.server 8080
   ```
-- Sau đó mở trình duyệt tại `http://localhost:8000`.
+- Sau đó mở trình duyệt tại `http://localhost:8080`.
 
 ### Cách 2: Mở trực tiếp file HTML
 - Nhấp đúp vào `index.html` để mở trực tiếp trên trình duyệt (ứng dụng tự động nạp toàn bộ dữ liệu từ `data/bundle.js`).

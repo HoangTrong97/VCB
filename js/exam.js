@@ -11,7 +11,6 @@
   let pSelectedTopics = new Set();
   let pCount = 20;
   let pMinutes = 20;
-  let pInstantFeedback = false;
 
   function stopTimer() {
     if (timerInterval) {
@@ -182,7 +181,7 @@
           `).join("")}
         </div>
 
-        <div class="grid-3" style="margin-top:1rem;">
+        <div class="grid-2" style="margin-top:1rem;">
           <div>
             <label style="display:block;font-weight:700;font-size:0.88rem;margin-bottom:0.35rem;">3. Số lượng câu hỏi</label>
             <select class="select" id="selPracticeCount" style="width:100%;">
@@ -200,13 +199,6 @@
                 <option value="${m}" ${pMinutes === m ? "selected" : ""}>${m} phút</option>
               `).join("")}
             </select>
-          </div>
-          <div>
-            <label style="display:block;font-weight:700;font-size:0.88rem;margin-bottom:0.35rem;">5. Chế độ phản hồi</label>
-            <label style="display:flex;align-items:center;gap:0.5rem;padding:0.5rem 0.75rem;border:1px solid var(--border-color);border-radius:var(--radius-sm);cursor:pointer;background:var(--bg-elevated);">
-              <input type="checkbox" id="chkInstantFeedback" ${pInstantFeedback ? "checked" : ""} />
-              <span style="font-size:0.88rem;">Xem đáp án &amp; giải thích ngay sau khi chọn</span>
-            </label>
           </div>
         </div>
 
@@ -258,10 +250,6 @@
       pMinutes = Number(e.target.value);
     });
 
-    document.getElementById("chkInstantFeedback").addEventListener("change", (e) => {
-      pInstantFeedback = e.target.checked;
-    });
-
     document.getElementById("btnStartPractice").addEventListener("click", () => {
       const pool = [...matchingQuestions];
       for (let i = pool.length - 1; i > 0; i--) {
@@ -276,7 +264,7 @@
         examId: null,
         questions: chosen,
         durationMinutes: pMinutes,
-        instantFeedback: pInstantFeedback
+        instantFeedback: true
       });
     });
   }
@@ -295,7 +283,7 @@
       examId: meta.id,
       questions: [...questions],
       durationMinutes: meta.durationMinutes,
-      instantFeedback: false
+      instantFeedback: true
     });
   }
 
@@ -310,7 +298,7 @@
       answers: {},
       flagged: {},
       currentIndex: 0,
-      instantFeedback: Boolean(cfg.instantFeedback),
+      instantFeedback: true,
       totalSec,
       remainingSec: totalSec,
       startedAtMs: Date.now()
